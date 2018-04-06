@@ -17,3 +17,8 @@ The following documentation provides information on how to use the Magic Lantern
   * [[Digital Playprint]]
   * [[Math Library]]
   * [[Runtime Engine Library]]
+
+## Logo Usage
+The official icon for the Magic Lantern projects is displayed below.
+
+[[img src=MediaWikiSidebarLogo.png]]
