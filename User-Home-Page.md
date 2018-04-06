@@ -6,7 +6,7 @@ Welcome to the Magic Lantern User Wiki. This tool will be used to provide docume
 
 To get started with Magic Lantern, the following documentation is availablable. 
 
-  * [Project Summary](Project Summary)
+  * [Project Summary](Project_Summary)
 
 ## Using Magic Lantern
 
