@@ -1,0 +1,1 @@
+Welcome to the Magic Lantern User Wiki. This tool will be used to provide documentation on how to use the Magic Lantern tools and SDK.
