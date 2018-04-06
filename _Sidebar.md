@@ -1,3 +1,3 @@
 * [[User Home Page]]
-  *[[User Documentation]]
+  * [[User Documentation]]
 * [[Developer Home Page]]
