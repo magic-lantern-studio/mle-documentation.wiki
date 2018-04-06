@@ -1,5 +1,5 @@
 [[User Home Page]]
 <br>
-    [[User Documentation]]
+* [[User Documentation]]
 <br>
 [[Developer Home Page]]
