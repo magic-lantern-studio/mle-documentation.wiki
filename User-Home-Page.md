@@ -21,4 +21,4 @@ The following documentation provides information on how to use the Magic Lantern
 ## Logo Usage
 The official icon for the Magic Lantern projects is displayed below.
 
-[[img src=MediaWikiSidebarLogo.png]]
+[[https://github.com/magic-lantern-studio/mle-documentation/blob/master/images/MediaWikiSidebarLogo.png|Magic Lantern Logo]]
