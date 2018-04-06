@@ -1,1 +1,1 @@
-Welcome to the Magic Lantern Developer Wiki. This tool will be used to provide documentation concerning the development tasks and methodologies for the Magic Lantern project.
+Welcome to the Magic Lantern Developer Wiki. This tool is used to provide documentation concerning the development tasks and methodologies for the Magic Lantern project.
