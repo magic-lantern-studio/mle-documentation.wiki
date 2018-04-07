@@ -16,16 +16,34 @@ The following targets are available:
 
 <table>
 <tr>
-<th>Target</th>
-<th>Components</th>
-<th>Location</th>
-<th>Description</th>
+<th> Target </th>
+<th> Components </th>
+<th> Location </th>
+<th> Description </th>
 </tr>
 <tr>
-<td><b><i>BuildSDK32</i></b></td>
-<td></td>
-<td></td>
-<td><b>Build all the SDK components for the 32-bit platform</b></td>
+<td><b><i> BuildSDK32 </i></b></td>
+<td><b><i></i></b></td>
+<td><b><i></i></b></td>
+<td><b> Build all the SDK components for the 32-bit platform </b></td>
+</tr>
+<tr>
+<td><b><i>BuildStudio32</i></b></td>
+<td><b><i></i></b></td>
+<td><b><i></i></b></td>
+<td><b><i> Build all the Studio components for the 32-bit platform </i></b></td>
+</tr>
+<tr>
+<td><b><i> BuildRehearsal32 </i></b></td>
+<td><b><i></i></b></td>
+<td><b><i></i></b></td>
+<td><b><i> Build all the Rehearsal Player components for the 32-bit platform </i></b></td>
+</tr>
+<tr>
+<td><b><i> BuildBrender32 </i></b></td>
+<td><b><i></i></b></td>
+<td><b><i></i></b></td>
+<td><b><i> Build all the BRender components for the 32-bit platform </i></b></td>
 </tr>
 </table>
 
