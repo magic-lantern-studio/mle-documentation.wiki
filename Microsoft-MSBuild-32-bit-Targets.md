@@ -22,7 +22,7 @@ The following targets are available:
 <th>Description</th>
 </tr>
 <tr>
-<td>_**BuildSDK32**_</td>
+<td><b><i>BuildSDK32</i></b></td>
 <td></td>
 <td></td>
 <td><b>Build all the SDK components for the 32-bit platform</b></td>
