@@ -16,11 +16,11 @@ The Magic Lantern SDK is currently available as native C++ libraries as well as 
 
 The following links can be used to build the supported targets:
 
-  * [SDK Build Environment using Microsoft Visual Studio](SDK_Build_Environment_using_Microsoft_Visual_Studio)
-  * [SDK Build Environment using Microsoft MSBuild](SDK_Build_Environment_using_MSBuild)
-  * [SDK Build Environment for Linux Platform](SDK_Build_Environment_for_Linux_Platform)
-  * [SDK Build Environment for J2SE Platform](SDK_Build_Environment_for_J2SE_Platform)
-  * [SDK Build Environment for Android Platform](SDK_Build_Environment_for_Android_Platform)
+  * [[SDK Build Environment using Microsoft Visual Studio]]
+  * [[SDK Build Environment using Microsoft MSBuild]]
+  * [[SDK Build Environment for Linux Platform]]
+  * [[SDK Build Environment for J2SE Platform]]
+  * [[SDK Build Environment for Android Platform]]
 
 
 * * *
