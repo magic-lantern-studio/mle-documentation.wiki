@@ -45,6 +45,31 @@ The following targets are available:
 <td><b><i></i></b></td>
 <td><b><i> Build all the BRender components for the 32-bit platform </i></b></td>
 </tr>
+<tr></tr>
+<tr>
+<td><b><i> BuildUtil32 </i></b></td>
+<td><b><i></i></b></td>
+<td><b><i></i></b></td>
+<td><b><i> Build all the util components for the 32-bit platform </i></b></td>
+</tr>
+<tr>
+<td></td>
+<td>util.lib</td>
+<td>"$MLE_HOME\lib\tools"</td>
+<td>Magic Lantern 32-bit Studio (Release) </td>
+</tr>
+<tr>
+<td></td>
+<td>utild.lib></td>
+<td>"$MLE_HOME\lib\tools"</td>
+<td>Magic Lantern 32-bit Studio (Debug) </td>
+</tr>
+<tr>
+<td><b><i></i></b></td>
+<td><b><i></i></b></td>
+<td><b><i></i></b></td>
+<td><b><i></i></b></td>
+</tr>
 </table>
 
 | Target | Components | Location | Description |
