@@ -4,7 +4,7 @@ This page describes how to use the Microsoft build tool, msbuild. Use the follow
 msbuild build.msvc10.proj /t:<target>
 ~~~
 
-where <target> is one of the supported targets listed below. For example
+where \<target\> is one of the supported targets listed below. For example
 
 ~~~
 msbuild build.msvc10.proj /t:BuildSDK32
