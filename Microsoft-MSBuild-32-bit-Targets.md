@@ -14,6 +14,21 @@ msbuild build.msvc10.proj /t:BuildSDK32
 
 The following targets are available:
 
+<table>
+<tr>
+<th>Target</th>
+<th>Components</th>
+<th>Location</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>_**BuildSDK32**_</td>
+<td></td>
+<td></td>
+<td><b>Build all the SDK components for the 32-bit platform</b></td>
+</tr>
+</table>
+
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
 | _**BuildSDK32**_ | | | **Build all the SDK components for the 32-bit platform** |
