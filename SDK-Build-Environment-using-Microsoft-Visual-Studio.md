@@ -361,12 +361,12 @@ To break this dependency chain, we need to generate the .lib files independently
 
 **Manual Steps**
 
-  1. Build the MleIvStage object files first. This will generate the .obj files but fail to create the MleIvStage\[d\].dll and MleIvStage\[d\].lib files. See section [Build the Magic Lantern SDK Stages](#BuildTheMagicLanternSDKStages) below for the Microsoft workspace location. 
+  1. Build the MleIvStage object files first. This will generate the .obj files but fail to create the MleIvStage\[d\].dll and MleIvStage\[d\].lib files. See section [[Build the Magic Lantern SDK Stages]] below for the Microsoft workspace location. 
   2. In a shell window, _cd "$MLE_HOME\Parts\stages\rehearsal\build\msvc10\Win32\Debug_. 
   3. Run **"lib.exe /out:MleIvStaged.lib /def *.obj"**. This will generate the MleIvStaged.lib file. Copy the library to _$MLE_HOME\lib\rehearsal_. 
   4. cd _"$MLE_HOME\Parts\stages\rehearsal\build\msvc10\Win32\Release_. 
   5. Run **"lib.exe /out:MleIvStage.lib /def *.obj"**. This will generate the MleIvStage.lib file. Copy the library to _$MLE_HOME\lib\rehearsal_. 
-  6. Build the Mle2dRole object files. This will generate the .obj files but fail to create the Mle2dRole\[d\].dll and Mle2dRole\[d\].lib files. See section [Build the Magic Lantern SDK Roles](#BuildTheMagicLanternSDKRoles) below for the Microsoft workspace location. 
+  6. Build the Mle2dRole object files. This will generate the .obj files but fail to create the Mle2dRole\[d\].dll and Mle2dRole\[d\].lib files. See section [[Build the Magic Lantern SDK Roles]] below for the Microsoft workspace location. 
   7. In a shell window, cd _"$MLE_HOME\Parts\roles\win32\build\msvc10\Win32\Mle2dRoleDebug"_. 
   8. Run **"lib.exe /out:Mle2dRoled.lib /def *.obj"**. This will generate the Mle2dRoled.lib file. Copy the library to _$MLE_HOME\lib\rehearsal_. 
   9. cd _"$MLE_HOME\Parts\roles\win32\build\msvc10\Win32\Mle2dRoleRelease_. 
