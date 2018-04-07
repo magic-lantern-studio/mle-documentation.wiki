@@ -1,0 +1,118 @@
+This page discusses how to build the Magic Lantern SDK for Microsoft Win32 platforms using MSBuild. Instructions for building the Magic Lantern SDK for Microsoft platforms using Visual Studio can be found at [[SDK Build Environment using Microsoft Visual Studio]].
+
+[TOC]
+
+## Dependencies
+
+This section identifies dependencies for building the Magic Lantern SDK. 
+
+  1. Version 5.8.8 of **ActivePerl** from _ActiveState_ is installed. This build environment has been tested with binary build 820. 
+    * Instructions assume that the installation directory is _M:\Perl_. 
+    * The most recent version can be found at http://www.activestate.com/activeperl/downloads . 
+  2. Version 8.6.4.1 of **ActiveTcl** from _ActiveState_ is installed. This build environment has been tested with binary build 298624. 
+    * Instructions assume that the installation directory is _M:\Tcl_. 
+    * Tcl is required by the mastering process to create a Digital Playprint. 
+    * The most recent version can be found at http://www.activestate.com/activetcl/downloads . 
+  3. **Microsoft Visual Studio 2010** is installed with _Service Pack 1_ applied. Note that **Microsoft Visual Studio C++ v6.0** and **Microsoft Visual Studio C++ 2005** are no longer being supported. 
+  4. Version 2.4.4 of **Coin 3D** is built and installed. 
+    * Instructions assume that the installation directory is _M:\Coin3D_. 
+    * Coin3D is an implementation of the SGI Inventor framework. It is required by the Magic Lantern Rehearsal Player. Note that the Rehearsal Player will be bound to the GNU General Public License if built with Coin3D. Alternative options are currently being investigated. 
+    * The most recent version can be found at http://www.coin3d.org/lib/downloads . 
+    * To build the source, use _Coin3D\Coin-2.4.4\build\msvc6\coin2.dsw_. 
+  5. Version 1.3.0 of **SoWin** is built and installed. 
+    * Instructions assume that the installation directory is _M:\Coin3D_. 
+    * The most recent version can be found at http://www.coin3d.org/lib/downloads . 
+    * To build the source , use _Coin3D\SoWin-1.3.0\build\msvc6\sowin1.dsw_. 
+  6. Version 3.1.5.0 of **FreeImage**
+    * Instructions assume that the installation directory is _M:\FreeImage_. 
+    * The most recent version can be found at http://freeimage.sourceforge.net/download.html . 
+
+## Assumptions
+
+These instructions assume the following 
+
+  * The dependencies above are installed under a Windows drive labeled _"M"_ (e.g. M:). You can use the Microsoft Command, **subst**, to point "M:" to a file directory that will be the root of the Magic Lantern build environment. For example, _"subst M: F:/"_ will cause M: to reference the F drive. Or, _"subst M: C:\Users\msm"_ will cause M: to reference the "Users\msm" directory on the C drive.
+  * The Magic Lantern software has been downloaded into the _"M:\projects\MagicLantern"_ directory and the **MLE_HOME** environment variable is set to _"M:\projects\MagicLantern"_. 
+  * You already know how to use Microsoft Visual Studio 2010 (Microsoft Visual Studio C++ v6.0 and 2005 are not longer supported). 
+
+## Environment Variables
+
+### **_MLE_HOME_ Environment Variable**
+
+Set the variable **MLE_HOME** to reference the home of the Magic Lantern source. This document assumes that it is set to _"M:\projects\MagicLantern"_. 
+
+### **_MLE_ROOT_ Environment Variable**
+
+Set the variable **MLE_ROOT** to reference the root directory where the Magic Lantern components will be installed. This document assumes that it is set to _"M:/projects/MagicLantern"_. 
+
+Note that this variable uses the UNIX-style path delimiter ('/'). 
+
+### **_MLE_WORKPRINTS_ Environment Variable**
+
+Set the variable **MLE_WORKPRINTS** to the root directory where Magic Lantern Digital Workprints can be located. This document assumes that it is set to _//M/projects/MagicLantern_. 
+
+The Magic Lantern Studio assumes that the Digital Workprints will be located under the _$MLE_WORKPRINTS/workprints_ directory. 
+
+Note that this variable uses a canonical path style for the drive (i.e. //M/). 
+
+### **_MLEDEV_CORE_ Environment Variable**
+
+Set the **MLEDEV_CORE** variable to the development directory where the Core library source is. This value will most likely be _$MLE_HOME\Core_. 
+
+### **_MLEDEV_DWP_ Environment Variable**
+
+Set the **MLEDEV_DWP** variable to the development directory where the Digital Workprint library source is. This value will most likely be _$MLE_HOME\DigitalWorkprint_. 
+
+### **_MLEDEV_DPP_ Environment Variable**
+
+Set the **MLEDEV_DPP** variable to the development directory where the Digital Playprint library source is. This value will most likely be _$MLE_HOME\DigitalPlayprint_. 
+
+### **_TCL_HOME_ Environment Variable**
+
+Set the **TCL_HOME** variable to the installation directory for _ActiveTcl_. For these instructions, use _M:\Tcl_. 
+
+### **_COINDIR_ Environment Variable**
+
+Set the **COINDIR** variable to the installation directory for _Coin3D_. For these instructions, use _M:\Coin3D_. 
+
+### **_FREEIMAGEDIR_ Environment Variable**
+
+Set the **FREEIMAGEDIR** variable to the installation directory for _FreeImage_. For these instructions, use _M:\FreeImage\Dist_. 
+
+### **_BRENDER_PATH_ Environment Variable**
+
+Set the **BRENDER_PATH** variable to the installation directory for _BRender_. For these instructions, use _M:\BRENDER\V1_2_1\DAT_. 
+
+Note that the BRender target is **Obsolete** and only availabe on a 32-bit platform.
+
+### **_PATH_ Environment Variable**
+
+Make sure the following paths are part of the **PATH** environment variable. 
+
+  * _M:\projects\MagicLantern\bin_
+  * _M:\projects\MagicLantern\bin\rehearsal_
+  * _M:\Coin3d\bin_
+  * _M:\Perl\bin_
+  * _M:\Tcl\bin_
+
+## Details
+
+### 32-bit Platform Target
+To build the SDK for a 32-bit platform, do the following:
+
+1. Run the Visual Studio Command Prompt (2010) tool.
+2. In the command window, cd *%MLE_HOME%\build\win32* directory.
+3. Run "***msbuild build.msvc10.proj /t:BuildSDK32***"
+4. Run "***msbuild build.msvc10.proj /t:BuildRehearsal32***"
+
+See [[Microsoft MSBuild 32-bit Targets]] for more information concerning available build targets.
+
+### 64-bit Platform Target
+To build the SDK for a 64-bit platform, do the following:
+
+1. Run the Visual Studio Command Prompt (2010) tool.
+2. In the command window, cd *%MLE_HOME%\build\win32* directory.
+3. Run "***msbuild build.msvc10.proj /t:BuildSDK64***"
+4. Run "***msbuild build.msvc10.proj /t:BuildRehearsal64***"
+
+See [[Microsoft MSBuild 64-bit Targets]] for more information concerning available build targets.
