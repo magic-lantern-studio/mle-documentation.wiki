@@ -46,6 +46,9 @@ The following targets are available:
 <td><b><i> Build all the BRender components for the 32-bit platform </i></b></td>
 </tr>
 <tr><td></td></tr>
+<tr><td></td></tr>
+<tr><td></td></tr>
+<tr><td></td></tr>
 <tr>
 <td><b><i> BuildUtil32 </i></b></td>
 <td><b><i></i></b></td>
