@@ -45,7 +45,7 @@ The following targets are available:
 <td><b><i></i></b></td>
 <td><b><i> Build all the BRender components for the 32-bit platform </i></b></td>
 </tr>
-<tr></tr>
+<tr><td></td></tr>
 <tr>
 <td><b><i> BuildUtil32 </i></b></td>
 <td><b><i></i></b></td>
@@ -54,15 +54,93 @@ The following targets are available:
 </tr>
 <tr>
 <td></td>
-<td>util.lib</td>
-<td>"$MLE_HOME\lib\tools"</td>
-<td>Magic Lantern 32-bit Studio (Release) </td>
+<td> util.lib </td>
+<td> "$MLE_HOME\lib\tools" </td>
+<td> Magic Lantern 32-bit Studio (Release) </td>
 </tr>
 <tr>
 <td></td>
-<td>utild.lib></td>
-<td>"$MLE_HOME\lib\tools"</td>
-<td>Magic Lantern 32-bit Studio (Debug) </td>
+<td> utild.lib </td>
+<td> "$MLE_HOME\lib\tools" </td>
+<td> Magic Lantern 32-bit Studio (Debug) </td>
+</tr>
+<tr>
+<td><b><i> BuildMath32 </i></b></td>
+<td></td>
+<td></td>
+<td><b><i> Build all the math components for the 32-bit platform  </i></b></td>
+</tr>
+<tr>
+<td></td>
+<td> mlmath.lib </tf>
+<td> "$MLE_HOME\lib\runtime\stdcall" </td>
+<td> Magic Lantern 32-bit SDK (BRender Floating-point Release) </td>
+</tr>
+<tr>
+<td></td>
+<td> mlmathd.lib </td>
+<td> "$MLE_HOME\lib\runtime\stdcall" </td>
+<td> Magic Lantern 32-bit SDK (BRender Floating-point Debug) </td>
+</tr>
+<tr>
+<td></td>
+<td> mlfmath.lib </td>
+<td> "$MLE_HOME\lib\runtime\stdcall" </td>
+<td> Magic Lantern 32-bit SDK (BRender Fixed-point Release) </td>
+</tr>
+<tr>
+<td></td>
+<td> mlfmathd.lib </td>
+<td> "$MLE_HOME\lib\runtime\stdcall" </td>
+<td> Magic Lantern 32-bit SDK (BRender Fixed-point Debug) </td>
+</tr>
+<tr>
+<td></td>
+<td> mlmath.lib </td>
+<td> "$MLE_HOME\lib\runtime\cdecl" </td>
+<td> Magic Lantern 32-bit Studio (Floating-point Release) </td>
+</tr>
+<tr>
+<td></td>
+<td> mlmath.lib </td>
+<td> "$MLE_HOME\lib\tools" </td>
+<td> Magic Lantern 32-bit Studio (Floating-point Release) </td>
+</tr>
+<tr>
+<td></td>
+<td> mlmathd.lib </td>
+<td> "$MLE_HOME\lib\runtime\cdecl" </td>
+<td> Magic Lantern 32-bit Studio (Floating-point Debug) </td>
+</tr>
+<tr>
+<td></td>
+<td> mlmathd.lib </td>
+<td> "$MLE_HOME\lib\tools" </td>
+<td> Magic Lantern 32-bit  Studio (Floating-point Debug) </td>
+</tr>
+<tr>
+<td></td>
+<td> mlmath.dll </td>
+<td> "$MLE_HOME\bin\rehearsal" </td>
+<td> Magic Lantern 32-bit Studio (Floating-point Release DLL) </td>
+</tr>
+<tr>
+<td></td>
+<td> mlmath.lib </td>
+<td> "$MLE_HOME\lib\rehearsal" </td>
+<td> Magic Lantern 32-bit Studio (Floating-point Release DLL Symbols) </td>
+</tr>
+<tr>
+<td></td>
+<td> mlmathd.dll </td>
+<td> "$MLE_HOME\bin\rehearsal" </td>
+<td> Magic Lantern 32-bit Studio (Floating-point Debug DLL) </td>
+</tr>
+<tr>
+<td></td>
+<td> mlmathd.lib </td>
+<td> "$MLE_HOME\lib\rehearsal" </td>
+<td> Magic Lantern 32-bit Studio (Floating-point Debug DLL Symbols) </td>
 </tr>
 <tr>
 <td><b><i></i></b></td>
