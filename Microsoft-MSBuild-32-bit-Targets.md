@@ -1,3 +1,9 @@
+.markdown-section table {
+    table-layout: fixed;
+    display:block;
+    overflow-x: auto;
+}
+
 This page describes how to use the Microsoft build tool, msbuild. Use the following:
 
 ~~~
