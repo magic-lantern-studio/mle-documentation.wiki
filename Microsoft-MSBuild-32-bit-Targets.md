@@ -14,9 +14,9 @@ msbuild build.msvc10.proj /t:BuildSDK32
 
 The following targets are available:
 
-Target | Components | Location | Description 
----------- | ---------- | ---------- | ----------
-_**BuildSDK32**_ | | | **Build all the SDK components for the 32-bit platform**
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**BuildSDK32**_ | | | **Build all the SDK components for the 32-bit platform** |
 _**BuildStudio32**_ | | | **Build all the Studio components for the 32-bit platform**
 _**BuildRehearsal32**_ | | | **Build all the Rehearsal Player components for the 32-bit platform**
 _**BuildBrender32**_ | | | **Build all the BRender components for the 32-bit platform**
