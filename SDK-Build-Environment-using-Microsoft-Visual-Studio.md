@@ -1,4 +1,4 @@
-This page discusses how to build the Magic Lantern SDK for Microsoft Win32 platforms using Visual Studio. Instructions for building the Magic Lantern SDK for Microsoft platforms using MSBuild can be found at [SDK Build Environment using Microsoft MSBuild](SDK_Build_Environment_using_MSBuild).
+This page discusses how to build the Magic Lantern SDK for Microsoft Win32 platforms using Visual Studio. Instructions for building the Magic Lantern SDK for Microsoft platforms using MSBuild can be found at [[SDK Build Environment using Microsoft MSBuild]].
 
 [TOC]
 
