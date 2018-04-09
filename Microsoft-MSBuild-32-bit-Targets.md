@@ -101,87 +101,87 @@ The following targets are available:
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-_**BuildRuntime32**_ | | | **Build all the runtime engine components for the 32-bit platform** 
- | _mlert.lib_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern 32-bit Runtime Engine (BRender Release) 
- | _mlert.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit Runtime Engine (Release) 
- | _mlertd.lib_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern 32-bit Runtime Engine (BRender Debug)
- | _mlertd.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit Runtime Engine (Debug)
- | _mlert.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Magic Lantern 32-bitRuntime Engine (Release DLL) 
- | _mlert.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern 32-bit Runtime Engine (Release DLL Symbols) 
- | _mlertd.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Magic Lantern 32-bit Runtime Engine (Debug DLL)
- | _mlertd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern 32-bit Runtime Engine (Debug DLL Symbols)
+| _**BuildRuntime32**_ | | | **Build all the runtime engine components for the 32-bit platform** |
+| | _mlert.lib_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern 32-bit Runtime Engine (BRender Release) |
+| | _mlert.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit Runtime Engine (Release) |
+| | _mlertd.lib_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern 32-bit Runtime Engine (BRender Debug) |
+| | _mlertd.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit Runtime Engine (Debug) |
+| | _mlert.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Magic Lantern 32-bitRuntime Engine (Release DLL) |
+| | _mlert.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern 32-bit Runtime Engine (Release DLL Symbols) |
+| | _mlertd.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Magic Lantern 32-bit Runtime Engine (Debug DLL) |
+| | _mlertd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern 32-bit Runtime Engine (Debug DLL Symbols) |
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-_**BuildATK32**_ | | | **Build all the authoring toolkit components for the 32-bit platform** 
- | _mleatk.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern 32-bit Studio ATK (Release) 
- | _mleatkd.lib_ |  _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern 32-bit Studio ATK (Debug)
+| _**BuildATK32**_ | | | **Build all the authoring toolkit components for the 32-bit platform** |
+| | _mleatk.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern 32-bit Studio ATK (Release) |
+| | _mleatkd.lib_ |  _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern 32-bit Studio ATK (Debug) |
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-_**BuildProperties32**_ | | | **Build all the props components for the 32-bit platform** 
+| _**BuildProperties32**_ | | | **Build all the props components for the 32-bit platform** |
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-_**BuildRehearsalSets32**_ | | | **Build all the Rehearsal Player set components for the 32-bit platform** 
- | _Mle2dSet.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Set for 2-dimensional rendering (Release Dll)
- | _Mle2dSet.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Set for 2-dimensional rendering (Release DLL Symbols) 
- | _Mle2dSetd.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Set for 2-dimensional rendering (Debug DLL) 
- | _Mle2dSetd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Set for 2-dimensional rendering (Debug DLL Symbols) 
- | _Mle3dSet.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Set for 3-dimensional rendering (Release DLL)
- | _Mle3dSet.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Set for 3-dimensional rendering (Release DLL Symbols)
- | _Mle3dSetd.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Set for 3-dimensional rendering (Debug DLL) 
- | _Mle3dSetd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Set for 3-dimensional rendering (Debug DLL Symbols)
+| _**BuildRehearsalSets32**_ | | | **Build all the Rehearsal Player set components for the 32-bit platform** |
+| | _Mle2dSet.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Set for 2-dimensional rendering (Release Dll) |
+| | _Mle2dSet.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Set for 2-dimensional rendering (Release DLL Symbols) |
+| | _Mle2dSetd.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Set for 2-dimensional rendering (Debug DLL) |
+| | _Mle2dSetd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Set for 2-dimensional rendering (Debug DLL Symbols) |
+| | _Mle3dSet.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Set for 3-dimensional rendering (Release DLL) |
+| | _Mle3dSet.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Set for 3-dimensional rendering (Release DLL Symbols) |
+| | _Mle3dSetd.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Set for 3-dimensional rendering (Debug DLL) |
+| | _Mle3dSetd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Set for 3-dimensional rendering (Debug DLL Symbols) |
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-_**BuildBrenderSets32**_ | | | **Build all the BRender set components for the 32-bit platform** 
- | _brsets.lib_ | _"$MLE_HOME\lib\brender"_ | Magic Lantern 32-bit SDK (BRender Release) 
- | _brsetsd.lib_ | _"$MLE_HOME\lib\brender"_ | Magic Lantern 32-bit SDK (BRender Debug) 
+| _**BuildBrenderSets32**_ | | | **Build all the BRender set components for the 32-bit platform** |
+| | _brsets.lib_ | _"$MLE_HOME\lib\brender"_ | Magic Lantern 32-bit SDK (BRender Release) |
+| | _brsetsd.lib_ | _"$MLE_HOME\lib\brender"_ | Magic Lantern 32-bit SDK (BRender Debug) |
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-_**BuildRehearsalRoles32**_ | | | **Build all the Rehearsal Player role components for the 32-bit platform** 
- | _ivroles.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Studio SDK(Inventor Release) 
- | _ivrolesd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Studio SDK (Inventor Debug) 
- | _Mle2dRole.dll_  | _"$MLE_HOME\bin\rehearsal"_ | Role for 2-dimensional rendering (Release DLL) 
- | _Mle2dRole.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Role for 2-dimensional rendering (Release DLL Symbols) 
- | _Mle2dRoled.dll_  | _"$MLE_HOME\bin\rehearsal"_ | Role for 2-dimensional rendering (Debug DLL)
- | _Mle2dRoled.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Role for 2-dimensional rendering (Debug DLL Symbols)
- | _Mle2dImageRole.dll_  | _"$MLE_HOME\bin\rehearsal"_  | Role for 2-dimensional image (Release DLL)
- | _Mle2dImageRole.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Role for 2-dimensional image (Release DLL Symbols) 
- | _Mle2dImageRoled.dll_  | _"$MLE_HOME\bin\rehearsal"_ | Role for 2-dimensional image(Debug DLL)
- | _Mle2dImageRoled.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Role for 2-dimensional image(Debug DLL Symbols)
- | _Mle3dRole.dll_ | _"$MLE_HOME\bin\rehearsal"_ |Role for 3-dimensional rendering (Release DLL)
- | _Mle3dRole.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Role for 3-dimensional rendering (Release DLL Symbols) 
- | _Mle3dRoled.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Role for 3-dimensional rendering (Debug DLL)
- | _Mle3dRoled.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Role for 3-dimensional rendering (Debug DLL Symbols)
+| _**BuildRehearsalRoles32**_ | | | **Build all the Rehearsal Player role components for the 32-bit platform** |
+| | _ivroles.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Studio SDK(Inventor Release) |
+| | _ivrolesd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Studio SDK (Inventor Debug) |
+| | _Mle2dRole.dll_  | _"$MLE_HOME\bin\rehearsal"_ | Role for 2-dimensional rendering (Release DLL) |
+| | _Mle2dRole.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Role for 2-dimensional rendering (Release DLL Symbols) |
+| | _Mle2dRoled.dll_  | _"$MLE_HOME\bin\rehearsal"_ | Role for 2-dimensional rendering (Debug DLL) |
+| | _Mle2dRoled.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Role for 2-dimensional rendering (Debug DLL Symbols) |
+| | _Mle2dImageRole.dll_  | _"$MLE_HOME\bin\rehearsal"_  | Role for 2-dimensional image (Release DLL) |
+| | _Mle2dImageRole.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Role for 2-dimensional image (Release DLL Symbols) |
+| | _Mle2dImageRoled.dll_  | _"$MLE_HOME\bin\rehearsal"_ | Role for 2-dimensional image(Debug DLL) |
+| | _Mle2dImageRoled.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Role for 2-dimensional image(Debug DLL Symbols) |
+| | _Mle3dRole.dll_ | _"$MLE_HOME\bin\rehearsal"_ |Role for 3-dimensional rendering (Release DLL) |
+| | _Mle3dRole.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Role for 3-dimensional rendering (Release DLL Symbols) |
+| | _Mle3dRoled.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Role for 3-dimensional rendering (Debug DLL) |
+| | _Mle3dRoled.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Role for 3-dimensional rendering (Debug DLL Symbols) |
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-_**BuildBrenderRoles32**_ | | | **Build all the BRender role components for the 32-bit platform** 
- | _brroles.lib_ | _"$MLE_HOME\lib\brender"_ | Magic Lantern 32-bit SDK (BRender Release) 
- | _brrolesd.lib_ | _"$MLE_HOME\lib\brender"_ | Magic Lantern 32-bit SDK (BRender Debug) 
+| _**BuildBrenderRoles32**_ | | | **Build all the BRender role components for the 32-bit platform** |
+| | _brroles.lib_ | _"$MLE_HOME\lib\brender"_ | Magic Lantern 32-bit SDK (BRender Release) |
+| | _brrolesd.lib_ | _"$MLE_HOME\lib\brender"_ | Magic Lantern 32-bit SDK (BRender Debug) |
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-_**BuildRehearsalMediaRefs32**_ | | | **Build all the Rehearsal Player mediaref components for the 32-bit platform** 
- | _Mle2dImageMediaRef.dll_ | _"$MLE_HOME\bin\rehearsal"_ | 2D Image MediaRef (Release DLL)
- | _Mle2dImageMediaRef.lib_ | _"$MLE_HOME\lib\rehearsal"_ | 2D Image MediaRef (Release DLL Symbols)
- | _Mle2dImageMediaRefd.dll_ | _"$MLE_HOME\bin\rehearsal"_ | 2D Image MediaRef (Debug DLL)
- | _Mle2dImageMediaRefd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | 2D Image MediaRef (Debug DLL Symbols)
- | _Mle3dColorMapMediaRef.dll_ | _"$MLE_HOME\bin\rehearsal"_ | 3D Color Map MediaRef (Release DLL)
- | _Mle3dColorMapMediaRef.lib_ | _"$MLE_HOME\lib\rehearsal"_ | 3D Color Map MediaRef (Release DLL Symbols)
- | _Mle3dColorMapMediaRefd.dll_ | _"$MLE_HOME\bin\rehearsal"_ | 3D Color Map MediaRef (Debug DLL)
- | _Mle3dColorMapMediaRefd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | 3D Color Map MediaRef (Debug DLL Symbols)
- | _Mle3dModelMediaRef.dll_ | _"$MLE_HOME\bin\rehearsal"_ | 3D Model MediaRef (Release DLL)
- | _Mle3dModelMediaRef.lib_ | _"$MLE_HOME\lib\rehearsal"_ | 3D Model MediaRef (Release DLL Symbols)
- | _Mle3dModelMediaRefd.dll_ | _"$MLE_HOME\bin\rehearsal"_ | 3D Model MediaRef (Debug DLL)
- | _Mle3dModelMediaRefd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | 3D Model MediaRef (Debug DLL Symbols)
- | _Mle3dTextureMapMediaRef.dll_ | _"$MLE_HOME\bin\rehearsal"_ | 3D Texture Map MediaRef (Release DLL)
- | _Mle3dTextureMapMediaRef.lib_ | _"$MLE_HOME\lib\rehearsal"_ | 3D Texture Map MediaRef (Release DLL Symbols)
- | _Mle3dTextureMapMediaRefd.dll_ | _"$MLE_HOME\bin\rehearsal"_ | 3D Texture Map MediaRef (Debug DLL)
- | _Mle3dTextureMapMediaRefd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | 3D Texture Map MediaRef (Debug DLL Symbols)
+| _**BuildRehearsalMediaRefs32**_ | | | **Build all the Rehearsal Player mediaref components for the 32-bit platform** |
+| | _Mle2dImageMediaRef.dll_ | _"$MLE_HOME\bin\rehearsal"_ | 2D Image MediaRef (Release DLL) |
+| | _Mle2dImageMediaRef.lib_ | _"$MLE_HOME\lib\rehearsal"_ | 2D Image MediaRef (Release DLL Symbols) |
+| | _Mle2dImageMediaRefd.dll_ | _"$MLE_HOME\bin\rehearsal"_ | 2D Image MediaRef (Debug DLL) |
+| | _Mle2dImageMediaRefd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | 2D Image MediaRef (Debug DLL Symbols) |
+| | _Mle3dColorMapMediaRef.dll_ | _"$MLE_HOME\bin\rehearsal"_ | 3D Color Map MediaRef (Release DLL) |
+| | _Mle3dColorMapMediaRef.lib_ | _"$MLE_HOME\lib\rehearsal"_ | 3D Color Map MediaRef (Release DLL Symbols) |
+| | _Mle3dColorMapMediaRefd.dll_ | _"$MLE_HOME\bin\rehearsal"_ | 3D Color Map MediaRef (Debug DLL) |
+| | _Mle3dColorMapMediaRefd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | 3D Color Map MediaRef (Debug DLL Symbols) |
+| | _Mle3dModelMediaRef.dll_ | _"$MLE_HOME\bin\rehearsal"_ | 3D Model MediaRef (Release DLL) |
+| | _Mle3dModelMediaRef.lib_ | _"$MLE_HOME\lib\rehearsal"_ | 3D Model MediaRef (Release DLL Symbols) |
+| | _Mle3dModelMediaRefd.dll_ | _"$MLE_HOME\bin\rehearsal"_ | 3D Model MediaRef (Debug DLL) |
+| | _Mle3dModelMediaRefd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | 3D Model MediaRef (Debug DLL Symbols) |
+| | _Mle3dTextureMapMediaRef.dll_ | _"$MLE_HOME\bin\rehearsal"_ | 3D Texture Map MediaRef (Release DLL) |
+| | _Mle3dTextureMapMediaRef.lib_ | _"$MLE_HOME\lib\rehearsal"_ | 3D Texture Map MediaRef (Release DLL Symbols) |
+| | _Mle3dTextureMapMediaRefd.dll_ | _"$MLE_HOME\bin\rehearsal"_ | 3D Texture Map MediaRef (Debug DLL) |
+| | _Mle3dTextureMapMediaRefd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | 3D Texture Map MediaRef (Debug DLL Symbols) |
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
