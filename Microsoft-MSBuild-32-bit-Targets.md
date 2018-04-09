@@ -185,59 +185,59 @@ The following targets are available:
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-_**BuildBrenderMediaRefs32**_ | | | **Build all the BRender mediaref components for the 32-bit platform** 
- | _brmrefs.lib_ | _"$MLE_HOME\lib\brender"_ | Magic Lantern Studio SDK (BRender Release) 
- | _brmrefsd.lib_ | _"$MLE_HOME\lib\brender"_ | Magic Lantern Studio SDK (BRender Debug)
+| _**BuildBrenderMediaRefs32**_ | | | **Build all the BRender mediaref components for the 32-bit platform** |
+| | _brmrefs.lib_ | _"$MLE_HOME\lib\brender"_ | Magic Lantern Studio SDK (BRender Release) |
+| | _brmrefsd.lib_ | _"$MLE_HOME\lib\brender"_ | Magic Lantern Studio SDK (BRender Debug) |
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-_**BuildRehearsalActors32**_ | | | **Build all the Rehearsal Player actor components for the 32-bit platform**
- | _MleEscapeActor.dll_  | _"$MLE_HOME\bin\rehearsal"_ | Escape Key Actor (Release DLL)
- | _MleEscapeActor.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Escape Key Actor (Release DLL Symbols)
- | _MleEscapeActord.dll_ | _"$MLE_HOME\bin\rehearsal"_  | Escape Key Actor (Debug DLL) 
- | _MleEscapeActord.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Escape Key Actor (Debug DLL Symbols) 
- | _Mle3dCameraActor.dll_ | _"$MLE_HOME\bin\rehearsal"_ | 3D Camera Actor (Release DLL)
- | _Mle3dCameraActor.lib_ | _"$MLE_HOME\lib\rehearsal"_ |3D Camera Actor (Release DLL Symbols)
- | _Mle3dCameraActord.dll_ | _"$MLE_HOME\bin\rehearsal"_ | 3D Camera Actor (Debug DLL)
- | _Mle3dCameraActord.lib_ | _"$MLE_HOME\lib\rehearsal"_ | 3D Camera Actor (Debug DLL Symbols) 
- | _Mle2dImageActor.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Image Actor (Release DLL)
- | _Mle2dImageActor.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Image Actor (Release DLL Symbols)
- | _Mle2dImageActord.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Image Actor (Debug DLL)
- | _Mle2dImageActord.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Image Actor (Debug DLL Symbols)
+| _**BuildRehearsalActors32**_ | | | **Build all the Rehearsal Player actor components for the 32-bit platform** |
+| | _MleEscapeActor.dll_  | _"$MLE_HOME\bin\rehearsal"_ | Escape Key Actor (Release DLL) |
+| | _MleEscapeActor.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Escape Key Actor (Release DLL Symbols) |
+| | _MleEscapeActord.dll_ | _"$MLE_HOME\bin\rehearsal"_  | Escape Key Actor (Debug DLL) |
+| | _MleEscapeActord.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Escape Key Actor (Debug DLL Symbols) |
+| | _Mle3dCameraActor.dll_ | _"$MLE_HOME\bin\rehearsal"_ | 3D Camera Actor (Release DLL) |
+| | _Mle3dCameraActor.lib_ | _"$MLE_HOME\lib\rehearsal"_ |3D Camera Actor (Release DLL Symbols) |
+| | _Mle3dCameraActord.dll_ | _"$MLE_HOME\bin\rehearsal"_ | 3D Camera Actor (Debug DLL) |
+| | _Mle3dCameraActord.lib_ | _"$MLE_HOME\lib\rehearsal"_ | 3D Camera Actor (Debug DLL Symbols) |
+| | _Mle2dImageActor.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Image Actor (Release DLL) |
+| | _Mle2dImageActor.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Image Actor (Release DLL Symbols) |
+| | _Mle2dImageActord.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Image Actor (Debug DLL) |
+| | _Mle2dImageActord.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Image Actor (Debug DLL Symbols) |
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-_**BuildBrenderActors32**_ | | | **Build all the BRender actor components for the 32-bit platform**
- | _actors.lib_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern 32-bit SDK (Release) 
- | _actors.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit SDK (Release) 
- | _actorsd.lib_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern 32-bit SDK (Debug)
- | _actorsd.lib_  | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit SDK (Debug)
+| _**BuildBrenderActors32**_ | | | **Build all the BRender actor components for the 32-bit platform** |
+| | _actors.lib_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern 32-bit SDK (Release) |
+| | _actors.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit SDK (Release) |
+| | _actorsd.lib_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern 32-bit SDK (Debug) |
+| | _actorsd.lib_  | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit SDK (Debug) |
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-_**BuildRehearsalStage32**_ | | | **Build all the Rehearsal Player stage components for the 32-bit platform**
- | _MleIvStage.dll_ | _"$MLE_HOME\bin\rehearsal"_  | Inventor 32-bit Stage (Release DLL)
- | _MleIvStage.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Inventor 32-bit Stage (Release DLL Symbols)
- | _MleIvStaged.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Inventor 32-bit Stage (Debug DLL)
- | _MleIvStaged.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Inventor 32-bit Stage (Debug DLL Symbols)
+| _**BuildRehearsalStage32**_ | | | **Build all the Rehearsal Player stage components for the 32-bit platform** |
+| | _MleIvStage.dll_ | _"$MLE_HOME\bin\rehearsal"_  | Inventor 32-bit Stage (Release DLL) |
+| | _MleIvStage.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Inventor 32-bit Stage (Release DLL Symbols) |
+| | _MleIvStaged.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Inventor 32-bit Stage (Debug DLL) |
+| | _MleIvStaged.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Inventor 32-bit Stage (Debug DLL Symbols) |
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-_**BuildBrenderStage32**_ | | | **Build all the BRender stage components for the 32-bit platform** 
- | _pcstage.lib_ | _"$MLE_HOME\lib\brender"_ | A common stage library for the Win32 platform (BRender Release) 
- | _pcstaged.lib_ | _"$MLE_HOME\lib\brender"_ | A common stage library for the Win32 platform (BRender Debug) 
- | _brstage.lib_ | _"$MLE_HOME\lib\brender"_ | Magic Lantern Studio SDK (BRender Release) 
- | _brstaged.lib_ | _"$MLE_HOME\lib\brender"_ |Magic Lantern Studio SDK (Brender Debug)
+| _**BuildBrenderStage32**_ | | | **Build all the BRender stage components for the 32-bit platform** |
+| | _pcstage.lib_ | _"$MLE_HOME\lib\brender"_ | A common stage library for the Win32 platform (BRender Release) |
+| | _pcstaged.lib_ | _"$MLE_HOME\lib\brender"_ | A common stage library for the Win32 platform (BRender Debug) |
+| | _brstage.lib_ | _"$MLE_HOME\lib\brender"_ | Magic Lantern Studio SDK (BRender Release) |
+| | _brstaged.lib_ | _"$MLE_HOME\lib\brender"_ |Magic Lantern Studio SDK (Brender Debug) |
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-_**BuildRehearsalPlayer32**_ | | | **Build all the Rehearsal Player for the 32-bit platform**
- | _player.exe_ | _"$MLE_HOME\bin\rehearsal"_ | Magic Lantern 32-bit Rehearsal Player (Release) 
+| _**BuildRehearsalPlayer32**_ | | | **Build all the Rehearsal Player for the 32-bit platform** |
+| | _player.exe_ | _"$MLE_HOME\bin\rehearsal"_ | Magic Lantern 32-bit Rehearsal Player (Release) |
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-_**BuildBrenderPackages32**_ | | | **Build all the BRender package components for the 32-bit platform** 
- | _pkgs.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit  SDK (Floating-point Release) 
- | _pkgsd.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit  SDK (Floating-point Debug) 
- | _fpkgs.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit  SDK(Fixed-point Release) 
- | _fpkgsd.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit  SDK (Fixed-point Debug) 
+| _**BuildBrenderPackages32**_ | | | **Build all the BRender package components for the 32-bit platform** |
+| | _pkgs.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit  SDK (Floating-point Release) |
+| | _pkgsd.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit  SDK (Floating-point Debug) |
+| | _fpkgs.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit  SDK(Fixed-point Release) |
+| | _fpkgsd.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit  SDK (Fixed-point Debug) |
