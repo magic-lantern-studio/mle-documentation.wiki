@@ -143,12 +143,98 @@ The following targets are available:
 <td> Magic Lantern 32-bit Studio (Floating-point Debug DLL Symbols) </td>
 </tr>
 <tr>
+<td><b><i> BuildDwp32 </i></b></td>
+<td><b><i></i></b></td>
+<td><b><i></i></b></td>
+<td><b><i> Build all the Digital Workprint components for the 32-bit platform </i></b></td>
+</tr>
+<tr>
+<td></td>
+<td> DWPBase.lib </td>
+<td> "$MLE_HOME\lib\tools" </td>
+<td> DWP Base library, Magic Lantern 32-bit Studio (Release) </td>
+</tr>
+<tr>
+<td></td>
+<td> DWPBased.lib </td>
+<td> "$MLE_HOME\lib\tools" </td>
+<td> DWP Base library, Magic Lantern 32-bit Studio (Debug) </td>
+</tr>
+<tr>
+<td></td>
+<td> DWPType.lib </td>
+<td> "$MLE_HOME\lib\tools" </td>
+<td> DWP Type library, Magic Lantern 32-bit Studio (Release) </td>
+</tr>
+<tr>
+<td></td>
+<td> DWPTyped.lib </td>
+<td> "$MLE_HOME\lib\tools" </td>
+<td> DWP Type library, Magic Lantern 32-bit Studio (Debug) </td>
+</tr>
+<tr>
+<td></td>
+<td> DWPModel.lib </td>
+<td> "$MLE_HOME\lib\tools" </td>
+<td> DWP Model library, Magic Lantern 32-bit Studio (Release) </td>
+</tr>
+<tr>
+<td></td>
+<td> DWPModeld.lib </td>
+<td> "$MLE_HOME\lib\tools" </td>
+<td> DWP Model library, Magic Lantern 32-bit Studio (Debug) </td>
+</tr>
+<tr>
+<td></td>
+<td> DWP.lib </td>
+<td> "$MLE_HOME\lib\tools" </td>
+<td> DWP SDK library, Magic Lantern 32-bit Studio (Release) </td>
+</tr>
+<tr>
+<td></td>
+<td> DWPd.lib </td>
+<td> "$MLE_HOME\lib\tools" </td>
+<td> DWP SDK library, Magic Lantern 32-bit Studio (Debug) </td>
+</tr>
+<tr>
+<td></td>
+<td> DWP.dll </td>
+<td> "$MLE_HOME\lib\rehearsal" </td>
+<td> DWP SDK library, Magic Lantern 32-bit Studio (Release DLL) </td>
+</tr>
+<tr>
+<td></td>
+<td> DWP.lib </td>
+<td> "$MLE_HOME\lib\rehearsal" </td>
+<td> DWP SDK library, Magic Lantern 32-bit Studio (Debug DLL Symbols) </td>
+</tr>
+<tr>
 <td><b><i></i></b></td>
 <td><b><i></i></b></td>
 <td><b><i></i></b></td>
 <td><b><i></i></b></td>
 </tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
 </table>
+_**BuildDwp32**_ | | | **Build all the Digital Workprint components for the 32-bit platform** 
+ | _DWPBase.lib_ | _"$MLE_HOME\lib\tools"_ | DWP Base library, Magic Lantern 32-bit Studio (Release) 
+ | _DWPBased.lib_ | _"$MLE_HOME\lib\tools"_ | DWP Base library, Magic Lantern 32-bit Studio (Debug) 
+ | _DWPType.lib_ | _"$MLE_HOME\lib\tools"_ | DWP Type library, Magic Lantern 32-bit Studio (Release) 
+ | _DWPTyped.lib_ | _"$MLE_HOME\lib\tools"_ | DWP Type library, Magic Lantern 32-bit Studio (Debug) 
+ | _DWPModel.lib_ | _"$MLE_HOME\lib\tools"_ | DWP Model library, Magic Lantern 32-bit Studio (Release) 
+ | _DWPModeld.lib_ | _"$MLE_HOME\lib\tools"_ | DWP Model library, Magic Lantern 32-bit Studio (Debug) 
+ | _DWP.lib_ | _"$MLE_HOME\lib\tools"_ | DWP SDK library, Magic Lantern 32-bit Studio (Release)
+ | _DWPd.lib_ | _"$MLE_HOME\lib\tools"_ |DWP SDK library, Magic Lantern 32-bit Studio (Debug)
+ | _DWP.dll_ | _"$MLE_HOME\bin\rehearsal"_ | DWP SDK library, Magic Lantern 32-bit Studio (Release DLL)
+ | _DWP.lib_ | _"$MLE_HOME\lib\rehearsal"_ | DWP SDK library, Magic Lantern 32-bit Studio (Release DLL Symbols) 
+ | _DWPd.dll_ | _"$MLE_HOME\bin\rehearsal_ | DWP SDK library, Magic Lantern 32-bit Studio (Debug DLL) 
+ | _DWPd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | DWP SDK library, Magic Lantern 32-bit Studio (Debug DLL Symbols) 
+ | _DWPChecker.exe_ | _"$MLE_HOME\bin"_ | DWP Validation tool, Magic Lantern 32-bit Studio (Release)
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
