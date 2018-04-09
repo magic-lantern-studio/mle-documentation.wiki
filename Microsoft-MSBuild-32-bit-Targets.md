@@ -302,15 +302,15 @@ The following targets are available:
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
 | _**BuildSDK32**_ | | | **Build all the SDK components for the 32-bit platform** |
-_**BuildStudio32**_ | | | **Build all the Studio components for the 32-bit platform**
-_**BuildRehearsal32**_ | | | **Build all the Rehearsal Player components for the 32-bit platform**
-_**BuildBrender32**_ | | | **Build all the BRender components for the 32-bit platform**
+| _**BuildStudio32**_ | | | **Build all the Studio components for the 32-bit platform** |
+| _**BuildRehearsal32**_ | | | **Build all the Rehearsal Player components for the 32-bit platform** |
+| _**BuildBrender32**_ | | | **Build all the BRender components for the 32-bit platform** |
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-_**BuildUtil32**_ | | | **Build all the util components for the 32-bit platform** 
- | _util.lib_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern 32-bit Studio (Release) 
- | _utild.lib_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern 32-bit Studio (Debug) 
+| _**BuildUtil32**_ | | | **Build all the util components for the 32-bit platform** |
+| | _util.lib_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern 32-bit Studio (Release) |
+| | _utild.lib_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern 32-bit Studio (Debug) |
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
@@ -327,6 +327,9 @@ _**BuildMath32**_ | | | **Build all the math components for the 32-bit platform*
  | _mlmath.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern 32-bit Studio (Floating-point Release DLL Symbols) 
  | _mlmathd.dl*_ | _"$MLE_HOME\bin\rehearsal"_ | Magic Lantern 32-bit Studio (Floating-point Debug DLL)
  | _mlmathd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern 32-bit Studio (Floating-point Debug DLL Symbols) 
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
 _**BuildDwp32**_ | | | **Build all the Digital Workprint components for the 32-bit platform** 
  | _DWPBase.lib_ | _"$MLE_HOME\lib\tools"_ | DWP Base library, Magic Lantern 32-bit Studio (Release) 
  | _DWPBased.lib_ | _"$MLE_HOME\lib\tools"_ | DWP Base library, Magic Lantern 32-bit Studio (Debug) 
