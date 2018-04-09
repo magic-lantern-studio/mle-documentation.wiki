@@ -14,291 +14,6 @@ msbuild build.msvc10.proj /t:BuildSDK32
 
 The following targets are available:
 
-<table>
-<tr>
-<th> Target </th>
-<th> Components </th>
-<th> Location </th>
-<th> Description </th>
-</tr>
-<tr>
-<td><b><i> BuildSDK32 </i></b></td>
-<td><b><i></i></b></td>
-<td><b><i></i></b></td>
-<td><b> Build all the SDK components for the 32-bit platform </b></td>
-</tr>
-<tr>
-<td><b><i>BuildStudio32</i></b></td>
-<td><b><i></i></b></td>
-<td><b><i></i></b></td>
-<td><b><i> Build all the Studio components for the 32-bit platform </i></b></td>
-</tr>
-<tr>
-<td><b><i> BuildRehearsal32 </i></b></td>
-<td><b><i></i></b></td>
-<td><b><i></i></b></td>
-<td><b><i> Build all the Rehearsal Player components for the 32-bit platform </i></b></td>
-</tr>
-<tr>
-<td><b><i> BuildBrender32 </i></b></td>
-<td><b><i></i></b></td>
-<td><b><i></i></b></td>
-<td><b><i> Build all the BRender components for the 32-bit platform </i></b></td>
-</tr>
-<tr><td><b><i></i></b></td><td><b><i></i></b></td><td><b><i></i></b></td><td><b><i></i></b></td></tr>
-<tr>
-<td><b><i> BuildUtil32 </i></b></td>
-<td><b><i></i></b></td>
-<td><b><i></i></b></td>
-<td><b><i> Build all the util components for the 32-bit platform </i></b></td>
-</tr>
-<tr>
-<td></td>
-<td> util.lib </td>
-<td> "$MLE_HOME\lib\tools" </td>
-<td> Magic Lantern 32-bit Studio (Release) </td>
-</tr>
-<tr>
-<td></td>
-<td> utild.lib </td>
-<td> "$MLE_HOME\lib\tools" </td>
-<td> Magic Lantern 32-bit Studio (Debug) </td>
-</tr>
-<tr>
-<tr><td><b><i></i></b></td><td><b><i></i></b></td><td><b><i></i></b></td><td><b><i></i></b></td></tr>
-<td><b><i> BuildMath32 </i></b></td>
-<td></td>
-<td></td>
-<td><b><i> Build all the math components for the 32-bit platform  </i></b></td>
-</tr>
-<tr>
-<td></td>
-<td> mlmath.lib </tf>
-<td> "$MLE_HOME\lib\runtime\stdcall" </td>
-<td> Magic Lantern 32-bit SDK (BRender Floating-point Release) </td>
-</tr>
-<tr>
-<td></td>
-<td> mlmathd.lib </td>
-<td> "$MLE_HOME\lib\runtime\stdcall" </td>
-<td> Magic Lantern 32-bit SDK (BRender Floating-point Debug) </td>
-</tr>
-<tr>
-<td></td>
-<td> mlfmath.lib </td>
-<td> "$MLE_HOME\lib\runtime\stdcall" </td>
-<td> Magic Lantern 32-bit SDK (BRender Fixed-point Release) </td>
-</tr>
-<tr>
-<td></td>
-<td> mlfmathd.lib </td>
-<td> "$MLE_HOME\lib\runtime\stdcall" </td>
-<td> Magic Lantern 32-bit SDK (BRender Fixed-point Debug) </td>
-</tr>
-<tr>
-<td></td>
-<td> mlmath.lib </td>
-<td> "$MLE_HOME\lib\runtime\cdecl" </td>
-<td> Magic Lantern 32-bit Studio (Floating-point Release) </td>
-</tr>
-<tr>
-<td></td>
-<td> mlmath.lib </td>
-<td> "$MLE_HOME\lib\tools" </td>
-<td> Magic Lantern 32-bit Studio (Floating-point Release) </td>
-</tr>
-<tr>
-<td></td>
-<td> mlmathd.lib </td>
-<td> "$MLE_HOME\lib\runtime\cdecl" </td>
-<td> Magic Lantern 32-bit Studio (Floating-point Debug) </td>
-</tr>
-<tr>
-<td></td>
-<td> mlmathd.lib </td>
-<td> "$MLE_HOME\lib\tools" </td>
-<td> Magic Lantern 32-bit  Studio (Floating-point Debug) </td>
-</tr>
-<tr>
-<td></td>
-<td> mlmath.dll </td>
-<td> "$MLE_HOME\bin\rehearsal" </td>
-<td> Magic Lantern 32-bit Studio (Floating-point Release DLL) </td>
-</tr>
-<tr>
-<td></td>
-<td> mlmath.lib </td>
-<td> "$MLE_HOME\lib\rehearsal" </td>
-<td> Magic Lantern 32-bit Studio (Floating-point Release DLL Symbols) </td>
-</tr>
-<tr>
-<td></td>
-<td> mlmathd.dll </td>
-<td> "$MLE_HOME\bin\rehearsal" </td>
-<td> Magic Lantern 32-bit Studio (Floating-point Debug DLL) </td>
-</tr>
-<tr>
-<td></td>
-<td> mlmathd.lib </td>
-<td> "$MLE_HOME\lib\rehearsal" </td>
-<td> Magic Lantern 32-bit Studio (Floating-point Debug DLL Symbols) </td>
-</tr>
-<tr>
-<tr><td><b><i></i></b></td><td><b><i></i></b></td><td><b><i></i></b></td><td><b><i></i></b></td></tr>
-<td><b><i> BuildDwp32 </i></b></td>
-<td><b><i></i></b></td>
-<td><b><i></i></b></td>
-<td><b><i> Build all the Digital Workprint components for the 32-bit platform </i></b></td>
-</tr>
-<tr>
-<td></td>
-<td> DWPBase.lib </td>
-<td> "$MLE_HOME\lib\tools" </td>
-<td> DWP Base library, Magic Lantern 32-bit Studio (Release) </td>
-</tr>
-<tr>
-<td></td>
-<td> DWPBased.lib </td>
-<td> "$MLE_HOME\lib\tools" </td>
-<td> DWP Base library, Magic Lantern 32-bit Studio (Debug) </td>
-</tr>
-<tr>
-<td></td>
-<td> DWPType.lib </td>
-<td> "$MLE_HOME\lib\tools" </td>
-<td> DWP Type library, Magic Lantern 32-bit Studio (Release) </td>
-</tr>
-<tr>
-<td></td>
-<td> DWPTyped.lib </td>
-<td> "$MLE_HOME\lib\tools" </td>
-<td> DWP Type library, Magic Lantern 32-bit Studio (Debug) </td>
-</tr>
-<tr>
-<td></td>
-<td> DWPModel.lib </td>
-<td> "$MLE_HOME\lib\tools" </td>
-<td> DWP Model library, Magic Lantern 32-bit Studio (Release) </td>
-</tr>
-<tr>
-<td></td>
-<td> DWPModeld.lib </td>
-<td> "$MLE_HOME\lib\tools" </td>
-<td> DWP Model library, Magic Lantern 32-bit Studio (Debug) </td>
-</tr>
-<tr>
-<td></td>
-<td> DWP.lib </td>
-<td> "$MLE_HOME\lib\tools" </td>
-<td> DWP SDK library, Magic Lantern 32-bit Studio (Release) </td>
-</tr>
-<tr>
-<td></td>
-<td> DWPd.lib </td>
-<td> "$MLE_HOME\lib\tools" </td>
-<td> DWP SDK library, Magic Lantern 32-bit Studio (Debug) </td>
-</tr>
-<tr>
-<td></td>
-<td> DWP.dll </td>
-<td> "$MLE_HOME\lib\rehearsal" </td>
-<td> DWP SDK library, Magic Lantern 32-bit Studio (Release DLL) </td>
-</tr>
-<tr>
-<td></td>
-<td> DWP.lib </td>
-<td> "$MLE_HOME\lib\rehearsal" </td>
-<td> DWP SDK library, Magic Lantern 32-bit Studio (Release DLL Symbols) </td>
-</tr>
-<tr>
-<td></td>
-<td> DWPd.dll </td>
-<td> "$MLE_HOME\lib\rehearsal" </td>
-<td> DWP SDK library, Magic Lantern 32-bit Studio (Debug DLL) </td>
-</tr>
-<tr>
-<td></td>
-<td> DWPd.lib </td>
-<td> "$MLE_HOME\lib\rehearsal" </td>
-<td> DWP SDK library, Magic Lantern 32-bit Studio (Debug DLL Symbols) </td>
-</tr>
-<tr>
-<td></td>
-<td> DWPChecker.exe </td>
-<td> "$MLE_HOME\bin" </td>
-<td> DWP Validation tool, Magic Lantern 32-bit Studio (Release) </td>
-</tr>
-<tr><td><b><i></i></b></td><td><b><i></i></b></td><td><b><i></i></b></td><td><b><i></i></b></td></tr>
-<tr>
-<td><b><i> BuildDpp32 </i></b></td>
-<td><b><i></i></b></td>
-<td><b><i></i></b></td>
-<td><b><i> Build all the Digital Playprint components for the 32-bit platform </i></b></td>
-</tr>
-<tr>
-<td></td>
-<td> DPPBase.lib </td>
-<td> "$MLE_HOME\lib\tools" </td>
-<td> DPP Base library, Magic Lantern 32-bit Studio (Release) </td>
-</tr>
-<tr>
-<td></td>
-<td> DPPBased.lib </td>
-<td> "$MLE_HOME\lib\tools" </td>
-<td> DPP Base library, Magic Lantern 32-bit Studio (Debug) </td>
-</tr>
-<tr>
-<td></td>
-<td> DPPType.lib </td>
-<td> "$MLE_HOME\lib\tools" </td>
-<td> DPP Type library, Magic Lantern 32-bit Studio (Release) </td>
-</tr>
-<tr>
-<td></td>
-<td> DPPTyped.lib </td>
-<td> "$MLE_HOME\lib\tools" </td>
-<td> DPP Type library, Magic Lantern 32-bit Studio (Debug) </td>
-</tr>
-<tr>
-<td></td>
-<td> DPPModel.lib </td>
-<td> "$MLE_HOME\lib\tools" </td>
-<td> DPP Model library, Magic Lantern 32-bit Studio (Release) </td>
-</tr>
-<tr>
-<td></td>
-<td> DPPModeld.lib </td>
-<td> "$MLE_HOME\lib\tools" </td>
-<td> DPP Model library, Magic Lantern 32-bit Studio (Debug) </td>
-</tr>
-<tr>
-<td></td>
-<td> DPP.lib </td>
-<td> "$MLE_HOME\lib\tools" </td>
-<td> DPP SDK library, Magic Lantern 32-bit Studio (Release) </td>
-</tr>
-<tr>
-<td></td>
-<td> DPPd.lib </td>
-<td> "$MLE_HOME\lib\tools" </td>
-<td> DPP SDK library, Magic Lantern 32-bit Studio (Debug) </td>
-</tr>
-<tr><td><b><i></i></b></td><td><b><i></i></b></td><td><b><i></i></b></td><td><b><i></i></b></td></tr>
-<tr>
-<tr>
-<td><b><i></i></b></td>
-<td><b><i></i></b></td>
-<td><b><i></i></b></td>
-<td><b><i></i></b></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</table>
-
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
 | _**BuildSDK32**_ | | | **Build all the SDK components for the 32-bit platform** |
@@ -314,36 +29,39 @@ The following targets are available:
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-_**BuildMath32**_ | | | **Build all the math components for the 32-bit platform** 
- | _mlmath.lib_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern 32-bit SDK (BRender Floating-point Release) 
- | _mlmathd.lib_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern 32-bit SDK (BRender Floating-point Debug) 
- | _mlfmath.lib_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern 32-bit SDK (BRender Fixed-point Release) 
- | _mlfmathd.lib_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern 32-bit SDK (BRender Fixed-point Debug) 
- | _mlmath.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit Studio (Floating-point Release) 
- | _mlmath.lib_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern 32-bit Studio (Floating-point Release)
- | _mlmathd.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit Studio (Floating-point Debug)
- | _mlmathd.lib_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern 32-bit  Studio (Floating-point Debug) 
- | _mlmath.dll_ | _"$MLE_HOME\bin\rehearsal"_  | Magic Lantern 32-bit Studio (Floating-point Release DLL) 
- | _mlmath.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern 32-bit Studio (Floating-point Release DLL Symbols) 
- | _mlmathd.dl*_ | _"$MLE_HOME\bin\rehearsal"_ | Magic Lantern 32-bit Studio (Floating-point Debug DLL)
- | _mlmathd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern 32-bit Studio (Floating-point Debug DLL Symbols) 
+| _**BuildMath32**_ | | | **Build all the math components for the 32-bit platform** |
+| | _mlmath.lib_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern 32-bit SDK (BRender Floating-point Release) |
+| | _mlmathd.lib_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern 32-bit SDK (BRender Floating-point Debug) |
+| | _mlfmath.lib_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern 32-bit SDK (BRender Fixed-point Release) |
+| | _mlfmathd.lib_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern 32-bit SDK (BRender Fixed-point Debug) |
+| | _mlmath.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit Studio (Floating-point Release) |
+| | _mlmath.lib_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern 32-bit Studio (Floating-point Release) |
+| | _mlmathd.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit Studio (Floating-point Debug) |
+| | _mlmathd.lib_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern 32-bit  Studio (Floating-point Debug) |
+| | _mlmath.dll_ | _"$MLE_HOME\bin\rehearsal"_  | Magic Lantern 32-bit Studio (Floating-point Release DLL) |
+| | _mlmath.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern 32-bit Studio (Floating-point Release DLL Symbols) |
+| | _mlmathd.dl*_ | _"$MLE_HOME\bin\rehearsal"_ | Magic Lantern 32-bit Studio (Floating-point Debug DLL) |
+| | _mlmathd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern 32-bit Studio (Floating-point Debug DLL Symbols) |
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-_**BuildDwp32**_ | | | **Build all the Digital Workprint components for the 32-bit platform** 
- | _DWPBase.lib_ | _"$MLE_HOME\lib\tools"_ | DWP Base library, Magic Lantern 32-bit Studio (Release) 
- | _DWPBased.lib_ | _"$MLE_HOME\lib\tools"_ | DWP Base library, Magic Lantern 32-bit Studio (Debug) 
- | _DWPType.lib_ | _"$MLE_HOME\lib\tools"_ | DWP Type library, Magic Lantern 32-bit Studio (Release) 
- | _DWPTyped.lib_ | _"$MLE_HOME\lib\tools"_ | DWP Type library, Magic Lantern 32-bit Studio (Debug) 
- | _DWPModel.lib_ | _"$MLE_HOME\lib\tools"_ | DWP Model library, Magic Lantern 32-bit Studio (Release) 
- | _DWPModeld.lib_ | _"$MLE_HOME\lib\tools"_ | DWP Model library, Magic Lantern 32-bit Studio (Debug) 
- | _DWP.lib_ | _"$MLE_HOME\lib\tools"_ | DWP SDK library, Magic Lantern 32-bit Studio (Release)
- | _DWPd.lib_ | _"$MLE_HOME\lib\tools"_ |DWP SDK library, Magic Lantern 32-bit Studio (Debug)
- | _DWP.dll_ | _"$MLE_HOME\bin\rehearsal"_ | DWP SDK library, Magic Lantern 32-bit Studio (Release DLL)
- | _DWP.lib_ | _"$MLE_HOME\lib\rehearsal"_ | DWP SDK library, Magic Lantern 32-bit Studio (Release DLL Symbols) 
- | _DWPd.dll_ | _"$MLE_HOME\bin\rehearsal_ | DWP SDK library, Magic Lantern 32-bit Studio (Debug DLL) 
- | _DWPd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | DWP SDK library, Magic Lantern 32-bit Studio (Debug DLL Symbols) 
- | _DWPChecker.exe_ | _"$MLE_HOME\bin"_ | DWP Validation tool, Magic Lantern 32-bit Studio (Release)
+| _**BuildDwp32**_ | | | **Build all the Digital Workprint components for the 32-bit platform** |
+| | _DWPBase.lib_ | _"$MLE_HOME\lib\tools"_ | DWP Base library, Magic Lantern 32-bit Studio (Release) |
+| | _DWPBased.lib_ | _"$MLE_HOME\lib\tools"_ | DWP Base library, Magic Lantern 32-bit Studio (Debug) |
+| | _DWPType.lib_ | _"$MLE_HOME\lib\tools"_ | DWP Type library, Magic Lantern 32-bit Studio (Release) |
+| | _DWPTyped.lib_ | _"$MLE_HOME\lib\tools"_ | DWP Type library, Magic Lantern 32-bit Studio (Debug) |
+| | _DWPModel.lib_ | _"$MLE_HOME\lib\tools"_ | DWP Model library, Magic Lantern 32-bit Studio (Release) |
+| | _DWPModeld.lib_ | _"$MLE_HOME\lib\tools"_ | DWP Model library, Magic Lantern 32-bit Studio (Debug) |
+| | _DWP.lib_ | _"$MLE_HOME\lib\tools"_ | DWP SDK library, Magic Lantern 32-bit Studio (Release) |
+| | _DWPd.lib_ | _"$MLE_HOME\lib\tools"_ |DWP SDK library, Magic Lantern 32-bit Studio (Debug) |
+| | _DWP.dll_ | _"$MLE_HOME\bin\rehearsal"_ | DWP SDK library, Magic Lantern 32-bit Studio (Release DLL) |
+| | _DWP.lib_ | _"$MLE_HOME\lib\rehearsal"_ | DWP SDK library, Magic Lantern 32-bit Studio (Release DLL Symbols) |
+| | _DWPd.dll_ | _"$MLE_HOME\bin\rehearsal_ | DWP SDK library, Magic Lantern 32-bit Studio (Debug DLL) |
+| | _DWPd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | DWP SDK library, Magic Lantern 32-bit Studio (Debug DLL Symbols) |
+| | _DWPChecker.exe_ | _"$MLE_HOME\bin"_ | DWP Validation tool, Magic Lantern 32-bit Studio (Release)|
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
 _**BuildDpp32**_ | | | **Build all the Digital Playprint library components for the 32-bit platform** 
  | _DPPBase.lib_ | _"$MLE_HOME\lib\tools"_ | DPP Base library, Magic Lantern 32-bit Studio (Release) 
  | _DPPBased.lib_ | _"$MLE_HOME\lib\tools"_ | DPP Base library, Magic Lantern 32-bit Studio (Debug) 
