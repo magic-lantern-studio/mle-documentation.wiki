@@ -206,7 +206,25 @@ The following targets are available:
 <td></td>
 <td> DWP.lib </td>
 <td> "$MLE_HOME\lib\rehearsal" </td>
+<td> DWP SDK library, Magic Lantern 32-bit Studio (Release DLL Symbols) </td>
+</tr>
+<tr>
+<td></td>
+<td> DWPd.dll </td>
+<td> "$MLE_HOME\lib\rehearsal" </td>
+<td> DWP SDK library, Magic Lantern 32-bit Studio (Debug DLL) </td>
+</tr>
+<tr>
+<td></td>
+<td> DWPd.lib </td>
+<td> "$MLE_HOME\lib\rehearsal" </td>
 <td> DWP SDK library, Magic Lantern 32-bit Studio (Debug DLL Symbols) </td>
+</tr>
+<tr>
+<td></td>
+<td> DWPChecker.exe </td>
+<td> "$MLE_HOME\bin" </td>
+<td> DWP Validation tool, Magic Lantern 32-bit Studio (Release) </td>
 </tr>
 <tr>
 <td><b><i></i></b></td>
