@@ -62,36 +62,45 @@ The following targets are available:
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-_**BuildDpp32**_ | | | **Build all the Digital Playprint library components for the 32-bit platform** 
- | _DPPBase.lib_ | _"$MLE_HOME\lib\tools"_ | DPP Base library, Magic Lantern 32-bit Studio (Release) 
- | _DPPBased.lib_ | _"$MLE_HOME\lib\tools"_ | DPP Base library, Magic Lantern 32-bit Studio (Debug) 
- | _DPPType.lib_ | _"$MLE_HOME\lib\tools"_ | DPP Type library, Magic Lantern 32-bit Studio (Release) 
- | _DPPTyped.lib_ | _"$MLE_HOME\lib\tools"_ |DPP Type library, Magic Lantern 32-bit Studio (Debug) 
- | _DPPModel.lib_ | _"$MLE_HOME\lib\tools"_ | DPP Model library, Magic Lantern 32-bit Studio (Release) 
- | _DPPModeld.lib_ | _"$MLE_HOME\lib\tools"_ | DPP Model library, Magic Lantern 32-bit Studio (Debug) 
- | _DPP.lib_ | _"$MLE_HOME\lib\tools"_ | DPP SDK library, Magic Lantern 32-bit Studio (Release)
- | _DPPd.lib_ | _"$MLE_HOME\lib\tools"_ | DPP SDK library, Magic Lantern 32-bit Studio (Debug)
-_**BuildDppRuntime32**_ | | | **Build all the Digital Playprint runtime components for the 32-bit platform** 
- | _playprint.lib_ | _"$MLE_HOME\lib\tools"_  | Magic Lantern Studio (Release) 
- | _playprint.lib_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern 32-bit SDK (BRender Release)
- | _playprint.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit SDK (Other Release) 
- | _playprintd.lib_ |_"$MLE_HOME\lib\tools"_  | Magic Lantern 32-bit Studio (Debug) 
- | _playprintd.lib_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern 32-bit SDK (BRender Debug) 
- | _playprintd.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ |Magic Lantern 32-bit SDK (Other Debug) 
-_**BuildDppMaster32**_ | | | **Build all the Digital Playprint mastering components for the 32-bit platform** 
- | _DPPGen.lib_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern 32-bit Studio Mastering Library (Release) 
- | _DPPGend.lib_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern 32-bit Studio Mastering Library (Debug) 
- | _gentables.exe_ | _"$MLE_HOME\bin"_ | Generates the tables (source code) for the title (Release) 
- | _gengroup.exe_ | _"$MLE_HOME\bin"_ | Generates the Group chunks for the DPP (Release) 
- | _genscene.exe_ | _"$MLE_HOME\bin"_ | Generates the Scene chunks for the DPP (Release) 
- | _genmedia.exe_ | _"$MLE_HOME\bin"_ | Generates the MediaRef chunks for the DPP (Release) 
- | _gendppscript.exe_ | _"$MLE_HOME\bin"_ | Generates a TCL script for laying out the DPP (Release) 
- | _gendpp.exe_ | _"$MLE_HOME\bin"_ | Generates a DPP using the TCL script (Release) 
- | _genmakefile.exe_ | _"$MLE_HOME\bin"_ | Generates a Makefile for the title (Release)
- | _dumpgroup.exe_ | _"$MLE_HOME\bin"_ | Dump the contents of a Group chunk (Release) 
- | _dumpmedia.exe_ | _"$MLE_HOME\bin"_ | Dump the contents of a MediaRef chunk (Release) 
- | _dumpscene.exe_ | _"$MLE_HOME\bin"_ | Dump the contenst of a Scene chunk (Release) 
- | _dumpdpp.exe_ | _"$MLE_HOME\bin"_ | Dump the contents of a Digital Playprint (Release)
+| _**BuildDpp32**_ | | | **Build all the Digital Playprint library components for the 32-bit platform** |
+| | _DPPBase.lib_ | _"$MLE_HOME\lib\tools"_ | DPP Base library, Magic Lantern 32-bit Studio (Release) |
+| | _DPPBased.lib_ | _"$MLE_HOME\lib\tools"_ | DPP Base library, Magic Lantern 32-bit Studio (Debug) |
+| | _DPPType.lib_ | _"$MLE_HOME\lib\tools"_ | DPP Type library, Magic Lantern 32-bit Studio (Release) |
+| | _DPPTyped.lib_ | _"$MLE_HOME\lib\tools"_ |DPP Type library, Magic Lantern 32-bit Studio (Debug) |
+| | _DPPModel.lib_ | _"$MLE_HOME\lib\tools"_ | DPP Model library, Magic Lantern 32-bit Studio (Release) |
+| | _DPPModeld.lib_ | _"$MLE_HOME\lib\tools"_ | DPP Model library, Magic Lantern 32-bit Studio (Debug) |
+| | _DPP.lib_ | _"$MLE_HOME\lib\tools"_ | DPP SDK library, Magic Lantern 32-bit Studio (Release) |
+| | _DPPd.lib_ | _"$MLE_HOME\lib\tools"_ | DPP SDK library, Magic Lantern 32-bit Studio (Debug) |
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**BuildDppRuntime32**_ | | | **Build all the Digital Playprint runtime components for the 32-bit platform** |
+| | _playprint.lib_ | _"$MLE_HOME\lib\tools"_  | Magic Lantern Studio (Release) |
+| | _playprint.lib_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern 32-bit SDK (BRender Release) |
+| | _playprint.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit SDK (Other Release) |
+| | _playprintd.lib_ |_"$MLE_HOME\lib\tools"_  | Magic Lantern 32-bit Studio (Debug) |
+| | _playprintd.lib_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern 32-bit SDK (BRender Debug) |
+| | _playprintd.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ |Magic Lantern 32-bit SDK (Other Debug) |
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**BuildDppMaster32**_ | | | **Build all the Digital Playprint mastering components for the 32-bit platform** |
+| | _DPPGen.lib_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern 32-bit Studio Mastering Library (Release) |
+| | _DPPGend.lib_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern 32-bit Studio Mastering Library (Debug) |
+| | _gentables.exe_ | _"$MLE_HOME\bin"_ | Generates the tables (source code) for the title (Release) |
+| | _gengroup.exe_ | _"$MLE_HOME\bin"_ | Generates the Group chunks for the DPP (Release) |
+| | _genscene.exe_ | _"$MLE_HOME\bin"_ | Generates the Scene chunks for the DPP (Release) |
+| | _genmedia.exe_ | _"$MLE_HOME\bin"_ | Generates the MediaRef chunks for the DPP (Release) |
+| | _gendppscript.exe_ | _"$MLE_HOME\bin"_ | Generates a TCL script for laying out the DPP (Release) |
+| | _gendpp.exe_ | _"$MLE_HOME\bin"_ | Generates a DPP using the TCL script (Release) |
+| | _genmakefile.exe_ | _"$MLE_HOME\bin"_ | Generates a Makefile for the title (Release) |
+| | _dumpgroup.exe_ | _"$MLE_HOME\bin"_ | Dump the contents of a Group chunk (Release) |
+| | _dumpmedia.exe_ | _"$MLE_HOME\bin"_ | Dump the contents of a MediaRef chunk (Release) |
+| | _dumpscene.exe_ | _"$MLE_HOME\bin"_ | Dump the contenst of a Scene chunk (Release) |
+| | _dumpdpp.exe_ | _"$MLE_HOME\bin"_ | Dump the contents of a Digital Playprint (Release) |
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
 _**BuildRuntime32**_ | | | **Build all the runtime engine components for the 32-bit platform** 
  | _mlert.lib_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern 32-bit Runtime Engine (BRender Release) 
  | _mlert.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit Runtime Engine (Release) 
@@ -101,10 +110,19 @@ _**BuildRuntime32**_ | | | **Build all the runtime engine components for the 32-
  | _mlert.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern 32-bit Runtime Engine (Release DLL Symbols) 
  | _mlertd.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Magic Lantern 32-bit Runtime Engine (Debug DLL)
  | _mlertd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern 32-bit Runtime Engine (Debug DLL Symbols)
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
 _**BuildATK32**_ | | | **Build all the authoring toolkit components for the 32-bit platform** 
  | _mleatk.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern 32-bit Studio ATK (Release) 
  | _mleatkd.lib_ |  _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern 32-bit Studio ATK (Debug)
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
 _**BuildProperties32**_ | | | **Build all the props components for the 32-bit platform** 
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
 _**BuildRehearsalSets32**_ | | | **Build all the Rehearsal Player set components for the 32-bit platform** 
  | _Mle2dSet.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Set for 2-dimensional rendering (Release Dll)
  | _Mle2dSet.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Set for 2-dimensional rendering (Release DLL Symbols) 
@@ -114,9 +132,15 @@ _**BuildRehearsalSets32**_ | | | **Build all the Rehearsal Player set components
  | _Mle3dSet.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Set for 3-dimensional rendering (Release DLL Symbols)
  | _Mle3dSetd.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Set for 3-dimensional rendering (Debug DLL) 
  | _Mle3dSetd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Set for 3-dimensional rendering (Debug DLL Symbols)
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
 _**BuildBrenderSets32**_ | | | **Build all the BRender set components for the 32-bit platform** 
  | _brsets.lib_ | _"$MLE_HOME\lib\brender"_ | Magic Lantern 32-bit SDK (BRender Release) 
  | _brsetsd.lib_ | _"$MLE_HOME\lib\brender"_ | Magic Lantern 32-bit SDK (BRender Debug) 
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
 _**BuildRehearsalRoles32**_ | | | **Build all the Rehearsal Player role components for the 32-bit platform** 
  | _ivroles.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Studio SDK(Inventor Release) 
  | _ivrolesd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Studio SDK (Inventor Debug) 
@@ -132,9 +156,15 @@ _**BuildRehearsalRoles32**_ | | | **Build all the Rehearsal Player role componen
  | _Mle3dRole.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Role for 3-dimensional rendering (Release DLL Symbols) 
  | _Mle3dRoled.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Role for 3-dimensional rendering (Debug DLL)
  | _Mle3dRoled.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Role for 3-dimensional rendering (Debug DLL Symbols)
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
 _**BuildBrenderRoles32**_ | | | **Build all the BRender role components for the 32-bit platform** 
  | _brroles.lib_ | _"$MLE_HOME\lib\brender"_ | Magic Lantern 32-bit SDK (BRender Release) 
  | _brrolesd.lib_ | _"$MLE_HOME\lib\brender"_ | Magic Lantern 32-bit SDK (BRender Debug) 
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
 _**BuildRehearsalMediaRefs32**_ | | | **Build all the Rehearsal Player mediaref components for the 32-bit platform** 
  | _Mle2dImageMediaRef.dll_ | _"$MLE_HOME\bin\rehearsal"_ | 2D Image MediaRef (Release DLL)
  | _Mle2dImageMediaRef.lib_ | _"$MLE_HOME\lib\rehearsal"_ | 2D Image MediaRef (Release DLL Symbols)
@@ -152,9 +182,15 @@ _**BuildRehearsalMediaRefs32**_ | | | **Build all the Rehearsal Player mediaref 
  | _Mle3dTextureMapMediaRef.lib_ | _"$MLE_HOME\lib\rehearsal"_ | 3D Texture Map MediaRef (Release DLL Symbols)
  | _Mle3dTextureMapMediaRefd.dll_ | _"$MLE_HOME\bin\rehearsal"_ | 3D Texture Map MediaRef (Debug DLL)
  | _Mle3dTextureMapMediaRefd.lib_ | _"$MLE_HOME\lib\rehearsal"_ | 3D Texture Map MediaRef (Debug DLL Symbols)
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
 _**BuildBrenderMediaRefs32**_ | | | **Build all the BRender mediaref components for the 32-bit platform** 
  | _brmrefs.lib_ | _"$MLE_HOME\lib\brender"_ | Magic Lantern Studio SDK (BRender Release) 
  | _brmrefsd.lib_ | _"$MLE_HOME\lib\brender"_ | Magic Lantern Studio SDK (BRender Debug)
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
 _**BuildRehearsalActors32**_ | | | **Build all the Rehearsal Player actor components for the 32-bit platform**
  | _MleEscapeActor.dll_  | _"$MLE_HOME\bin\rehearsal"_ | Escape Key Actor (Release DLL)
  | _MleEscapeActor.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Escape Key Actor (Release DLL Symbols)
@@ -168,23 +204,38 @@ _**BuildRehearsalActors32**_ | | | **Build all the Rehearsal Player actor compon
  | _Mle2dImageActor.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Image Actor (Release DLL Symbols)
  | _Mle2dImageActord.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Image Actor (Debug DLL)
  | _Mle2dImageActord.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Image Actor (Debug DLL Symbols)
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
 _**BuildBrenderActors32**_ | | | **Build all the BRender actor components for the 32-bit platform**
  | _actors.lib_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern 32-bit SDK (Release) 
  | _actors.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit SDK (Release) 
  | _actorsd.lib_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern 32-bit SDK (Debug)
  | _actorsd.lib_  | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit SDK (Debug)
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
 _**BuildRehearsalStage32**_ | | | **Build all the Rehearsal Player stage components for the 32-bit platform**
  | _MleIvStage.dll_ | _"$MLE_HOME\bin\rehearsal"_  | Inventor 32-bit Stage (Release DLL)
  | _MleIvStage.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Inventor 32-bit Stage (Release DLL Symbols)
  | _MleIvStaged.dll_ | _"$MLE_HOME\bin\rehearsal"_ | Inventor 32-bit Stage (Debug DLL)
  | _MleIvStaged.lib_ | _"$MLE_HOME\lib\rehearsal"_ | Inventor 32-bit Stage (Debug DLL Symbols)
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
 _**BuildBrenderStage32**_ | | | **Build all the BRender stage components for the 32-bit platform** 
  | _pcstage.lib_ | _"$MLE_HOME\lib\brender"_ | A common stage library for the Win32 platform (BRender Release) 
  | _pcstaged.lib_ | _"$MLE_HOME\lib\brender"_ | A common stage library for the Win32 platform (BRender Debug) 
  | _brstage.lib_ | _"$MLE_HOME\lib\brender"_ | Magic Lantern Studio SDK (BRender Release) 
  | _brstaged.lib_ | _"$MLE_HOME\lib\brender"_ |Magic Lantern Studio SDK (Brender Debug)
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
 _**BuildRehearsalPlayer32**_ | | | **Build all the Rehearsal Player for the 32-bit platform**
  | _player.exe_ | _"$MLE_HOME\bin\rehearsal"_ | Magic Lantern 32-bit Rehearsal Player (Release) 
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
 _**BuildBrenderPackages32**_ | | | **Build all the BRender package components for the 32-bit platform** 
  | _pkgs.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit  SDK (Floating-point Release) 
  | _pkgsd.lib_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern 32-bit  SDK (Floating-point Debug) 
