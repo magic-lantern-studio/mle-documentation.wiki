@@ -1,6 +1,10 @@
 This page discusses how to build the Magic Lantern SDK for Linux platforms using the C++ implementation.
 
-[TOC]
+## Table of Contents
+* [Dependencies](#dependencies)
+* [Assumptions](#assumptions)
+* [Environment Variables](#environment-variables)
+* [Details](*details)
 
 ## Dependencies
 
