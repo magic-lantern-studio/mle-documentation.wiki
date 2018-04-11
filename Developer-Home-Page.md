@@ -90,15 +90,15 @@ The Magic Lantern plug-ins for Eclipse are packaged together so that they addres
 
 The Java2D Studio IDE is used to build Magic Lantern titles targeting the Java SE and Java2D platform. 
 
-To build this tool chain, please follow these instructions: [IDE Build Environment for Java2D Studio](IDE_Build_Environment_for_Java2D_Studio). 
+To build this tool chain, please follow these instructions: [[IDE Build Environment for Java2D Studio]]. 
 
-To build the Magic Lantern Java2D Studio distribution package, first follow the above instructions for the **IDE Build Environment for Java2D Studio**. Then create the product using the following instructions: [Java2D Studio Product Build Instructions](Java2D_Studio_Product_Build_Instructions). 
+To build the Magic Lantern Java2D Studio distribution package, first follow the above instructions for the **IDE Build Environment for Java2D Studio**. Then create the product using the following instructions: [[Java2D Studio Product Build Instructions]]. 
 
 ##### **Magic Lantern Android Studio IDE Build Environment**
 
 The Android Studio IDE is currently used to build Magic Lantern titles targeting the Google Android platform. 
 
-Earlier efforts were based on the Eclipse IDE (also called Android Studio). To build this tool chain, please follow these instructions: [IDE Build Environment for Android Studio](IDE_Build_Environment_for_Android_Studio). 
+Earlier efforts were based on the Eclipse IDE (also called Android Studio). To build this tool chain, please follow these instructions: [[IDE Build Environment for Android Studio]]. 
 
 ##### **Magic Lantern DirectX Studio IDE Build Environment**
 
@@ -108,7 +108,7 @@ TBD
 
 ### **Build Notes**
 
-  * [Microsoft Visual Studio 2005 Notes](Microsoft_Visual_Studio_2005_Notes)
+  * [[Microsoft Visual Studio 2005 Notes]]
   * **Turn off the Microsoft UAC**. These build instructions are based on using mapped network drives ("M:") in Microssoft Windows. If you are building on the Vista and Windows 7 platforms, you will probably run into issues with the post-build events that copy the header files and binaries to $MLE_HOME. You will most-likely see errors about an "Invalid drive specification". This is the Windows UAC (User Account Control) getting in the way (for more information, see this [article](http://blogs.msdn.com/b/cjacks/archive/2007/02/19/mapped-network-drives-with-uac-on-windows-vista.aspx)). 
   * **Create a MSBuild .proj file**. To create a Microsoft build project (MSBuild) from a Microsoft Solution file (**.sln**), use the following directions. If the solution builds successfully, an addition MSBuild **.proj** file is created (this is the file that MSBuild creates internally to process .sln files). 
     * cd directory location of Solution file 
@@ -126,8 +126,8 @@ To test the Magic Lantern SDK, several titles have been developed to exercise th
 
 The following titles may be used to test the Magic Lantern Java2D Target: 
 
-  * [HelloWorld Title for Java2D](HelloWorld_Title_for_Java2D)
-  * [DPP Image Test Title for Java2D](DPP_Image_Test_Title_for_Java2D)
+  * [[HelloWorld Title for Java2D]]
+  * [[DPP Image Test Title for Java2D]]
 
 ### Testing the Android Target
 
@@ -142,7 +142,7 @@ The following titles may be used to test the Magic Lantern Android Target:
 
 The following titles may be used to test the Magic Lantern BRender Target: 
 
-  * [Moving Teapot Demo for BRender](Moving_Teapot_Demo_for_BRender)
+  * [[Moving Teapot Demo for BRender]]
 
 ### Testing the Rehearsal Player
 
