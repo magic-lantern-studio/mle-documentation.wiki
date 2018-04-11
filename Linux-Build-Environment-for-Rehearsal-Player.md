@@ -32,7 +32,7 @@ Note: Make sure that *$MLEROOT/bin* is in your environment **PATH**.
 To run the Rehearsal Player on Linux, the **LD_LIBRARY_PATH** environment variable must be set to reference where the Magic Lantern components have been installed. For example:
 
 ~~~~~
-export LD_LIBRARY_PATH=$MLE_ROOT/lib:$MLE_ROOT/lib/mle/rehearsal:/usr/local/lib
+$ export LD_LIBRARY_PATH=$MLE_ROOT/lib:$MLE_ROOT/lib/mle/rehearsal:/usr/local/lib
 ~~~~~
 
 where MLE_ROOT=/opt/MagicLantern. _/usr/local/lib_ must be specifed in order to pick up the Coin and SoXt libraries.
