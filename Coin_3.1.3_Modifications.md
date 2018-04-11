@@ -2,7 +2,7 @@ This discussion outlines the modifications made to Kongsberg SIM's Coin library.
 
 ### **Coin3D Modifications**
 
-  1. Added **[SoTransformer2Dragger.cpp]** to "_src/draggers_". 
+  1. Added **[[SoTransformer2Dragger.cpp]]** to "_src/draggers_". 
   2. Added **[SoTransformer2Dragger.h]** to "_include/Inventor/draggers_". 
   3. Added **[Transformer2Dragger.iv]** to "_data/draggerDefaults_". 
   4. Added **[Transformer2Dragger.h]** to "_build/msvc8/data/draggerDefaults_". 
