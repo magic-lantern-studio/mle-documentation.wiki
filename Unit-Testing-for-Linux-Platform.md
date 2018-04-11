@@ -65,7 +65,7 @@ where MLE_ROOT is currently _/opt/MagicLantern_.
 
 To execute the unit tests, create a "Run Configuration" where the "C/C++ Application" is set to **"exampleProgram/.libs/exampleProgram"**. Output is generated in the **"Console"** window.
 
-[[img src=libmlmath_Google_Test_Configuration.png]]
+[[https://github.com/magic-lantern-studio/mle-documentation/blob/master/images/libmlmath_Google_Test_Configuration.png|libmlmath Google Test]]
 Figure 1: Run Configuration for libmlmath Google Test
 
 ## Executing libmlert-runtime Tests
