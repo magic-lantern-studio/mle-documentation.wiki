@@ -3,7 +3,7 @@ The Magic Lantern Rehearsal Player allows one to test Magic Lantern titles witho
 [TOC]
 
 ## Dependencies
-Before building the Magic Lantern Rehearsal Player for Linux, the Magic Lantern SDK for the Linux Platform must be constructed. Instructions for doing this may be found on the [[SDK Build Envionrment for Linux Platform]] wiki page.
+Before building the Magic Lantern Rehearsal Player for Linux, the Magic Lantern SDK for the Linux Platform must be constructed. Instructions for doing this may be found on the [[SDK Build Environment for Linux Platform]] wiki page.
 
 ## Details
 
