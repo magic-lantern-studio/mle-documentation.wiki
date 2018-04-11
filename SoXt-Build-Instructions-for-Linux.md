@@ -65,7 +65,6 @@ The library will be installed in */usr/local/lib/libSoXt.so*. The header files w
 # Viewer Example Code
 The following is an example on how to use the SoXt library
 
-~~~~
     #include <Inventor/Xt/SoXt.h>
     #include <Inventor/Xt/viewers/SoXtExaminerViewer.h>
     #include <Inventor/nodes/SoBaseColor.h>
@@ -106,4 +105,3 @@ The following is an example on how to use the SoXt library
     
       return 0;
     }
-~~~~
