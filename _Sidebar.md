@@ -11,3 +11,4 @@
   * [[SDK Build Environment using Microsoft MSBuild]]
   * [[SDK Build Environment for Linux Platform]]
   * [[SDK Build Environment for J2SE Platform]]
+  * [[SDK Build Environment for Android Platform]]
