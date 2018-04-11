@@ -5,6 +5,11 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
 * [Assumptions](#assumptions)
 * [Environment Variables](#environment-variables)
 * [Details](#details)
+  * [Install Subversion](#install-subversion)
+  * [Install Toolchain](#install-toolchain)
+  * [Install Java SDK](#install-java-sdk)
+  * [Install Ant](#install-ant)
+  * [Install Eclipse IDE for C/C++ Developers](#install-eclipse-ide-for-C/C++-developers)
 
 ## Dependencies
 
