@@ -4,7 +4,7 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
 * [Dependencies](#dependencies)
 * [Assumptions](#assumptions)
 * [Environment Variables](#environment-variables)
-* [Details](*details)
+* [Details](#details)
 
 ## Dependencies
 
