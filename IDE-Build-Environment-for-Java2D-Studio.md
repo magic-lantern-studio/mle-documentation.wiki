@@ -174,7 +174,6 @@ By default, Eclipse will build the component when the project is imported.
 
 After importing the studio plugins, the Eclipse "Package Explorer" should look like the following image.
 
-[[img src=MagicLanternJava2dStudioEclipsePackageExplorer.png alt="Eclipse Package Explorer"]]
 [[https://github.com/magic-lantern-studio/mle-documentation/blob/master/images/MagicLanternJava2dStudioEclipsePackageExplorer.png|Eclipse Package Explorer]]
 Figure 1: Eclipse Package Explorer
 
