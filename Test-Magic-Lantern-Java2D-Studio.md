@@ -27,7 +27,6 @@ The remaining tabs in the Run Configuration wizard may be left unchanged.
 
 ### Plugins Tab Configuration
 
-[[img src=MagicLanternStudioRunConfigurationPage3.png alt="Run Configuration Plugins Tab" width=700]]
 [[https://github.com/magic-lantern-studio/mle-documentation/blob/master/images/MagicLanternStudioRunConfigurationPage3.png|Run Configuration Plugins Tab]]
 
 ### Environment Tab Configuration
