@@ -9,7 +9,7 @@ Ant may be used to build the DPP Image Test Title.
 The Ant build.xml file has a dependency on Magic Lantern mastering tasks for generating the Digital Playprint. Copy the Magic Lantern **codegen** Jar to the "lib" directory where Ant has been installed. For example, on a Linux platform:
 
 ~~~
-sudo cp $MLE_ROOT/lib/java/tools/codegen.jar $ANT_HOME/lib
+$ sudo cp $MLE_ROOT/lib/java/tools/codegen.jar $ANT_HOME/lib
 ~~~
 
 To build the title, do the following:
