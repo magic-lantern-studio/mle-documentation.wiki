@@ -1,0 +1,1 @@
+This documentation describes how to build and run the HelloCube Test for the Android target platform.
