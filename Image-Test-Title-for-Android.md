@@ -19,7 +19,7 @@ The Image Tets Title for Android has the following dependencies:
 *  Android Magic Lantern Application Framework Sets Library, ***sets.jar*** (see build instructions for [parts-sets](SDK_Build_Environment_for_Android_Platform/#build-application-framework-sets-library))
 *  Android Magic Lantern Application Framework Actors Library, ***actors.jar*** (see build instructions for [parts-actors](SDK_Build_Environment_for_Android_Platform/#build-application-framework-actors-library))
 
-* * *
+***
 
 ## Build Instructions
 
@@ -30,6 +30,8 @@ To build the title, *titles-imagetest*, open the existing Android Studio project
 > Note: You may need to install the build tools and sync the project before the build is successful. The "Messages Gradle Sync" window will display an Error if this is the case.
 
 The Android Package will be created in the project's *"app/build/outputs/apk"* directory.
+
+***
 
 ## Title Execution
 
