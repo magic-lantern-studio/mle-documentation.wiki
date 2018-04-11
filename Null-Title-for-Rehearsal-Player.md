@@ -1,0 +1,16 @@
+The Null Title is a smoke test for Magic Lantern. The Null Title exercises a minimal Digital Workprint containing a Stage, a 2D Set and an empty Scene. This page discusses how to build the title and run it using the Magic Lantern Rehearsal Player. 
+
+## Build the Null Title
+
+These instructions are used to build the Null demo for the Rehearsal Player. 
+
+  1. Building the Null Title for the Rehearsal Player does not involve mastering the title. The Rehearsal Player uses the Digital Workprint directly. Also, the Null Title does not require any additional Actors in order to execute.
+
+## Execute the Null Title
+
+To run from a command shell: 
+
+  1. Make sure that _$MLE_HOME\bin_ and _$MLE_HOME\bin\rehearsal_ are in your PATH 
+  2. cd _$MLE_HOME\Titles\null\rehearsal_
+  3. run _"player workprints/null.dwp"_
+  4. you should see a black screen in a window (the Inventor Stage). 
