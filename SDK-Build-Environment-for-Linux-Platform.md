@@ -148,7 +148,7 @@ TCL is a requirement for the Magic Lantern mastering tools.
 
 * * *
 
-### **Install Coin 3D **
+### **Install Coin 3D**
 
 Coin 3D and SoXt are requirements for building and running the Rehearsal Player on a Linux platform. Instructions for building these dependencies can be found at
 
