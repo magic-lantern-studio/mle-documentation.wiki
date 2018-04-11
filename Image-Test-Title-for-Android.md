@@ -9,7 +9,7 @@ This documentation describes how to build and run the Image Test for the Android
 
 The Image Tets Title for Android has the following dependencies:
 
-*  Android Magic Lantern Core Math Library, ***mlmath.jar*** (see build instructions for [core-math](SDK Build Environment for Android Platform#build-core-math-utility-library)
+*  Android Magic Lantern Core Math Library, ***mlmath.jar*** (see build instructions for [[core-math](SDK Build Environment for Android Platform#build-core-math-utility-library)])
 *  Android Magic Lantern Core Runtime Engine Library, ***mlert.jar*** (see build instructions for [core-runtime](SDK_Build_Environment_for_Android_Platform/#build-core-runtime-engine-library))
 *  Android Magic Lantern Application Framework Base Library, ***parts.jar*** (see build instructions for [parts-base](SDK_Build_Environment_for_Android_Platform/#build-application-framework-base-library))
 *  Android Magic Lantern Application Framework Media Reference Library, ***mrefs.jar*** (see build instructions for [parts-mrefs](SDK_Build_Environment_for_Android_Platform/#build-application-framework-media-reference-library))
