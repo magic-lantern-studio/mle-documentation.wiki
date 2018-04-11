@@ -12,3 +12,4 @@
   * [[SDK Build Environment for Linux Platform]]
   * [[SDK Build Environment for J2SE Platform]]
   * [[SDK Build Environment for Android Platform]]
+  * [[Rehearsal Player Build Environment using Microsoft Visual Studio]]
