@@ -1,6 +1,8 @@
-Table of Contents
-[Dependencies](#dependencies)
-[Build Instructions](#build-instructions)
+This documentation describes how to build and run the Image Test for the Android target platform.
+
+## Table of Contents
+[Dependencies](#dependencies)<br>
+[Build Instructions](#build-instructions)<br>
 [Title Execution](#title-execution)
 
 ## Dependencies
