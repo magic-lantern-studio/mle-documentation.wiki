@@ -221,7 +221,7 @@ To break this dependency chain, we need to generate the .lib files independently
   8. Run **"lib.exe /out:Mle2dRoled.lib /def *.obj"**. This will generate the Mle2dRoled.lib file. Copy the library to _$MLE_HOME\lib\rehearsal_. 
   9. cd _"$MLE_HOME\Parts\roles\win32\build\msvc8\Win32\Mle2dRoleRelease_. 
   10. Run **"lib.exe /out:Mle2dRole.lib /def *.obj"**. This will generate the Mle2dRole.lib file. Copy the library to _$MLE_HOME\lib\rehearsal_. 
-  11. Build the Sets. See section [Build the Magic Lantern SDK Sets](#build-the-magic-lanter-sdk-sets) below for the Microsoft workspace location.
+  11. Build the Sets. See section [Build the Magic Lantern SDK Sets](#build-the-magic-lantern-sdk-sets) below for the Microsoft workspace location.
 
 OR 
 
