@@ -1,0 +1,1 @@
+This documentation describes how to build and run the Model Test for the Android target platform.
