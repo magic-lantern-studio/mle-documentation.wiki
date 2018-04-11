@@ -1,5 +1,7 @@
-[TOC]
+Table of Contents
 [Dependencies](#dependencies)
+[Build Instructions](#build-instructions)
+[Title Execution](#title-execution)
 
 ## Dependencies
 
@@ -27,6 +29,6 @@ To build the title, *titles-imagetest*, open the existing Android Studio project
 
 The Android Package will be created in the project's *"app/build/outputs/apk"* directory.
 
-## Execute the Title
+## Title Execution
 
 TBD
