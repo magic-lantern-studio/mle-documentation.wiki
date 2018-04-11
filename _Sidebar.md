@@ -7,3 +7,4 @@
   * [[Math Library]]
   * [[Runtime Engine Library]]
 * [[Developer Home Page]]
+  * [[SDK Build Environment using Microsoft Visual Studio]]
