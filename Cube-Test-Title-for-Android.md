@@ -1,3 +1,5 @@
+This documentation describes how to build and run the Cube Test for the Android target platform.
+
 ## Table of Contents
 * [Dependencies](#dependencies)
 * [Build Instructions](#build-instructions)
@@ -7,14 +9,14 @@
 The Cube Test Title for Android has the following dependencies:
 
 *  Android Magic Lantern Core Math Library, ***mlmath.jar*** (see build instructions for [core-math](SDK-Build-Environment-for-Android-Platform#build-core-math-utility-library))
-*  Android Magic Lantern Core Runtime Engine Library, ***mlert.jar*** (see build instructions for [core-runtime](SDK_Build_Environment_for_Android_Platform/#build-core-runtime-engine-library))
-*  Android Magic Lantern Application Framework Base Library, ***parts.jar*** (see build instructions for [parts-base](SDK_Build_Environment_for_Android_Platform/#build-application-framework-base-library))
-*  Android Magic Lantern Application Framework Media Reference Library, ***mrefs.jar*** (see build instructions for [parts-mrefs](SDK_Build_Environment_for_Android_Platform/#build-application-framework-media-reference-library))
-*  Android Magic Lantern Application Framework Roles Library, ***roles.jar*** (see build instructions for [parts-roles](SDK_Build_Environment_for_Android_Platform/#build-application-framework-roles-library))
-*  Android Magic Lantern Application Framework Props Library, ***props.jar*** (see build instructions for [parts-props](SDK_Build_Environment_for_Android_Platform/#build-application-framework-props-library))
-*  Android Magic Lantern Application Framework Stages Library, ***stages.jar*** (see build instructions for [parts-stages](SDK_Build_Environment_for_Android_Platform/#build-application-framework-stages-library))
-*  Android Magic Lantern Application Framework Sets Library, ***sets.jar*** (see build instructions for [parts-sets](SDK_Build_Environment_for_Android_Platform/#build-application-framework-sets-library))
-*  Android Magic Lantern Application Framework Actors Library, ***actors.jar*** (see build instructions for [parts-actors](SDK_Build_Environment_for_Android_Platform/#build-application-framework-actors-library))
+*  Android Magic Lantern Core Runtime Engine Library, ***mlert.jar*** (see build instructions for [core-runtime](SDK-Build-Environment-for-Android-Platform#build-core-runtime-engine-library))
+*  Android Magic Lantern Application Framework Base Library, ***parts.jar*** (see build instructions for [parts-base](SDK-Build-Environment-for-Android-Platform#build-application-framework-base-library))
+*  Android Magic Lantern Application Framework Media Reference Library, ***mrefs.jar*** (see build instructions for [parts-mrefs](SDK-Build-Environment-for-Android-Platform#build-application-framework-media-reference-library))
+*  Android Magic Lantern Application Framework Roles Library, ***roles.jar*** (see build instructions for [parts-roles](SDK-Build-Environment-for-Android-Platform#build-application-framework-roles-library))
+*  Android Magic Lantern Application Framework Props Library, ***props.jar*** (see build instructions for [parts-props](SDK-Build-Environment-for-Android-Platform#build-application-framework-props-library))
+*  Android Magic Lantern Application Framework Stages Library, ***stages.jar*** (see build instructions for [parts-stages](SDK-Build-Environment-for-Android-Platform#build-application-framework-stages-library))
+*  Android Magic Lantern Application Framework Sets Library, ***sets.jar*** (see build instructions for [parts-sets](SDK-Build-Environment-for-Android-Platform#build-application-framework-sets-library))
+*  Android Magic Lantern Application Framework Actors Library, ***actors.jar*** (see build instructions for [parts-actors](SDK-Build-Environment-for-Android-Platform#build-application-framework-actors-library))
 
 ***
 
