@@ -77,7 +77,9 @@ To build the Magic Lantern components using the Eclipse C/C++ toolchain, use the
 
 Subversion is used for source code management. To install, use:
 
+~~~~~
 $ sudo apt-get install subversion
+~~~~~
 
 * * *
 
@@ -85,7 +87,9 @@ $ sudo apt-get install subversion
 
 The following build toolchain is required:
 
+~~~~~
 $ sudo apt-get install build-essential g++ automake autoconf gnu-standards autoconf-doc libtool gettext autoconf-archive gawk libxt-dev
+~~~~~
 
 * * *
 
@@ -101,17 +105,21 @@ http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.h
 
 Execute the following commands to reference the new JDK environment:
 
+~~~~~
 $ sudo mkdir /opt/java
 $ sudo tar zxvf jdk-8u111-linux-i586.tar.gz -C /opt/java
 $ sudo update-alternatives --install /usr/bin/java java /opt/java/jdk1.8.0_111/bin/java 0
 $ sudo update-alternatives --install /usr/bin/javac javac /opt/java/jdk1.8.0_111/bin/javac 0
 $ sudo update-alternatives --config javac
 $ sudo update-alternatives --config java
+~~~~~
 
 Update the environment by appending the following to "~/.bashrc":
 
+~~~~~
 export JAVA_HOME=/opt/java/jdk1.8.0_111
 export PATH=$JAVA_HOME/bin:$PATH
+~~~~~
 
 * * *
 
@@ -119,9 +127,11 @@ export PATH=$JAVA_HOME/bin:$PATH
 
 Execute the following commands to install ant:
 
+~~~~~
 $ sudo apt-get update
 $ sudo apt-get install ant
 $ sudo apt-get install ant-contrib
+~~~~~
 
 * * *
 
@@ -174,7 +184,9 @@ Note that on Linux, the FREEIMAGEDIR environment variable is not currently being
 
 Using subversion, retrive the Magic Lantern source:
 
+~~~~~
 $ svn checkout svn://svn.code.sf.net/p/wz-mle/code/trunk wz-mle-code
+~~~~~
 
 * * *
 
