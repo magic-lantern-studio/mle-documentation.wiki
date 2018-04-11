@@ -8,5 +8,5 @@
   * [[Runtime Engine Library]]
 * [[Developer Home Page]]
   * SDK Build Environments
-    * [Visual Studio 2010](SDK Build Environment using Microsoft Visual Studio)
-    * [ Microsoft MSBuild](SDK Build Environment using Microsoft MSBuild)
+    * [[SDK Build Environment using Microsoft Visual Studio]]
+    * [[SDK Build Environment using Microsoft MSBuild]]
