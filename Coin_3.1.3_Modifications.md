@@ -10,7 +10,7 @@ This discussion outlines the modifications made to Kongsberg SIM's Coin library.
   6. Implemented _[[InvalidateWorldConversionMatrices()]]_ method in **SoDragger.cpp**. 
   7. Added copy of **SoTransformer2Dragger.h** to **install-headers.bat** script. 
   8. Declared _setSwitchValue(SoNode *node, const int which)_ method to **SoTransformerDragger.h**. 
-  9. Implemented _[[SetSwitchValue\(SoNode_\*node,_const_int_which\)]]_ method to **SoTransformerDragger.cpp**. 
+  9. Implemented _[[setSwitchValue]]_ method to **SoTransformerDragger.cpp**. 
   10. Added **[[SoTransformer2Manip.h]]** to "_include/Inventor/manips_". 
   11. Added **[[SoTransformer2Manip.cpp]]** to "_src/manips_". 
   12. Added copy of **SoTransformer2Manip.h** to **install-headers.bat** script. 
