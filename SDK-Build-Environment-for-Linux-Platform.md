@@ -12,7 +12,7 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
   * [Install Active TCL](#install-active-tcl)
   * [Install Coin 3D](#insatll-coin-3d)
   * [Install FreeImage](#install-freeimage)
-  * [Install the Source](#install-the-source)
+  * [Retrieve the Source](#retrieve-the-source)
 
 ## Dependencies
 
