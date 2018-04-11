@@ -1,6 +1,6 @@
 ~~~~~ C++
 
-/*!
+    /*!
       Invalidates world conversion matrices.
     */
     void
