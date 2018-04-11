@@ -175,6 +175,8 @@ By default, Eclipse will build the component when the project is imported.
 After importing the studio plugins, the Eclipse "Package Explorer" should look like the following image.
 
 [[img src=MagicLanternJava2dStudioEclipsePackageExplorer.png alt="Eclipse Package Explorer"]]
+[[https://github.com/magic-lantern-studio/mle-documentation/blob/master/images/MagicLanternJava2dStudioEclipsePackageExplorer.png|Eclipse Package Explorer]]
+Figure 1: Eclipse Package Explorer
 
 * * *
 
@@ -216,7 +218,7 @@ This section describes how to use the Ant build scripts to build the Magic Lante
 
 # **Test Magic Lantern Java2D Studio**
 
-In order to test the Magic Lantern Java2D Studio IDE toolchain from within the Eclipse development environment, follow the documentation on the [Test Magic Lantern Java2D Studio](Test_Magic_Lantern_Java2D_Studio) wiki page.
+In order to test the Magic Lantern Java2D Studio IDE toolchain from within the Eclipse development environment, follow the documentation on the [[Test Magic Lantern Java2D Studio]] wiki page.
 
 # **Generate Product Package**
-A product definition for creating a distribution package is available in the **com.wizzer.mle.studio.java2d.branding** plugin.  It is called java2dstudio.product. More information can be found on the [Package Magic Lantern Java2D Studio](Package_Magic_Lantern_Java2D_Studio) wiki page.
+A product definition for creating a distribution package is available in the **com.wizzer.mle.studio.java2d.branding** plugin.  It is called java2dstudio.product. More information can be found on the [[Package Magic Lantern Java2D Studio]] wiki page.
