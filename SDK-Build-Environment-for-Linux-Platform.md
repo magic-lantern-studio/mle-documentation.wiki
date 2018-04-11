@@ -1,0 +1,672 @@
+This page discusses how to build the Magic Lantern SDK for Linux platforms using the C++ implementation.
+
+[TOC]
+
+## Dependencies
+
+The Linux build of the Magic Lantern SDK has the following dependencies:
+
+  1. Ubuntu 16.04 LTS 64-bit operating system.
+  2. Eclipse IDE for C/C++ Developers (Oxygen Release 4.7.0)
+    * Instructions assume that the installation directory is _~/bin/eclipse_.
+    * The most recent version can be found at http://www.eclipse.org/downloads/.
+  3. GNU g++ toolchain (_sudo apt-get install g++_).
+  4. Java Ant toolchin
+  5. Version 8.6.4.1 of **ActiveTcl** from _ActiveState_ is installed. This build environment has been tested with binary build 299124. 
+    * Instructions assume that the installation directory is _~/bin/ActiveTcl-8.6_. 
+    * Tcl is required by the mastering process to create a Digital Playprint. 
+    * The most recent version can be found at http://www.activestate.com/activetcl/downloads
+  6. Version 3.1.3 of **Coin 3D** is built and installed. 
+    * Instructions assume that the installation directory is _~/bin/Coin3D_. 
+    * Coin3D is an implementation of the SGI Inventor framework. It is required by the Magic Lantern Rehearsal Player. Note that the Rehearsal Player will be bound to the GNU General Public License if built with Coin3D. Alternative options are currently being investigated. 
+    * The most recent version can be found at https://bitbucket.org/Coin3D/coin/downloads . 
+    * To build the source, use the instructions on [Building Coin](Building_Coin). 
+  7. Version 1.3.0 of **SoXt** is built and installed. 
+    * Instructions assume that the installation directory is _~/bin/Coin3D_. 
+    * The most recent version can be found at https://bitbucket.org/Coin3D/coin/downloads . 
+    * To build the source , use the instructions on [SoXt Build Instructions For Linux](SoXt_Build_Instructions_For_Linux). 
+  8. Version 3.1.5.0 of **FreeImage**
+    * Instructions assume that the installation directory is _~/bin/FreeImage_. 
+    * The most recent version can be found at http://freeimage.sourceforge.net/download.html 
+
+## Assumptions
+
+These instructions assume the following 
+
+  * You already know how to bring up the Ubuntu 14.04 LTS 64-bit host development platform.
+  * You already know how to install packages in Ubuntu using the _apt-get_ utility.
+  * You already know how to use the Eclipse for C/C++ Development IDE.
+  * You already know how to use Subversion and Git.
+  * The Magic Lantern software has been downloaded into the _"~/Projects/MagicLantern"_ directory and the **MLE_HOME** environment variable is set to _"~/Projects/MagicLantern"_.
+
+## Environment Variables
+
+### **_MLE_HOME_ Environment Variable**
+
+Set the variable **MLE_HOME** to reference the home of the Magic Lantern source. This document assumes that it is set to _"$HOME/Projects/wz-mle-code"_. 
+
+### **_MLE_ROOT_ Environment Variable**
+
+Set the variable **MLE_ROOT** to reference the root directory where the Magic Lantern components will be installed. This document assumes that it is set to _"/opt/MagicLantern"_. 
+
+### **_MLE_WORKPRINTS_ Environment Variable**
+
+Set the variable **MLE_WORKPRINTS** to the root directory where Magic Lantern Digital Workprints can be located. This document assumes that it is set to _$HOME/Projects/wz-mle-code_. 
+
+The Magic Lantern Studio assumes that the Digital Workprints will be located under the _$MLE_WORKPRINTS/workprints_ directory. 
+
+### **_TCL_HOME_ Environment Variable**
+
+Set the **TCL_HOME** variable to the installation directory for _ActiveTcl_. For these instructions, use _~/bin/ActiveTcl-8.6_. 
+
+### **_COINDIR_ Environment Variable**
+
+Set the **COINDIR** variable to the installation directory for _Coin3D_. For these instructions, use _~/bin/Coin3D_. 
+
+### **_FREEIMAGEDIR_ Environment Variable**
+
+Set the **FREEIMAGEDIR** variable to the installation directory for _FreeImage_. For these instructions, use _~/bin/FreeImage/Dist_. 
+
+## Details
+
+To build the Magic Lantern components using the Eclipse C/C++ toolchain, use the following instructions.
+
+* * *
+
+### **Install Subversion**
+
+Subversion is used for source code management. To install, use:
+
+$ sudo apt-get install subversion
+
+* * *
+
+### **Install Toolchain**
+
+The following build toolchain is required:
+
+$ sudo apt-get install build-essential g++ automake autoconf gnu-standards autoconf-doc libtool gettext autoconf-archive gawk libxt-dev
+
+* * *
+
+### **Install Java SDK**
+
+The Java Development Kit is required to run the Eclipse IDE. These instructions may be used to install the JDK on an Ubuntu 14.04 LTS platform.
+
+Download JDK 8u111 from Oracle:
+
+http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+
+> Note that we are currently running with jdk-8u111-linux-i586.tar.gz (jdk-8u111-linux-x64.tar.gz for 64-bit platform).
+
+Execute the following commands to reference the new JDK environment:
+
+$ sudo mkdir /opt/java
+$ sudo tar zxvf jdk-8u111-linux-i586.tar.gz -C /opt/java
+$ sudo update-alternatives --install /usr/bin/java java /opt/java/jdk1.8.0_111/bin/java 0
+$ sudo update-alternatives --install /usr/bin/javac javac /opt/java/jdk1.8.0_111/bin/javac 0
+$ sudo update-alternatives --config javac
+$ sudo update-alternatives --config java
+
+Update the environment by appending the following to "~/.bashrc":
+
+export JAVA_HOME=/opt/java/jdk1.8.0_111
+export PATH=$JAVA_HOME/bin:$PATH
+
+* * *
+
+### **Install Ant**
+
+Execute the following commands to install ant:
+
+$ sudo apt-get update
+$ sudo apt-get install ant
+$ sudo apt-get install ant-contrib
+
+* * *
+
+### **Install Eclipse IDE for C/C++ Developers**
+
+The Eclipse development toolchain needs to be installed in the Ubuntu host development platform:
+
+  1. tar -xvzf eclipse-inst-linux64.tar.gz -C ~/bin
+  2. cd ~/bin/eclipse-installer
+  3. ./eclipse-inst
+  4. Choose "Eclipse IDE for C/C++ Developers" from the list of choices in **eclipseinstaller** dialog.
+  5. Modify the configuration parameters in the C/C++ IDE installation page (if desired) and select **INSTALL**.
+
+* * *
+
+### **Install Active TCL**
+
+TCL is a requirement for the Magic Lantern mastering tools.
+
+1. tar -xvzf ActiveTcl8.6.4.1.299124-linux-x86_64-threaded.tar.gz -C ~/bin
+2. cd ~/bin/ActiveTcl8.6.4.1.299124-linux-x86_64-threaded
+3. sudo ./install.sh
+4. Follow the instructions in the installation dialogs.
+
+* * *
+
+### **Install Coin 3D **
+
+Coin 3D and SoXt are requirements for building and running the Rehearsal Player on a Linux platform. Instructions for building these dependencies can be found at
+
+* Coin 3D: https://sourceforge.net/p/coin3d/wiki/Coin3D_Build_Instructions_For_Linux/
+* SoXt: https://sourceforge.net/p/coin3d-soxt/wiki/SoXt_Build_Environment/
+
+* * *
+
+### **Install FreeImage**
+
+To install FreeImage, follow the instructions in the *README.linux* file distrubuted with the FreeImage package. Essentially, the instructions are:
+
+1.  make
+2.  sudo make install
+
+This will install FreeImage into* /usr/lib* with accompanying headers files located in */usr/include.*
+
+Note that on Linux, the FREEIMAGEDIR environment variable is not currently being used by the Magic Lantern build system.
+
+* * *
+
+### **Retrieve the Source**
+
+Using subversion, retrive the Magic Lantern source:
+
+$ svn checkout svn://svn.code.sf.net/p/wz-mle/code/trunk wz-mle-code
+
+* * *
+
+### **Build the Core _util_ Library for Tools**
+
+These instructions build the Core util libraries for the Magic Lantern Studio tools using the Eclipse IDE.
+
+  * Eclipse Project: _"$MLE_HOME/Core/util/linux/build/.project"_
+
+Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libmlutil* project.
+
+In the Eclipse *ProjectExplorer*, right-click on the **libmlutil** project and select **"Build Project"** from the pop-up menu.
+
+> Note: Before building, you may need to first regenerate the autoconf environment. The easiest way to do this is from the command line. In a terminal, change to the project directory (i.e. *"cd $MLE_HOME/Core/util/linux/build"*) and then run **"make distclean"**).
+
+To install the library, right-click on the **libmlutil** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+  
+The library components that are built include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**libmlutil.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug)
+_**libmlutil.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) 
+
+where MLE_ROOT is currently _/opt/MagicLantern_.
+
+#### Batch Build Instructions for _util_
+
+Use the following instructions to build the libmlutil libraries in batch mode (without Eclipse):
+
+1. cd $MLE_HOME/build/linux
+2. make libmlutil_install
+
+* * *
+
+### **Build the Core _math_ Libraries**
+
+These instructions build the Core math libraries for the Magic Lantern Studio tools, the Magic Lantern SDK for the OpenGL target, and the Magic Lantern Rehearsal Player. The Eclipse IDE development tool is used.
+
+  * Eclipse Makefile: _"$MLE_HOME/Core/math/linux/libmlmath/.project"_
+
+Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libmlmath* project.
+
+In the Eclipse *ProjectExplorer*, right-click on the **libmlmath** project and select **"Build Project"** from the pop-up menu.
+
+> Note: Before building, you may need to first regenerate the autoconf environment. The easiest way to do this is from the command line. In a terminal, change to the project directory (i.e. *"cd $MLE_HOME/Core/math/linux/libmlmath"*) and then run **"make distclean"**).
+
+To install the library, right-click on the **libmlmath** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+
+The library components that are built for the Magic Lantern SDK (OpenGL Target Platform) include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**libmlmath.a**_ | _"$MLE_ROOT/lib/"_ | Magic Lantern SDK (Debug) 
+_**libmlmath.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) 
+  
+where MLE_ROOT is currently _/opt/MagicLantern_.
+
+#### Batch Build Instructions for _math_
+
+Use the following instructions to build the libmlmath libraries in batch mode (without Eclipse):
+
+1. cd $MLE_HOME/build/linux
+2. make libmlmath_install
+
+* * *
+
+### **Build the Digital Workprint Libraries**
+
+These instructions build the Digital Workprint libraries for the Magic Lantern Studio tools and Rehearsal Player using the Eclipse IDE.
+
+  * Eclipse Makefile: _"$MLE_HOME/DigitalWorkprint/lib/linux/.project"_
+
+Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libDWP* project.
+
+In the Eclipse *ProjectExplorer*, right-click on the **libDWP** project and select **"Build Project"** from the pop-up menu.
+
+> Note: Before building, you may need to first regenerate the autoconf environment. The easiest way to do this is from the command line. In a terminal, change to the project directory (i.e. *"cd $MLE_HOME/DigitalWorkprint/lib/linux"*) and then run **"make distclean"**).
+
+To install the library, right-click on the **libDWP** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+
+The library components that are built for the Magic Lantern SDK (OpenGL Target Platform) include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**libDWP.a**_ | _"$MLE_ROOT/lib/"_ | Magic Lantern SDK (Debug) 
+_**libDWP.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) 
+  
+where MLE_ROOT is currently _/opt/MagicLantern_.
+
+The executable components that are built for the Magic Lantern SDK include 
+
+Executable | Directory Location | Component 
+---------- | ------------------ | ---------
+DWPChecker.exe | _"$MLE_ROOT/bin"_ | DWP Validation tool, Magic Lantern Studio (Debug) 
+
+where MLE_ROOT is currently _/opt/MagicLantern_.
+
+#### Batch Build Instructions for _DWP_
+
+Use the following instructions to build the libDWP libraries in batch mode (without Eclipse):
+
+1. cd $MLE_HOME/build/linux
+2. make libDWP_install
+
+* * *
+
+### **Build the Digital Playprint Libraries**
+
+These instructions build the Digital Playprint libraries for the Magic Lantern Studio tools using the Eclipse IDE.
+
+  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/lib/linux/.project"_
+ 
+Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libDPP* project.
+
+In the Eclipse *ProjectExplorer*, right-click on the **libDPP** project and select **"Build Project"** from the pop-up menu.
+
+To install the library, right-click on the **libDPP** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+
+The library components that are built for the Magic Lantern Studio include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**libDPP.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) 
+_**libDPP.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug)
+
+where MLE_ROOT is currently _/opt/MagicLantern_.
+
+#### Batch Build Instructions for _DPP_
+
+Use the following instructions to build the libDPP libraries in batch mode (without Eclipse):
+
+1. cd $MLE_HOME/build/linux
+2. make libDPP_install
+
+* * *
+
+### **Build the Digital Playprint Runtime Library for Tools**
+
+These instructions explain how to build the Digital Playprint runtime component employed by the Magic Lantern Studio mastering tools using the Eclipse IDE.
+
+  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/runtime/linux/.project"_
+ 
+Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libplayprint* project.
+
+In the Eclipse *ProjectExplorer*, right-click on the **libplayprint** project and select **"Build Project"** from the pop-up menu.
+
+To install the library, right-click on the **libplayprint** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+
+The library components that are built for the Magic Lantern Studio include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**libplayprint.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) 
+_**libplayprint.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug)
+
+where MLE_ROOT is currently _/opt/MagicLantern_.
+
+#### Batch Build Instructions for _playprint_
+
+Use the following instructions to build the libplayprint libraries in batch mode (without Eclipse):
+
+1. cd $MLE_HOME/build/linux
+2. make libplayprint_install
+
+* * *
+
+### **Build the Mastering Library and Tools**
+
+These instructions explain how to build the Digital Playprint library employed by the Magic Lantern Studio mastering tools. It also explains how to build the mastering tools.
+
+  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/libDPPGen/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/gentables/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/gengroup/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/genscene/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/genmedia/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/genmakefile/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/genppscript/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/gendpp/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/dumpgroup/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/dumpscene/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/dumpdpp/.project"_
+ 
+Import the above Eclipse projects by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above Eclipse project.
+
+In the Eclipse *ProjectExplorer*, right-click on the Eclipse project and select **"Build Project"** from the pop-up menu.
+
+To install the library, right-click on the Eclipse project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+
+The library components that are built include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**libDPPGen.a**_ | _"$MLE_ROOT\lib"_ | Magic Lantern Studio Mastering Library (Debug) 
+_**libDPPGend.so**_ | _"$MLE_ROOT\lib\"_ | Magic Lantern Studio Mastering Library (Debug) 
+
+where MLE_ROOT is currently _/opt/MagicLantern_.
+
+The executable tools that are built include 
+
+Exectuable | Directory Location | Component
+---------- | ------------------ | ---------
+_**gentables.exe**_ | _"$MLE_ROOT\bin"_ | Generates the tables (source code) for the title (Debug) 
+_**gengroup.exe**_ | _"$MLE_ROOT\bin"_ | Generates the Group chunks for the DPP (Debug) 
+_**genscene.exe**_ | _"$MLE_ROOT\bin"_ | Generates the Scene chunks for the DPP (Debug) 
+_**genmedia.exe**_ | _"$MLE_ROOT\bin"_ | Generates the MediaRef chunks for the DPP (Debug) 
+_**gendppscript.exe**_ | _"$MLE_ROOT\bin"_ | Generates a TCL script for laying out the DPP (Debug) 
+_**gendpp.exe**_ | _"$MLE_ROOT\bin"_ | Generates a DPP using the TCL script (Debug) 
+_**genmakefile.exe**_ | _"$MLE_ROOT\bin"_ | Generates a Makefile for the title (Debug)
+_**dumpgroup.exe**_ | _"$MLE_ROOT\bin"_ | Dump the contents of a Group chunk (Debug) 
+_**dumpmedia.exe**_ | _"$MLE_ROOT\bin"_ | Dump the contents of a MediaRef chunk (Debug) 
+_**dumpscene.exe**_ | _"$MLE_ROOT\bin"_ | Dump the contents of a Scene chunk (Debug) 
+_**dumpdpp.exe**_ | _"$MLE_ROOT\bin"_ | Dump the contents of a Digital Playprint (Debug) 
+
+where MLE_ROOT is currently _/opt/MagicLantern_.
+
+#### Batch Build Instructions for _mastering_
+
+Use the following instructions to build the mastering libraries and tools in batch mode (without Eclipse):
+
+1. cd $MLE_HOME/build/linux
+2. make libDPPGen_install
+3. make gentables_install
+4. make gengroup_install
+5. make genscene_install
+6. make genmedia_install
+7. make genmakefile_install
+7. make genppscript_install
+8. make gendpp_install
+9. make dumpgroup_install
+10. make dumpscene_install
+11. make dumpmedia_install
+12. make dumpdpp_install
+
+* * *
+
+### **Build the Magic Lantern Runtime Engine Libraries**
+
+These instructions build the Magic Lantern SDK Runtime Engine libraries for the Inventor and OpenGL platforms using the Eclipse IDE. 
+
+  * Eclipse Makefile: _"$MLE_HOME/Core/mlert/linux/rehearsal/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Core/mlert/linux/runtime/.project"_
+ 
+Import the above Eclipse projects by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libmlert* projects.
+
+Build for the Inventor targets. The Rehearsal Player is an Inventor target utilizing the Coin3D implmentation for Inventor. In the Eclipse *ProjectExplorer*, right-click on the **libmlert-rehearsal** project and select **"Build Project"** from the pop-up menu.
+
+To install the library, right-click on the **libmlert-rehearsal** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+
+Build for the OpenGL target. In the Eclipse *ProjectExplorer*, right-click on the **libmlert-runtime** project and select **"Build Project"** from the pop-up menu.
+
+To install the library, right-click on the **libmlert-runtime** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+
+The library components that are built for the Magic Lantern Studio include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**libmlert.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern SDK (Debug) 
+_**libmlert.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern SDK (Debug)
+_**libmlert.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern SDK (Debug) 
+_**libmlert.so**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern SDK (Debug)
+_**libmlert.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern SDK (Debug) 
+_**libmlert.so**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern SDK (Debug)
+
+where MLE_ROOT is currently _/opt/MagicLantern_.
+
+#### Batch Build Instructions for _Runtime Engine_
+
+Use the following instructions to build the runtime engine libraries in batch mode (without Eclipse):
+
+1. cd $MLE_HOME/build/linux
+2. make libmlert_install
+
+* * *
+
+### **Build the Magic Lantern Authoring Toolkit (ATK**)
+
+These instructions build the Magic Lantern Studio Authoring Toolkit for the Inventor platform. 
+
+  * Eclipse Makefile: _"$MLE_HOME/ATK/linux/rehearsal/.project"_
+ 
+Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *rehearsal* project.
+
+In the Eclipse *ProjectExplorer*, right-click on the **libmleatk** project and select **"Build Project"** from the pop-up menu.
+  
+The library components that are built include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**libmleatk.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern Studio ATK (Debug) 
+_**libmleatk.so**_ |  _"$MLE_ROOT/lib"_ | Magic Lantern Studio ATK (Debug) 
+
+where MLE_ROOT is currently _/opt/MagicLantern_.
+
+#### Batch Build Instructions for _ATK_
+
+Use the following instructions to build the ATK libraries in batch mode (without Eclipse):
+
+1. cd $MLE_HOME/build/linux
+2. make libmleatk_install
+
+* * *
+
+### **Build the Magic Lantern SDK Properties Distribution**
+
+These instructions discuss how to build the Properties and Digital Workprints for Magic Lantern SDK. 
+
+  1. Open a shell that is compatible with the Wizzer Works development environment (e.g. Bash). 
+  2. cd _$MLE_HOME/Parts/props/linux_
+  3. make install 
+
+This distributes the props header files to _"$MLE_ROOT/include/mle"_ and the props workprint files to _"$MLE_ROOT/include/workprints"_. 
+
+> Note: the current Makefiles are based on the Wizzer Works ISM (Independent Software Module) scripts and require them to be installed in the _$MLE_ROOT/include/make_ directory. To install the ISM scripts, simply copy _$MLE_HOME/include/make_ directory to _$MLE_ROOT/include/make_ (sudo cp -R $MLE_HOME/include/make $MLE_ROOT/include/make).
+> 
+#### Batch Build Instructions for _properties_
+
+Use the following instructions to build the properties libraries in batch mode (without Eclipse):
+
+1. cd $MLE_HOME/build/linux
+2. make props_install
+
+* * *
+
+### **Build the Magic Lantern SDK Roles**
+
+These instructions build the Magic Lantern Roles for the Inventor (Rehearsal) platform.
+
+  * Eclipse Makefile: _"$MLE_HOME/Parts/roles/inventor/build/linux/.project"_
+
+Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
+
+In the Eclipse *ProjectExplorer*, right-click on the **MleIvRoles** project and select **"Build Project"** from the pop-up menu.
+  
+The library components that are built include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**libivroles.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern Studio SDK (Debug) 
+_**libivroles.so**_ |  _"$MLE_ROOT/lib"_ | Magic Lantern Studio SDK (Debug) 
+_**MleIv2dRole.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern Studio 2D Role for Inventor target (Debug) 
+_**MleIv2dRole.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern Studio 2D Role for Inventor target (Debug) 
+_**MleIv3dRole.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern Studio 3D Role for Inventor target (Debug) 
+_**MleIv3dRole.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern Studio 3D Role for Inventor target (Debug) 
+
+where MLE_ROOT is currently _/opt/MagicLantern_.
+
+#### Batch Build Instructions for _roles_
+
+Use the following instructions to build the roles libraries in batch mode (without Eclipse):
+
+1. cd $MLE_HOME/build/linux
+2. make roles_install
+
+* * *
+
+### **Build the Magic Lantern SDK Sets**
+
+These instructions build the Magic Lantern Sets for the Inventor (Rehearsal) platform.
+
+  * Eclipse Makefile: _"$MLE_HOME/Parts/sets/inventor/linux/.project"_
+
+Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
+
+In the Eclipse *ProjectExplorer*, right-click on the **MleIvSets** project and select **"Build Project"** from the pop-up menu.
+  
+The library components that are built include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**MleIvSet.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern Studio Set for Inventor target (Debug) 
+_**MleIvSet.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern Studio Set for Inventor target (Debug) 
+
+where MLE_ROOT is currently _/opt/MagicLantern_.
+
+#### Batch Build Instructions for _sets_
+
+Use the following instructions to build the sets libraries in batch mode (without Eclipse):
+
+1. cd $MLE_HOME/build/linux
+2. make sets_install
+
+* * *
+
+### **Build the Magic Lantern SDK MediaRefs**
+
+These instructions build the Magic Lantern MediaRefs for the Inventor (Rehearsal) platform.
+
+  * Eclipse Makefile: _"$MLE_HOME/Parts/mediaref/rehearsal/build/linux/.project"_
+
+Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
+
+In the Eclipse *ProjectExplorer*, right-click on the **MleMediaref** project and select **"Build Project"** from the pop-up menu.
+  
+The library components that are built include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**Mle3dModelMediaref.a**_ | _"$MLE_ROOT/lib"_ | 3D Model MediaRef for Inventor target (Debug) 
+_**Mle3dModelMediaref.so**_ | _"$MLE_ROOT/lib"_ | 3D Model MediaRef for Inventor target (Debug) 
+_**Mle3dTextureMapMediaref.a**_ | _"$MLE_ROOT/lib"_ | 3D Texture Map MediaRef for Inventor target (Debug) 
+_**Mle3dTextureMapMediaref.so**_ | _"$MLE_ROOT/lib"_ | 3D Texture Map MediaRef for Inventor target (Debug) 
+_**Mle3dColorMapMediaref.a**_ | _"$MLE_ROOT/lib"_ | 3D Color Map MediaRef for Inventor target (Debug) 
+_**Mle3dColorMapMediaref.so**_ | _"$MLE_ROOT/lib"_ | 3D Color Map MediaRef for Inventor target (Debug) 
+
+where MLE_ROOT is currently _/opt/MagicLantern_.
+
+#### Batch Build Instructions for _mediarefs_
+
+Use the following instructions to build the mediarefs libraries in batch mode (without Eclipse):
+
+1. cd $MLE_HOME/build/linux
+2. make mediarefs_install
+
+* * *
+
+### **Build the Magic Lantern SDK Stages**
+
+These instructions build the Magic Lantern Stages for the Inventor (Rehearsal) platform.
+
+  * Eclipse Makefile: _"$MLE_HOME/Parts/stages/rehearsal/build/linux/.project"_
+
+Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
+
+In the Eclipse *ProjectExplorer*, right-click on the **MleIvStage** project and select **"Build Project"** from the pop-up menu.
+  
+The library components that are built include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**MleIvtage.a**_ | _"$MLE_ROOT/lib"_ | Stage for Inventor target (Debug) 
+_**MleIvStage.so**_ | _"$MLE_ROOT/lib"_ | Stage for Inventor target (Debug) 
+
+where MLE_ROOT is currently _/opt/MagicLantern_.
+
+#### Batch Build Instructions for _stages_
+
+Use the following instructions to build the stages libraries in batch mode (without Eclipse):
+
+1. cd $MLE_HOME/build/linux
+2. make stages_install
+
+* * *
+
+### **Build the Magic Lantern SDK Actors**
+
+These instructions build the Magic Lantern Actors for the Inventor (Rehearsal) platform.
+
+  * Eclipse Makefile: _"$MLE_HOME/Parts/actors/rehearsal/build/linux/.project"_
+
+Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
+
+In the Eclipse *ProjectExplorer*, right-click on the **MleActors** project and select **"Build Project"** from the pop-up menu.
+  
+The library components that are built include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**MleEscapeActor.a**_ | _"$MLE_ROOT/lib"_ | Escape Key Actor (Debug) 
+_**MleEscapeActor.so**_ | _"$MLE_ROOT/lib"_ | Escape Key Actor (Debug) 
+_**Mle3dCameraActor.a**_ | _"$MLE_ROOT/lib"_ | 3D Camera Actor (Debug) 
+_**Mle3dCameraActor.so**_ | _"$MLE_ROOT/lib"_ | 3D Camera Actor (Debug) 
+_**Mle2dImageActor.a**_ | _"$MLE_ROOT/lib"_ | Image Actor(Debug) 
+_**Mle2dImageActor.so**_ | _"$MLE_ROOT/lib"_ | Image Actor (Debug) 
+
+where MLE_ROOT is currently _/opt/MagicLantern_.
+
+#### Batch Build Instructions for _actors_
+
+Use the following instructions to build the actors libraries in batch mode (without Eclipse):
+
+1. cd $MLE_HOME/build/linux
+2. make actors_install
+
+* * *
+
+## Unit Testing
+
+Magic Lantern uses the Google Test framework to perform unit testing. For more information on setting up Google Test and executing test cases developed for Magic Lantern, please go to
+
+[[Unit Testing for Linux Platform]]
+
+* * *
+
+## Rehearsal Player
+The Magic Lantern Rehearsal Player is based on Open Inventor as implemented by the Coin3D and the SoXt libraries. The above instructions support the SDK for the Open Inventor target. More details for building the Rehearsal Player can be found at
+
+[[Linux Build Environment for Rehearsal Player]]
+
+* * *
+
+## Qt Runtime Target ##
+A Qt runtime targert for the Linux platform is currently under development. Instructions for this target can be found at
+
+[[Qt Target for Linux Platform]]
