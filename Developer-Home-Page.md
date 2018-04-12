@@ -63,7 +63,7 @@ The Rehearsal Player has the following dependencies:
 
 ##### **Build Instructions**
 
-The Rehearsal Player is built upon Silicon Graphics Open Inventor technology ([http://en.wikipedia.org/wiki/Open_Inventor...](http://en.wikipedia.org/wiki/Open_Inventor)). It currently uses Kongsberg SIM's Coin library (&lt;http://www.coin3d.org/&gt;), an independent implementation of the API. Wizzer Works has made some minor modifications to the Coin implementation to facilitate new UI components, _SoTransformer2Dragger_ and _SoTransformer2Manip_. A patch identifying these modifications for version 3.1.3 of the Coin library will soon be available. For now, the modifications can be tracked here: 
+The Rehearsal Player is built upon Silicon Graphics Open Inventor technology ([http://en.wikipedia.org/wiki/Open_Inventor...](http://en.wikipedia.org/wiki/Open_Inventor)). It currently uses Kongsberg SIM's Coin library (http://www.coin3d.org), an independent implementation of the API. Wizzer Works has made some minor modifications to the Coin implementation to facilitate new UI components, _SoTransformer2Dragger_ and _SoTransformer2Manip_. A patch identifying these modifications for version 3.1.3 of the Coin library will soon be available. For now, the modifications can be tracked here: 
 
   * [[Coin 3.1.3 Modifications]]
   * [[Building Coin]]
