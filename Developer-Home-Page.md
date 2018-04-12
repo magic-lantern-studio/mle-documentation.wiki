@@ -1,6 +1,11 @@
 Welcome to the Magic Lantern Developer Wiki. This tool is used to provide documentation concerning the development tasks and methodologies for the Magic Lantern project. Here you can find reference to valuable information concerning Magic Lantern development tasks. 
 
-[TOC]
+## Table of Contents
+* [Build Instructions](#build-instructions)
+  * [Magic Lantern SDK Components](#magic-lantern-sdk-components)
+  * [Magic Lantern Studio Components](#magic-lantern-studio-components)
+    * [Rehearsal Player](#rehearsal-player)
+      * [Dependencies](#dependencies)
 
 ## Build Instructions
 
