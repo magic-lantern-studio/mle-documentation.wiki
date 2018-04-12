@@ -1,6 +1,10 @@
 This page discusses how to set up Google Test for Magic Lantern code targeting  the Linux platform.
 
-[TOC]
+## Table of Contents
+* [Setting up Google Test](#setting-up-google-test)
+* [Executing libmlmath Tests](#executing-libmlmath-tests]
+* [Executing libmlert Runtime Tests](#executing-libmlert-runtime-tests)
+* [Google Test Resources](#google-test-resources)
 
 ## Setting up Google Test
 
@@ -68,7 +72,7 @@ To execute the unit tests, create a "Run Configuration" where the "C/C++ Applica
 [[https://github.com/magic-lantern-studio/mle-documentation/blob/master/images/libmlmath_Google_Test_Configuration.png|libmlmath Google Test]]
 Figure 1: Run Configuration for libmlmath Google Test
 
-## Executing libmlert-runtime Tests
+## Executing libmlert Runtime Tests
 
 ### **Build the Core _mlert_ Unit Test Libraries**
 
