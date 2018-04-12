@@ -82,7 +82,7 @@ These instructions build the Core mlert unit test libraries for the Magic Lanter
 
 Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libmlerttest* project.
 
-Modify the Eclipse Autotools settings for the project. Right-click on the **libmlert-test** project and select **"Properties"** from the pop-up menu. Under the **"Autotools"** menu, select **"Configure Settings"**. Then, in the **"configure"** section, select **"Environment variables"** to modify the **GTEST_DIR** variable (it is probably set to /home/msm/Projects/googletest). Point GTEST_DIR to the location where you installed Google Test. Select the **"OK"** button to apply and exit.
+Modify the Eclipse Autotools settings for the project. Right-click on the **libmlert-test** project and select **"Properties"** from the pop-up menu. Under the **"Autotools"** menu, select **"Configure Settings"**. Then, in the **"configure"** section, select **"Environment variables"** to modify the **GTEST_DIR** variable (it is probably set to /home/msm/Projects/googletest/googletest). Point GTEST_DIR to the location where you installed Google Test. Select the **"OK"** button to apply and exit.
 
 In the Eclipse *ProjectExplorer*, right-click on the **libmlert-test** project and select **"Build Project"** from the pop-up menu.
 
