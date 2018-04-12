@@ -1,8 +1,11 @@
 Welcome to the Magic Lantern User Wiki. This tool will be used to provide documentation on how to use the Magic Lantern tools and SDK.
 
-[TOC]
+## Table of Contents
+* [Getting Started](#getting-started)
+* [Using Magic Lantern](#using-magic-lantern)
+* [Log Usage](#logo-usage)
 
-## Getting started
+## Getting Started
 
 To get started with Magic Lantern, the following documentation is availablable. 
 
