@@ -5,10 +5,11 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
 * [Assumptions](#assumptions)
 * [Environment Variables](#environment-variables)
 * [Details](#details)
-  * [Install Subversion](#install-subversion)
+  * [Install Git](#install-git)
   * [Install Toolchain](#install-toolchain)
   * [Install Java SDK](#install-java-sdk)
   * [Install Ant](#install-ant)
+  * Install Eclipse IDE for C/C++ Developers
   * [Install Active TCL](#install-active-tcl)
   * [Install Coin 3D](#insatll-coin-3d)
   * [Install FreeImage](#install-freeimage)
@@ -48,14 +49,14 @@ These instructions assume the following
   * You already know how to bring up the Ubuntu 14.04 LTS 64-bit host development platform.
   * You already know how to install packages in Ubuntu using the _apt-get_ utility.
   * You already know how to use the Eclipse for C/C++ Development IDE.
-  * You already know how to use Subversion and Git.
+  * You already know how to use Git.
   * The Magic Lantern software has been downloaded into the _"~/Projects/MagicLantern"_ directory and the **MLE_HOME** environment variable is set to _"~/Projects/MagicLantern"_.
 
 ## Environment Variables
 
 ### **_MLE_HOME_ Environment Variable**
 
-Set the variable **MLE_HOME** to reference the home of the Magic Lantern source. This document assumes that it is set to _"$HOME/Projects/wz-mle-code"_. 
+Set the variable **MLE_HOME** to reference the home of the Magic Lantern source. This document assumes that it is set to _"$HOME/Projects/MagicLanternStudio"_. 
 
 ### **_MLE_ROOT_ Environment Variable**
 
@@ -63,7 +64,7 @@ Set the variable **MLE_ROOT** to reference the root directory where the Magic La
 
 ### **_MLE_WORKPRINTS_ Environment Variable**
 
-Set the variable **MLE_WORKPRINTS** to the root directory where Magic Lantern Digital Workprints can be located. This document assumes that it is set to _$HOME/Projects/wz-mle-code_. 
+Set the variable **MLE_WORKPRINTS** to the root directory where Magic Lantern Digital Workprints can be located. This document assumes that it is set to _$HOME/Projects/MagicLanternStudio_. 
 
 The Magic Lantern Studio assumes that the Digital Workprints will be located under the _$MLE_WORKPRINTS/workprints_ directory. 
 
@@ -85,12 +86,23 @@ To build the Magic Lantern components using the Eclipse C/C++ toolchain, use the
 
 * * *
 
-### **Install Subversion**
+### **Install Git**
 
-Subversion is used for source code management. To install, use:
+Git is used for source code management. To install, use:
 
 ~~~~~
-$ sudo apt-get install subversion
+$ sudo apt-get install git
+~~~~~
+
+### **Install Google repo**
+
+The Magic Lantern git repositories are retrieved using the Google 'repo' command. Use the following commands to install 'repo':
+
+~~~~~
+$ mkdir $HOME/bin/
+$ export PATH=$PATH:$HOME/bin/repo >> $HOME/.profile
+$ curl https://storage.googleapis.com/git-repo-downloads/repo > $HOME/bin/repo
+$ chmod a+x $HOME/bin/repo
 ~~~~~
 
 * * *
@@ -194,10 +206,19 @@ Note that on Linux, the FREEIMAGEDIR environment variable is not currently being
 
 ### **Retrieve the Source**
 
-Using subversion, retrive the Magic Lantern source:
+Using the Google 'repo' command, retrieve the Magic Lantern source:
 
 ~~~~~
-$ svn checkout svn://svn.code.sf.net/p/wz-mle/code/trunk wz-mle-code
+$ mkdir Github-MagicLantern
+$ cd Github-MagicLantern
+$ repo init -u git@github.com:magic-lantern-studio/mle-manifests
+$ repo sync
+~~~~~
+
+After the source code has been retrieved, it is necessary to stage the $MLE_HOME directory. To do this, links will be created from the MLE_HOME directory to the downloaded source located in _Github-MagicLantern_. Run the following script in the Github-MagicLantern directory:
+
+~~~~~
+$ ./mle-core-env/bin/scripts/stagemle.sh 
 ~~~~~
 
 * * *
