@@ -15,7 +15,9 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
   * [Install FreeImage](#install-freeimage)
   * [Retrieve the Source](#retrieve-the-source)
   * [Build the Core util Library for Tools](#build-the-core-util-library-for-tools)
-  * [Build the Core math Library](#build-the-core-math-library)
+  * [Build the Core math Libraries](#build-the-core-math-libraries)
+  * [Build the Digital Workprint Library](#build-the-digital-workprint-library)
+  * [Build the Digital Playprint Library](#build-the-digital-playprint-library)
 
 ## Dependencies
 
