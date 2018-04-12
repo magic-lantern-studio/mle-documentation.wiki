@@ -5,21 +5,24 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
 * [Assumptions](#assumptions)
 * [Environment Variables](#environment-variables)
 * [Details](#details)
-  * [Install Git](#install-git)
-  * [Install Toolchain](#install-toolchain)
-  * [Install Java SDK](#install-java-sdk)
-  * [Install Ant](#install-ant)
-  * Install Eclipse IDE for C/C++ Developers
-  * [Install Active TCL](#install-active-tcl)
-  * [Install Coin 3D](#insatll-coin-3d)
-  * [Install FreeImage](#install-freeimage)
-  * [Retrieve the Source](#retrieve-the-source)
-  * [Build the Core util Library for Tools](#build-the-core-util-library-for-tools)
-  * [Build the Core math Libraries](#build-the-core-math-libraries)
-  * [Build the Digital Workprint Libraries](#build-the-digital-workprint-libraries)
-  * [Build the Digital Playprint Libraries](#build-the-digital-playprint-libraries)
-  * [Build the Digital Playprint Runtime Library for Tools](#build-the-digital-playprint-runtime-library-for-tools)
-  * [Build the Mastering Library and Tools](#build-the-mastering-library-and-tools)
+  * Setup Build Environment
+    * [Install Git](#install-git)
+    * [Install Toolchain](#install-toolchain)
+    * [Install Java SDK](#install-java-sdk)
+    * [Install Ant](#install-ant)
+    * Install Eclipse IDE for C/C++ Developers
+    * [Install Active TCL](#install-active-tcl)
+    * [Install Coin 3D](#insatll-coin-3d)
+    * [Install FreeImage](#install-freeimage)
+    * [Retrieve the Source](#retrieve-the-source)
+  * Build Source Code
+    * [Build the Core util Library for Tools](#build-the-core-util-library-for-tools)
+    * [Build the Core math Libraries](#build-the-core-math-libraries)
+    * [Build the Digital Workprint Libraries](#build-the-digital-workprint-libraries)
+    * [Build the Digital Playprint Libraries](#build-the-digital-playprint-libraries)
+    * [Build the Digital Playprint Runtime Library for Tools](#build-the-digital-playprint-runtime-library-for-tools)
+    * [Build the Mastering Library and Tools](#build-the-mastering-library-and-tools)
+    * [Build the Magic Lantern Runtime Engine Libraries](#build-the-magic-lantern-runtime-engine-libraries)
 
 ## Dependencies
 
@@ -407,6 +410,7 @@ These instructions explain how to build the Digital Playprint library employed b
   * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/gendpp/.project"_
   * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/dumpgroup/.project"_
   * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/dumpscene/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/dumpmedia/.project"_
   * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/dumpdpp/.project"_
  
 Import the above Eclipse projects by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above Eclipse project.
