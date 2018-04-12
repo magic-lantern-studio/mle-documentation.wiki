@@ -15,7 +15,7 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
     * [Install Coin 3D](#insatll-coin-3d)
     * [Install FreeImage](#install-freeimage)
     * [Retrieve the Source](#retrieve-the-source)
-  * Build Source Code
+  * Build SDK Source Code
     * [Build the Core util Library for Tools](#build-the-core-util-library-for-tools)
     * [Build the Core math Libraries](#build-the-core-math-libraries)
     * [Build the Digital Workprint Libraries](#build-the-digital-workprint-libraries)
@@ -23,6 +23,8 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
     * [Build the Digital Playprint Runtime Library for Tools](#build-the-digital-playprint-runtime-library-for-tools)
     * [Build the Mastering Library and Tools](#build-the-mastering-library-and-tools)
     * [Build the Magic Lantern Runtime Engine Libraries](#build-the-magic-lantern-runtime-engine-libraries)
+  * Build Studio Source Code
+    * [Build the Magic Lantern Authoring Toolkit (ATK)](#build-the-magic-lantern-authoring-toolkit-(atk)]
 
 ## Dependencies
 
