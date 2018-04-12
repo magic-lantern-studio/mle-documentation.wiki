@@ -24,7 +24,7 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
     * [Build the Mastering Library and Tools](#build-the-mastering-library-and-tools)
     * [Build the Magic Lantern Runtime Engine Libraries](#build-the-magic-lantern-runtime-engine-libraries)
   * Build Studio Source Code
-    * [Build the Magic Lantern Authoring Toolkit (ATK)](#build-the-magic-lantern-authoring-toolkit-\(atk\)]
+    * [Build the Magic Lantern Authoring Toolkit](#build-the-magic-lantern-authoring-toolkit)
 
 ## Dependencies
 
@@ -507,9 +507,9 @@ Use the following instructions to build the runtime engine libraries in batch mo
 
 * * *
 
-### **Build the Magic Lantern Authoring Toolkit (ATK**)
+### **Build the Magic Lantern Authoring Toolkit**
 
-These instructions build the Magic Lantern Studio Authoring Toolkit for the Inventor platform. 
+These instructions build the Magic Lantern Studio Authoring Toolkit, ATK, for the Inventor platform. 
 
   * Eclipse Makefile: _"$MLE_HOME/ATK/linux/rehearsal/.project"_
  
