@@ -74,18 +74,18 @@ The Rehearsal Player can be built for the Microsoft Windows XP and Vista platfor
 
 #### **Mastering Tools**
 
-The Magic Lantern mastering tools are used to generate a Digital Playprint and code for the target platform. Theses tools include:
+The Magic Lantern mastering tools are used to generate a Digital Playprint and code for the target platform. These tools include:
 
-  * gentables
-  * gengroup
-  * genscene
-  * genmedia
-  * genppscript
-  * gendpp
-  * genmakefile
-  * dumpgroup
-  * dumpscene
-  * dumpmedia
+  * gentables - generate the Title runtime tables
+  * gengroup - generate the Title Actor Groups
+  * genscene - generate the Title Scenes
+  * genmedia - generate the Title Media References
+  * genppscript - generate the Digital Playprint build script
+  * gendpp - generate the Digital Playprint
+  * genmakefile - generate the Title Makefile
+  * dumpgroup - Dump the contents of the Actor Group Chunks
+  * dumpscene - Dump the contents of the Scene Chunks
+  * dumpmedia - Dump the contents of the Media Reference Chunks
 
 #### **Magic Lantern Studio IDE**
 
