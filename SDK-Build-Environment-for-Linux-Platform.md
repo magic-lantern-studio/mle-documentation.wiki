@@ -25,6 +25,7 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
     * [Build the Magic Lantern Runtime Engine Libraries](#build-the-magic-lantern-runtime-engine-libraries)
   * Build Studio Source Code
     * [Build the Magic Lantern Authoring Toolkit](#build-the-magic-lantern-authoring-toolkit)
+    * [Build the Magic Lantern SDK Properties Distribution](#build-the-magic-lantern-sdk-properties-distribution)
 
 ## Dependencies
 
