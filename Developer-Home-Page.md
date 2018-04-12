@@ -6,6 +6,8 @@ Welcome to the Magic Lantern Developer Wiki. This tool is used to provide docume
   * [Magic Lantern Studio Components](#magic-lantern-studio-components)
     * [Rehearsal Player](#rehearsal-player)
       * [Dependencies](#dependencies)
+      * [Build Instructions](#build-instructions)
+    * [Mastering Tools](#mastering-tools)
 
 ## Build Instructions
 
