@@ -16,8 +16,8 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
   * [Retrieve the Source](#retrieve-the-source)
   * [Build the Core util Library for Tools](#build-the-core-util-library-for-tools)
   * [Build the Core math Libraries](#build-the-core-math-libraries)
-  * [Build the Digital Workprint Library](#build-the-digital-workprint-library)
-  * [Build the Digital Playprint Library](#build-the-digital-playprint-library)
+  * [Build the Digital Workprint Libraries](#build-the-digital-workprint-libraries)
+  * [Build the Digital Playprint Libraries](#build-the-digital-playprint-libraries)
 
 ## Dependencies
 
