@@ -14,6 +14,8 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
   * [Install Coin 3D](#insatll-coin-3d)
   * [Install FreeImage](#install-freeimage)
   * [Retrieve the Source](#retrieve-the-source)
+  * [Build the Core util Library for Tools](#build-the-core-util-library-for-tools)
+  * [Build the Core util Library](#build-the-math-library)
 
 ## Dependencies
 
