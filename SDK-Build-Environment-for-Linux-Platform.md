@@ -31,6 +31,8 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
     * [Build the Magic Lantern SDK Sets](#build-the-magic-lantern-sdk-sets)
     * [Build the Magic Lantern SDK Stages](#build-the-magic-lantern-sdk-stages)
     * [Build the Magic Lantern SDK Actors](#build-the-magic-lantern-sdk-actors)
+* [Unit Testing](#unit-testing)
+* [Rehearsal Player](#rehearsal-player)
 
 ## Dependencies
 
