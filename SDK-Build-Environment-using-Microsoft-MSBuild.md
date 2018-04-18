@@ -3,9 +3,11 @@ This page discusses how to build the Magic Lantern SDK for Microsoft Win32 platf
 ## Table of Contents
 * [Dependencies](#dependencies)
 * [Assumptions](#assumptions)
-* [Envronment Variables](#environment-variables)
-* [32-bit Platform Target](#32-bit-platform-target)
-* [64-bit Platform Target](#64-bit-platform-target)
+* [Enivronment Variables](#environment-variables)
+* [Details](#details)
+** [Download Source](#download-source)
+** [32-bit Platform Target](#32-bit-platform-target)
+** [64-bit Platform Target](#64-bit-platform-target)
 
 ## Dependencies
 
@@ -101,6 +103,11 @@ Make sure the following paths are part of the **PATH** environment variable.
   * _M:\Tcl\bin_
 
 ## Details
+
+### Download Source
+The source for the Magic Lantern projects is hosted at Github on the [magic-lantern-studio Organization](https://github.com/orgs/magic-lantern-studio/dashboard). The repositories are set up to use SSH.
+
+The best way to utilize git on Windows platforms is to install the "Git for Windows" [toolchain](https://git-scm.com/download/win). Then use the Github instructions at _[Generating a new SSH key and adding it to the ssh-agent](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)_ to manage your SSH key.
 
 ### 32-bit Platform Target
 To build the SDK for a 32-bit platform, do the following:
