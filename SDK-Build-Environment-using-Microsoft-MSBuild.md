@@ -5,9 +5,9 @@ This page discusses how to build the Magic Lantern SDK for Microsoft Win32 platf
 * [Assumptions](#assumptions)
 * [Enivronment Variables](#environment-variables)
 * [Details](#details)
-** [Download Source](#download-source)
-** [32-bit Platform Target](#32-bit-platform-target)
-** [64-bit Platform Target](#64-bit-platform-target)
+  * [Download Source](#download-source)
+  * [32-bit Platform Target](#32-bit-platform-target)
+  * [64-bit Platform Target](#64-bit-platform-target)
 
 ## Dependencies
 
