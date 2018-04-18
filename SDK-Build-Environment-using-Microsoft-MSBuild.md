@@ -111,18 +111,18 @@ The source for the Magic Lantern projects is hosted at Github on the [magic-lant
 The best way to utilize git on Windows platforms is to install the "Git for Windows" [toolchain](https://git-scm.com/download/win). Then use the Github instructions at _[Generating a new SSH key and adding it to the ssh-agent](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)_ to manage your SSH key.
 
 The Magic Lantern Studio git repositories are comprised of:
-* mle-core-env
-* mle-core-util
-* mle-core-math
-* mle-core-dwp
-* mle-core-dpp
-* mle-core-mlert
-* mle-parts
-* mle-atk
-* mle-players
-* mle-studio
-* mle-titles
-* mle-documentation
+* [mle-core-env](https://github.com/magic-lantern-studio/mle-env)
+* [mle-core-util](https://github.com/magic-lantern-studio/mle-util)
+* [mle-core-math](https://github.com/magic-lantern-studio/mle-math)
+* [mle-core-dwp](https://github.com/magic-lantern-studio/mle-dwp)
+* [mle-core-dpp](https://github.com/magic-lantern-studio/mle-dpp)
+* [mle-core-mlert](https://github.com/magic-lantern-studio/mle-mlert)
+* [mle-parts](https://github.com/magic-lantern-studio/mle-parts)
+* [mle-atk](https://github.com/magic-lantern-studio/mle-atk)
+* [mle-players](https://github.com/magic-lantern-studio/mle-players)
+* [mle-studio](https://github.com/magic-lantern-studio/mle-studio)
+* [mle-titles](https://github.com/magic-lantern-studio/mle-titles)
+* [mle-documentation](https://github.com/magic-lantern-studio/mle-documentation)
 
 To download the source, do the following
 ~~~~~
