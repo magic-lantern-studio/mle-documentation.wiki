@@ -40,7 +40,8 @@ These instructions assume the following
 
   * The dependencies above are installed under a Windows drive labeled _"M"_ (e.g. M:). You can use the Microsoft Command, **subst**, to point "M:" to a file directory that will be the root of the Magic Lantern build environment. For example, _"subst M: F:/"_ will cause M: to reference the F drive. Or, _"subst M: C:\Users\msm"_ will cause M: to reference the "Users\msm" directory on the C drive.
   * The Magic Lantern software has been downloaded into the _"M:\projects\MagicLantern"_ directory and the **MLE_HOME** environment variable is set to _"M:\projects\MagicLantern"_. 
-  * You already know how to use Microsoft Visual Studio 2010 (Microsoft Visual Studio C++ v6.0 and 2005 are not longer supported). 
+  * You already know how to use Microsoft Visual Studio 2010 (Microsoft Visual Studio C++ v6.0 and 2005 are not longer supported).
+  * You already know how to use _git_ for downloading and managing the source code repositories. 
 
 ## Environment Variables
 
@@ -108,6 +109,38 @@ Make sure the following paths are part of the **PATH** environment variable.
 The source for the Magic Lantern projects is hosted at Github on the [magic-lantern-studio Organization](https://github.com/orgs/magic-lantern-studio/dashboard). The repositories are set up to use SSH.
 
 The best way to utilize git on Windows platforms is to install the "Git for Windows" [toolchain](https://git-scm.com/download/win). Then use the Github instructions at _[Generating a new SSH key and adding it to the ssh-agent](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)_ to manage your SSH key.
+
+The Magic Lantern Studio git repositories are comprised of:
+* mle-core-env
+* mle-core-util
+* mle-core-math
+* mle-core-dwp
+* mle-core-dpp
+* mle-core-mlert
+* mle-parts
+* mle-atk
+* mle-players
+* mle-studio
+* mle-titles
+* mle-documentation
+
+To download the source, do the following
+~~~~~
+$ mkdir Github-MagicLanternStudio
+$ cd Github-MagicLanternStudio
+$ git clone git@github.com:magic-lantern-studio/mle-core-env.git
+$ git clone git@github.com:magic-lantern-studio/mle-core-util.git
+$ git clone git@github.com:magic-lantern-studio/mle-core-math.git
+$ git clone git@github.com:magic-lantern-studio/mle-core-dwp.git
+$ git clone git@github.com:magic-lantern-studio/mle-core-dpp.git
+$ git clone git@github.com:magic-lantern-studio/mle-core-mlert.git
+$ git clone git@github.com:magic-lantern-studio/mle-parts.git
+$ git clone git@github.com:magic-lantern-studio/mle-atk.git
+$ git clone git@github.com:magic-lantern-studio/mle-players.git
+$ git clone git@github.com:magic-lantern-studio/mle-studio.git
+$ git clone git@github.com:magic-lantern-studio/mle-titles.git
+$ git clone git@github.com:magic-lantern-studio/mle-documentation.git
+~~~~~
 
 ### 32-bit Platform Target
 To build the SDK for a 32-bit platform, do the following:
