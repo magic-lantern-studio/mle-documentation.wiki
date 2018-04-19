@@ -1,6 +1,12 @@
 This page discusses how to build the Magic Lantern SDK for Microsoft Win32 platforms using Visual Studio. Instructions for building the Magic Lantern SDK for Microsoft platforms using MSBuild can be found at [[SDK Build Environment using Microsoft MSBuild]].
 
-[TOC]
+## Table of Contents
+* [Dependencies](#dependencies)
+* [Assumptions](#assumptions)
+* [Environment Variables](#environment-variables)
+* [Details](#details)
+  * [Download Source](#download-source)
+  * [Build the Core util Library for Tools](#build-the-core-util-library-for-tools)
 
 ## Dependencies
 
@@ -97,11 +103,48 @@ Make sure the following paths are part of the **PATH** environment variable.
 
 ## Details
 
-To build the Magic Lantern components using Microsoft Visual Studio 2005, use the following instructions. Note that the Microsoft Visual Studio C++ v6.0 instructions may no longer work, but are provided here for historical perspective.
+To build the Magic Lantern components using Microsoft Visual Studio 2005, use the following instructions. Note that the Microsoft Visual Studio C++ v6.0 and 2005 instructions may no longer work, but are provided here for historical perspective.
 
 Note that the build artifacts for the 32-bit platform are installed in the "bin" and "lib" directories under $MLE_HOME. 64-bit builds are staged in the "bin64" and "lib64" directories under $MLE_HOME. The tables below only specify the 32-bit build results.
 
 * * *
+
+### Download Source
+The source for the Magic Lantern projects is hosted at Github on the [magic-lantern-studio Organization](https://github.com/orgs/magic-lantern-studio/dashboard). The repositories are set up to use SSH.
+
+The best way to utilize git on Windows platforms is to install the "Git for Windows" [toolchain](https://git-scm.com/download/win). Then use the Github instructions at _[Generating a new SSH key and adding it to the ssh-agent](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)_ to manage your SSH key.
+
+The Magic Lantern Studio git repositories are comprised of:
+* [mle-core-env](https://github.com/magic-lantern-studio/mle-core-env)
+* [mle-core-util](https://github.com/magic-lantern-studio/mle-core-util)
+* [mle-core-math](https://github.com/magic-lantern-studio/mle-core-math)
+* [mle-core-dwp](https://github.com/magic-lantern-studio/mle-core-dwp)
+* [mle-core-dpp](https://github.com/magic-lantern-studio/mle-core-dpp)
+* [mle-core-mlert](https://github.com/magic-lantern-studio/mle-core-mlert)
+* [mle-parts](https://github.com/magic-lantern-studio/mle-parts)
+* [mle-atk](https://github.com/magic-lantern-studio/mle-atk)
+* [mle-players](https://github.com/magic-lantern-studio/mle-players)
+* [mle-studio](https://github.com/magic-lantern-studio/mle-studio)
+* [mle-titles](https://github.com/magic-lantern-studio/mle-titles)
+* [mle-documentation](https://github.com/magic-lantern-studio/mle-documentation)
+
+To download the source, do the following
+~~~~~
+$ mkdir Github-MagicLanternStudio
+$ cd Github-MagicLanternStudio
+$ git clone git@github.com:magic-lantern-studio/mle-core-env.git
+$ git clone git@github.com:magic-lantern-studio/mle-core-util.git
+$ git clone git@github.com:magic-lantern-studio/mle-core-math.git
+$ git clone git@github.com:magic-lantern-studio/mle-core-dwp.git
+$ git clone git@github.com:magic-lantern-studio/mle-core-dpp.git
+$ git clone git@github.com:magic-lantern-studio/mle-core-mlert.git
+$ git clone git@github.com:magic-lantern-studio/mle-parts.git
+$ git clone git@github.com:magic-lantern-studio/mle-atk.git
+$ git clone git@github.com:magic-lantern-studio/mle-players.git
+$ git clone git@github.com:magic-lantern-studio/mle-studio.git
+$ git clone git@github.com:magic-lantern-studio/mle-titles.git
+$ git clone git@github.com:magic-lantern-studio/mle-documentation.git
+~~~~~
 
 ### **Build the Core _util_ Library for Tools**
 
