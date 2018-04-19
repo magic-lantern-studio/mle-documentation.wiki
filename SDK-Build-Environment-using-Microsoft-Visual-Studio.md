@@ -10,8 +10,18 @@ This page discusses how to build the Magic Lantern SDK for Microsoft Win32 platf
   * [Build the Core math Library for Tools](#build-the-core-math-library-for-tools)
   * [Build the Core Digital Workprint Library for Tools](#build-the-core-digital-workprint-library-for-tools)
   * [Build the Core Digital Playprint Library for Tools](#build-the-core-digital-playprint-library-for-tools)
-  * [Build the Core Digital Playprint Runtime Library for Tools](#build-the-core-digital-playprint-runtime-library-for-tools)
+  * [Build the Digital Playprint Runtime Library for Tools](#build-the-digital-playprint-runtime-library-for-tools)
   * [Build the Mastering Library and Tools](#build-the-mastering-library-and-tools)
+  * [Build the Magic Lantern Runtime Engine Libraries](#build-the-magic-lantern-runtime-engine-libraries)
+  * [Build the Magic Lantern Authoring Toolkit](#build-the-magic-lantern-authoring-toolkit)
+  * [Build the Magic Lantern SDK Properties Distribution](#build-the-magic-lantern-sdk-properties-distribution)
+  * [Rehearsal Player Dependency Workaround](#rehearsal-player-dependency-workaround)
+  * [Build the Magic Lantern SDK Roles](#build-the-magic-lantern-sdk-roles)
+  * [Build the Magic Lantern SDK Sets](#build-the-magic-lantern-sdk-sets)
+  * [Build the Magic Lantern SDK Behavior Packages](#build-the-magic-lantern-sdk-behavior-packages)
+  * [Build the Magic Lantern SDK Actors](#build-the-magic-lantern-sdk-actors)
+  * [Build the Magic Lantern SDK Mediarefs](#build-the-magic-lantern-sdk-mediarefs)
+  * [Build the Magic Lantern SDK Stages](#build-the-magic-lantern-sdk-stages)
 
 ## Dependencies
 
@@ -361,9 +371,9 @@ _**mlertd.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Runtime Engine (D
 
 * * *
 
-### **Build the Magic Lantern Authoring Toolkit (ATK**)
+### **Build the Magic Lantern Authoring Toolkit**
 
-These instructions build the Magic Lantern Studio Authoring Toolkit for the Inventor platform. 
+These instructions build the Magic Lantern Studio Authoring Toolkit, ATK, for the Inventor platform. 
 
   * Visual Studio 2010 Solution: _"$MLE_HOME\ATK\win32\build\msvc10\ATK.sln"_
   * Visual Studio 2005 Solution: _"$MLE_HOME\ATK\win32\build\msvc8\ATK.sln"_ (**Obsolete **)
