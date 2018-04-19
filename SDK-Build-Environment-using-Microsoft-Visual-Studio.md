@@ -22,6 +22,7 @@ This page discusses how to build the Magic Lantern SDK for Microsoft Win32 platf
   * [Build the Magic Lantern SDK Actors](#build-the-magic-lantern-sdk-actors)
   * [Build the Magic Lantern SDK Mediarefs](#build-the-magic-lantern-sdk-mediarefs)
   * [Build the Magic Lantern SDK Stages](#build-the-magic-lantern-sdk-stages)
+  * [Build the Magic Lantern Rehearsal Player](#build-the-magic-lantern-rehearsal-player)
 
 ## Dependencies
 
