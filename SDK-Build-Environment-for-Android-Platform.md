@@ -2,7 +2,14 @@ This page discusses how to build the Magic Lantern SDK for Android platforms usi
 
 Note: This technique is currently under development and extremely volatile.
 
-[TOC]
+## Table of Contents
+* [Dependencies](#dependencies)
+* [Assumptions](#assumptions)
+* [Download Source](#download-source)
+  * [Create a Project Directory](#create-a-project-directory)
+  * [Retrieve Source Using Git](#retrieve-source-using-git)
+  * [Retrieve Source Using repo](#retrieve-source-using-repo)
+  * [Build Core Math utility library](#build-core-math-utilityllibrary)
 
 ## Dependencies
 This section identifies dependencies for building the Magic Lantern SDK.
@@ -67,7 +74,7 @@ Project | Description
 ~/MagicLantern/titles-imagetest | Magic Lantern Image Test application
 ~/MagicLantern/mle-tools | Magic Lantern Tools
 
-### Retrieve source using repo
+### Retrieve Source Using repo
 
 Alternatively, you can use the "repo" tool from Google (see [repo Installation Instructions]) to download the source.
 ~~~
