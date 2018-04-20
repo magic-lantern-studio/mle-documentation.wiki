@@ -9,6 +9,7 @@ Note: This technique is currently under development and extremely volatile.
   * [Create a Project Directory](#create-a-project-directory)
   * [Retrieve Source Using Git](#retrieve-source-using-git)
   * [Retrieve Source Using repo](#retrieve-source-using-repo)
+* Build Source
   * [Build Core Math Utility Library](#build-core-math-utility-library)
   * [Build Core Runtime Engine Library](#build-core-runtime-engine-library)
   * [Build Application Framework Base Library](#build-application-framework-base-library)
@@ -18,7 +19,8 @@ Note: This technique is currently under development and extremely volatile.
   * [Build Application Framework Stages Library](#build-application-framework-stages-library)
   * [Build Application Framework Sets Library](#build-application-framework-sets-library)
   * [Build Application Framework Actors Library](#build-application-framework-actors-library)
-  * [Unit Tests](#unit-test)
+* Testing
+  * [Unit Tests](#unit-tests)
   * [Test Applications](#test-applications)
 
 ## Dependencies
