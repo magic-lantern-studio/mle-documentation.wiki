@@ -3,7 +3,7 @@ Welcome to the Magic Lantern User Wiki. This tool will be used to provide docume
 ## Table of Contents
 * [Getting Started](#getting-started)
 * [Using Magic Lantern](#using-magic-lantern)
-* [Log Usage](#logo-usage)
+* [Logo Usage](#logo-usage)
 
 ## Getting Started
 
