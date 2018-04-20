@@ -12,6 +12,12 @@ Note: This technique is currently under development and extremely volatile.
   * [Build Core Math Utility Library](#build-core-math-utility-library)
   * [Build Core Runtime Engine Library](#build-core-runtime-engine-library)
   * [Build Application Framework Base Library](#build-application-framework-base-library)
+  * [Build Application Framework Media Reference Library](#build-application-framework-media-reference-library)
+  * [Build Application Framework Roles Library](#build-application-framework-roles-library)
+  * [Build Application Framework Props Library](#build-application-framework-props-library)
+  * [Build Application Framework Stages Library](#build-application-framework-stages-library)
+  * [Build Application Framework Sets Library](#build-application-framework-sets-library)
+  * [Build Application Framework Actors Library](#build-application-framework-actors-library)
 
 ## Dependencies
 This section identifies dependencies for building the Magic Lantern SDK.
@@ -213,7 +219,7 @@ Staging parts-mrefs...
 
 * * *
 
-## Build Application Framework Roles library
+## Build Application Framework Roles Library
 
 To build the Magic Lantern Base library, ***roles.jar***, open the existing Android Studio project found at **"~/MagicLantern/parts-roles"**. In the Android Studio launch screen, select **"Open an existing Android Studio project"**. In the **"Open File or Project"** dialog panel, navigate to *"~/MagicLantern/parts-roles"* directory and select **"OK"**. This will bring up the main Android Studio IDE, showing the *"parts-roles"* project in the **"Project"** window (you may need to expand this Window to see the project. By default, the project should successfully build.
 
@@ -241,7 +247,7 @@ Staging parts-roles...
 
 * * *
 
-## Build Application Framework Props library
+## Build Application Framework Props Library
 
 To build the Magic Lantern Base library, ***props.jar***, open the existing Android Studio project found at **"~/MagicLantern/parts-props"**. In the Android Studio launch screen, select **"Open an existing Android Studio project"**. In the **"Open File or Project"** dialog panel, navigate to *"~/MagicLantern/parts-props"* directory and select **"OK"**. This will bring up the main Android Studio IDE, showing the *"parts-props"* project in the **"Project"** window (you may need to expand this Window to see the project. By default, the project should successfully build.
 
@@ -268,7 +274,7 @@ Staging parts-props...
 
 * * *
 
-## Build Application Framework Stages library
+## Build Application Framework Stages Library
 
 To build the Magic Lantern Base library, ***stages.jar***, open the existing Android Studio project found at **"~/MagicLantern/parts-stages"**. In the Android Studio launch screen, select **"Open an existing Android Studio project"**. In the **"Open File or Project"** dialog panel, navigate to *"~/MagicLantern/parts-stages"* directory and select **"OK"**. This will bring up the main Android Studio IDE, showing the *"parts-stages"* project in the **"Project"** window (you may need to expand this Window to see the project. By default, the project should successfully build.
 
@@ -294,7 +300,7 @@ Staging parts-stages...
 
 * * *
 
-## Build Application Framework Sets library
+## Build Application Framework Sets Library
 
 To build the Magic Lantern Base library, ***sets.jar***, open the existing Android Studio project found at **"~/MagicLantern/parts-sets"**. In the Android Studio launch screen, select **"Open an existing Android Studio project"**. In the **"Open File or Project"** dialog panel, navigate to *"~/MagicLantern/parts-sets"* directory and select **"OK"**. This will bring up the main Android Studio IDE, showing the *"parts-sets"* project in the **"Project"** window (you may need to expand this Window to see the project. By default, the project should successfully build.
 
@@ -319,7 +325,7 @@ Staging parts-sets...
 
 * * *
 
-## Build Application Framework Actors library
+## Build Application Framework Actors Library
 
 To build the Magic Lantern Base library, ***actors.jar***, open the existing Android Studio project found at **"~/MagicLantern/parts-actors"**. In the Android Studio launch screen, select **"Open an existing Android Studio project"**. In the **"Open File or Project"** dialog panel, navigate to *"~/MagicLantern/parts-actors"* directory and select **"OK"**. This will bring up the main Android Studio IDE, showing the *"parts-actors"* project in the **"Project"** window (you may need to expand this Window to see the project. By default, the project should successfully build.
 
