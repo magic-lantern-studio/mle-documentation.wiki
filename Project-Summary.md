@@ -1,4 +1,8 @@
-[TOC]
+## Table of Contents
+* [Introduction](#introduction)
+* [Vision Statement](#vision-statement)
+* [Critical Success Factors](#critical-success-factors)
+* [Scope](#scope)
 
 ## Introduction
 
