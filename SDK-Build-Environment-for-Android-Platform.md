@@ -18,6 +18,8 @@ Note: This technique is currently under development and extremely volatile.
   * [Build Application Framework Stages Library](#build-application-framework-stages-library)
   * [Build Application Framework Sets Library](#build-application-framework-sets-library)
   * [Build Application Framework Actors Library](#build-application-framework-actors-library)
+  * [Unit Tests](#unit-test)
+  * [Test Applications](#test-applications)
 
 ## Dependencies
 This section identifies dependencies for building the Magic Lantern SDK.
