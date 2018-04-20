@@ -15,7 +15,7 @@ To get started with Magic Lantern, the following documentation is availablable.
 
 The following documentation provides information on how to use the Magic Lantern SDKs and tool chains. 
 
-  * [[User Documentation]]
+  * [[System Overview]]
     * [[Digital Workprint]]
     * [[Digital Playprint]]
     * [[Math Library]]
