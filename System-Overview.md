@@ -1,7 +1,5 @@
 [TOC]
 
-## System Overview
-
 There are three primary portions in the first-level decomposition of the Magic Lantern project: 
 
   1. authoring tools, 
