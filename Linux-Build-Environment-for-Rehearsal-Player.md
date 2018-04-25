@@ -1,6 +1,10 @@
 The Magic Lantern Rehearsal Player allows one to test Magic Lantern titles without mastering to a target platform. The Rehearsal Player uses the Digital Workprint to specify corresponding parts (Actors/Roles/Sets) that utiltize Open Inventor technology.
 
-[TOC]
+## Table of Contents
+* [Dependencies](#dependencies)
+* [Details](#details)
+  * [Build the Magic Lantern Rehearsal Player](#build-the-magic-lantern-rehearsal-player)
+  * [Running the Magic Lantern Rehearsal Player](#running-the-magic-lantern-rehearsal-player)
 
 ## Dependencies
 Before building the Magic Lantern Rehearsal Player for Linux, the Magic Lantern SDK for the Linux Platform must be constructed. Instructions for doing this may be found on the [[SDK Build Environment for Linux Platform]] wiki page.
