@@ -233,6 +233,8 @@ The Magic Lantern repositories on Github are configured to use SSH. In order to 
 
 Note that in order to avoid entering your passphrase each time you access a repository, you will want to add the key to your ssh-agent. Instructions for doing this may be found at [Generating a new SSH key and adding it to the ssh-agent](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
 
+* * *
+
 ### **Retrieve the Source**
 
 Using the Google 'repo' command, retrieve the Magic Lantern source:
