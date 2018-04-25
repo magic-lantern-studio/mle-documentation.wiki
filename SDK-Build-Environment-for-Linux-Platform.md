@@ -114,6 +114,8 @@ Git is used for source code management. To install, use:
 $ sudo apt-get install git
 ~~~~~
 
+* * *
+
 ### **Install Google repo**
 
 The Magic Lantern git repositories are retrieved using the Google 'repo' command. Use the following commands to install 'repo':
@@ -225,6 +227,8 @@ Note that on Linux, the FREEIMAGEDIR environment variable is not currently being
 * * *
 
 ### **Retrieve the Source**
+
+The Magic Lantern repositories on Github are configured to use SSH. In order to retrieve the source, you will need to generate an SSH key and install the key in your Github user account. Instructions for doing this step may be found at [Adding a new SSH key to your Github account](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account)
 
 Using the Google 'repo' command, retrieve the Magic Lantern source:
 
