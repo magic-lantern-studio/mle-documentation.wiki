@@ -14,6 +14,7 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
     * [Install Active TCL](#install-active-tcl)
     * [Install Coin 3D](#insatll-coin-3d)
     * [Install FreeImage](#install-freeimage)
+    * [Add SSH key to Github Account](#add-ssh-key-to-github-account)
     * [Retrieve the Source](#retrieve-the-source)
   * Build SDK Source Code
     * [Build the Core util Library for Tools](#build-the-core-util-library-for-tools)
@@ -226,9 +227,13 @@ Note that on Linux, the FREEIMAGEDIR environment variable is not currently being
 
 * * *
 
-### **Retrieve the Source**
+### **Add SSH key to Github Account**
 
 The Magic Lantern repositories on Github are configured to use SSH. In order to retrieve the source, you will need to generate an SSH key and install the key in your Github user account. Instructions for doing this step may be found at [Adding a new SSH key to your Github account](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account)
+
+Note that in order to avoid entering your passphrase each time you access a repository, you will want to add the key to your ssh-agent. Instructions for doing this may be found at [Generating a new SSH key and adding it to the ssh-agent](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+
+### **Retrieve the Source**
 
 Using the Google 'repo' command, retrieve the Magic Lantern source:
 
