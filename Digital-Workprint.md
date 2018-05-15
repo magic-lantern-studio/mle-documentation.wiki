@@ -6,7 +6,8 @@ The Digital Workprint is a collection of files that contain the definition, scor
 * [Workprint IO Handling](#workprint-io-handling)
   * [Reading a DWP](#reading-a-dwp)
   * [Writing a DWP](#writing-a-dwp)
-* [Finding Items in a Workprint](#finding-items-in-a-wrkprint)
+* [Finding Items in a Workprint](#finding-items-in-a-workprint)
+* [Creating Workprint Types](#creating-workprint-item-types)
 
 ## Introduction
 
