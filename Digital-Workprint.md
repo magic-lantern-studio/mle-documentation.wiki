@@ -1,6 +1,8 @@
 The Digital Workprint is a collection of files that contain the definition, scores and scripts that make up the unchanging represenstation of a dynamic and interactive title. The workprint contains the definitions for actors, properties, messages, packages and actions that are used in the title. The workprint also identifies the scores and scripts that control the creation of the actors and the actor behavior during the running of the title. The Digital Workprint is also used to manage external references to media items used in the title and may contain some actual media items directly. 
 
-[TOC]
+## Table of Contents
+* [Workprint Organization and Structure](#workprint-organization-and-structure)
+* [Base Class](#base-class)
 
 ## Introduction
 
