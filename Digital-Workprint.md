@@ -10,6 +10,8 @@ The Digital Workprint is a collection of files that contain the definition, scor
 * [Creating Workprint Item Types](#creating-workprint-item-types)
 * [Digital Workprint Items](#digital-workprint-items)
 * [Digital Workprint SDK](#digital-workprint-sdk)
+  * [Digital Workprint Tools](#digital-worpint-tools)
+  * [API](#api-documentaiton)
 
 ## Introduction
 
