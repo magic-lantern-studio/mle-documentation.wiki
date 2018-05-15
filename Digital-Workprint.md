@@ -1,6 +1,7 @@
 The Digital Workprint is a collection of files that contain the definition, scores and scripts that make up the unchanging represenstation of a dynamic and interactive title. The workprint contains the definitions for actors, properties, messages, packages and actions that are used in the title. The workprint also identifies the scores and scripts that control the creation of the actors and the actor behavior during the running of the title. The Digital Workprint is also used to manage external references to media items used in the title and may contain some actual media items directly. 
 
 ## Table of Contents
+* [Introduction](#introduction)
 * [Workprint Organization and Structure](#workprint-organization-and-structure)
 * [Base Class](#base-class)
 * [Workprint IO Handling](#workprint-io-handling)
@@ -10,8 +11,8 @@ The Digital Workprint is a collection of files that contain the definition, scor
 * [Creating Workprint Item Types](#creating-workprint-item-types)
 * [Digital Workprint Items](#digital-workprint-items)
 * [Digital Workprint SDK](#digital-workprint-sdk)
-  * [Digital Workprint Tools](#digital-worpint-tools)
-  * [API](#api-documentaiton)
+  * [DWP SDK Tools](#dwp-sdk-tools)
+  * [API Documentation](#api-documentation)
 
 ## Introduction
 
