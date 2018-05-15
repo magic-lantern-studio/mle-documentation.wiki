@@ -3,6 +3,9 @@ The Digital Workprint is a collection of files that contain the definition, scor
 ## Table of Contents
 * [Workprint Organization and Structure](#workprint-organization-and-structure)
 * [Base Class](#base-class)
+* [Workprint IO Handling](#workprint-io-handling)
+** [Reading a DWP](#reading-a-dwp)
+** [Writing a DWP](#writing-a-dwp)
 
 ## Introduction
 
