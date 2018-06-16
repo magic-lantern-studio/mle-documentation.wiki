@@ -5,7 +5,9 @@ This documentation discusses how to set up a Qt Runtime Target for the Ubuntu 16
 * [Install Qt](#install-qt)
   * [Install Qt Creator and SDKs](#install-qt-creator-and-sdks)
   * [Add Missing Examples](#add-missing-examples)
-  * [Build Generic Linux Modules](#build-generic-linux-modules)
+* [Build Generic Linux Modules](#build-generic-linux-modules)
+* [Build Qt Target Parts](#build-qt-target-parts)
+  * [Qt Creator Build Instructions](#qt-creator-build-instructions)
 
 -----
 
