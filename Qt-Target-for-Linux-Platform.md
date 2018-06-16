@@ -8,11 +8,15 @@ This documentation discusses how to set up a Qt Runtime Target for the Ubuntu 16
 * [Build Generic Linux Modules](#build-generic-linux-modules)
 * [Build Qt Target Parts](#build-qt-target-parts)
   * [Qt Creator Build Instructions](#qt-creator-build-instructions)
+  * [Batch Build Instructions for Qt](#batch-build-instructions-for-qt)
+    * [Build qtstage library in Batch Mode](#build-qtstage-library-in-batch-mode)
+    * [Build qtmref library in Batch Mode](#build-qtmref-library-in-batch-mode)
+    * [Build qtset library in Batch Mode](#build-qtset-library-in-batch-mode)
 
 -----
 
 ## Download Qt
-Download the Qt Online Insaller, qt-unified-linux-x64-3.0.2-online.run installation script from [here](https://www.qt.io/download).
+Download the Qt Online Installer, qt-unified-linux-x64-3.0.2-online.run installation script from [here](https://www.qt.io/download).
 
 ## Install Qt
 To install Qt on the Ubuntu 16.04 LTS 64-bit platform, do the following:
