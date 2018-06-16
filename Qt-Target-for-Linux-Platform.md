@@ -12,6 +12,7 @@ This documentation discusses how to set up a Qt Runtime Target for the Ubuntu 16
     * [Build qtstage library in Batch Mode](#build-qtstage-library-in-batch-mode)
     * [Build qtmref library in Batch Mode](#build-qtmref-library-in-batch-mode)
     * [Build qtset library in Batch Mode](#build-qtset-library-in-batch-mode)
+    * [Build qtrole library in Batch Mode](#build-qtrole-library-in-batch-mode)
 
 -----
 
