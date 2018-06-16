@@ -1,6 +1,16 @@
 This documentation discusses how to set up a Qt Runtime Target for the Ubuntu 16.04 LTS 64-bit platform.
 
-[TOC]
+## Table of Contents
+* [Download Qt](#download-qt)
+* [Install Qt](#install-qt)
+  * [Install Qt Creator and SDKs](#install-qt-creator-and-sdks)
+  * [Add Missing Examples](#add-missing-examples)
+  * [Build Generic Linux Modules](#build-generic-linux-modules)
+
+-----
+
+## Download Qt
+Download the Qt Online Insaller, qt-unified-linux-x64-3.0.2-online.run installation script from [here](https://www.qt.io/download).
 
 ## Install Qt
 To install Qt on the Ubuntu 16.04 LTS 64-bit platform, do the following:
@@ -16,7 +26,7 @@ chmod +x qt-unified-linux-x64-3.0.2-online.run
 
 Make sure to install the "Desktop Qt 5.8.0 GCC 64bit" kit. The Magic Lantern Qt libraries have only been tested against this version of the Qt SDK.
 
-### Add missing examples
+### Add Missing Examples
 
 The QtCreator installation does not install example code and documentation. So, do the following:
 
