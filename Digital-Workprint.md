@@ -22,7 +22,7 @@ This document describes an API for accessing digital workprints and the method f
 
 A workprint is organized as a containership of workprint items. A workprint item is a fundamental unit of a workprint, a building block of the workprint structure. Any workprint item can be a container for zero or more other workprint items. 
 
-Workprint containership is generic, which simply means that there is no type discrimination on contained items. An item may contain subitems of all the same type or of all different types. While the workprint mechanism implements generic containership, however, applications can impose policy on what item types can be contained within other item types. For example, the Magic Lantern design specifies that Property items occur within Actor items. Putting a Property inside a Setis a semantic error in Magic Lantern. 
+Workprint containership is generic, which simply means that there is no type discrimination on contained items. An item may contain subitems of all the same type or of all different types. While the workprint mechanism implements generic containership, however, applications can impose policy on what item types can be contained within other item types. For example, the Magic Lantern design specifies that Property items occur within Actor items. Putting a Property inside a Set is a semantic error in Magic Lantern. 
 
 The term "_workprint_" is often used to refer to both the file system representation and the in-memory representation of the structure. These representations store the same information, but it is often confusing when the context of the term requires a distinction. 
 
