@@ -1,6 +1,8 @@
 The Digital Playprint is a runtime translation of a _Digital Workprint_. The Digital Playprint is consumed by a Runtime Player or engine on the target platform. Thus the playprint must be _mastered_ for a particular platform. 
 
-[TOC]
+## Table of Contents
+* [Introduction](#introduction)
+* [Operational Codes](#operational-codes)
 
 ## Introduction
 
