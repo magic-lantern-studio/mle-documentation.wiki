@@ -3,3 +3,4 @@ Magic Lantern is a framework for developing multimedia and interactive applicati
 The following wiki documentation is available:
 * [[Developer Home Page]]
 * [[User Home Page]]
+* [[Experimental Work]]
