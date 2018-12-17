@@ -11,7 +11,10 @@ The Runtime Engine Library povides support for:
   3. Scheduling of title execution, 
   4. Reading and processing the Digital Playprint. 
 
-[TOC]
+## Table of Contents
+* [Documentation](#documentation)
+* [API for Java Packages](#api-for-java-packages)
+* [API for C++ Libraries](#api-for-c++-libraries)
 
 ## Documentation
 
