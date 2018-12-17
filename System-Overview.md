@@ -3,6 +3,9 @@
 * [Core Data Structures and Algorithms](#core-data-structures-and-algorithms)
 * [Mastering To Targets](#mastering-to-targets)
 * [Player API](#player-api)
+  * [Functional Requirements](#functional-requirements)
+  * [Actor Model](#actor-model)
+  * [Actor Store](#actor-store)
 
 There are three primary portions in the first-level decomposition of the Magic Lantern project: 
 
