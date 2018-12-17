@@ -1,4 +1,8 @@
-[TOC]
+## Table of Contents
+* [Overview](#overview)
+* [Functional Requirements](#functional-requirements)
+* [Actor Components](#actor-components)
+  * [Properties and Methods](#properties-and-methods)
 
 ## Overview
 
@@ -30,7 +34,7 @@ Actors are also containers for other actors. At runtime, actors will be organize
   * Core simulation player can load a title with 1000 actors and a 200K model in < 200% of the time that it would take to read that amount of raw data in from external media.
 
 
-## Actor Components - Properties and Methods
+## Actor Components
 
 >Note: the current implementation of the actor model does not yet address all of these features. Specifically, support has not yet been developed for scores, scripts, messages and evaluators.
 
@@ -38,7 +42,9 @@ Actors are containers for properties and methods. Properties and methods corresp
 
 Actors have dictionaries for properties and methods that allow lookup by name. In implementation, what these dictionaries hold are pointers (C) or references (Java) to objects, either properties or functions. These dictionaries and their loading are discussed in greater detail in the sections that follow.
 
-### Components of the Actor
+### Properties and Methods
+
+A Magic Lantern Actor is defined by its properties and methods.
 
 #### Properties
 
