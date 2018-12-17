@@ -1,4 +1,8 @@
-[TOC]
+## Table of Contents
+* [Authoring Tools](#authoring-tools)
+* [Core Data Structures and Algorithms](#core-data-structures-and-algorithms)
+* [Mastering To Targets](#mastering-to-targets)
+* [Player API](#player-api)
 
 There are three primary portions in the first-level decomposition of the Magic Lantern project: 
 
