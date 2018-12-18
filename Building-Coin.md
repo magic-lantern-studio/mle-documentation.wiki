@@ -1,6 +1,10 @@
 The official source code for Coin 3D resides on Bibucket (https://bitbucket.org/). However, Wizzer Works has cloned this source to https://sourceforge.net/projects/coin3d/ in order to control the integrity of the software that works with Magic Lantern (version 3.1.3).
 
-[TOC]
+## Table of Contents
+* [Coin 3D for Linux](#coin-3d-for-linux)
+  * [Building from Coin3D Sourceforge Project](#building-from-coin3d-sourceforge-project)
+  * [Building from tar Package](#building-from-tar-package)
+  * [Building from Mercurial Repositories](#building-from-mercurial-repositories)
 
 # Coin 3D for Linux
 This section describes how to build Coin 3D for the Ubuntu 14.04 LTS operating system. There are three approaches that may be taken:
