@@ -18,6 +18,7 @@ This page discusses how to build the Magic Lantern Rehearsal Player for Microsof
   * [Build the Magic Lantern SDK Actors](#build-the-magic-lantern-sdk-actors)
   * [Build the Magic Lantern SDK MediaRefs](#build-the-magic-lantern-sdk-mediarefs)
   * [Build the Magic Lantern SDK Stages](#build-the-magic-lantern-sdk-stages)
+  * [Build the Magic Lantern Rehearsal Player](#build-the-magic-lantern-rehearsal-player)
 
 ## Dependencies
 
