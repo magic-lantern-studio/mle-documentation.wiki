@@ -37,6 +37,9 @@ Do the following to extract the source:
 tar -xvzf Coin-3.1.3.tar.gz
 ~~~~
 
+### Make Magic Lantern Modifications
+Modify the source by making modifications documented [here](https://github.com/magic-lantern-studio/mle-documentation/wiki/Coin-3.1.3-Modifications).
+
 ### Patch files
 The version of g++ distrubuted with Ubuntu 14.04 does not cleanly compile the Coin 3.1.3 source. Use the following patches to rectify this issue.
 
@@ -84,6 +87,10 @@ The library will be installed in */usr/local/lib/libCoin.so*. The header files w
 -----
 
 ## Building from Mercurial Repositories
+
+> Note: this option is not recommended since it is pulling from the Bitbucket source and is not
+> guaranteed to work with Magic Lantern software components.
+
 The default Autoconf build for Coin 3D is broken. Luckily there is a build environment using the cmake tool and is located in the *CMake* branch. Note that the CMake branch does not install everthing required to support the GUI interfaces (i.e. SoXt, SoQt, etc.).
 
 To build Coin 3D for Linux, do the following:
