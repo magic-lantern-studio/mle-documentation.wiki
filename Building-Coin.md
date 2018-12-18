@@ -6,7 +6,8 @@ The official source code for Coin 3D resides on Bibucket (https://bitbucket.org/
   * [Building from tar Package](#building-from-tar-package)
   * [Building from Mercurial Repositories](#building-from-mercurial-repositories)
   * [Linux Coin 3D GUI Libraries](#linux-coin-3d-gui-libraries)
-* [Coin 3D for Windows](#coin-3d-fow-windows)
+* [Coin 3D for Windows](#coin-3d-for-windows)
+  * [Building from Coin3D Sourceforge Project](#building-from-coin3d-sourceforge-project)
 
 # Coin 3D for Linux
 This section describes how to build Coin 3D for the Ubuntu 14.04 LTS operating system. There are three approaches that may be taken:
