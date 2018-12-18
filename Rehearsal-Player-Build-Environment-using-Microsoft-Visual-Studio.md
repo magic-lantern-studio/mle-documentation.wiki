@@ -1,6 +1,9 @@
 This page discusses how to build the Magic Lantern Rehearsal Player for Microsoft Win32 platforms. The Rehearsal Player is written in C++. 
 
-[TOC]
+## Table of Contents
+* [Dependencies](#dependencies)
+* [Assumptions](#assumptions)
+* [Environment Variables](#environment-variables)
 
 ## Dependencies
 
