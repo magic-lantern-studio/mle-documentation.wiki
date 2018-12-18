@@ -8,8 +8,9 @@ This page discusses how to build the Magic Lantern Rehearsal Player for Microsof
   * [Build the Core util Library for Tools](#build-the-core-util-library-for-tools)
   * [Build the Core math Libraries](#build-the-core-math-libraries)
   * [Build the Digital Workprint Libraries](#build-the-digital-workprint-libraries)
-  * [Build the Magic Lantern Runtime Engine Libraries](#build-the-magic-lantern-runtime-engine)
-  * [Build the Magic Lantern Authoring Toolkit (ATK)](#build-the-magic-lantern-authoring-toolkit-\(atk\))
+  * [Build the Magic Lantern Runtime Engine Libraries](#build-the-magic-lantern-runtime-engine-libraries)
+  * [Build the Magic Lantern Authoring Toolkit (ATK)](#build-the-magic-lantern-authoring-toolkit-(atk))
+  * [Build the Magic Lantern SDK Properties Distribution](#build-the-magic-lantern-sdk-properties-distribution)
 
 ## Dependencies
 
