@@ -4,6 +4,8 @@ This page discusses how to build the Magic Lantern Rehearsal Player for Microsof
 * [Dependencies](#dependencies)
 * [Assumptions](#assumptions)
 * [Environment Variables](#environment-variables)
+* [Details](#details)
+  * [Build the Core util Library for Tools](#build-the-core-util-library-for-tools)
 
 ## Dependencies
 
