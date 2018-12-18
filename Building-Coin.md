@@ -22,6 +22,9 @@ The Bitbucket source code is undergoing build environment changes, moving to the
 ## Building from Coin3D Sourceforge Project
 The build instructions for the Linux Platform can be found at https://sourceforge.net/p/coin3d/wiki/Coin3D_Build_Instructions_For_Linux/.
 
+> This is the preferred method since the Sourceforge project source does not require any modifications
+> to work with Magic Lantern components.
+
 -----
 
 ## Building from tar Package
