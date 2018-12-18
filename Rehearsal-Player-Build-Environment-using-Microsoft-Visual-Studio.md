@@ -11,6 +11,12 @@ This page discusses how to build the Magic Lantern Rehearsal Player for Microsof
   * [Build the Magic Lantern Runtime Engine Libraries](#build-the-magic-lantern-runtime-engine-libraries)
   * [Build the Magic Lantern Authoring Toolkit (ATK)](#build-the-magic-lantern-authoring-toolkit-(atk))
   * [Build the Magic Lantern SDK Properties Distribution](#build-the-magic-lantern-sdk-properties-distribution)
+  * [Rehearsal Player Dependency Workaround](#rehearsal-player-dependency-workaround)
+  * [Build the Magic Lantern SDK Roles](#build-the-magic-lantern-sdk-roles)
+  * [Build the Magic Lantern SDK Sets](#build-the-magic-lantern-sdk-sets)
+  * [Build the Magic Lantern SDK MediaRefs](#build-the-magic-lantern-sdk-mediarefs)
+  * [Build the Magic Lantern SDK Actors](#build-the-magic-lantern-sdk-actors)
+  * [Build the Magic Lantern SDK Stages](#build-the-magic-lantern-sdk-stages)
 
 ## Dependencies
 
