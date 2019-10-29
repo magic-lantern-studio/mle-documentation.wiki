@@ -9,7 +9,7 @@ This page discusses how to build the Magic Lantern SDK for Microsoft Win32 platf
   * [Build the Core util Library for Tools](#build-the-core-util-library-for-tools)
   * [Build the Core math Libraries](#build-the-core-math-libraries)
   * [Build the Digital Workprint Libraries](#build-the-digital-workprint-libraries)
-  * [Build the Digital Playprint Libraries](#build-the-digital-playprint-library-for-tools)
+  * [Build the Digital Playprint Libraries](#build-the-digital-playprint-libraries)
   * [Build the Digital Playprint Runtime Library for Tools](#build-the-digital-playprint-runtime-library-for-tools)
   * [Build the Mastering Library and Tools](#build-the-mastering-library-and-tools)
   * [Build the Magic Lantern Runtime Engine Libraries](#build-the-magic-lantern-runtime-engine-libraries)
