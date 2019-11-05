@@ -13,3 +13,4 @@
   * [[SDK Build Environment for J2SE Platform]]
   * [SDK Build Environment for Android Platform](https://github.com/magic-lantern-android-studio/mle-documentation/wiki/SDK-Build-Environment-for-Android-Platform)
   * [[Rehearsal Player Build Environment using Microsoft Visual Studio]]
+  * [[Rehearsal Player Build Environment for Linux Platform]]
