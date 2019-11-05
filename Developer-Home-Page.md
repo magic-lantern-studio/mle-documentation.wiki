@@ -49,7 +49,7 @@ The Magic Lantern Studio is comprised of the following tools:
 
 #### **Rehearsal Player**
 
-The Magic Lantern Rehearsal Player is a tool used to rehearse a Digital Workprint. The user can exercise a Magic Lantern title using the Rehearsal Player without mastering the title to a specific target. The player currently runs on the Microsoft Windows XP and Vista platforms. 
+The Magic Lantern Rehearsal Player is a tool used to rehearse a Digital Workprint. The user can exercise a Magic Lantern title using the Rehearsal Player without mastering the title to a specific target. The player currently runs on the Microsoft Windows 7 platforms. 
 
 ##### **Dependencies**
 
@@ -63,12 +63,12 @@ The Rehearsal Player has the following dependencies:
 
 ##### **Build Instructions**
 
-The Rehearsal Player is built upon Silicon Graphics [Open Inventor](http://en.wikipedia.org/wiki/Open_Inventor)) technology. It currently uses Kongsberg SIM's [Coin](https://bitbucket.org/Coin3D/coin/wiki/Home) library, an independent implementation of the API. Wizzer Works has made some minor modifications to the Coin implementation to facilitate new UI components, _SoTransformer2Dragger_ and _SoTransformer2Manip_. A patch identifying these modifications for version 3.1.3 of the Coin library will soon be available. For now, the modifications can be tracked here: 
+The Rehearsal Player is built upon Silicon Graphics [Open Inventor](http://en.wikipedia.org/wiki/Open_Inventor) technology. It currently uses Kongsberg SIM's [Coin](https://bitbucket.org/Coin3D/coin/wiki/Home) library, an independent implementation of the API. Wizzer Works has made some minor modifications to the Coin implementation to facilitate new UI components, _SoTransformer2Dragger_ and _SoTransformer2Manip_. A patch identifying these modifications for version 3.1.3 of the Coin library will soon be available. For now, the modifications can be tracked here: 
 
   * [[Coin 3.1.3 Modifications]]
   * [[Building Coin]]
 
-The Rehearsal Player can be built for the Microsoft Windows XP and Vista platforms using the following environment: 
+The Rehearsal Player can be built for the Microsoft Windows 7 platforms using the following environment: 
 
   * [[Rehearsal Player Build Environment using Microsoft Visual Studio]]
 
