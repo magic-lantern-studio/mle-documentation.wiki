@@ -740,7 +740,7 @@ Magic Lantern uses the Google Test framework to perform unit testing. For more i
 ## Rehearsal Player
 The Magic Lantern Rehearsal Player is based on Open Inventor as implemented by the Coin3D and the SoXt libraries. The above instructions support the SDK for the Open Inventor target. More details for building the Rehearsal Player can be found at
 
-[[Linux Build Environment for Rehearsal Player]]
+[Rehearsal Player Build Environment for Linux Platform](https://github.com/magic-lantern-studio/mle-documentation/wiki/Rehearsal-Player-Build-Environment-for-Linux-Platform)
 
 * * *
 
