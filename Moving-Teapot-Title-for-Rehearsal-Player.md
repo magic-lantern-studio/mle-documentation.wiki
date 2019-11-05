@@ -4,7 +4,7 @@ The Moving Teapot Title is a smoke test for Magic Lantern. This page discusses h
 
 These instructions are used to build the Moving Teapot demo for the Rehearsal Player. 
 
-  1. Use _$MLE_HOME\Titles\mtea\build\msvc10\mtea.sln_ to build the Moving Teapot demo using Visual Studio 2010. The Rhehearsal Player only requires the SpinnerActor component to be built since we will not be executing a mastered title. 
+  1. Use _$MLE_HOME\Titles\mtea\build\msvc10\mtea.sln_ to build the Moving Teapot demo using Visual Studio 2010. The Rehearsal Player only requires the SpinnerActor component to be built since we will not be executing a mastered title. 
   2. Building the Moving Teapot Title for the Rehearsal Player does not involve mastering the title. A Digital Playprint, as discussed in _"$MLE_HOME\Titles\mtea\src\Readme.txt"_, is not required. The Rehearsal Player uses the Digital Workprint directly. 
 
 ## Execute the Moving Teapot Title
