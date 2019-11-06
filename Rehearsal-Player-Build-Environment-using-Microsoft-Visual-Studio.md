@@ -20,6 +20,7 @@ This page discusses how to build the Magic Lantern Rehearsal Player for Microsof
   * [Build the Magic Lantern SDK Stages](#build-the-magic-lantern-sdk-stages)
   * [Build the Magic Lantern Rehearsal Player](#build-the-magic-lantern-rehearsal-player)
   * [Build the Magic Lantern Rehearsal Player ActiveX Control](#build-the-magic-lantern-rehearsal-player-activex-control)
+* [Rehearsal Player Titles](#rehearsal-player-titles)
 
 ## Dependencies
 
@@ -443,3 +444,10 @@ These instructions are used to build the Rehearsal Player as an ActiveX control.
 When the ActiveX control is successfully built, the component will be registered with the Windows Registry. 
 
 * * *
+
+## **Rehearsal Player Titles**
+
+The following titles may be used to test the Magic Lantern Rehearsal Player:
+
+* [Null Title for Rehearsal Player](https://github.com/magic-lantern-studio/mle-documentation/wiki/Null-Title-for-Rehearsal-Player)
+* [Moving Teapot Title for Rehearsal Player](https://github.com/magic-lantern-studio/mle-documentation/wiki/Moving-Teapot-Title-for-Rehearsal-Player)
