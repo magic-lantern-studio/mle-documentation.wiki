@@ -5,6 +5,7 @@ The Magic Lantern Rehearsal Player allows one to test Magic Lantern titles witho
 * [Details](#details)
   * [Build the Magic Lantern Rehearsal Player](#build-the-magic-lantern-rehearsal-player)
   * [Running the Magic Lantern Rehearsal Player](#running-the-magic-lantern-rehearsal-player)
+  * [Rehearsal Player Titles](#rehearsal-player-titels)
 
 ## Dependencies
 Before building the Magic Lantern Rehearsal Player for Linux, the Magic Lantern SDK for the Linux Platform must be constructed. Instructions for doing this may be found on the [[SDK Build Environment for Linux Platform]] wiki page.
@@ -45,5 +46,5 @@ where MLE_ROOT=/opt/MagicLantern. _/usr/local/lib_ must be specifed in order to 
 
 The following titles may be used to test the Magic Lantern Rehearsal Player:
 
-* Null Title for Rehearsal Player
+* [Null Title for Rehearsal Player](https://github.com/magic-lantern-studio/mle-documentation/wiki/Null-Title-for-Rehearsal-Player)
 * Moving Teapot Title for Rehearsal Player
