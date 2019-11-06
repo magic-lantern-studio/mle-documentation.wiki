@@ -40,3 +40,10 @@ $ export LD_LIBRARY_PATH=$MLE_ROOT/lib:$MLE_ROOT/lib/mle/rehearsal:/usr/local/li
 ~~~~~
 
 where MLE_ROOT=/opt/MagicLantern. _/usr/local/lib_ must be specifed in order to pick up the Coin and SoXt libraries.
+
+### **Rehearsal Player Titles**
+
+The following titles may be used to test the Magic Lantern Rehearsal Player:
+
+* Null Title for Rehearsal Player
+* Moving Teapot Title for Rehearsal Player
