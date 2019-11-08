@@ -2,10 +2,12 @@ This page provides information on how to debug the Magic Lantern mtea title on t
 
 # Table of Contents
 
-* [Using Eclips IDE](#using-eclipse-ide)
+* [Using Eclipse IDE](#using-eclipse-ide)
   * [Main Tab Configuration](#main-tab-configuration)
   * [Arguments Tab Configuration](#arguments-tab-configuration)
   * [Environment Tab Configuration](#environment-tab-configuration)
+  * [Remaining Tab Configuration](#remaining-tab-configurations)
+  * [Launch Debug Configuration](#launch-debug-configuration)
 
 # Using Eclipse IDE
 
@@ -44,6 +46,6 @@ See Figure 3 below for the configuration:
 
 You may leave the remaining tab configurations (Debugger, Source and Common) at their default settings.
 
-## Launch Debug Configuration
+### Launch Debug Configuration
 
 Use the **Debug** button in the wizard to launch a debug session. This should bring up the Debug perspective.
