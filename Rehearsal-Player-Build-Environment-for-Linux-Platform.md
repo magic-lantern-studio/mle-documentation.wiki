@@ -6,6 +6,8 @@ The Magic Lantern Rehearsal Player allows one to test Magic Lantern titles witho
   * [Build the Magic Lantern Rehearsal Player](#build-the-magic-lantern-rehearsal-player)
   * [Running the Magic Lantern Rehearsal Player](#running-the-magic-lantern-rehearsal-player)
   * [Rehearsal Player Titles](#rehearsal-player-titles)
+* [Debugging Titles](#debugging-titles)
+  * [Debugging mtea Title](#debugging-mtea-title)
 
 ## Dependencies
 Before building the Magic Lantern Rehearsal Player for Linux, the Magic Lantern SDK for the Linux Platform must be constructed. Instructions for doing this may be found on the [[SDK Build Environment for Linux Platform]] wiki page.
@@ -48,3 +50,9 @@ The following titles may be used to test the Magic Lantern Rehearsal Player:
 
 * [Null Title for Rehearsal Player](https://github.com/magic-lantern-studio/mle-documentation/wiki/Null-Title-for-Rehearsal-Player)
 * [Moving Teapot Title for Rehearsal Player](https://github.com/magic-lantern-studio/mle-documentation/wiki/Moving-Teapot-Title-for-Rehearsal-Player)
+
+# Debugging Titles
+
+## Debugging mtea Title
+
+For information on how to debug the Moving Teapot title using the Rehearsal Player, please refer to the [Debugging Moving Teapot Title on Linux Platform](https://github.com/magic-lantern-studio/mle-documentation/wiki/Debugging-Moving-Teapot-Title-on-Linux-Platform) wiki page.
