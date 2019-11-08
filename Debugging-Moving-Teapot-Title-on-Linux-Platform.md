@@ -43,3 +43,7 @@ See Figure 3 below for the configuration:
 ### Remaining Tab Settings
 
 You may leave the remaining tab configurations (Debugger, Source and Common) at their default settings.
+
+## Launch Debug Configuration
+
+Use the **Debug** button in the wizard to launch a debug session. This should bring up the Debug perspective.
