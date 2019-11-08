@@ -6,7 +6,7 @@ This page provides information on how to debug the Magic Lantern mtea title on t
   * [Main Tab Configuration](#main-tab-configuration)
   * [Arguments Tab Configuration](#arguments-tab-configuration)
   * [Environment Tab Configuration](#environment-tab-configuration)
-  * [Remaining Tab Configuration](#remaining-tab-configurations)
+  * [Remaining Tab Settings](#remaining-tab-settings)
   * [Launch Debug Configuration](#launch-debug-configuration)
 
 # Using Eclipse IDE
