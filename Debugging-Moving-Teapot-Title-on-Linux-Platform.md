@@ -13,9 +13,10 @@ To debug the mtea title using the Eclipse IDE, you must first create a _**Debug 
 
 ## Main Tab Configuration
 
-In the **Main** tab, select the Project, "_MlePlayers_", and C/C++ Application, "_src/player_".
+In the **Main** tab, select the Project, "_MlePlayers_", and C/C++ Application, "_src/player_". See Figure 1 below.
 
-
+###Figure 1: Debug Configurations Main Tab
+[[https://github.com/magic-lantern-studio/mle-documentation/blob/master/images/DebuggingMteaTitle/Mtea-Debug-Configuration-Main.png]]
 
 ## Arguments Tab Configuration
 
