@@ -117,6 +117,16 @@ $ sudo apt-get install git
 
 * * *
 
+### **Install Toolchain**
+
+The following build toolchain is required:
+
+~~~~~
+$ sudo apt-get install build-essential g++ automake autoconf gnu-standards autoconf-doc libtool gettext autoconf-archive gawk libxt-dev curl
+~~~~~
+
+* * *
+
 ### **Install Google repo**
 
 The Magic Lantern git repositories are retrieved using the Google 'repo' command. Use the following commands to install 'repo':
@@ -126,16 +136,6 @@ $ mkdir $HOME/bin/
 $ export PATH=$PATH:$HOME/bin >> $HOME/.profile
 $ curl https://storage.googleapis.com/git-repo-downloads/repo > $HOME/bin/repo
 $ chmod a+x $HOME/bin/repo
-~~~~~
-
-* * *
-
-### **Install Toolchain**
-
-The following build toolchain is required:
-
-~~~~~
-$ sudo apt-get install build-essential g++ automake autoconf gnu-standards autoconf-doc libtool gettext autoconf-archive gawk libxt-dev
 ~~~~~
 
 * * *
