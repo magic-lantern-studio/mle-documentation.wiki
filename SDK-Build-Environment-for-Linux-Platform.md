@@ -123,7 +123,7 @@ The Magic Lantern git repositories are retrieved using the Google 'repo' command
 
 ~~~~~
 $ mkdir $HOME/bin/
-$ export PATH=$PATH:$HOME/bin/repo >> $HOME/.profile
+$ export PATH=$PATH:$HOME/bin >> $HOME/.profile
 $ curl https://storage.googleapis.com/git-repo-downloads/repo > $HOME/bin/repo
 $ chmod a+x $HOME/bin/repo
 ~~~~~
