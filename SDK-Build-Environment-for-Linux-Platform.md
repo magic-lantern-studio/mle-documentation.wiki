@@ -122,7 +122,7 @@ $ sudo apt-get install git
 The following build toolchain is required:
 
 ~~~~~
-$ sudo apt-get install build-essential g++ automake autoconf gnu-standards autoconf-doc libtool gettext autoconf-archive gawk libxt-dev curl
+$ sudo apt-get install build-essential g++ automake autoconf gnu-standards autoconf-doc libtool gettext autoconf-archive gawk libxt-dev curl python
 ~~~~~
 
 * * *
@@ -225,6 +225,8 @@ To install FreeImage, follow the instructions in the *README.linux* file distrub
 This will install FreeImage into* /usr/lib* with accompanying headers files located in */usr/include.*
 
 Note that on Linux, the FREEIMAGEDIR environment variable is not currently being used by the Magic Lantern build system.
+
+Note that FreeImage v3.18.0 is required for Ubuntu 18.04 platform (earlier versions fail to build).
 
 * * *
 
