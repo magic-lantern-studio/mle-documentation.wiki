@@ -4,7 +4,7 @@ This page discusses how to set up Google Test for Magic Lantern code targeting  
 * [Setting up Google Test](#setting-up-google-test)
 * [Executing libmlmath Tests](#executing-libmlmath-tests)
 * [Executing libmlert Runtime Tests](#executing-libmlert-runtime-tests)
-* [Executing libDWP Tests](#executing-libDWP-tests)
+* [Executing libDWP Tests](#executing-libdwp-tests)
 * [Google Test Resources](#google-test-resources)
 
 ## Setting up Google Test
@@ -107,7 +107,7 @@ To execute the unit tests, create a "Run Configuration" where the "C/C++ Applica
 [[https://github.com/magic-lantern-studio/mle-documentation/blob/master/images/libmlert_Google_Test_Configuration.png|libmlert Google Test]]
 Figure 2: Run Configuration for libmlert Google Test
 
-## Executing libDWP Tests
+## Executing libdwp Tests
 
 ### **Build the Digital Workprint _libDWP_ Unit Test Libraries**
 
