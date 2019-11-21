@@ -106,6 +106,16 @@ To execute the unit tests, create a "Run Configuration" where the "C/C++ Applica
 [[https://github.com/magic-lantern-studio/mle-documentation/blob/master/images/libmlert_Google_Test_Configuration.png|libmlert Google Test]]
 Figure 2: Run Configuration for libmlert Google Test
 
+### **Build the Digital Workprint _libDWP_ Unit Test Libraries**
+
+These instructions build the Digital Workprint libDWP unit test libraries for the Magic Lantern SDK. The Eclipse IDE development tool is used.
+
+  * Eclipse Makefile: _"$MLE_HOME/DigitalWorkprint/test/linux/libDWP-test/.project"_
+
+Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libDWP-test* project.
+
+Modify the Eclipse Autotools settings for the project. Right-click on the **libDWP-test** project and select **"Properties"** from the pop-up menu. Under the **"Autotools"** menu, select **"Configure Settings"**. Then, in the **"configure"** section, select **"Environment variables"** to modify the **GTEST_DIR** variable (it is probably set to /home/msm/Projects/googletest/googletest). Point GTEST_DIR to the location where you installed Google Test. Select the **"OK"** button to apply and exit.
+
 ## Google Test Resources
 
 * GitHub project: https://github.com/google/googletest
