@@ -4,6 +4,7 @@ This page discusses how to set up Google Test for Magic Lantern code targeting  
 * [Setting up Google Test](#setting-up-google-test)
 * [Executing libmlmath Tests](#executing-libmlmath-tests)
 * [Executing libmlert Runtime Tests](#executing-libmlert-runtime-tests)
+* [Executing libDWP Tests](#executing-libDWP-tests)
 * [Google Test Resources](#google-test-resources)
 
 ## Setting up Google Test
@@ -106,6 +107,8 @@ To execute the unit tests, create a "Run Configuration" where the "C/C++ Applica
 [[https://github.com/magic-lantern-studio/mle-documentation/blob/master/images/libmlert_Google_Test_Configuration.png|libmlert Google Test]]
 Figure 2: Run Configuration for libmlert Google Test
 
+## Executing libDWP Tests
+
 ### **Build the Digital Workprint _libDWP_ Unit Test Libraries**
 
 These instructions build the Digital Workprint libDWP unit test libraries for the Magic Lantern SDK. The Eclipse IDE development tool is used.
@@ -115,6 +118,21 @@ These instructions build the Digital Workprint libDWP unit test libraries for th
 Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libDWP-test* project.
 
 Modify the Eclipse Autotools settings for the project. Right-click on the **libDWP-test** project and select **"Properties"** from the pop-up menu. Under the **"Autotools"** menu, select **"Configure Settings"**. Then, in the **"configure"** section, select **"Environment variables"** to modify the **GTEST_DIR** variable (it is probably set to /home/msm/Projects/googletest/googletest). Point GTEST_DIR to the location where you installed Google Test. Select the **"OK"** button to apply and exit.
+
+In the Eclipse *ProjectExplorer*, right-click on the **libDWP-test** project and select **"Build Project"** from the pop-up menu.
+
+> Note: Before building, you may need to first regenerate the autoconf environment. The easiest way to do this is from the command line. In a terminal, change to the project directory (i.e. *"cd $MLE_HOME/DigitalWorkprint/test/linux/libDWP-test"*) and then run **"make distclean"**).
+
+To install the library, right-click on the **libDWP-test** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+
+The library components that are built for the Magic Lantern SDK include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**libdwptest.a**_ | _"$MLE_ROOT/lib/"_ | Magic Lantern SDK (Debug) 
+_**libdwptest.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) 
+  
+where MLE_ROOT is currently _/opt/MagicLantern_.
 
 ## Google Test Resources
 
