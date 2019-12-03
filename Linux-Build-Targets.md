@@ -21,6 +21,7 @@ The following targets are available:
 | ---------- | ---------- | ---------- | ---------- |
 | _**sdk**_ | | | **Build all the SDK components for the Linux platform** |
 | _**studio**_ | | | **Build all the Studio components for the Linux platform** |
+| _**master**_ | | | **Build all the Mastering components for the Linux platform** |
 | _**rehearsal**_ | | | **Build all the Rehearsal Player components for the Linux platform** |
 
 ## Targets for the Magic Lantern utility library
