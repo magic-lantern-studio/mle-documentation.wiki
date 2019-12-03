@@ -6,7 +6,7 @@ Use the following:
 make <target>
 ~~~~
 
-where <target> is one of the supported targets listed below. For example
+where \<target\> is one of the supported targets listed below. For example
 
 ~~~~
 make sdk_install
