@@ -2,3 +2,19 @@ This page encapsulates the build targets for the Linux platform. The top-level M
 
 # Available Makefile Targets
 
+The following targets are available:
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**sdk**_ | | | **Build all the SDK components for the Linux platform** |
+| _**studio**_ | | | **Build all the Studio components for the Linux platform** |
+| _**rehearsal**_ | | | **Build all the Rehearsal Player components for the Linux platform** |
+
+## Targets for the Magic Lantern utility library
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**libmlutil**_ | libmlutil.so | $MLE_ROOT/ | **Build the libmlutil.so library** |
+| _**libmlutil_clean**_ | | | **Clean the libmlutil artifacts from the build** |
+| _**libmlutil_install**_ | | | **Install the libmlutil.so library into $MLE_ROOT** |
+| _**libmlutil_uninstall**_ | | | **Uninstall the libmlutil.so library from $MLE_ROOT** |
