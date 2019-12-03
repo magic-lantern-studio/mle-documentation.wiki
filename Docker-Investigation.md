@@ -3,3 +3,5 @@ This page describes how to build a Docker container for the Magic Lantern host d
 # Install Docker
 
 Use the instructions found on [Get Docker CE for Ubuntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/) web page.
+
+Also, use the instructions on [Post-installation steps for Linux](https://docs.docker.com/install/linux/linux-postinstall) to manage docker as a non-root user.
