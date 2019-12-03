@@ -1,4 +1,17 @@
-This page encapsulates the build targets for the Linux platform. The top-level Makefile for Linux can be found in the directory, $MLE_HOME/build/linux.
+This page encapsulates the build targets for the Linux platform. The top-level Makefile for Linux can be found in the directory, _$MLE_HOME/build/linux_.
+
+Use the following:
+
+~~~~
+make <target>
+~~~~
+
+where <target> is one of the supported targets listed below. For example
+
+~~~~
+make sdk_install
+~~~~
+
 
 # Available Makefile Targets
 
@@ -14,7 +27,7 @@ The following targets are available:
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-| _**libmlutil**_ | libmlutil.so | $MLE_ROOT/ | **Build the libmlutil.so library** |
+| _**libmlutil**_ | libmlutil.so | $MLE_HOME/Core/util/linux/build/libmlutil/.libs | **Build the libmlutil.so library** |
 | _**libmlutil_clean**_ | | | **Clean the libmlutil artifacts from the build** |
-| _**libmlutil_install**_ | | | **Install the libmlutil.so library into $MLE_ROOT** |
+| _**libmlutil_install**_ | libmlutil.so | $MLE_ROOT/lib | **Install the libmlutil.so library into $MLE_ROOT** |
 | _**libmlutil_uninstall**_ | | | **Uninstall the libmlutil.so library from $MLE_ROOT** |
