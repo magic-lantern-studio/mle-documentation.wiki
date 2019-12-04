@@ -48,21 +48,21 @@ The Linux build of the Magic Lantern SDK has the following dependencies:
   3. GNU g++ toolchain (_sudo apt-get install g++_).
   4. Java Ant toolchin
   5. Version 8.6.4.1 of **ActiveTcl** from _ActiveState_ is installed. This build environment has been tested with binary build 299124. 
-    * Instructions assume that the installation directory is _~/bin/ActiveTcl-8.6_. 
-    * Tcl is required by the mastering process to create a Digital Playprint. 
-    * The most recent version can be found at http://www.activestate.com/activetcl/downloads
+      * Instructions assume that the installation directory is _~/bin/ActiveTcl-8.6_. 
+      * Tcl is required by the mastering process to create a Digital Playprint. 
+      * The most recent version can be found at http://www.activestate.com/activetcl/downloads
   6. Version 3.1.3 of **Coin 3D** is built and installed. 
-    * Instructions assume that the installation directory is _~/bin/Coin3D_. 
-    * Coin3D is an implementation of the SGI Inventor framework. It is required by the Magic Lantern Rehearsal Player. Note that the Rehearsal Player will be bound to the GNU General Public License if built with Coin3D. Alternative options are currently being investigated. 
-    * The most recent version can be found at https://bitbucket.org/Coin3D/coin/downloads . 
-    * To build the source, use the instructions on [[Building Coin]]. 
+      * Instructions assume that the installation directory is _~/bin/Coin3D_. 
+      * Coin3D is an implementation of the SGI Inventor framework. It is required by the Magic Lantern Rehearsal Player. Note that the Rehearsal Player will be bound to the GNU General Public License if built with Coin3D. Alternative options are currently being investigated. 
+      * The most recent version can be found at https://bitbucket.org/Coin3D/coin/downloads . 
+      * To build the source, use the instructions on [[Building Coin]]. 
   7. Version 1.3.0 of **SoXt** is built and installed. 
-    * Instructions assume that the installation directory is _~/bin/Coin3D_. 
-    * The most recent version can be found at https://bitbucket.org/Coin3D/coin/downloads . 
-    * To build the source , use the instructions on [[SoXt Build Instructions For Linux]]. 
+      * Instructions assume that the installation directory is _~/bin/Coin3D_. 
+      * The most recent version can be found at https://bitbucket.org/Coin3D/coin/downloads . 
+      * To build the source , use the instructions on [[SoXt Build Instructions For Linux]]. 
   8. Version 3.1.5.0 of **FreeImage**
-    * Instructions assume that the installation directory is _~/bin/FreeImage_. 
-    * The most recent version can be found at http://freeimage.sourceforge.net/download.html 
+      * Instructions assume that the installation directory is _~/bin/FreeImage_. 
+      * The most recent version can be found at http://freeimage.sourceforge.net/download.html 
 
 ## Assumptions
 
