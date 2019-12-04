@@ -14,7 +14,10 @@ Before building the Magic Lantern Rehearsal Player for Linux, the Magic Lantern 
 
 In addition to the SDK dependencies, the Rehearsal Player has the following dependencies:
 
-1. Coin3D simage library
+1. Version 1.7.0 of **simage** is built and installed. 
+      * Instructions assume that the installation directory is _~/bin/Coin3D_. 
+      * The most recent version can be found at https://github.com/coin3d/mle-simage/releases . 
+      * To build the source , use the instructions on [[simage Build Instructions For Linux]]. 
 
 ## Details
 
