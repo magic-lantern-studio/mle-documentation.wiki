@@ -2,7 +2,7 @@ This page descibes how to build the SoXt GUI for Coin 3D.
 
 ## Table of Contents
 * [SoXt Build Instructions](#soxt-build-instructions)
-    * [Building from mle-SoXt Github Project](#building-from-coin3d-soxt-github-project)
+    * [Building from mle-SoXt Github Project](#building-from-mle-soxt-github-project)
     * [Build from tar package](#building-from-tar-package)
 * [Viewer Example Code](#viewer-example-code)     
 
