@@ -6,6 +6,7 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
 * [Environment Variables](#environment-variables)
 * [Details](#details)
   * Setup Build Environment
+    * [Set bash Shell](#set-bash-shell)
     * [Install Git](#install-git)
     * [Install Toolchain](#install-toolchain)
     * [Install Java SDK](#install-java-sdk)
@@ -109,7 +110,7 @@ To build the Magic Lantern components using the Eclipse C/C++ toolchain, use the
 
 ### **Set bash Shell**
 
-Make sure that __/bin/sh__ is linked to the bash sehll. The dash shell default does not work with Magic Lantern scripts.
+Make sure that __/bin/sh__ is linked to the _bash_ shell. The _dash_ shell default does not work with Magic Lantern scripts.
 
 ~~~~~
 $ sudo ln -sf bash /bin/sh
