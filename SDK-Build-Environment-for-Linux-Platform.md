@@ -43,8 +43,8 @@ The Linux build of the Magic Lantern SDK has the following dependencies:
 
   1. Ubuntu 16.04 LTS 64-bit operating system.
   2. Eclipse IDE for C/C++ Developers (Oxygen Release 4.7.0)
-    * Instructions assume that the installation directory is _~/bin/eclipse_.
-    * The most recent version can be found at http://www.eclipse.org/downloads/.
+      * Instructions assume that the installation directory is _~/bin/eclipse_.
+      * The most recent version can be found at http://www.eclipse.org/downloads/.
   3. GNU g++ toolchain (_sudo apt-get install g++_).
   4. Java Ant toolchin
   5. Version 8.6.4.1 of **ActiveTcl** from _ActiveState_ is installed. This build environment has been tested with binary build 299124. 
