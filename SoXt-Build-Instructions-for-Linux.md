@@ -2,28 +2,28 @@ This page descibes how to build the SoXt GUI for Coin 3D.
 
 ## Table of Contents
 * [SoXt Build Instructions](#soxt-build-instructions)
-    * [Building from Coin3D-SoXt Sourceforge Project](#building-from-coin3d-soxt-sourceforge-project)
+    * [Building from mle-SoXt Github Project](#building-from-coin3d-soxt-github-project)
     * [Build from tar package](#building-from-tar-package)
 * [Viewer Example Code](#viewer-example-code)     
 
 -----
 
 # SoXt Build Instructions
-This page describes how to build the SoXt GUI library for the Ubuntu 14.04 LTS operating system. There are two approaches that may be taken:
+This page describes how to build the SoXt GUI library for the Ubuntu 16.04 LTS operating system. There are two approaches that may be taken:
 
-* Build from SoXt Sourceforge project sponsored by Wizzer Works (https://sourceforge.net/projects/coin3d-soxt/).
+* Build from SoXt Github project sponsored by Wizzer Works (https://github.com/coin3d/mle-SoXt).
 * Build from the original source code tar package distribution.
 
-The first approach is strongly reccomended because it is based on the tar package distribution from the last official release, prior to moving the source to the open source community. The Wizzer Works code base also contains all the modifcations made to work with the Magic Lantern Inventor and Rehearsal Player tagets.
+The first approach is strongly recommended because it is based on the tar package distribution from the last official release, prior to moving the source to the open source community. The Wizzer Works code base also contains all the modifications made to work with the Magic Lantern Inventor and Rehearsal Player targets.
 
-## Building from Coin3D-SoXt Sourceforge Project
+## Building from mle-SoXt Github Project
 
-The build instuctions for utilizing the WizzerWorks sponsored code base can be found at https://sourceforge.net/p/coin3d-soxt/wiki/SoXt_Build_Environment/.
+The build instructions for utilizing the WizzerWorks sponsored code base can be found at https://github.com/coin3d/mle-SoXt/wiki/SoXt-Build-Environment.
 
 ## Building from tar Package
-These instructions focus on building the SoXt GUI library from a tar distribution package. The instructions are geared towards an Ubuntu 14.04 LTS host development platform.
+These instructions focus on building the SoXt GUI library from a tar distribution package. The instructions are geared towards an Ubuntu 16.04 LTS host development platform.
 
-The SoXt package can be downloaded from the Bitbucket account: https://bitbucket.org/Coin3D/coin/downloads. The package is *SoXt-1.3.0.tar.gz*.
+The SoXt package can be downloaded from the Github account: https://github.com/coin3d/mle-SoXt/releases. The package is *SoXt-1.3.0.tar.gz*.
 
 ### Dependencies
 SoXt has the following dependencies:
