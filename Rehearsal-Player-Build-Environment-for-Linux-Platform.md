@@ -12,6 +12,10 @@ The Magic Lantern Rehearsal Player allows one to test Magic Lantern titles witho
 ## Dependencies
 Before building the Magic Lantern Rehearsal Player for Linux, the Magic Lantern SDK for the Linux Platform must be constructed. Instructions for doing this may be found on the [[SDK Build Environment for Linux Platform]] wiki page.
 
+In addition to the SDK dependencies, the Rehearsal Player has the following dependencies:
+
+1. Coin3D simage library
+
 ## Details
 
 After building the Magic Lantern SDK, use the following instructions to build and execute the Rehearsal Player.
