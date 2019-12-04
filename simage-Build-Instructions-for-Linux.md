@@ -17,7 +17,7 @@ The first approach is strongly recommended because it is based on the tar packag
 
 ## Building from mle-simage Github Project
 
-The build instructions for utilizing the WizzerWorks sponsored code base can be found at https://github.com/coin3d/mle-simage/wiki/simage-Build-Environment.
+The build instructions for utilizing the WizzerWorks sponsored code base can be found at https://github.com/coin3d/mle-simage/wiki/Coin3D-simage-Build-Instructions-for-Linux.
 
 ## Building from tar Package
 These instructions focus on building the simage library from a tar distribution package. The instructions are geared towards an Ubuntu 16.04 LTS host development platform.
@@ -28,7 +28,7 @@ The simage package can be downloaded from the Github account: https://github.com
 simage has the following dependencies:
 
 ~~~~~
-sudo apt-get install libmotif-dev libxmu-dev libxpm-dev 
+TBD
 ~~~~~
 
 ### Unpack the tar File
