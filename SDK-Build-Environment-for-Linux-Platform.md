@@ -67,7 +67,7 @@ The Linux build of the Magic Lantern SDK has the following dependencies:
 
 These instructions assume the following 
 
-  * You already know how to bring up the Ubuntu 14.04 LTS 64-bit host development platform.
+  * You already know how to bring up the Ubuntu 16.04 LTS 64-bit host development platform.
   * You already know how to install packages in Ubuntu using the _apt-get_ utility.
   * You already know how to use the Eclipse for C/C++ Development IDE.
   * You already know how to use Git.
@@ -104,6 +104,16 @@ Set the **FREEIMAGEDIR** variable to the installation directory for _FreeImage_.
 ## Details
 
 To build the Magic Lantern components using the Eclipse C/C++ toolchain, use the following instructions.
+
+* * *
+
+### **Set bash Shell**
+
+Make sure that __/bin/sh__ is linked to the bash sehll. The dash shell default does not work with Magic Lantern scripts.
+
+~~~~~
+$ sudo ln -sf bash /bin/sh
+~~~~~
 
 * * *
 
