@@ -54,11 +54,11 @@ The Linux build of the Magic Lantern SDK has the following dependencies:
   6. Version 3.1.3 of **Coin 3D** is built and installed. 
       * Instructions assume that the installation directory is _~/bin/Coin3D_. 
       * Coin3D is an implementation of the SGI Inventor framework. It is required by the Magic Lantern Rehearsal Player. Note that the Rehearsal Player will be bound to the GNU General Public License if built with Coin3D. Alternative options are currently being investigated. 
-      * The most recent version can be found at https://bitbucket.org/Coin3D/coin/downloads . 
+      * The most recent version can be found at https://github.com/coin3d/mle-coin3d/releases . 
       * To build the source, use the instructions on [[Building Coin]]. 
   7. Version 1.3.0 of **SoXt** is built and installed. 
       * Instructions assume that the installation directory is _~/bin/Coin3D_. 
-      * The most recent version can be found at https://bitbucket.org/Coin3D/coin/downloads . 
+      * The most recent version can be found at https://github.com/coin3d/mle-SoXt/releases . 
       * To build the source , use the instructions on [[SoXt Build Instructions For Linux]]. 
   8. Version 3.1.5.0 of **FreeImage**
       * Instructions assume that the installation directory is _~/bin/FreeImage_. 
