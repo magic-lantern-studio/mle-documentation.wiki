@@ -2,6 +2,8 @@ This page describes how to build a Docker container for the Magic Lantern host d
 
 # Table of Contents
   * [Install Docker](#install-docker)
+  * [Build Magic Lantern SDK Docker Image](#build-magic-lantern-sdk-docker-image)
+  * [Run Magic Lantern SDK Docker Container](#run-magic-lantern-sdk-docker-container)
 
 # Install Docker
 
@@ -27,4 +29,13 @@ $ docker image ls -a
 ~~~~~
 
 You should see the new image listed.
+
+# Run Magic Lantern SDK Docker Container
+
+To run the docker image built above, do the following:
+
 ~~~~~
+docker run -t -i wizzerworks/v0.0.1 bash
+~~~~~
+
+This will run the bash shell in the new Magic Lantern SDK container.
