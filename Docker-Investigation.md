@@ -35,7 +35,7 @@ You should see the new image listed with the \<tag\> that was specified in the b
 To run the docker image built above, do the following:
 
 ~~~~~
-docker run -t -i wizzerworks/v0.0.1 bash
+$ docker run -t -i wizzerworks/v0.0.1 bash
 ~~~~~
 
 This will run a _bash_ shell in the new Magic Lantern SDK container.
@@ -45,13 +45,13 @@ This will run a _bash_ shell in the new Magic Lantern SDK container.
 ## List all exited containers
 
 ~~~~~
-docker ps -aq -f status=exited
+$ docker ps -aq -f status=exited
 ~~~~~
 
 ## Remove stopped containers
 
 ~~~~~
-docker ps -aq --no-trunc -f status=exited | xargs docker rm
+$ docker ps -aq --no-trunc -f status=exited | xargs docker rm
 ~~~~~
 
 This command will not remove running containers, only an error message will be printed out for each of them.
@@ -59,19 +59,19 @@ This command will not remove running containers, only an error message will be p
 ## Remove dangling/untagged images
 
 ~~~~~
-docker images -q --filter dangling=true | xargs docker rmi
+$ docker images -q --filter dangling=true | xargs docker rmi
 ~~~~~
 
 ## Remove containers created after a specific container
 
 ~~~~~
-docker ps --since a1bz3768ez7g -q | xargs docker rm
+$ docker ps --since a1bz3768ez7g -q | xargs docker rm
 ~~~~~
 
 ## Remove containers created before a specific container
 
 ~~~~~
-docker ps --before a1bz3768ez7g -q | xargs docker rm
+$ docker ps --before a1bz3768ez7g -q | xargs docker rm
 ~~~~~
 
 ## Use --rm for docker build
