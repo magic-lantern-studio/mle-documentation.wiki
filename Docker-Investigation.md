@@ -20,7 +20,7 @@ $ cd $MLE_HOME/build/docker
 $ docker build --rm -t <tag> .
 ~~~~~
 
-where _\<tag\>_ is the docker tag for the image. For example, "docker build -t wizzerworks/v0.0.1 ."
+where _\<tag\>_ is the docker tag for the image. For example, "_**docker build --rm -t wizzerworks/v0.0.1 .**_"
 
 To verify that the docker image was built, use:
 
@@ -28,7 +28,7 @@ To verify that the docker image was built, use:
 $ docker image ls -a
 ~~~~~
 
-You should see the new image listed.
+You should see the new image listed with the \<tag\> that was specified in the build command.
 
 # Run Magic Lantern SDK Docker Container
 
@@ -38,4 +38,4 @@ To run the docker image built above, do the following:
 docker run -t -i wizzerworks/v0.0.1 bash
 ~~~~~
 
-This will run the bash shell in the new Magic Lantern SDK container.
+This will run a _bash_ shell in the new Magic Lantern SDK container.
