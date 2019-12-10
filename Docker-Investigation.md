@@ -18,7 +18,7 @@ $ cd $MLE_HOME/build/docker
 $ docker build --rm -t <tag> .
 ~~~~~
 
-where _<tag>_ is the docker tag for the image. For example, "docker build -t wizzerworks/v0.0.1 ."
+where _\<tag\>_ is the docker tag for the image. For example, "docker build -t wizzerworks/v0.0.1 ."
 
 To verify that the docker image was built, use:
 
