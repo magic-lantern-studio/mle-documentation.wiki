@@ -1,4 +1,4 @@
-This page describes how to build a Docker container for the Magic Lantern host development environment targeting the Ubuntu 16.04 64-bit platform.
+This page describes how to build a Docker image for the Magic Lantern host development environment targeting the Ubuntu 16.04 64-bit platform.
 
 # Table of Contents
   * [Install Docker](#install-docker)
@@ -41,6 +41,8 @@ $ docker run -t -i wizzerworks:v0.0.1 bash
 This will run a _bash_ shell in the new Magic Lantern SDK container.
 
 # Docker Tips
+
+The following tips are useful when working with Docker images and containers.
 
 ## List all exited containers
 
