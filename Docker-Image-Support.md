@@ -40,6 +40,16 @@ $ docker run -t -i wizzerworks:v0.0.1 bash
 
 This will run a _bash_ shell in the new Magic Lantern SDK container.
 
+# Run Magic Lantern mtea Title
+
+In order to execute the mtea title from within the docker container, the X11 DISPLAY variable must be set and the X11 UNIX socket must be available via a docker volume.
+
+~~~~~
+$ docker run -t -i -e DISPLAY=${DISPLAY} -v /tmp/.X11-unix:/tmp/.X11-unix wizzerworks:v0.0.1 bash
+$ root@da5629e37fd2: cd $MLE_HOME/Titles/mtea/src
+$ root@da5629e37fd2: player mtea.dwp
+~~~~~
+
 # Docker Tips
 
 The following tips are useful when working with Docker images and containers.
