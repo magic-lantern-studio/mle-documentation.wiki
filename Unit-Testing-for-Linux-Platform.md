@@ -37,7 +37,9 @@ $ mkdir build
 $ cd build
 $ cmake ..
 $ make -j
+$ sudo make install
 ~~~~
+The library, _libgtest.a_, will be install in _/usr/local/lib_. The header files will be installed into _/usr/local/include/gtest_.
 
 ## Executing libmlmath Tests
 
