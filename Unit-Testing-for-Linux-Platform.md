@@ -23,18 +23,17 @@ Retrieve the source:
 $ git clone https://github.com/google/googletest.git
 ~~~~
 
-Change your working directory to where you cloned the git repository and create the envrironment variable **GTEST_DIR**:
+Change your working directory to where you cloned the git repository and create the environment variable **GTEST_DIR**:
 
 ~~~~
-$ cd googletest
+$ cd googletest/googletest
 $ export GTEST_DIR=`pwd`
-$ cd $GTEST_DIR
 ~~~~
 
 Build the Google Test library, ***libgtest.a***:
 
 ~~~~
-$ cd $GTEST_DIR/googletest
+$ cd $GTEST_DIR
 $ g++ -isystem ${GTEST_DIR}/include -I${GTEST_DIR} -pthread -c ${GTEST_DIR}/src/gtest-all.cc
 $ ar -rv libgtest.a gtest-all.o
 ~~~~
