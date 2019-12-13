@@ -51,8 +51,6 @@ These instructions build the Core math unit test libraries for the Magic Lantern
 
 Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libmlmathtest* project.
 
-Modify the Eclipse Autotools settings for the project. Right-click on the **libmlmathtest** project and select **"Properties"** from the pop-up menu. Under the **"Autotools"** menu, select **"Configure Settings"**. Then, in the **"configure"** section, select **"Environment variables"** to modify the **GTEST_DIR** variable (it is probably set to /home/msm/Projects/googletest). Point GTEST_DIR to the location where you installed Google Test. Select the **"OK"** button to apply and exit.
-
 In the Eclipse *ProjectExplorer*, right-click on the **libmlmathtest** project and select **"Build Project"** from the pop-up menu.
 
 > Note: Before building, you may need to first regenerate the autoconf environment. The easiest way to do this is from the command line. In a terminal, change to the project directory (i.e. *"cd $MLE_HOME/Core/math/linux/libmlmathtest"*) and then run **"make distclean"**).
@@ -85,8 +83,6 @@ These instructions build the Core mlert unit test libraries for the Magic Lanter
 
 Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libmlerttest* project.
 
-Modify the Eclipse Autotools settings for the project. Right-click on the **libmlert-test** project and select **"Properties"** from the pop-up menu. Under the **"Autotools"** menu, select **"Configure Settings"**. Then, in the **"configure"** section, select **"Environment variables"** to modify the **GTEST_DIR** variable (it is probably set to /home/msm/Projects/googletest/googletest). Point GTEST_DIR to the location where you installed Google Test. Select the **"OK"** button to apply and exit.
-
 In the Eclipse *ProjectExplorer*, right-click on the **libmlert-test** project and select **"Build Project"** from the pop-up menu.
 
 > Note: Before building, you may need to first regenerate the autoconf environment. The easiest way to do this is from the command line. In a terminal, change to the project directory (i.e. *"cd $MLE_HOME/Core/math/linux/libmlerttest"*) and then run **"make distclean"**).
@@ -118,8 +114,6 @@ These instructions build the Digital Workprint libDWP unit test libraries for th
   * Eclipse Makefile: _"$MLE_HOME/DigitalWorkprint/test/linux/libDWP-test/.project"_
 
 Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libDWP-test* project.
-
-Modify the Eclipse Autotools settings for the project. Right-click on the **libDWP-test** project and select **"Properties"** from the pop-up menu. Under the **"Autotools"** menu, select **"Configure Settings"**. Then, in the **"configure"** section, select **"Environment variables"** to modify the **GTEST_DIR** variable (it is probably set to /home/msm/Projects/googletest/googletest). Point GTEST_DIR to the location where you installed Google Test. Select the **"OK"** button to apply and exit.
 
 In the Eclipse *ProjectExplorer*, right-click on the **libDWP-test** project and select **"Build Project"** from the pop-up menu.
 
