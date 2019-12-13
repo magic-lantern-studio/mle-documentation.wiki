@@ -17,7 +17,13 @@ Make sure that 'git' is installed since the source will be retrieved from GitHub
 $ sudo apt-get install git
 ~~~~
 
-Retrieve the source:
+'cmake' is also required to build the source.
+
+~~~~
+$ sudo apt-get install cmake
+~~~~
+
+Retrieve the source.
 
 ~~~~
 $ git clone https://github.com/google/googletest.git
