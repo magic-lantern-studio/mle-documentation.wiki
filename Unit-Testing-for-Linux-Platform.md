@@ -23,19 +23,14 @@ Retrieve the source:
 $ git clone https://github.com/google/googletest.git
 ~~~~
 
-Change your working directory to where you cloned the git repository and create the environment variable **GTEST_DIR**:
-
-~~~~
-$ cd googletest/googletest
-$ export GTEST_DIR=`pwd`
-~~~~
-
 Build the Google Test library, ***libgtest.a***:
 
 ~~~~
-$ cd $GTEST_DIR
-$ g++ -isystem ${GTEST_DIR}/include -I${GTEST_DIR} -pthread -c ${GTEST_DIR}/src/gtest-all.cc
-$ ar -rv libgtest.a gtest-all.o
+$ cd googletest
+$ mkdir build
+$ cd build
+$ cmake ..
+$ make -j
 ~~~~
 
 ## Executing libmlmath Tests
