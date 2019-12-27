@@ -7,7 +7,7 @@ The official source code for Coin 3D resides on Github (https://github.com/coin3
   * [Building from Mercurial Repositories](#building-from-mercurial-repositories)
   * [Linux Coin 3D GUI Libraries](#linux-coin-3d-gui-libraries)
 * [Coin 3D for Windows](#coin-3d-for-windows)
-  * [Building from Coin3D Sourceforge Project](#building-from-coin3d-sourceforge-project)
+  * [Building from Coin3D Github Project](#building-from-coin3d-github-project)
 * [Coin 3D Documentation](#coin-3d-documentation)
 
 # Coin 3D for Linux
