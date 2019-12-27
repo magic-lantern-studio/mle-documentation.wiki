@@ -1,37 +1,37 @@
-The official source code for Coin 3D resides on Bibucket (https://bitbucket.org/). However, Wizzer Works has cloned this source to https://sourceforge.net/projects/coin3d/ in order to control the integrity of the software that works with Magic Lantern (version 3.1.3).
+The official source code for Coin 3D resides on Github (https://github.com/coin3d/coin). However, Wizzer Works has cloned this source to https://github.com/coin3d/mle-coin3d in order to control the integrity of the software that works with Magic Lantern (version 3.1.3).
 
 ## Table of Contents
 * [Coin 3D for Linux](#coin-3d-for-linux)
-  * [Building from Coin3D Sourceforge Project](#building-from-coin3d-sourceforge-project)
+  * [Building from Coin3D Github Project](#building-from-coin3d-github-project)
   * [Building from tar Package](#building-from-tar-package)
   * [Building from Mercurial Repositories](#building-from-mercurial-repositories)
   * [Linux Coin 3D GUI Libraries](#linux-coin-3d-gui-libraries)
 * [Coin 3D for Windows](#coin-3d-for-windows)
   * [Building from Coin3D Sourceforge Project](#building-from-coin3d-sourceforge-project)
+* [Coin 3D Documentation](#coin-3d-documentation)
 
 # Coin 3D for Linux
-This section describes how to build Coin 3D for the Ubuntu 14.04 LTS operating system. There are three approaches that may be taken:
+This section describes how to build Coin 3D for the Ubuntu 16.04 LTS operating system. There are two approaches that may be taken:
 
-1. Build from Coin3D Sourceforge project sponsored by Wizzer Works (https://sourceforge.net/projects/coin3d/).
-2. Build from the original source code tar package distribution, or
-2. Build from Bitbuket Mercurial repositories.
+1. Build from Coin3D Github project sponsored by Wizzer Works (https://github.com/coin3d/mle-coin3d).
+2. Build from the original source code tar package distribution.
 
-The first approach is strongly reccomended because it is based on the tar package distribution from the last official release, prior to moving the source to the open source community. The Wizzer Works code base also contains all the modifcations made to work with the Magic Lantern Inventor and Rehearsal Player tagets.
+The first approach is strongly recommended because it is based on the tar package distribution from the last official release, prior to moving the source to the open source community. The Wizzer Works code base also contains all the modifications made to work with the Magic Lantern Inventor and Rehearsal Player targets.
 
-The Bitbucket source code is undergoing build environment changes, moving to the the CMake toolchain. The Autoconf build environment is not being supported and is currently broken.
+The official Github source code has moved to the the CMake toolchain. The Autoconf build environment is not being supported and may be broken.
 
 -----
 
-## Building from Coin3D Sourceforge Project
-The build instructions for the Linux Platform can be found at https://sourceforge.net/p/coin3d/wiki/Coin3D_Build_Instructions_For_Linux/.
+## Building from Coin3D Github Project
+The build instructions for the Linux Platform can be found at https://github.com/coin3d/mle-coin3d/wiki/Coin3D-Build-Instructions-For-Linux.
 
-> This is the preferred method since the Sourceforge project source does not require any modifications
+> This is the preferred method since the Github project source does not require any modifications
 > to work with Magic Lantern components.
 
 -----
 
 ## Building from tar Package
-The Coin 3D package can be downloaded from the Bitbucket account: https://bitbucket.org/Coin3D/coin/downloads. The package is *Coin-3.1.3.tar.gz*.
+The Coin 3D package can be downloaded from the Github mle-coin3d account: https://github.com/coin3d/mle-coin3d/releases. The package is *Coin-3.1.3.tar.gz*.
 
 ### Unpack the tar File
 Do the following to extract the source:
@@ -89,65 +89,6 @@ The library will be installed in */usr/local/lib/libCoin.so*. The header files w
 
 -----
 
-## Building from Mercurial Repositories
-
-> Note: this option is not recommended since it is pulling from the Bitbucket source and is not
-> guaranteed to work with Magic Lantern software components.
-
-The default Autoconf build for Coin 3D is broken. Luckily there is a build environment using the cmake tool and is located in the *CMake* branch. Note that the CMake branch does not install everthing required to support the GUI interfaces (i.e. SoXt, SoQt, etc.).
-
-To build Coin 3D for Linux, do the following:
-
-### Install Mercurial
-The Coin 3D source code is managed using the Mercurial toolchain.
-
-~~~~
-$ sudo apt-get install mercurial
-~~~~
-
-### Install Latest Version of cmake
-Download self-extracting shell script from https://cmake.org/download/. These instructions used the *cmake-3.3.2-Linux-x8664.sh* script on an Ubuntu 14.04 LTS 64-bit machine.
-
-~~~~
-$ sudo sh cmake-3.3.2-Linux-x86_64.sh
-$ sudo mv cmake-3.3.2-Linux-x86_64 /opt
-$ sudo ln -s /opt/cmake-3.3.2-Linux-x86_64/bin/cmake /usr/local/bin/cmake
-~~~~
-
-### Retrieve Source Code
-Obtain the cmake branch from the Bitbucket repository with command 
-
-~~~~
-$ hg clone http://bitbucket.org/Coin3D/coin -r CMake
-~~~~
-
-### Run cmake
-Use cmake to generate the Makefiles.
-
-~~~~
-$ mkdir coin-build
-$ cd coin-build
-$ cmake ../coin
-~~~~
-
-### Build Source
-The libCoin.so will be built in the *coin-build/src* directory.
-
-~~~~
-$ make
-~~~~
-
-### Install the libraries
-To install the Coin 3D libraries and header files, do the following
-
-~~~~
-$ make install
-~~~~
-
-The library will be installed in */usr/local/lib/libCoin.so*. The header files will be installed in the */usr/local/include* directory. Manual pages are populated in the */usr/local/share/doc* directory.
-
------
-
 ## Linux Coin 3D GUI Libraries
 
 Coin 3D supports Graphical User Interface libraries for Linux. These are
@@ -167,13 +108,19 @@ This section describes how to build Coin 3D for the Windows platform.
 
 -----
 
-## Building from Coin3D Sourceforge Project
-The build instructions for the Linux Platform can be found at https://sourceforge.net/p/coin3d/wiki/Coin3D_Build_Instructions_For_Windows/.
+## Building from Coin3D Github Project
+The build instructions for the Linux Platform can be found at https://github.com/coin3d/mle-coin3d/wiki/Coin3D-Build-Instructions-For-Windows.
 
-> This is the preferred method since the Sourceforge project source does not require any modifications
+> This is the preferred method since the Github project source does not require any modifications
 > to work with Magic Lantern components.
 
 -----
 
 ## Windows Coin 3D GUI Libraries
 TBD.
+
+-----
+
+# Coin 3D Documentation
+
+Documentation for the Coin API may be found on Github at https://coin3d.github.io/docs/.
