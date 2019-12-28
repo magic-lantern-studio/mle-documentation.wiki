@@ -39,34 +39,36 @@ The following targets are available:
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-| _**libmlutil**_ | libmlutil.so | $MLE_HOME/Core/util/linux/build/libmlutil/.libs | **Build the libmlutil.so library** |
+| _**libmlutil**_ | libmlutil.so, libmlutil.a | $MLE_HOME/Core/util/linux/build/libmlutil/.libs | **Build the libmlutil.so library** |
 | _**libmlutil_clean**_ | | | **Clean the libmlutil artifacts from the build** |
-| _**libmlutil_install**_ | libmlutil.so | $MLE_ROOT/lib | **Install the libmlutil.so library into $MLE_ROOT** |
+| _**libmlutil_install**_ | libmlutil.so, libmlutil.a | $MLE_ROOT/lib | **Install the libmlutil.so library into $MLE_ROOT** |
 | _**libmlutil_uninstall**_ | | | **Uninstall the libmlutil.so library from $MLE_ROOT** |
 
 ## Targets for the math library
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-| _**libmlmath**_ | libmlmath.so | $MLE_HOME/Core/math/linux/libmlmath/libmlmath/.libs | **Build the libmlmath.so library** |
+| _**libmlmath**_ | libmlmath.so, libmlmath.a | $MLE_HOME/Core/math/linux/libmlmath/libmlmath/.libs | **Build the libmlmath.so library** |
 | _**libmlmath_clean**_ | | | **Clean the libmlmath artifacts from the build** |
-| _**libmlmath_install**_ | libmlmath.so | $MLE_ROOT/lib | **Install the libmlmath.so library into $MLE_ROOT** |
+| _**libmlmath_install**_ | libmlmath.so, libmlmath.a | $MLE_ROOT/lib | **Install the libmlmath.so library into $MLE_ROOT** |
 | _**libmlmath_uninstall**_ | | | **Uninstall the libmlmath.so library from $MLE_ROOT** |
 
 ## Targets for the Digital Workprint library
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-| _**libDWP**_ | libDWP.so | $MLE_HOME/DigitalWorkprint/lib/linux/libDWP/.libs | **Build the libDWP.so library** |
+| _**libDWP**_ | libDWP.so, libDWP.a | $MLE_HOME/DigitalWorkprint/lib/linux/libDWP/.libs | **Build the libDWP.so library** |
+| | DWPChecker | $MLE_HOME/DigitalWorkprint/lib/linux/DwpChecker | |
 | _**libDWP_clean**_ | | | **Clean the libDWP artifacts from the build** |
-| _**libDWP_install**_ | libDWP.so | $MLE_ROOT/lib | **Install the libDWP.so library into $MLE_ROOT** |
+| _**libDWP_install**_ | libDWP.so, libDWP.a | $MLE_ROOT/lib | **Install the libDWP.so library into $MLE_ROOT** |
+| | DWPChecker | $MLE_ROOT/bin | |
 | _**libDWP_uninstall**_ | | | **Uninstall the libDWP.so library from $MLE_ROOT** |
 
 ## Targets for the Digital Playprint library
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-| _**libDPP**_ | libDPP.so | $MLE_HOME/DigitalPlayprint/lib/linux/libDPP/.libs | **Build the libDPP.so library** |
+| _**libDPP**_ | libDPP.so, libmlDPP.a | $MLE_HOME/DigitalPlayprint/lib/linux/libDPP/.libs | **Build the libDPP.so library** |
 | _**libDPP_clean**_ | | | **Clean the libDPP artifacts from the build** |
-| _**libDPP_install**_ | libDPP.so | $MLE_ROOT/lib | **Install the libDPP.so library into $MLE_ROOT** |
+| _**libDPP_install**_ | libDPP.so, libDPP.a | $MLE_ROOT/lib | **Install the libDPP.so library into $MLE_ROOT** |
 | _**libDPP_uninstall**_ | | | **Uninstall the libDPP.so library from $MLE_ROOT** |
