@@ -10,6 +10,7 @@ This page encapsulates the build targets for the Linux platform. The top-level M
     * [Targets for the Playprint components](#targets-for-the-playprint-components)
     * [Targets for the Mastering components](#targets-for-the-mastering-components)
       * [DPPGen Library Targets](#libdppgen-library-targets)
+      * [gentables Targets](#gentables-targets)
 
 -----
 # Make Instructions
@@ -91,7 +92,17 @@ The following targets are available:
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-| _**libDPPGen**_ | libDPPGen.so, libDPPGen.a | $MLE_HOME/DigitalPlayprint/master/linux/libDPPGen/.libs | **Build the libDPPGen.so library** |
+| _**libDPPGen**_ | libDPPGen.so, libDPPGen.a | $MLE_HOME/DigitalPlayprint/master/linux/libDPPGen/libDPPGen/.libs | **Build the libDPPGen.so library** |
 | _**libDPPGen_clean**_ | | | **Clean the libDPPGen artifacts from the build** |
 | _**libDPPGen_install**_ | libDPPGen.so, libDPPGen.a | $MLE_ROOT/lib | **Install the libDPPGen.so library into $MLE_ROOT** |
 | _**libDPPGen_uninstall**_ | | | **Uninstall the libDPPGen.so library from $MLE_ROOT** |
+
+### gentables Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**gentables**_ | gentables | $MLE_HOME/DigitalPlayprint/master/linux/gentables | **Build the gentables mastering tool** |
+| _**gentables_clean**_ | | | **Clean the gentables artifacts from the build** |
+| _**gentables_install**_ | gentables | $MLE_ROOT/lib | **Install the gentables mastering tool into $MLE_ROOT** |
+| _**gentables_uninstall**_ | | | **Uninstall the gentableso mastering tool from $MLE_ROOT** |
+
