@@ -57,7 +57,7 @@ The following targets are available:
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-| _**libDWP**_ | libDWP.so | $MLE_HOME/DigitalWorkprint/lib/linux/libmDWP/.libs | **Build the libDWP.so library** |
+| _**libDWP**_ | libDWP.so | $MLE_HOME/DigitalWorkprint/lib/linux/libDWP/.libs | **Build the libDWP.so library** |
 | _**libDWP_clean**_ | | | **Clean the libDWP artifacts from the build** |
 | _**libDWP_install**_ | libDWP.so | $MLE_ROOT/lib | **Install the libDWP.so library into $MLE_ROOT** |
 | _**libDWP_uninstall**_ | | | **Uninstall the libDWP.so library from $MLE_ROOT** |
