@@ -63,3 +63,10 @@ The following targets are available:
 | _**libDWP_uninstall**_ | | | **Uninstall the libDWP.so library from $MLE_ROOT** |
 
 ## Targets for the Magic Lantern Digital Playprint library
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**libDPP**_ | libDPP.so | $MLE_HOME/DigitalPlayprint/lib/linux/libDPP/.libs | **Build the libDPP.so library** |
+| _**libDPP_clean**_ | | | **Clean the libDPP artifacts from the build** |
+| _**libDPP_install**_ | libDPP.so | $MLE_ROOT/lib | **Install the libDPP.so library into $MLE_ROOT** |
+| _**libDPP_uninstall**_ | | | **Uninstall the libDPP.so library from $MLE_ROOT** |
