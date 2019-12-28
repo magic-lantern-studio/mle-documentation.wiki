@@ -11,6 +11,9 @@ This page encapsulates the build targets for the Linux platform. The top-level M
     * [Targets for the Mastering components](#targets-for-the-mastering-components)
       * [DPPGen Library Targets](#dppgen-library-targets)
       * [gentables Targets](#gentables-targets)
+      * [gengroup Targets](#gengroup-targets)
+      * [genscene Targets](#genscene-targets)
+      * [genmedia Targets](#genmedia-targets)
 
 -----
 # Make Instructions
@@ -103,6 +106,23 @@ The following targets are available:
 | ---------- | ---------- | ---------- | ---------- |
 | _**gentables**_ | gentables | $MLE_HOME/DigitalPlayprint/master/linux/gentables/src | **Build the gentables mastering tool** |
 | _**gentables_clean**_ | | | **Clean the gentables artifacts from the build** |
-| _**gentables_install**_ | gentables | $MLE_ROOT/lib | **Install the gentables mastering tool into $MLE_ROOT** |
-| _**gentables_uninstall**_ | | | **Uninstall the gentableso mastering tool from $MLE_ROOT** |
+| _**gentables_install**_ | gentables | $MLE_ROOT/bin | **Install the gentables mastering tool into $MLE_ROOT** |
+| _**gentables_uninstall**_ | | | **Uninstall the gentables mastering tool from $MLE_ROOT** |
 
+### gengroup Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**gengroup**_ | gengroup | $MLE_HOME/DigitalPlayprint/master/linux/gengroup/src | **Build the gengroup mastering tool** |
+| _**gengroup_clean**_ | | | **Clean the gengroup artifacts from the build** |
+| _**gengroup_install**_ | gengroup | $MLE_ROOT/bin | **Install the gengroup mastering tool into $MLE_ROOT** |
+| _**gengroup_uninstall**_ | | | **Uninstall the gengroup mastering tool from $MLE_ROOT** |
+
+### genscene Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**genscene**_ | genscene | $MLE_HOME/DigitalPlayprint/master/linux/genscene/src | **Build the gengroup mastering tool** |
+| _**genscene_clean**_ | | | **Clean the genscene artifacts from the build** |
+| _**genscene_install**_ | genscene | $MLE_ROOT/bin | **Install the genscene mastering tool into $MLE_ROOT** |
+| _**genscene_uninstall**_ | | | **Uninstall the genscene mastering tool from $MLE_ROOT** |
