@@ -7,6 +7,7 @@ This page encapsulates the build targets for the Linux platform. The top-level M
     * [Targets for the math library](#targets-for-the-math-library)
     * [Targets for the Digital Workprint library](#targets-for-the-digital-workprint-library)
     * [Targets for the Digital Playprint library](#targets-for-the-digital-playprint-library)
+    * [Targets for the Playprint library](#targets-for-the-playprint-library)
 
 -----
 # Make Instructions
@@ -68,7 +69,16 @@ The following targets are available:
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-| _**libDPP**_ | libDPP.so, libmlDPP.a | $MLE_HOME/DigitalPlayprint/lib/linux/libDPP/.libs | **Build the libDPP.so library** |
+| _**libDPP**_ | libDPP.so, libDPP.a | $MLE_HOME/DigitalPlayprint/lib/linux/libDPP/.libs | **Build the libDPP.so library** |
 | _**libDPP_clean**_ | | | **Clean the libDPP artifacts from the build** |
 | _**libDPP_install**_ | libDPP.so, libDPP.a | $MLE_ROOT/lib | **Install the libDPP.so library into $MLE_ROOT** |
 | _**libDPP_uninstall**_ | | | **Uninstall the libDPP.so library from $MLE_ROOT** |
+
+## Targets for the Playprint library
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**libplayprint**_ | libplayprint.so, libplayprint.a | $MLE_HOME/DigitalPlayprint/runtime/linux/libplayprint/.libs | **Build the libplayprint.so library** |
+| _**libplayprint_clean**_ | | | **Clean the libplayprint artifacts from the build** |
+| _**libplayprint_install**_ | libplayprint.so, libplayprint.a | $MLE_ROOT/lib | **Install the libplayprint.so library into $MLE_ROOT** |
+| _**libplayprint_uninstall**_ | | | **Uninstall the libplayprint.so library from $MLE_ROOT** |
