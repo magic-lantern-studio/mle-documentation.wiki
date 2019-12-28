@@ -122,7 +122,16 @@ The following targets are available:
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-| _**genscene**_ | genscene | $MLE_HOME/DigitalPlayprint/master/linux/genscene/src | **Build the gengroup mastering tool** |
+| _**genscene**_ | genscene | $MLE_HOME/DigitalPlayprint/master/linux/genscene/src | **Build the genscene mastering tool** |
 | _**genscene_clean**_ | | | **Clean the genscene artifacts from the build** |
 | _**genscene_install**_ | genscene | $MLE_ROOT/bin | **Install the genscene mastering tool into $MLE_ROOT** |
 | _**genscene_uninstall**_ | | | **Uninstall the genscene mastering tool from $MLE_ROOT** |
+
+### genmedia Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**genmedia**_ | genmedia | $MLE_HOME/DigitalPlayprint/master/linux/genmedia/src | **Build the genmedia mastering tool** |
+| _**genmedia_clean**_ | | | **Clean the genscene artifacts from the build** |
+| _**genmedia_install**_ | genmedia | $MLE_ROOT/bin | **Install the genmedia mastering tool into $MLE_ROOT** |
+| _**genmedia_uninstall**_ | | | **Uninstall the genmedia mastering tool from $MLE_ROOT** |
