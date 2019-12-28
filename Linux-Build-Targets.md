@@ -5,6 +5,8 @@ This page encapsulates the build targets for the Linux platform. The top-level M
   * [Available Makefile Targets](#available-makefile-targets)
     * [Targets for the Magic Lantern utility library](#targets-for-the-magic-lantern-utility-library)
     * [Targets for the Magic Lantern math library](#targets-for-the-magic-lantern-math-library)
+    * [Targets for the Magic Lantern Digital Workprint library](#targets-for-the-magic-lantern-digital-workprint-library)
+    * [Targets for the Magic Lantern Digital Playprint library](#targets-for-the-magic-lantern-digital-playprint-library)
 
 -----
 # Make Instructions
@@ -48,5 +50,16 @@ The following targets are available:
 | ---------- | ---------- | ---------- | ---------- |
 | _**libmlmath**_ | libmlmath.so | $MLE_HOME/Core/math/linux/libmlmath/libmlmath/.libs | **Build the libmlmath.so library** |
 | _**libmlmath_clean**_ | | | **Clean the libmlmath artifacts from the build** |
-| _**libmlmath_install**_ | libmlmath.so | $MLE_ROOT/lib | **Install the libmlutil.so library into $MLE_ROOT** |
+| _**libmlmath_install**_ | libmlmath.so | $MLE_ROOT/lib | **Install the libmlmath.so library into $MLE_ROOT** |
 | _**libmlmath_uninstall**_ | | | **Uninstall the libmlmath.so library from $MLE_ROOT** |
+
+## Targets for the Magic Lantern Digital Workprint library
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**libDWP**_ | libDWP.so | $MLE_HOME/DigitalWorkprint/lib/linux/libmDWP/.libs | **Build the libDWP.so library** |
+| _**libDWP_clean**_ | | | **Clean the libDWP artifacts from the build** |
+| _**libDWP_install**_ | libDWP.so | $MLE_ROOT/lib | **Install the libDWP.so library into $MLE_ROOT** |
+| _**libDWP_uninstall**_ | | | **Uninstall the libDWP.so library from $MLE_ROOT** |
+
+## Targets for the Magic Lantern Digital Playprint library
