@@ -3,11 +3,13 @@ This page encapsulates the build targets for the Linux platform. The top-level M
 # Table of Contents
   * [Make Instructions](#make-instructions)
   * [Available Makefile Targets](#available-makefile-targets)
-    * [Targets for the utility library](#targets-for-the-utility-library)
-    * [Targets for the math library](#targets-for-the-math-library)
-    * [Targets for the Digital Workprint library](#targets-for-the-digital-workprint-library)
-    * [Targets for the Digital Playprint library](#targets-for-the-digital-playprint-library)
-    * [Targets for the Playprint library](#targets-for-the-playprint-library)
+    * [Targets for the utility components](#targets-for-the-utility-components)
+    * [Targets for the math components](#targets-for-the-math-components)
+    * [Targets for the Digital Workprint components](#targets-for-the-digital-workprint-components)
+    * [Targets for the Digital Playprint components](#targets-for-the-digital-playprint-components)
+    * [Targets for the Playprint components](#targets-for-the-playprint-components)
+    * [Targets for the Mastering components](#targets-for-the-mastering-components)
+      * [DPPGen Library Targets](#libdppgen-library-targets)
 
 -----
 # Make Instructions
@@ -36,7 +38,7 @@ The following targets are available:
 | _**master**_ | | | **Build all the Mastering components for the Linux platform** |
 | _**rehearsal**_ | | | **Build all the Rehearsal Player components for the Linux platform** |
 
-## Targets for the utility library
+## Targets for the utility components
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
@@ -45,7 +47,7 @@ The following targets are available:
 | _**libmlutil_install**_ | libmlutil.so, libmlutil.a | $MLE_ROOT/lib | **Install the libmlutil.so library into $MLE_ROOT** |
 | _**libmlutil_uninstall**_ | | | **Uninstall the libmlutil.so library from $MLE_ROOT** |
 
-## Targets for the math library
+## Targets for the math components
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
@@ -54,7 +56,7 @@ The following targets are available:
 | _**libmlmath_install**_ | libmlmath.so, libmlmath.a | $MLE_ROOT/lib | **Install the libmlmath.so library into $MLE_ROOT** |
 | _**libmlmath_uninstall**_ | | | **Uninstall the libmlmath.so library from $MLE_ROOT** |
 
-## Targets for the Digital Workprint library
+## Targets for the Digital Workprint components
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
@@ -65,7 +67,7 @@ The following targets are available:
 | | DWPChecker | $MLE_ROOT/bin | |
 | _**libDWP_uninstall**_ | | | **Uninstall the libDWP.so library from $MLE_ROOT** |
 
-## Targets for the Digital Playprint library
+## Targets for the Digital Playprint components
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
@@ -74,7 +76,7 @@ The following targets are available:
 | _**libDPP_install**_ | libDPP.so, libDPP.a | $MLE_ROOT/lib | **Install the libDPP.so library into $MLE_ROOT** |
 | _**libDPP_uninstall**_ | | | **Uninstall the libDPP.so library from $MLE_ROOT** |
 
-## Targets for the Playprint library
+## Targets for the Playprint components
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
@@ -82,3 +84,14 @@ The following targets are available:
 | _**libplayprint_clean**_ | | | **Clean the libplayprint artifacts from the build** |
 | _**libplayprint_install**_ | libplayprint.so, libplayprint.a | $MLE_ROOT/lib | **Install the libplayprint.so library into $MLE_ROOT** |
 | _**libplayprint_uninstall**_ | | | **Uninstall the libplayprint.so library from $MLE_ROOT** |
+
+## Targets for the Mastering components
+
+### DPPGen Library Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**libDPPGen**_ | libDPPGen.so, libDPPGen.a | $MLE_HOME/DigitalPlayprint/master/linux/libDPPGen/.libs | **Build the libDPPGen.so library** |
+| _**libDPPGen_clean**_ | | | **Clean the libDPPGen artifacts from the build** |
+| _**libDPPGen_install**_ | libDPPGen.so, libDPPGen.a | $MLE_ROOT/lib | **Install the libDPPGen.so library into $MLE_ROOT** |
+| _**libDPPGen_uninstall**_ | | | **Uninstall the libDPPGen.so library from $MLE_ROOT** |
