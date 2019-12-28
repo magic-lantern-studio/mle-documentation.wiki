@@ -1,5 +1,14 @@
 This page encapsulates the build targets for the Linux platform. The top-level Makefile for Linux can be found in the directory, _$MLE_HOME/build/linux_.
 
+# Table of Contents
+  * [Make Instructions](#make-instructions)
+  * [Available Makefile Targets](#available-makefile-=targets)
+    * [Targets for the Magic Lantern utility library](#targets-for-the-magic-lantern-utility-library)
+    * [Targets for the Magic Lantern math library](#targets-for-the-magic-lantern-math-library)
+
+-----
+# Make Instructions
+
 Use the following:
 
 ~~~~
@@ -12,7 +21,7 @@ where \<target\> is one of the supported targets listed below. For example
 make sdk_install
 ~~~~
 
-
+-----
 # Available Makefile Targets
 
 The following targets are available:
@@ -32,3 +41,12 @@ The following targets are available:
 | _**libmlutil_clean**_ | | | **Clean the libmlutil artifacts from the build** |
 | _**libmlutil_install**_ | libmlutil.so | $MLE_ROOT/lib | **Install the libmlutil.so library into $MLE_ROOT** |
 | _**libmlutil_uninstall**_ | | | **Uninstall the libmlutil.so library from $MLE_ROOT** |
+
+## Targets for the Magic Lantern math library
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**libmlmath**_ | libmlmath.so | $MLE_HOME/Core/math/linux/build/libmlmath/.libs | **Build the libmlmath.so library** |
+| _**libmlmath_clean**_ | | | **Clean the libmlmath artifacts from the build** |
+| _**libmlmath_install**_ | libmlmath.so | $MLE_ROOT/lib | **Install the libmlutil.so library into $MLE_ROOT** |
+| _**libmlmath_uninstall**_ | | | **Uninstall the libmlmath.so library from $MLE_ROOT** |
