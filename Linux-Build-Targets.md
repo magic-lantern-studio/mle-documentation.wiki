@@ -2,7 +2,7 @@ This page encapsulates the build targets for the Linux platform. The top-level M
 
 # Table of Contents
   * [Make Instructions](#make-instructions)
-  * [Available Makefile Targets](#available-makefile-=targets)
+  * [Available Makefile Targets](#available-makefile-targets)
     * [Targets for the Magic Lantern utility library](#targets-for-the-magic-lantern-utility-library)
     * [Targets for the Magic Lantern math library](#targets-for-the-magic-lantern-math-library)
 
@@ -46,7 +46,7 @@ The following targets are available:
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-| _**libmlmath**_ | libmlmath.so | $MLE_HOME/Core/math/linux/build/libmlmath/.libs | **Build the libmlmath.so library** |
+| _**libmlmath**_ | libmlmath.so | $MLE_HOME/Core/math/linux/build/libmlmath/libmlmath/.libs | **Build the libmlmath.so library** |
 | _**libmlmath_clean**_ | | | **Clean the libmlmath artifacts from the build** |
 | _**libmlmath_install**_ | libmlmath.so | $MLE_ROOT/lib | **Install the libmlutil.so library into $MLE_ROOT** |
 | _**libmlmath_uninstall**_ | | | **Uninstall the libmlmath.so library from $MLE_ROOT** |
