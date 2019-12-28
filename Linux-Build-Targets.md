@@ -46,7 +46,7 @@ The following targets are available:
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-| _**libmlmath**_ | libmlmath.so | $MLE_HOME/Core/math/linux/build/libmlmath/libmlmath/.libs | **Build the libmlmath.so library** |
+| _**libmlmath**_ | libmlmath.so | $MLE_HOME/Core/math/linux/libmlmath/libmlmath/.libs | **Build the libmlmath.so library** |
 | _**libmlmath_clean**_ | | | **Clean the libmlmath artifacts from the build** |
 | _**libmlmath_install**_ | libmlmath.so | $MLE_ROOT/lib | **Install the libmlutil.so library into $MLE_ROOT** |
 | _**libmlmath_uninstall**_ | | | **Uninstall the libmlmath.so library from $MLE_ROOT** |
