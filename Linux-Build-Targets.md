@@ -37,7 +37,7 @@ The following targets are available:
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-| _**libmlutil**_ | libmlutil.so | $MLE_HOME/Core/util/linux/build/libmlutil/.libs | **Build the libmlutil.so library** |
+| _**libmlutil**_ | libmlutil.so | $MLE_HOME/Core/math/linux/libmlmath/libmlmath/.libs/ | **Build the libmlutil.so library** |
 | _**libmlutil_clean**_ | | | **Clean the libmlutil artifacts from the build** |
 | _**libmlutil_install**_ | libmlutil.so | $MLE_ROOT/lib | **Install the libmlutil.so library into $MLE_ROOT** |
 | _**libmlutil_uninstall**_ | | | **Uninstall the libmlutil.so library from $MLE_ROOT** |
