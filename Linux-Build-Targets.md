@@ -3,10 +3,10 @@ This page encapsulates the build targets for the Linux platform. The top-level M
 # Table of Contents
   * [Make Instructions](#make-instructions)
   * [Available Makefile Targets](#available-makefile-targets)
-    * [Targets for the Magic Lantern utility library](#targets-for-the-magic-lantern-utility-library)
-    * [Targets for the Magic Lantern math library](#targets-for-the-magic-lantern-math-library)
-    * [Targets for the Magic Lantern Digital Workprint library](#targets-for-the-magic-lantern-digital-workprint-library)
-    * [Targets for the Magic Lantern Digital Playprint library](#targets-for-the-magic-lantern-digital-playprint-library)
+    * [Targets for the utility library](#targets-for-the-utility-library)
+    * [Targets for the math library](#targets-for-the-math-library)
+    * [Targets for the Digital Workprint library](#targets-for-the-digital-workprint-library)
+    * [Targets for the Digital Playprint library](#targets-for-the-digital-playprint-library)
 
 -----
 # Make Instructions
@@ -35,7 +35,7 @@ The following targets are available:
 | _**master**_ | | | **Build all the Mastering components for the Linux platform** |
 | _**rehearsal**_ | | | **Build all the Rehearsal Player components for the Linux platform** |
 
-## Targets for the Magic Lantern utility library
+## Targets for the utility library
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
@@ -44,7 +44,7 @@ The following targets are available:
 | _**libmlutil_install**_ | libmlutil.so | $MLE_ROOT/lib | **Install the libmlutil.so library into $MLE_ROOT** |
 | _**libmlutil_uninstall**_ | | | **Uninstall the libmlutil.so library from $MLE_ROOT** |
 
-## Targets for the Magic Lantern math library
+## Targets for the math library
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
@@ -53,7 +53,7 @@ The following targets are available:
 | _**libmlmath_install**_ | libmlmath.so | $MLE_ROOT/lib | **Install the libmlmath.so library into $MLE_ROOT** |
 | _**libmlmath_uninstall**_ | | | **Uninstall the libmlmath.so library from $MLE_ROOT** |
 
-## Targets for the Magic Lantern Digital Workprint library
+## Targets for the Digital Workprint library
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
@@ -62,7 +62,7 @@ The following targets are available:
 | _**libDWP_install**_ | libDWP.so | $MLE_ROOT/lib | **Install the libDWP.so library into $MLE_ROOT** |
 | _**libDWP_uninstall**_ | | | **Uninstall the libDWP.so library from $MLE_ROOT** |
 
-## Targets for the Magic Lantern Digital Playprint library
+## Targets for the Digital Playprint library
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
