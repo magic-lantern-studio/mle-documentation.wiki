@@ -14,6 +14,9 @@ This page encapsulates the build targets for the Linux platform. The top-level M
       * [gengroup Targets](#gengroup-targets)
       * [genscene Targets](#genscene-targets)
       * [genmedia Targets](#genmedia-targets)
+      * [genmakefile Targets](#genmakefile-targets)
+      * [genppscript Targets](#genppscript-targets)
+      * [gendpp Targets](#gendpp-targets)
 
 -----
 # Make Instructions
@@ -132,6 +135,33 @@ The following targets are available:
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
 | _**genmedia**_ | genmedia | $MLE_HOME/DigitalPlayprint/master/linux/genmedia/src | **Build the genmedia mastering tool** |
-| _**genmedia_clean**_ | | | **Clean the genscene artifacts from the build** |
+| _**genmedia_clean**_ | | | **Clean the genmedia artifacts from the build** |
 | _**genmedia_install**_ | genmedia | $MLE_ROOT/bin | **Install the genmedia mastering tool into $MLE_ROOT** |
 | _**genmedia_uninstall**_ | | | **Uninstall the genmedia mastering tool from $MLE_ROOT** |
+
+### genmakefile Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**genmakefile**_ | genmakefile | $MLE_HOME/DigitalPlayprint/master/linux/genmakefile/src | **Build the genmakefile mastering tool** |
+| _**genmakefile_clean**_ | | | **Clean the genmakefile artifacts from the build** |
+| _**genmakefile_install**_ | genmedia | $MLE_ROOT/bin | **Install the genmakefile mastering tool into $MLE_ROOT** |
+| _**genmakefile_uninstall**_ | | | **Uninstall the genmakefile mastering tool from $MLE_ROOT** |
+
+### genppscript Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**genppscript**_ | genppscript | $MLE_HOME/DigitalPlayprint/master/linux/genppscript/src | **Build the genmedia mastering tool** |
+| _**genppscript_clean**_ | | | **Clean the genppscript artifacts from the build** |
+| _**genppscript_install**_ | genppscript | $MLE_ROOT/bin | **Install the genppscript mastering tool into $MLE_ROOT** |
+| _**genppscript_uninstall**_ | | | **Uninstall the genppscript mastering tool from $MLE_ROOT** |
+
+### gendpp Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**gendpp**_ | gendpp | $MLE_HOME/DigitalPlayprint/master/linux/gendpp/src | **Build the gendpp mastering tool** |
+| _**gendpp_clean**_ | | | **Clean the gendpp artifacts from the build** |
+| _**gendpp_install**_ | gendpp | $MLE_ROOT/bin | **Install the gendpp mastering tool into $MLE_ROOT** |
+| _**gendpp_uninstall**_ | | | **Uninstall the genmedia mastering tool from $MLE_ROOT** |
