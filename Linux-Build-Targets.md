@@ -17,6 +17,10 @@ This page encapsulates the build targets for the Linux platform. The top-level M
       * [genmakefile Targets](#genmakefile-targets)
       * [genppscript Targets](#genppscript-targets)
       * [gendpp Targets](#gendpp-targets)
+      * [dumpgroup Targets](#dumpgroup-targets)
+      * [dumpscene Targets](#dumpscene-targets)
+      * [dumpmedia Targets](#dumpmedia-targets)
+      * [dumpdpp Targets](#dumpdpp-targets)
 
 -----
 # Make Instructions
@@ -165,3 +169,39 @@ The following targets are available:
 | _**gendpp_clean**_ | | | **Clean the gendpp artifacts from the build** |
 | _**gendpp_install**_ | gendpp | $MLE_ROOT/bin | **Install the gendpp mastering tool into $MLE_ROOT** |
 | _**gendpp_uninstall**_ | | | **Uninstall the genmedia mastering tool from $MLE_ROOT** |
+
+### dumpgroup Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**dumpgroup**_ | dumpgroup | $MLE_HOME/DigitalPlayprint/master/linux/dumpgroup/src | **Build the dumpgroup mastering tool** |
+| _**dumpgroup_clean**_ | | | **Clean the dumpgroup artifacts from the build** |
+| _**dumpgroup_install**_ | dumpgroup | $MLE_ROOT/bin | **Install the dumpgroup mastering tool into $MLE_ROOT** |
+| _**dumpgroup_uninstall**_ | | | **Uninstall the dumpgroup mastering tool from $MLE_ROOT** |
+
+### dumpscene Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**dumpscene**_ | dumpscene | $MLE_HOME/DigitalPlayprint/master/linux/dumpscene/src | **Build the dumpscene mastering tool** |
+| _**dumpscene_clean**_ | | | **Clean the dumpscene artifacts from the build** |
+| _**dumpscene_install**_ | dumpscene | $MLE_ROOT/bin | **Install the dumpscene mastering tool into $MLE_ROOT** |
+| _**dumpscene_uninstall**_ | | | **Uninstall the dumpscene mastering tool from $MLE_ROOT** |
+
+### dumpmedia Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**dumpmedia**_ | dumpmedia | $MLE_HOME/DigitalPlayprint/master/linux/dumpmedia/src | **Build the dumpmedia mastering tool** |
+| _**dumpmedia_clean**_ | | | **Clean the dumpmedia artifacts from the build** |
+| _**dumpmedia_install**_ | dumpmedia | $MLE_ROOT/bin | **Install the dumpmedia mastering tool into $MLE_ROOT** |
+| _**dumpmedia_uninstall**_ | | | **Uninstall the dumpmedia mastering tool from $MLE_ROOT** |
+
+### dumpdpp Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**dumpdpp**_ | dumpdpp | $MLE_HOME/DigitalPlayprint/master/linux/dumpdpp/src | **Build the dumpdpp mastering tool** |
+| _**dumpdpp_clean**_ | | | **Clean the dumpdpp artifacts from the build** |
+| _**dumpdpp_install**_ | dumpdpp | $MLE_ROOT/bin | **Install the dumpdpp mastering tool into $MLE_ROOT** |
+| _**dumpdpp_uninstall**_ | | | **Uninstall the dumpdpp mastering tool from $MLE_ROOT** |
