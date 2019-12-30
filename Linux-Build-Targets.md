@@ -220,3 +220,21 @@ The following targets are available:
 | _**libmlert_clean**_ | | | **Clean the libmlert artifacts from the build** |
 | _**libmlert_install**_ | libmlert.so, libmlert.a | $MLE_ROOT/lib/mle/rehearsal | **Install the libmlert library into $MLE_ROOT** |
 | _**libmlert_uninstall**_ | | | **Uninstall the libmlert library from $MLE_ROOT** |
+
+### runtime Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**libmlert**_ | libmlert.so, libmlert.a | $MLE_HOME/Core/mlert/linux/runtime/libmlert/.libs | **Build the libmlert library** |
+| _**libmlert_clean**_ | | | **Clean the libmlert artifacts from the build** |
+| _**libmlert_install**_ | libmlert.so, libmlert.a | $MLE_ROOT/lib/mle/runtime | **Install the libmlert library into $MLE_ROOT** |
+| _**libmlert_uninstall**_ | | | **Uninstall the libmlert library from $MLE_ROOT** |
+
+### inventor Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**libmlert**_ | libmlert.so, libmlert.a | $MLE_HOME/Core/mlert/linux/inventor/libmlert/.libs | **Build the libmlert library** |
+| _**libmlert_clean**_ | | | **Clean the libmlert artifacts from the build** |
+| _**libmlert_install**_ | libmlert.so, libmlert.a | $MLE_ROOT/lib/mle/inventor | **Install the libmlert library into $MLE_ROOT** |
+| _**libmlert_uninstall**_ | | | **Uninstall the libmlert library from $MLE_ROOT** |
