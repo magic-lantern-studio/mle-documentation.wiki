@@ -21,6 +21,10 @@ This page encapsulates the build targets for the Linux platform. The top-level M
       * [dumpscene Targets](#dumpscene-targets)
       * [dumpmedia Targets](#dumpmedia-targets)
       * [dumpdpp Targets](#dumpdpp-targets)
+    * [Targets for the Runtime Engine components](#targets-for-the-runtime-engine-components)
+      * [rehearsal Targets](#rehearsal-targets)
+      * [runtime Targets](#runtime-targets)
+      * [inventor Targets](#inventor-targets)
 
 -----
 # Make Instructions
@@ -205,3 +209,14 @@ The following targets are available:
 | _**dumpdpp_clean**_ | | | **Clean the dumpdpp artifacts from the build** |
 | _**dumpdpp_install**_ | dumpdpp | $MLE_ROOT/bin | **Install the dumpdpp mastering tool into $MLE_ROOT** |
 | _**dumpdpp_uninstall**_ | | | **Uninstall the dumpdpp mastering tool from $MLE_ROOT** |
+
+## Targets for the Runtime Engine components
+
+### rehearsal Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**libmlert**_ | libmlert.so, libmlert.a | $MLE_HOME/Core/mlert/linux/rehearsal/libmlert/.libs | **Build the libmlert library** |
+| _**libmlert_clean**_ | | | **Clean the libmlert artifacts from the build** |
+| _**libmlert_install**_ | libmlert.so, libmlert.a | $MLE_ROOT/lib/mle/rehearsal | **Install the libmlert library into $MLE_ROOT** |
+| _**libmlert_uninstall**_ | | | **Uninstall the libmlert library from $MLE_ROOT** |
