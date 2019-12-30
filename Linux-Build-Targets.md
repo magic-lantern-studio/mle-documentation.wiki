@@ -25,6 +25,12 @@ This page encapsulates the build targets for the Linux platform. The top-level M
       * [rehearsal Targets](#rehearsal-targets)
       * [runtime Targets](#runtime-targets)
       * [inventor Targets](#inventor-targets)
+    * [Targets for the Title components](#targets-for-the-title-components)
+      * [role Targets](#role-targets)
+      * [mediaref Targets](#mediaref-targets)
+      * [set Targets](#set-targets)
+      * [stage Targets](stage-targets)
+      * [actor Targets](#actor-targets)
 
 -----
 # Make Instructions
