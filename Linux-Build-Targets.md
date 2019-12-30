@@ -257,10 +257,13 @@ Currently there is a single Makefile target for building the Magic Lantern roles
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
-| _**roles**_ | libivroles.so, libivroles.a | $MLE_HOME/Parts/roles/inventor/build/linux/libivroles/.libs | **Build the libivroles library** |
-| | Mle2dRole.so, Mle2dRole.a | $MLE_HOME/Parts/roles/inventor/build/linux/Mle2dRole/.libs | **Build the Mle2dRole library** |
+| _**roles**_ | libivroles.so, libivroles.a | $MLE_HOME/Parts/roles/inventor/build/linux/ivroles/.libs | **Build the libivroles library** |
+| | Mle2dRole.so, Mle2dRole.a | $MLE_HOME/Parts/roles/inventor/build/linux/MleIv2dRole/.libs | **Build the Mle2dRole library** |
+| | Mle2dImageRole.so, Mle2dImageRole.a | $MLE_HOME/Parts/roles/inventor/build/linux/MleIv2dImageRole/.libs | **Build the Mle2dImageRole library** |
+| | Mle3dRole.so, Mle3dRole.a | $MLE_HOME/Parts/roles/inventor/build/linux/MleIv3dRole/.libs | **Build the Mle3dRole library** |
 | _**roles_clean**_ | | | **Clean the libroles artifacts from the build** |
 | _**roles_install**_ | libivroles.so, libivroles.a | $MLE_ROOT/lib | **Install the libivroles library into $MLE_ROOT** |
+| | Mle2dRole.so, Mle2dRole.a | $MLE_ROOT/lib/mle/inventor | **Install the Mle2dRole library into $MLE_ROOT** |
 | | Mle2dRole.so, Mle2dRole.a | $MLE_ROOT/lib/mle/inventor | **Install the Mle2dRole library into $MLE_ROOT** |
 | _**roles_uninstall**_ | | | **Uninstall the libivroles library from $MLE_ROOT** |
 
