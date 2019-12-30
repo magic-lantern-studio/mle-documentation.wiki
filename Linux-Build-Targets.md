@@ -218,6 +218,8 @@ The following targets are available:
 
 ## Targets for the Runtime Engine components
 
+Currently there is a single Makefile target for building the Magic Lantern Runtime Engine for multiple Magic Lantern mastering targets: _rehearsal_, _inventor_, and _runtime_.
+
 ### rehearsal Targets
 
 | Target | Components | Location | Description |
@@ -244,3 +246,7 @@ The following targets are available:
 | _**libmlert_clean**_ | | | **Clean the libmlert artifacts from the build** |
 | _**libmlert_install**_ | libmlert.so, libmlert.a | $MLE_ROOT/lib/mle/inventor | **Install the libmlert library into $MLE_ROOT** |
 | _**libmlert_uninstall**_ | | | **Uninstall the libmlert library from $MLE_ROOT** |
+
+## Targets for the Title components
+
+### rehearsal Targets
