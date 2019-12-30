@@ -249,4 +249,25 @@ Currently there is a single Makefile target for building the Magic Lantern Runti
 
 ## Targets for the Title components
 
-### rehearsal Targets
+### role Targets
+
+Currently there is a single Makefile target for building the Magic Lantern roles for multiple Magic Lantern mastering targets: _rehearsal_, _inventor_, and _runtime_.
+
+#### inventor Targets
+
+| Target | Components | Location | Description |
+| ---------- | ---------- | ---------- | ---------- |
+| _**roles**_ | libivroles.so, libivroles.a | $MLE_HOME/Parts/roles/inventor/build/linux/libivroles/.libs | **Build the libivroles library** |
+| | Mle2dRole.so, Mle2dRole.a | $MLE_HOME/Parts/roles/inventor/build/linux/Mle2dRole/.libs | **Build the Mle2dRole library** |
+| _**roles_clean**_ | | | **Clean the libroles artifacts from the build** |
+| _**roles_install**_ | libivroles.so, libivroles.a | $MLE_ROOT/lib | **Install the libivroles library into $MLE_ROOT** |
+| | Mle2dRole.so, Mle2dRole.a | $MLE_ROOT/lib/mle/inventor | **Install the Mle2dRole library into $MLE_ROOT** |
+| _**roles_uninstall**_ | | | **Uninstall the libivroles library from $MLE_ROOT** |
+
+### mediaref Targets
+
+### set Targets
+
+### stage Targets
+
+### actor Targets
