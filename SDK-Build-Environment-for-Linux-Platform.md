@@ -508,10 +508,11 @@ These instructions build the Magic Lantern SDK Runtime Engine libraries for the 
 
   * Eclipse Makefile: _"$MLE_HOME/Core/mlert/linux/rehearsal/.project"_
   * Eclipse Makefile: _"$MLE_HOME/Core/mlert/linux/runtime/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Core/mlert/linux/inventor/.project"_
  
 Import the above Eclipse projects by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libmlert* projects.
 
-Build for the Inventor targets. The Rehearsal Player is an Inventor target utilizing the Coin3D implmentation for Inventor. In the Eclipse *ProjectExplorer*, right-click on the **libmlert-rehearsal** project and select **"Build Project"** from the pop-up menu.
+Build for the Inventor targets. The Rehearsal Player is an Inventor target utilizing the Coin3D implementation for Inventor. In the Eclipse *ProjectExplorer*, right-click on the **libmlert-rehearsal** project and select **"Build Project"** from the pop-up menu.
 
 To install the library, right-click on the **libmlert-rehearsal** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
 
