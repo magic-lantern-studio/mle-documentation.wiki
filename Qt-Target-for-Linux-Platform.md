@@ -31,7 +31,7 @@ chmod +x qt-unified-linux-x64-3.0.2-online.run
 ./qt-unified-linux-x64-3.0.2-online.run
 ~~~~~
 
-Make sure to install the "Desktop Qt 5.8.0 GCC 64bit" kit. The Magic Lantern Qt libraries have only been tested against this version of the Qt SDK.
+Make sure to install the "Desktop Qt 5.12.6 GCC 64bit" kit. The Magic Lantern Qt libraries have only been tested against this version of the Qt SDK.
 
 ### Add Missing Examples
 
@@ -70,14 +70,14 @@ Also, update the Debug and Release "Build directory" for each respective project
 
 Build Directory | Description 
 ---------- | ----------
-$(MLE_HOME)/Parts/stages/**qt/build/**build-mleqtstage-Desktop_Qt_5_8_0_GCC_64bit-Debug | qtstage Debug build 
-$(MLE_HOME)/Parts/stages/**qt/build**/build-mleqtstage-Desktop_Qt_5_8_0_GCC_64bit-Release | qtstage Release build
-$(MLE_HOME)/Parts/mediaref/**qt/build**/build-mleqtmref-Desktop_Qt_5_8_0_GCC_64bit-Debug | qtmref Debug build
-$(MLE_HOME)/Parts/mediaref/**qt/build**/build-mleqtmref-Desktop_Qt_5_8_0_GCC_64bit-Release | qtmref Release build
-$(MLE_HOME)/Parts/sets/**qt/build**/build-mleqtset-Desktop_Qt_5_8_0_GCC_64bit-Debug | qtset Debug build
-$(MLE_HOME)/Parts/sets/**qt/build**/build-mleqtset-Desktop_Qt_5_8_0_GCC_64bit-Release | qtset Release build
-$(MLE_HOME)/Parts/roles/**qt/build**/build-mleqtrole-Desktop_Qt_5_8_0_GCC_64bit-Debug | qtrole Debug build
-$(MLE_HOME)/Parts/roles/**qt/build**/build-mleqtrole-Desktop_Qt_5_8_0_GCC_64bit-Release | qtrole Release build
+$(MLE_HOME)/Parts/stages/**qt/build/**build-mleqtstage-Desktop_Qt_5_12_6_GCC_64bit-Debug | qtstage Debug build 
+$(MLE_HOME)/Parts/stages/**qt/build**/build-mleqtstage-Desktop_Qt_5_12_6_GCC_64bit-Release | qtstage Release build
+$(MLE_HOME)/Parts/mediaref/**qt/build**/build-mleqtmref-Desktop_Qt_5_12_6_GCC_64bit-Debug | qtmref Debug build
+$(MLE_HOME)/Parts/mediaref/**qt/build**/build-mleqtmref-Desktop_Qt_5_12_6_GCC_64bit-Release | qtmref Release build
+$(MLE_HOME)/Parts/sets/**qt/build**/build-mleqtset-Desktop_Qt_5_12_6_GCC_64bit-Debug | qtset Debug build
+$(MLE_HOME)/Parts/sets/**qt/build**/build-mleqtset-Desktop_Qt_5_12_6_GCC_64bit-Release | qtset Release build
+$(MLE_HOME)/Parts/roles/**qt/build**/build-mleqtrole-Desktop_Qt_5_12_6_GCC_64bit-Debug | qtrole Debug build
+$(MLE_HOME)/Parts/roles/**qt/build**/build-mleqtrole-Desktop_Qt_5_12_6_GCC_64bit-Release | qtrole Release build
 
 ### Batch Build Instructions for Qt
 The batch Makefile depends that the libraries have been configured with the above kit and Debug/Release paths.
@@ -95,7 +95,7 @@ To build the libqtstage library in batch mode, do the following:
 1. cd $MLE_HOME/build/linux
 2. make qtstage_install
 
-The build artifacts will be located in **$(MLE_HOME)/Parts/stages/qt/build/build-mleqtstage-Desktop_Qt_5_8_0_GCC_64bit-Debug**.
+The build artifacts will be located in **$(MLE_HOME)/Parts/stages/qt/build/build-mleqtstage-Desktop_Qt_5_12_6_GCC_64bit-Debug**.
 
 The library will be installed to *$MLE_ROOT/lib/libqtstage.so*.
 
@@ -105,7 +105,7 @@ To build the Qt Media Reference library, libgtmref, do the following:
 1.  cd $MLE_HOME/build/linux
 2.  make qtmref_install
 
-The build artifacts will be located in **$(MLE_HOME)/Parts/mediaref/qt/build/build-mleqtmref-Desktop_Qt_5_8_0_GCC_64bit-Debug**.
+The build artifacts will be located in **$(MLE_HOME)/Parts/mediaref/qt/build/build-mleqtmref-Desktop_Qt_5_12_6_GCC_64bit-Debug**.
 
 The library will be installed to *$MLE_ROOT/lib/libqtmref.so*.
 
@@ -115,7 +115,7 @@ To build the Qt Set library, libqtset, do the following:
 1. cd $MLE_HOME/build/linux
 2. make qtset_install
 
-The build artifacts will be located in **$(MLE_HOME)/Parts/sets/qt/build/build-mleqtset-Desktop_Qt_5_8_0_GCC_64bit-Debug**.
+The build artifacts will be located in **$(MLE_HOME)/Parts/sets/qt/build/build-mleqtset-Desktop_Qt_5_12_6_GCC_64bit-Debug**.
 
 The library will be installed to *$MLE_ROOT/lib/libqtset.so*.
 
@@ -125,6 +125,6 @@ To buid the libqtrole library in batch mode, do the following:
 1. cd $MLE_HOME/build/linux
 2. make qtrole_install
 
-The build artifacts will be located in **$(MLE_HOME)/Parts/roles/qt/build/build-mleqtrole-Desktop_Qt_5_8_0_GCC_64bit-Debug**.
+The build artifacts will be located in **$(MLE_HOME)/Parts/roles/qt/build/build-mleqtrole-Desktop_Qt_5_12_6_GCC_64bit-Debug**.
 
 The library will be installed to *$MLE_ROOT/lib/libqtrole.so*.
