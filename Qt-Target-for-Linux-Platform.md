@@ -64,13 +64,13 @@ qtmref | $MLE_HOME/Parts/mediaref/qt/mleqtmref.pro | Qt Media References
 qtset | $MLE_HOME/Parts/sets/qt/mleqtset.pro | Qt Sets
 qtrole | $MLE_HOME/Parts/roles/qt/mleqtrole.pro | Qt Roles
 
-Note that the "<project>.pro.user" files are not tracked by the source code repository. Therefore, these files must be configured the first time that Qt Creator is used. For each of the above projects, enable the "Desktop Qt 5.8.0 GCC 64bit" kit. This can be done in the "Projects" tab under the "Build & Run" dialog on the left-hand side of the tab.
+Note that the "<project>.pro.user" files are not tracked by the source code repository. Therefore, these files must be configured the first time that Qt Creator is used. For each of the above projects, enable the "Desktop Qt 5.12.6 GCC 64bit" kit. This can be done in the "Projects" tab under the "Build & Run" dialog on the left-hand side of the tab.
 
 Also, update the Debug and Release "Build directory" for each respective project to
 
 Build Directory | Description 
 ---------- | ----------
-$(MLE_HOME)/Parts/stages/**qt/build/**build-mleqtstage-Desktop_Qt_5_12_6_GCC_64bit-Debug | qtstage Debug build 
+$(MLE_HOME)/Parts/stages/**qt/build**/build-mleqtstage-Desktop_Qt_5_12_6_GCC_64bit-Debug | qtstage Debug build 
 $(MLE_HOME)/Parts/stages/**qt/build**/build-mleqtstage-Desktop_Qt_5_12_6_GCC_64bit-Release | qtstage Release build
 $(MLE_HOME)/Parts/mediaref/**qt/build**/build-mleqtmref-Desktop_Qt_5_12_6_GCC_64bit-Debug | qtmref Debug build
 $(MLE_HOME)/Parts/mediaref/**qt/build**/build-mleqtmref-Desktop_Qt_5_12_6_GCC_64bit-Release | qtmref Release build
