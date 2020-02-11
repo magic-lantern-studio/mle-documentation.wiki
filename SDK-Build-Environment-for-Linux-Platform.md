@@ -593,24 +593,28 @@ Use the following instructions to build the properties libraries in batch mode (
 
 ### **Build the Magic Lantern SDK Roles**
 
-These instructions build the Magic Lantern Roles for the Inventor (Rehearsal) platform.
+These instructions build the Magic Lantern Roles for the Inventor platform. There are three targets for the Inventor components:
 
-  * Eclipse Makefile: _"$MLE_HOME/Parts/roles/inventor/build/linux/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Parts/roles/inventor/build/linux/ivrole-rehearsal.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Parts/roles/inventor/build/linux/ivrole-inventor.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Parts/roles/inventor/build/linux/ivrole-runtime.project"_
 
-Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
+#### **Build the ivrole-rehearsal Project**
 
-In the Eclipse *ProjectExplorer*, right-click on the **MleIvRoles** project and select **"Build Project"** from the pop-up menu.
+Import the above Eclipse ivrole-rehearsal project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
+
+In the Eclipse *ProjectExplorer*, right-click on the **ivrole-rehearsal** project and select **"Build Project"** from the pop-up menu.
   
 The library components that are built include 
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**libivroles.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern Studio SDK (Debug) 
-_**libivroles.so**_ |  _"$MLE_ROOT/lib"_ | Magic Lantern Studio SDK (Debug) 
-_**MleIv2dRole.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern Studio 2D Role for Inventor target (Debug) 
-_**MleIv2dRole.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern Studio 2D Role for Inventor target (Debug) 
-_**MleIv3dRole.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern Studio 3D Role for Inventor target (Debug) 
-_**MleIv3dRole.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern Studio 3D Role for Inventor target (Debug) 
+_**libivroles.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio SDK (Debug) 
+_**libivroles.so**_ |  _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio SDK (Debug) 
+_**MleIv2dRole.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 2D Role for Inventor target (Debug) 
+_**MleIv2dRole.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 2D Role for Inventor target (Debug) 
+_**MleIv3dRole.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 3D Role for Inventor target (Debug) 
+_**MleIv3dRole.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 3D Role for Inventor target (Debug) 
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
 
