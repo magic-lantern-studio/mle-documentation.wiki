@@ -601,7 +601,7 @@ These instructions build the Magic Lantern Roles for the Inventor platform. Ther
 
 #### **Build the ivrole-rehearsal Project**
 
-Import the above Eclipse ivrole-rehearsal project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
+Import the above Eclipse _ivrole-rehearsal_ project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
 
 In the Eclipse *ProjectExplorer*, right-click on the **ivrole-rehearsal** project and select **"Build Project"** from the pop-up menu.
   
@@ -620,7 +620,7 @@ where MLE_ROOT is currently _/opt/MagicLantern_.
 
 #### **Build the ivrole-inventor Project**
 
-Import the above Eclipse ivrole-inventor project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
+Import the above Eclipse _ivrole-inventor_ project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
 
 In the Eclipse *ProjectExplorer*, right-click on the **ivrole-inventor** project and select **"Build Project"** from the pop-up menu.
   
@@ -639,7 +639,7 @@ where MLE_ROOT is currently _/opt/MagicLantern_.
 
 #### **Build the ivrole-runtime Project**
 
-Import the above Eclipse ivrole-runtime project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
+Import the above Eclipse _ivrole-runtime_ project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
 
 In the Eclipse *ProjectExplorer*, right-click on the **ivrole-runtime** project and select **"Build Project"** from the pop-up menu.
   
@@ -667,20 +667,54 @@ Use the following instructions to build the roles libraries in batch mode (witho
 
 ### **Build the Magic Lantern SDK Sets**
 
-These instructions build the Magic Lantern Sets for the Inventor (Rehearsal) platform.
+These instructions build the Magic Lantern Sets for the Inventor platform. There are three targets for the Inventor targer:
 
-  * Eclipse Makefile: _"$MLE_HOME/Parts/sets/inventor/linux/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Parts/sets/inventor/build/ivset-rehearsal.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Parts/sets/inventor/build/ivset-inventor.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Parts/sets/inventor/build/ivset-runtime.project"_
 
-Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
+#### **Build the ivset-rehearsal Project**
 
-In the Eclipse *ProjectExplorer*, right-click on the **MleIvSets** project and select **"Build Project"** from the pop-up menu.
+Import the above Eclipse _ivset-rehearsal_ project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
+
+In the Eclipse *ProjectExplorer*, right-click on the **ivset-rehearsal** project and select **"Build Project"** from the pop-up menu.
   
 The library components that are built include 
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**MleIvSet.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern Studio Set for Inventor target (Debug) 
-_**MleIvSet.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern Studio Set for Inventor target (Debug) 
+_**MleIvSet.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Inventor target (Debug) 
+_**MleIvSet.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Inventor target (Debug) 
+
+where MLE_ROOT is currently _/opt/MagicLantern_.
+
+#### **Build the ivset-inventor Project**
+
+Import the above Eclipse _ivset-inventor_ project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
+
+In the Eclipse *ProjectExplorer*, right-click on the **ivset-inventor** project and select **"Build Project"** from the pop-up menu.
+  
+The library components that are built include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**MleIvSet.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern Studio Set for Inventor target (Debug) 
+_**MleIvSet.so**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern Studio Set for Inventor target (Debug) 
+
+where MLE_ROOT is currently _/opt/MagicLantern_.
+
+#### **Build the ivset-runtime Project**
+
+Import the above Eclipse _ivset-runtime_ project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
+
+In the Eclipse *ProjectExplorer*, right-click on the **ivset-runtime** project and select **"Build Project"** from the pop-up menu.
+  
+The library components that are built include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**MleIvSet.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern Studio Set for Inventor target (Debug) 
+_**MleIvSet.so**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern Studio Set for Inventor target (Debug) 
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
 
