@@ -865,24 +865,66 @@ Use the following instructions to build the stages libraries in batch mode (with
 
 ### **Build the Magic Lantern SDK Actors**
 
-These instructions build the Magic Lantern Actors for the Inventor (Rehearsal) platform.
+These instructions build the Magic Lantern Actors for the Inventor platform. There are three targets for the Inventor components:
 
-  * Eclipse Makefile: _"$MLE_HOME/Parts/actors/rehearsal/build/linux/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Parts/actors/inventor/build/linux/ivactor-rehearsal/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Parts/actors/inventor/build/linux/ivactor-inventor/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Parts/actors/inventor/build/linux/ivactor-runtime/.project"_
 
-Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
+#### **Build the ivactor-rehearsal Project**
 
-In the Eclipse *ProjectExplorer*, right-click on the **MleActors** project and select **"Build Project"** from the pop-up menu.
+Import the above Eclipse _ivactor-rehearsal_ project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
+
+In the Eclipse *ProjectExplorer*, right-click on the **ivactor-rehearsal** project and select **"Build Project"** from the pop-up menu.
   
 The library components that are built include 
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**MleEscapeActor.a**_ | _"$MLE_ROOT/lib"_ | Escape Key Actor (Debug) 
-_**MleEscapeActor.so**_ | _"$MLE_ROOT/lib"_ | Escape Key Actor (Debug) 
-_**Mle3dCameraActor.a**_ | _"$MLE_ROOT/lib"_ | 3D Camera Actor (Debug) 
-_**Mle3dCameraActor.so**_ | _"$MLE_ROOT/lib"_ | 3D Camera Actor (Debug) 
-_**Mle2dImageActor.a**_ | _"$MLE_ROOT/lib"_ | Image Actor(Debug) 
-_**Mle2dImageActor.so**_ | _"$MLE_ROOT/lib"_ | Image Actor (Debug) 
+_**MleEscapeActor.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Escape Key Actor (Debug) 
+_**MleEscapeActor.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Escape Key Actor (Debug) 
+_**Mle3dCameraActor.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | 3D Camera Actor (Debug) 
+_**Mle3dCameraActor.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | 3D Camera Actor (Debug) 
+_**Mle2dImageActor.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Image Actor(Debug) 
+_**Mle2dImageActor.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Image Actor (Debug) 
+
+where MLE_ROOT is currently _/opt/MagicLantern_.
+
+#### **Build the ivactor-inventor Project**
+
+Import the above Eclipse _ivactor-inventor_ project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
+
+In the Eclipse *ProjectExplorer*, right-click on the **ivactor-inventor** project and select **"Build Project"** from the pop-up menu.
+  
+The library components that are built include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**MleEscapeActor.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Escape Key Actor (Debug) 
+_**MleEscapeActor.so**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Escape Key Actor (Debug) 
+_**Mle3dCameraActor.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | 3D Camera Actor (Debug) 
+_**Mle3dCameraActor.so**_ | _"$MLE_ROOT/lib/mle/inventor"_ | 3D Camera Actor (Debug) 
+_**Mle2dImageActor.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Image Actor(Debug) 
+_**Mle2dImageActor.so**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Image Actor (Debug) 
+
+where MLE_ROOT is currently _/opt/MagicLantern_.
+
+#### **Build the ivactor-runtime Project**
+
+Import the above Eclipse _ivactor-runtime_ project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
+
+In the Eclipse *ProjectExplorer*, right-click on the **ivactor-runtime** project and select **"Build Project"** from the pop-up menu.
+  
+The library components that are built include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**MleEscapeActor.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Escape Key Actor (Debug) 
+_**MleEscapeActor.so**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Escape Key Actor (Debug) 
+_**Mle3dCameraActor.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | 3D Camera Actor (Debug) 
+_**Mle3dCameraActor.so**_ | _"$MLE_ROOT/lib/mle/runtime"_ | 3D Camera Actor (Debug) 
+_**Mle2dImageActor.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Image Actor(Debug) 
+_**Mle2dImageActor.so**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Image Actor (Debug) 
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
 
