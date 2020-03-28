@@ -36,6 +36,7 @@ Build instructions may be found in the HTML file _doc/html/installation.html_. B
 cd qt-everywhere-opensource-src-4.8.7
 ./configure -prefix $HOME/bin/Qt/4.8.7
 ```
+Type 'o' to use the Open Source Edition.
 
 This will create a build configuration that should install the build artifacts under $HOME/bin/Qt/4.8.7. You can now run:
 
