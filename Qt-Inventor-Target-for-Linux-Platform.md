@@ -26,7 +26,7 @@ cd <workspace>
 tar -xvf qt-everywhere-opensource-src-4.8.7.tar
 ```
 
-<workspace> is the directory where you plan to build the Qt source. The directory, _qt-everywhere-opensource-src-4.8.7_, will be created.
+\<workspace\> is the directory where you plan to build the Qt source. The directory, _qt-everywhere-opensource-src-4.8.7_, will be created.
 
 ## Build Qt 4.8.7 SDK
 
