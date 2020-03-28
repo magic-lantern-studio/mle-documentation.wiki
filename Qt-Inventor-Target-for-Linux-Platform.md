@@ -4,22 +4,34 @@ This documentation discusses how to set up a Qt Inventor Target for the Ubuntu 1
 
 * [Download Qt](#download_qt)
 * [Install Qt](#install-qt)
+  * [Unpack Qt 4.8.7 SDK](#unpack-qt-4.8.7-sdk)
+  * [Build Qt 4.8.7 SDK](#build-qt-4.8.7-sdk)
 
 # Download Qt
 
-Download the Qt 4.8.7 open source, _qt-everywhere-opensource-src-4.8.7.tar_ package from [here](https://www.qt.io/download). You will need an account with Qt to obtain the open source.
+Download the Qt 4.8.7 open source, _qt-everywhere-opensource-src-4.8.7.tar_, package from [here](https://www.qt.io/download). You will need an account with Qt to obtain the open source.
 
 # Install Qt
 
 You will need to build the Qt 4.8.7 open source first and then install it to known location that can be used by the Qt toolchain.
 
-## Unpack Qt 4.8.7. SDK
+## Unpack Qt 4.8.7 SDK
 
 Unpack the qt-everywhere-opensource-src-4.8.7.tar package by doing the following:
 
 ```
 mkdir <workspace>
-tar -xvf qt-everywhere-opensource-src-4.8.7.tar -C <workpsace>
+cd <workspace>
+tar -xvf qt-everywhere-opensource-src-4.8.7.tar
 ```
 
-<workspace> is the directory where you plan to build the Qt source.
+<workspace> is the directory where you plan to build the Qt source. The directory, _qt-everywhere-opensource-src-4.8.7_, will be created.
+
+## Build Qt 4.8.7 SDK
+
+Build the Qt 4.8.7 SDK by doing the following:
+
+```
+cd qt-everywhere-opensource-src-4.8.7
+./configure
+```
