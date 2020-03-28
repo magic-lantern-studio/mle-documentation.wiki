@@ -4,7 +4,7 @@ This documentation discusses how to set up a Qt Inventor Target for the Ubuntu 1
 
 * [Download Qt](#download_qt)
 * [Install Qt](#install-qt)
-  * [Unpack Qt 4.8.7 SDK](#unpack-qt-4.8.7-sdk)
+  * [Unpack Qt 4.8.7 SDK](#unpack-qt 4.8.7-sdk)
   * [Build Qt 4.8.7 SDK](#build-qt-4.8.7-sdk)
 
 # Download Qt
@@ -29,7 +29,7 @@ tar -xvf qt-everywhere-opensource-src-4.8.7.tar
 
 ## Build Qt 4.8.7 SDK
 
-Build the Qt 4.8.7 SDK by doing the following:
+Build instructions may be found in the HTML file _doc/html/installation.html_. Build the Qt 4.8.7 SDK by doing the following:
 
 ```
 cd qt-everywhere-opensource-src-4.8.7
