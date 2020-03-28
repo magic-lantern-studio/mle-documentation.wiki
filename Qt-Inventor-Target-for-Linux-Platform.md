@@ -1,0 +1,25 @@
+This documentation discusses how to set up a Qt Inventor Target for the Ubuntu 16.04 LTS 64-bit platform. The Qt Inventor Target utilizes the Coin and SoQt libraries from the Coin3D platform. Note that the SoQt library is still dependent on Qt version 4.8.7 and is not compatible with Qt version 5.3.1.
+
+# Table of Contents
+
+* [Download Qt](#download_qt)
+* [Install Qt](#install-qt)
+
+# Download Qt
+
+Download the Qt 4.8.7 open source, _qt-everywhere-opensource-src-4.8.7.tar_ package from [here](https://www.qt.io/download). You will need an account with Qt to obtain the open source.
+
+# Install Qt
+
+You will need to build the Qt 4.8.7 open source first and then install it to known location that can be used by the Qt toolchain.
+
+## Unpack Qt 4.8.7. SDK
+
+Unpack the qt-everywhere-opensource-src-4.8.7.tar package by doing the following:
+
+```
+mkdir <workspace>
+tar -xvf qt-everywhere-opensource-src-4.8.7.tar -C <workpsace>
+```
+
+<workspace> is the directory where you plan to build the Qt source.
