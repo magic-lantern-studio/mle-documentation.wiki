@@ -62,8 +62,8 @@ make install
 
 Coin and SoQt are requirements for building and running the Rehearsal Player on a Linux platform. Instructions for building these dependencies can be found at
 
-Coin: https://github.com/magic-lantern-studio/mle-coin3d/wiki/Coin3D-Build-Instructions-For-Linux
-SoQt: https://github.com/magic-lantern-studio/mle-SoQt/wiki/Coin3D-SoQt-Build-Instructions-For-Linux
+Coin: [Coin3D Build Instructions For Linux](https://github.com/magic-lantern-studio/mle-coin3d/wiki/Coin3D-Build-Instructions-For-Linux)
+SoQt: [Coin3D SoQt Build Instructions For Linux](https://github.com/magic-lantern-studio/mle-SoQt/wiki/Coin3D-SoQt-Build-Instructions-For-Linux)
 
 # Build Generic Linux Modules
 
