@@ -8,8 +8,7 @@ This documentation discusses how to set up a Qt Inventor Target for the Ubuntu 1
     * [Unpack Qt 4.8.7 SDK](#unpack-qt-487-sdk)
     * [Build Qt 4.8.7 SDK](#build-qt-487-sdk)
     * [Install Qt 4.8.7 SDK](#install-qt-487-sdk)
-* [Install Coin](#install-coin)
-* [Install SoQt](#install-soqt)
+* [Install Coin 3D](#install-coin-3d)
 * [Build Generic Linux Modules](#build-generic-linux-modules)
 * [Build Qt Target Parts](#build-qt-target-parts)
 
@@ -59,9 +58,12 @@ Install the SDK by using:
 make install
 ```
 
-# Install Coin
+# Install Coin 3D
 
-# Install SoQt
+Coin and SoQt are requirements for building and running the Rehearsal Player on a Linux platform. Instructions for building these dependencies can be found at
+
+Coin 3D: https://github.com/coin3d/mle-coin3d/wiki/Coin3D-Build-Instructions-For-Linux
+SoQt: https://github.com/coin3d/mle-SoQt/wiki/SoQt-Build-Environment.
 
 # Build Generic Linux Modules
 
