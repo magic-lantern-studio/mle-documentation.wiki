@@ -218,11 +218,10 @@ TCL is a requirement for the Magic Lantern mastering tools.
 
 ### **Install Coin 3D**
 
-Coin 3D and SoXt are requirements for building and running the Rehearsal Player on a Linux platform. Instructions for building these dependencies can be found at
+Coin and SoXt are requirements for building and running the Rehearsal Player on a Linux platform. Instructions for building these dependencies can be found at
 
-* Coin 3D: https://github.com/coin3d/mle-coin3d/wiki/Coin3D-Build-Instructions-For-Linux
-* SoXt: https://github.com/coin3d/mle-SoXt/wiki/SoXt-Build-Environment
-* SoQt: Coming soon (an option to SoXt).
+* Coin v3.1.3: [Coin3D Build Instructions For Linux](https://github.com/magic-lantern-studio/mle-coin3d/wiki/Coin3D-Build-Instructions-For-Linux)
+* SoXt v1.5.0: [SoXt Build Instructions](https://github.com/magic-lantern-studio/mle-SoXt/wiki/SoXt-Build-Environment)
 
 * * *
 
