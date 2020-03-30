@@ -2,12 +2,16 @@ This documentation discusses how to set up a Qt Inventor Target for the Ubuntu 1
 
 # Table of Contents
 
-* [Install Qt](#install_qt)
-  * [Download Qt](#download_qt)
+* [Install Qt](#install-qt)
+  * [Download Qt](#download-qt)
   * [Build Qt](#build-qt)
     * [Unpack Qt 4.8.7 SDK](#unpack-qt-487-sdk)
     * [Build Qt 4.8.7 SDK](#build-qt-487-sdk)
     * [Install Qt 4.8.7 SDK](#install-qt-487-sdk)
+* [Install Coin](#install-coin)
+* [Install SoQt](#install-soqt)
+* [Build Generic Linux Modules](#build-generic-linux-modules)
+* [Build Qt Target Parts](#build-qt-target-parts)
 
 # Install Qt
 
@@ -55,6 +59,10 @@ Install the SDK by using:
 make install
 ```
 
-# Install Coin 3.3.1
+# Install Coin
 
-# Install SoQt v1.1.5
+# Install SoQt
+
+# Build Generic Linux Modules
+
+# Build Qt Target Parts
