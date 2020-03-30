@@ -2,21 +2,24 @@ This documentation discusses how to set up a Qt Inventor Target for the Ubuntu 1
 
 # Table of Contents
 
-* [Download Qt](#download_qt)
-* [Install Qt](#install-qt)
-  * [Unpack Qt 4.8.7 SDK](#unpack-qt-487-sdk)
-  * [Build Qt 4.8.7 SDK](#build-qt-487-sdk)
-  * [Install Qt 4.8.7 SDK](#install-qt-487-sdk)
-
-# Download Qt
-
-Download the Qt 4.8.7 open source, _qt-everywhere-opensource-src-4.8.7.tar_, package from [here](https://www.qt.io/download). You will need an account with Qt to obtain the open source.
+* [Install Qt](#install_qt)
+  * [Download Qt](#download_qt)
+  * [Build Qt](#build-qt)
+    * [Unpack Qt 4.8.7 SDK](#unpack-qt-487-sdk)
+    * [Build Qt 4.8.7 SDK](#build-qt-487-sdk)
+    * [Install Qt 4.8.7 SDK](#install-qt-487-sdk)
 
 # Install Qt
 
+## Download Qt
+
+Download the Qt 4.8.7 open source, _qt-everywhere-opensource-src-4.8.7.tar_, package from [here](https://www.qt.io/download). You will need an account with Qt to obtain the open source.
+
+## Build Qt
+
 You will need to build the Qt 4.8.7 open source first and then install it to known location that can be used by the Qt toolchain.
 
-## Unpack Qt 4.8.7 SDK
+### Unpack Qt 4.8.7 SDK
 
 Unpack the qt-everywhere-opensource-src-4.8.7.tar package by doing the following:
 
@@ -28,7 +31,7 @@ tar -xvf qt-everywhere-opensource-src-4.8.7.tar
 
 \<workspace\> is the directory where you plan to build the Qt source. The directory, _qt-everywhere-opensource-src-4.8.7_, will be created.
 
-## Build Qt 4.8.7 SDK
+### Build Qt 4.8.7 SDK
 
 Build instructions may be found in the HTML file _doc/html/installation.html_. Build the Qt 4.8.7 SDK by doing the following:
 
@@ -44,7 +47,7 @@ This will create a build configuration that should install the build artifacts u
 make
 ```
 
-## Install Qt 4.8.7 SDK
+### Install Qt 4.8.7 SDK
 
 Install the SDK by using:
 
@@ -52,3 +55,6 @@ Install the SDK by using:
 make install
 ```
 
+# Install Coin 3.3.1
+
+# Install SoQt v1.1.5
