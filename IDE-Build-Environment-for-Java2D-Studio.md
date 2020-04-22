@@ -13,6 +13,9 @@ This page discusses how to build the Magic Lantern IDE for Java Standard Edition
   * [Build the Core _math_ Libraries](#build-the-core-math-libraries)
   * [Build Digital Workprint Reader](#build-digital-workprint-reader)
   * [Build Plugins for Eclipse IDE](#build-plugins-for-eclipse-ide)
+  * [Build Java2D Runtime Engine Libraries](#build-java2d-runtime-engine-libraries)
+  * [Ant Build Environment](#ant-build-environment)
+* [Test Magic Lantern Java2D Studio](#test-magic-lantern-java2d-studio)
 
 * * *
 
