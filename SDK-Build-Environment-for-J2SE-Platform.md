@@ -4,6 +4,8 @@ This page discusses how to build the Magic Lantern SDK for Java Standard Edition
 * [Dependencies](#dependencies)
 * [Assumptions](#assumptions)
 * [Environment Variables](#environment-variables)
+* [Details](#details)
+  * [Eclipse Build Environment](#eclipse-build-environment)
 
 ## Dependencies
 
