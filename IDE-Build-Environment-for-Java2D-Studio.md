@@ -186,7 +186,8 @@ The following visual Studio solution will build the DWP Reader.
 
 The library of components that are built include 
 
-Executable | Directory Location | Component 
+Executable | Directory Location | Component
+---------- | ------------------ | ---------
 **DwpReader.dll** | _"$MLE_HOME\Studio\plugins\com.wizzer.mle.studio.dwp\os\win32\x86"_ | Magic Lantern Digital Workprint Reader (Release) 
 
 #### **Linux Platform Build Instructions**
