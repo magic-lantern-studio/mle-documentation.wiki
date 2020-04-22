@@ -10,6 +10,8 @@ This page discusses how to build the Magic Lantern IDE for Java Standard Edition
 * [Environment Variables](#environment-variables)
 * [Details](#details)
   * [Build the Core _util_ Library for Tools](#build-the-core-util-library-for-tools)
+    * [Windows Platform Build Instructions](#windows-platform-build-instructions)
+    * [Linux Platform Build Instructions](#linux-platform-build-instructions)
   * [Build the Core _math_ Libraries](#build-the-core-math-libraries)
   * [Build Digital Workprint Reader](#build-digital-workprint-reader)
   * [Build Plugins for Eclipse IDE](#build-plugins-for-eclipse-ide)
@@ -116,6 +118,10 @@ Component | Description | Location
 
 ### **Build the Core _util_ Library for Tools**
 
+These libraries are required by the Digital Workprint Reader below.
+
+#### **Windows Platform Build Instructions**
+
 These instructions build the Core util libraries for the Magic Lantern Studio tools. 
   
   * Visual Studio 2010 Solution: _"$MLE_HOME\Core\util\win32\build\msvc10\mleutil.sln"_
@@ -130,8 +136,9 @@ Library | Directory Location | Component
 _**util.lib**_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern Studio (Release) 
 _**utild.lib**_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern Studio (Debug) 
 
-  
-These libraries are required by the Digital Workprint Reader below. 
+#### **Linux Platform Build Instructions**
+
+The instructions for building the Core _util_ library for a Linux platform may be found on the [Build the Core _util_ Library for Tools](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-core-util-library-for-tools) wiki.
 
 * * *
 
