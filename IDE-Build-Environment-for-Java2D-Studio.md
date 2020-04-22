@@ -10,6 +10,9 @@ This page discusses how to build the Magic Lantern IDE for Java Standard Edition
 * [Environment Variables](#environment-variables)
 * [Details](#details)
   * [Build the Core _util_ Library for Tools](#build-the-core-util-library-for-tools)
+  * [Build the Core _math_ Libraries](#build-the-core-math-libraries)
+  * [Build Digital Workprint Reader](#build-digital-workprint-reader)
+  * [Build Plugins for Eclipse IDE](#build-plugins-for-eclipse-ide)
 
 * * *
 
@@ -150,7 +153,7 @@ These libraries are required by the Digital Workprint Reader below.
 
 * * *
 
-### ** Build Digital Workprint Reader**
+### **Build Digital Workprint Reader**
 
 This section describes how to build the native, DWP Reader component used by the Java2D Studio. 
 
