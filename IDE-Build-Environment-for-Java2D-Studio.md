@@ -1,6 +1,15 @@
 This page discusses how to build the Magic Lantern IDE for Java Standard Edition titles using Eclipse and Ant. 
 
-[TOC]
+## Table of Contents
+* [Dependencies](#dependencies)
+  * [Windows Host Development Dependencies](#windows-host-development-dependencies)
+  * [Linux Host Development Dependencies](#linux-host-development-dependencies)
+* [Assumptions](#assumptions)
+  * [Windows Host Development Assumptions](#windows-host-development-assumptions)
+  * [Linux Host Development Assumptions](#linux-host-development-assumptions)
+* [Environment Variables](#environment-variables)
+* [Details](#details)
+  * [Build the Core _util_ Library for Tools](#build-the-core-util-library-for-tools)
 
 * * *
 
