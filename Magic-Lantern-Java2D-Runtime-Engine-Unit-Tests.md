@@ -1,6 +1,7 @@
 This page describes how to build and run the Java2D Runtime Engine Unit tests.
 
-[TOC]
+## Table of Contents
+* [Runtime Engine Unit Tests](#runtime-engine-unit-tests)
 
 ## Runtime Engine Unit Tests
 
