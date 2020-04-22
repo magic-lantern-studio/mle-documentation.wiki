@@ -65,17 +65,17 @@ Linux platform development makes the following assumptions:
 
 ### **_MLE_HOME_ Environment Variable**
 
-Set the variable **MLE_HOME** to reference the home of the Magic Lantern source. This document assumes that it is set to _"M:\Projects\MagicLantern"_ (for Windows) or $HOME/Projects/MagicLantern (for Linux). 
+Set the variable **MLE_HOME** to reference the home of the Magic Lantern source. This document assumes that it is set to _"M:\Projects\MagicLantern"_ (for Windows) or _"$HOME/Projects/MagicLantern"_ (for Linux). 
 
 ### **_MLE_ROOT_ Environment Variable**
 
-Set the variable **MLE_ROOT** to reference the root directory where the Magic Lantern components will be installed. This document assumes that it is set to _"M:/Projects/MagicLantern"_ (for Windows) or /opt/MagicLantern (for Linux). 
+Set the variable **MLE_ROOT** to reference the root directory where the Magic Lantern components will be installed. This document assumes that it is set to _"M:/Projects/MagicLantern"_ (for Windows) or _"/opt/MagicLantern"_ (for Linux). 
 
 Note that this variable uses the UNIX-style path delimiter ('/'). 
 
 ### **_MLE_WORKPRINTS_ Environment Variable**
 
-Set the variable **MLE_WORKPRINTS** to the root directory where Magic Lantern Digital Workprints can be located. This document assumes that it is set to _//M/Projects/MagicLantern_ (for Windows) or $HOME/Projects/MagicLantern (for Linux). 
+Set the variable **MLE_WORKPRINTS** to the root directory where Magic Lantern Digital Workprints can be located. This document assumes that it is set to _//M/Projects/MagicLantern_ (for Windows) or _"$HOME/Projects/MagicLantern"_ (for Linux). 
 
 The Magic Lantern Studio assumes that the Digital Workprints will be located under the _$MLE_WORKPRINTS/workprints_ directory. 
 
