@@ -13,7 +13,11 @@ This page discusses how to build the Magic Lantern IDE for Java Standard Edition
     * [Windows Platform Build Instructions](#windows-platform-build-instructions)
     * [Linux Platform Build Instructions](#linux-platform-build-instructions)
   * [Build the Core _math_ Libraries](#build-the-core-math-libraries)
+    * [Windows Platform Build Instructions](#windows-platform-build-instructions-2)
+    * [Linux Platform Build Instructions](#linux-platform-build-instructions-2)
   * [Build Digital Workprint Reader](#build-digital-workprint-reader)
+    * [Windows Platform Build Instructions](#windows-platform-build-instructions-3)
+    * [Linux Platform Build Instructions](#linux-platform-build-instructions-3)
   * [Build Plugins for Eclipse IDE](#build-plugins-for-eclipse-ide)
   * [Build Java2D Runtime Engine Libraries](#build-java2d-runtime-engine-libraries)
   * [Ant Build Environment](#ant-build-environment)
@@ -122,13 +126,12 @@ These libraries are required by the Digital Workprint Reader below.
 
 #### **Windows Platform Build Instructions**
 
-These instructions build the Core util libraries for the Magic Lantern Studio tools. 
+The following Visual Studio solution will build the Core util libraries for the Magic Lantern Studio tools. 
   
   * Visual Studio 2010 Solution: _"$MLE_HOME\Core\util\win32\build\msvc10\mleutil.sln"_
   * Visual Studio 2005 Solution: _"$MLE_HOME\Core\util\win32\build\msvc8\mleutil.sln"_ (**Deprecated**)
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\Core\util\win32\build\msvc6\MleUtil.dsw"_ (**Obsolete**) 
 
-  
 The library components that are built include 
 
 Library | Directory Location | Component 
@@ -144,13 +147,16 @@ The instructions for building the Core _util_ library for a Linux platform may b
 
 ### **Build the Core _math_ Libraries**
 
-These instructions build the Core math libraries for the Magic Lantern Studio tools. 
+These libraries are required by the Digital Workprint Reader below. 
+
+#### **Windows Platform Build Instructions**
+
+The following Visual Studio solution will build the Core math libraries for the Magic Lantern Studio tools. 
 
   * Visual Studio 2010 Solution: _"$MLE_HOME\Core\math\win32\build\msvc10\mlmath.sln"_
   * Visual Studio 2005 Solution: _"$MLE_HOME\Core\math\win32\build\msvc8\mlmath.sln"_ (**Deprecated**)
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\Core\math\win32\build\msvc6\mlmath.dsw"_ (**Obsolete**) 
 
-  
 The library components that are built for the Magic Lantern Studio include 
 
 Library | Directory Location | Component 
@@ -160,14 +166,19 @@ _**mlmath.lib**_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern Studio (Floating-poin
 _**mlmathd.lib**_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern Studio (Floating-point Debug DLL)
 _**mlmathd.lib**_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern Studio (Floating-point Debug DLL Symbols)
 
-  
-These libraries are required by the Digital Workprint Reader below. 
+#### **Linux Platform Build Instructions**
+
+The instructions for building the Core _math_ library for a Linux platform may be found on the [Build the Core _math_ Library for Tools](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-core-math-libraries) wiki.
 
 * * *
 
 ### **Build Digital Workprint Reader**
 
-This section describes how to build the native, DWP Reader component used by the Java2D Studio. 
+This section describes how to build the native, DWP Reader component used by the Java2D Studio.
+
+#### **Windows Platform Build Instuctions**
+
+The following visual Studio solution will build the DWP Reader.
 
   * Visual Studio 2010 Solution: "_$MLE_HOME\Studio\plugins\com.wizzer.mle.studio.dwp\src\win32\build\msvc10\JavaDWP.sln_"
   * Visual Studio 2005 Solution: "_$MLE_HOME\Studio\plugins\com.wizzer.mle.studio.dwp\src\win32\build\msvc8\JavaDWP.sln_" (**Deprecated**) 
@@ -178,6 +189,9 @@ The library of components that are built include
 Executable | Directory Location | Component 
 **DwpReader.dll** | _"$MLE_HOME\Studio\plugins\com.wizzer.mle.studio.dwp\os\win32\x86"_ | Magic Lantern Digital Workprint Reader (Release) 
 
+#### **Linux Platform Build Instructions**
+
+The instructions for building the DWP Reader library for a Linux platform may be found on the TBD  wiki.
 
 * * *
 
