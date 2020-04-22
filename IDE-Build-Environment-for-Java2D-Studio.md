@@ -253,6 +253,12 @@ Note: Use the "-linux.jardesc" files when building on the Ubuntu Linux developme
 
 This section describes how to use the Ant build scripts to build the Magic Lantern IDE for the J2SE Platform. 
 
+### **Unit Testing**
+
+The following unit tests are available for testing the Java2D Runtime Engine components:
+
+* [[Magic Lantern Java2D Runtime Engine Unit Tests]]
+
 * * *
 
 # **Test Magic Lantern Java2D Studio**
