@@ -7,8 +7,9 @@ This page discusses how to build the Magic Lantern SDK for Java Standard Edition
 * [Details](#details)
   * [Eclipse Build Environment](#eclipse-build-environment)
   * [Construct Jar Packages](#construct-jar-packages)
-    * [Windows Host](#windows-host)
-    * [Linux Host](#linux-host)
+    * [Windows Host](#windows-host-3)
+    * [Linux Host](#linux-host-3)
+    [Ant Build Environment](#ant-build-environment)
 
 ## Dependencies
 
