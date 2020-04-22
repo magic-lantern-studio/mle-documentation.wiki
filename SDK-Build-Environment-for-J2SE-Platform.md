@@ -1,6 +1,9 @@
 This page discusses how to build the Magic Lantern SDK for Java Standard Edition platforms using Eclipse and Ant. 
 
-[TOC]
+## Table of Contents
+* [Dependencies](#dependencies)
+* [Assumptions](#assumptions)
+* [Environment Variables](#environment-variables)
 
 ## Dependencies
 
