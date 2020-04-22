@@ -16,8 +16,8 @@ This page discusses how to build the Magic Lantern IDE for Java Standard Edition
     * [Windows Platform Build Instructions](#windows-platform-build-instructions-1)
     * [Linux Platform Build Instructions](#linux-platform-build-instructions-1)
   * [Build Digital Workprint Reader](#build-digital-workprint-reader)
-    * [Windows Platform Build Instructions](#windows-platform-build-instructions-3)
-    * [Linux Platform Build Instructions](#linux-platform-build-instructions-3)
+    * [Windows Platform Build Instructions](#windows-platform-build-instructions-2)
+    * [Linux Platform Build Instructions](#linux-platform-build-instructions-2)
   * [Build Plugins for Eclipse IDE](#build-plugins-for-eclipse-ide)
   * [Build Java2D Runtime Engine Libraries](#build-java2d-runtime-engine-libraries)
   * [Ant Build Environment](#ant-build-environment)
@@ -176,7 +176,7 @@ The instructions for building the Core _math_ library for a Linux platform may b
 
 This section describes how to build the native, DWP Reader component used by the Java2D Studio.
 
-#### **Windows Platform Build Instuctions**
+#### **Windows Platform Build Instructions**
 
 The following visual Studio solution will build the DWP Reader.
 
