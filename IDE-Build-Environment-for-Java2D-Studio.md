@@ -282,7 +282,7 @@ For each component, do the following:
 The HTML documentation will be generated under the package's _"doc"_ directory.
 
 ~~~~
-Note: you may need to refresh the **"Package Explorer"** view in Eclipse to see the new _"doc"_ directory containing the new HTML documentation.
+Note: you may need to refresh the "Package Explorer" view in Eclipse to see the new "doc" directory containing the new HTML documentation.
 ~~~~
 
 Package | Directory Location | Ant Build File 
