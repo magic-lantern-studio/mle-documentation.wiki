@@ -266,7 +266,9 @@ To build the Java archive, JAR, file for each component, do the following:
   3. Deselect the _"Save the description of this JAR in the workspace"_ button. 
   4. Select the _"Finish"_ button. The corresponding component JAR will be generated and placed in _$MLE_HOME/lib/runtime_. 
 
+~~~~
 Note: Use the "-linux.jardesc" files when building on the Ubuntu Linux development platform.
+~~~~
 
 * * *
 
@@ -297,9 +299,42 @@ Package | Directory Location | Ant Build File
 **com.wizzer.mle.parts.sets** | _$MLE_HOME\Parts\sets\java\com.wizzer.mle.parts.sets\doc_ | _javadoc.xml_, _javadoc-linux.xml_
 **com.wizzer.mle.parts.stages** | _$MLE_HOME\Parts\stages\java\com.wizzer.mle.parts.stages\doc_ | _javadoc.xml_, _javadoc-linux.xml_
 
+#### **Build Java Documentation Jar Packages**
+
+For distribution, the HTML documentation should be archived into Jar files.
+
+The archive of documentation that should be built include 
+
+Package | Directory Location | Jar Description File 
+------- | ------------------ | --------------------
+**com.wizzer.mle.runtime** | _$MLE_HOME\Core\mlert\java\com.wizzer.mle.runtime_ | _mlertdoc.jardesc_, _mlertdoc-linux.jardesc_
+**com.wizzer.mle.math** | _$MLE_HOME\Core\math\java\com.wizzer.mle.math_ | _mlmathdoc.jardesc_, _mlmathdoc-linux.jardesc_
+**com.wizzer.mle.parts** | _$MLE_HOME\Parts\base\java\com.wizzer.mle.parts_ | _partsdoc.jardesc_, _partsdoc-linux.jardesc_
+**com.wizzer.mle.parts.actors** | _$MLE_HOME\Parts\actors\java\com.wizzer.mle.parts.actors_ | _actorsdoc.jardesc_, _actorsdoc-linux.jardesc_
+**com.wizzer.mle.parts.mrefs** | _$MLE_HOME\Parts\mrefs\java\com.wizzer.mle.parts.mrefs_ | _mrefsdoc.jardesc_, _mrefsdoc-linux.jardesc_
+**com.wizzer.mle.parts.props** | _$MLE_HOME\Parts\props\java\com.wizzer.mle.parts.props_ | _propsdoc.jardesc_, _propsdoc-linux.jardesc_
+**com.wizzer.mle.parts.roles** | _$MLE_HOME\Parts\roles\java\com.wizzer.mle.parts.roles_ | _rolesdoc.jardesc_, _rolesdoc-linux.jardesc_
+**com.wizzer.mle.parts.sets** | _$MLE_HOME\Parts\sets\java\com.wizzer.mle.parts.sets_ | _setsdoc.jardesc_, _setsdoc-linux.jardesc_
+**com.wizzer.mle.parts.stages** | _$MLE_HOME\Parts\stages\java\com.wizzer.mle.parts.stages_ | _stagesdoc.jardesc_, _stagesdoc-linux.jardesc_
+
+To build the Java documentation archive file for each component, do the following: 
+
+  1. In Eclipse, open the _Jar Description File_ (e.g. mlmathdoc.jardesc) for the corresponding component by double-clicking on the resource in the **Package Explorer** view. This will bring up the **"JAR Export"** wizard. 
+  2. Select the _"Next&gt;"_ button which will display the **"JAR Packaging Options"** dialog page. 
+  3. Deselect the _"Save the description of this JAR in the workspace"_ button. 
+  4. Select the _"Finish"_ button. The corresponding component JAR will be generated and placed in _$MLE_HOME/lib/runtime_. 
+
+~~~~
+Note: Use the "-linux.jardesc" files when building on the Ubuntu Linux development platform.
+~~~~
+
+* * *
+
 ### **Ant Build Environment**
 
-This section describes how to use the Ant build scripts to build the Magic Lantern IDE for the J2SE Platform. 
+TBD - This section will describe how to use the Ant build scripts to build the Magic Lantern IDE for the J2SE Platform. 
+
+* * *
 
 ### **Unit Testing**
 
