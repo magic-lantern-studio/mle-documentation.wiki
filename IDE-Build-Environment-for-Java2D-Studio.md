@@ -205,7 +205,7 @@ Executable | Directory Location | Component
 ---------- | ------------------ | ---------
 **libDwpReader.so** | _"$MLE_HOME/Studio/DwpReader/linux/DwpReader/libDwpReader/.libs/libDwpReader.so"_ | Magic Lantern Digital Workprint Reader (Debug)
 
-The DSO must then be installed in the **com.wizzer.mle.studio.dwp.reader.linux** plugin. to do this:
+The DSO must then be installed in the **com.wizzer.mle.studio.dwp.reader.linux** plugin. To do this, open up a console terminal and type:
 
 ~~~~~
 $ cd $MLE_HOME/Studio/DwpReader/linux/DwpReader/libDwpReader
