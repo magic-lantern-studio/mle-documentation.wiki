@@ -1,6 +1,11 @@
 This page describes how to set up an Ecipse Run/Debug Configuration for testing the Magic Lantern Java2D Studio IDE from within the Eclipse development environment. 
 
-[TOC]
+## Table of Contents
+* [Create Run Configuration](#create-run-configuration)
+  * [Main Tab Configuration](#main-tab-configuration)
+  * [Arguments Tab Configuration](#arguments-tab-configuration)
+  * [Plugins Tab Configuration](#plugins-tab-configuration)
+  * [Environment Tab Configuration](#environment-tab-configuration)
 
 ## Create Run Configuration
 
