@@ -20,6 +20,7 @@ This page discusses how to build the Magic Lantern IDE for Java Standard Edition
     * [Linux Platform Build Instructions](#linux-platform-build-instructions-2)
   * [Build Plugins for Eclipse IDE](#build-plugins-for-eclipse-ide)
   * [Build Java2D Runtime Engine Libraries](#build-java2d-runtime-engine-libraries)
+  * [Generate Java Documentation](#generate-java-documentation)
   * [Ant Build Environment](#ant-build-environment)
   * [Unit Testing](#unit-testing)
 * [Test Magic Lantern Java2D Studio](#test-magic-lantern-java2d-studio)
@@ -269,7 +270,7 @@ Note: Use the "-linux.jardesc" files when building on the Ubuntu Linux developme
 
 * * *
 
-### ** Generate Java Documentation**
+### **Generate Java Documentation**
 
 This section describes how to generate the Java documentation for the Runtime Engine and title parts.
 
@@ -282,15 +283,15 @@ The HTML documentation will be generated under the package's _"doc"_ directory.
 
 Package | Directory Location | Ant Build File 
 ------- | ------------------ | --------------------
-**com.wizzer.mle.runtime** | _$MLE_HOME\Core\mlert\java\com.wizzer.mle.runtime\doc_ | _javadoc.xml_, _javadoc-linux.xml
-**com.wizzer.mle.math** | _$MLE_HOME\Core\math\java\com.wizzer.mle.math\doc_ | _javadoc.xml_, _javadoc-linux.xml
-**com.wizzer.mle.parts** | _$MLE_HOME\Parts\base\java\com.wizzer.mle.parts\doc_ | _javadoc.xml_, _javadoc-linux.xml
-**com.wizzer.mle.parts.actors** | _$MLE_HOME\Parts\actors\java\com.wizzer.mle.parts.actors\doc_ | _javadoc.xml_, _javadoc-linux.xml
-**com.wizzer.mle.parts.mrefs** | _$MLE_HOME\Parts\mrefs\java\com.wizzer.mle.parts.mrefs\doc_ | _javadoc.xml_, _javadoc-linux.xml
-**com.wizzer.mle.parts.props** | _$MLE_HOME\Parts\props\java\com.wizzer.mle.parts.props\doc_ | _javadoc.xml_, _javadoc-linux.xml
-**com.wizzer.mle.parts.roles** | _$MLE_HOME\Parts\roles\java\com.wizzer.mle.parts.roles\doc_ | _javadoc.xml_, _javadoc-linux.xml
-**com.wizzer.mle.parts.sets** | _$MLE_HOME\Parts\sets\java\com.wizzer.mle.parts.sets\doc_ | _javadoc.xml_, _javadoc-linux.xml
-**com.wizzer.mle.parts.stages** | _$MLE_HOME\Parts\stages\java\com.wizzer.mle.parts.stages\doc_ | _javadoc.xml_, _javadoc-linux.xml
+**com.wizzer.mle.runtime** | _$MLE_HOME\Core\mlert\java\com.wizzer.mle.runtime\doc_ | _javadoc.xml_, _javadoc-linux.xml_
+**com.wizzer.mle.math** | _$MLE_HOME\Core\math\java\com.wizzer.mle.math\doc_ | _javadoc.xml_, _javadoc-linux.xml_
+**com.wizzer.mle.parts** | _$MLE_HOME\Parts\base\java\com.wizzer.mle.parts\doc_ | _javadoc.xml_, _javadoc-linux.xml_
+**com.wizzer.mle.parts.actors** | _$MLE_HOME\Parts\actors\java\com.wizzer.mle.parts.actors\doc_ | _javadoc.xml_, _javadoc-linux.xml_
+**com.wizzer.mle.parts.mrefs** | _$MLE_HOME\Parts\mrefs\java\com.wizzer.mle.parts.mrefs\doc_ | _javadoc.xml_, _javadoc-linux.xml_
+**com.wizzer.mle.parts.props** | _$MLE_HOME\Parts\props\java\com.wizzer.mle.parts.props\doc_ | _javadoc.xml_, _javadoc-linux.xml_
+**com.wizzer.mle.parts.roles** | _$MLE_HOME\Parts\roles\java\com.wizzer.mle.parts.roles\doc_ | _javadoc.xml_, _javadoc-linux.xml_
+**com.wizzer.mle.parts.sets** | _$MLE_HOME\Parts\sets\java\com.wizzer.mle.parts.sets\doc_ | _javadoc.xml_, _javadoc-linux.xml_
+**com.wizzer.mle.parts.stages** | _$MLE_HOME\Parts\stages\java\com.wizzer.mle.parts.stages\doc_ | _javadoc.xml_, _javadoc-linux.xml_
 
 ### **Ant Build Environment**
 
