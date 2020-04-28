@@ -21,6 +21,7 @@ This page discusses how to build the Magic Lantern IDE for Java Standard Edition
   * [Build Plugins for Eclipse IDE](#build-plugins-for-eclipse-ide)
   * [Build Java2D Runtime Engine Libraries](#build-java2d-runtime-engine-libraries)
   * [Generate Java Documentation](#generate-java-documentation)
+    * [Build Java Documentation Jar Packages](#build-java-documentation-jar-packages)
   * [Ant Build Environment](#ant-build-environment)
   * [Unit Testing](#unit-testing)
 * [Test Magic Lantern Java2D Studio](#test-magic-lantern-java2d-studio)
