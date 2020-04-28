@@ -179,7 +179,7 @@ This section describes how to build the native, DWP Reader component used by the
 
 #### **Windows Platform Build Instructions**
 
-The following visual Studio solution will build the DWP Reader.
+The following Visual Studio solution will build the DWP Reader.
 
   * Visual Studio 2010 Solution: "_$MLE_HOME\Studio\plugins\com.wizzer.mle.studio.dwp\src\win32\build\msvc10\JavaDWP.sln_"
   * Visual Studio 2005 Solution: "_$MLE_HOME\Studio\plugins\com.wizzer.mle.studio.dwp\src\win32\build\msvc8\JavaDWP.sln_" (**Deprecated**) 
@@ -193,7 +193,26 @@ Executable | Directory Location | Component
 
 #### **Linux Platform Build Instructions**
 
-The instructions for building the DWP Reader library for a Linux platform may be found on the TBD  wiki.
+Use these instructions for building the DWP Reader library for the Linux platform.
+
+Import the Eclipse _DwpReader_ project by selecting **"File->Import..."**. This will bring up a _Import_ dialog where you can choose **"Existing Projects into Workspace"** under the **"General"** tree item. Select **"Next>"** button to continue and browse to the _"$MLE_HOME/Studio/DwpReader/linux/DwpReader"_ linux project.
+
+In the Eclipse _ProjectExplorer_, right-click on the _DwpReader_ project and select **"Build Project"** from the pop-up menu.
+
+The library of components that are built include 
+
+Executable | Directory Location | Component
+---------- | ------------------ | ---------
+**libDwpReader.so** | _"$MLE_HOME/Studio/DwpReader/linux/DwpReader/libDwpReader/.libs/libDwpReader.so"_ | Magic Lantern Digital Workprint Reader (Debug)
+
+The DSO must then be installed in the **com.wizzer.mle.studio.dwp.reader.linux** plugin. to do this:
+
+~~~~~
+$ cd $MLE_HOME/Studio/DwpReader/linux/DwpReader/libDwpReader
+$ make install_plugin
+~~~~~
+
+_libDwpReader.so_ will be installed into the _"$MLE_HOME/Studio/plugins/com.wizzer.mle.studio.dwp.reader.linux/os/linux/x86_64"_ directory.
 
 * * *
 
