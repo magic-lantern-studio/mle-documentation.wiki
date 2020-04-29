@@ -19,6 +19,7 @@ This page discusses how to build the Magic Lantern IDE for Java Standard Edition
     * [Windows Platform Build Instructions](#windows-platform-build-instructions-2)
     * [Linux Platform Build Instructions](#linux-platform-build-instructions-2)
   * [Build Plugins for Eclipse IDE](#build-plugins-for-eclipse-ide)
+    * [Build codegen Library](#build-codegen-library)
   * [Build Java2D Runtime Engine Libraries](#build-java2d-runtime-engine-libraries)
   * [Generate Java Documentation](#generate-java-documentation)
     * [Build Java Documentation Jar Packages](#build-java-documentation-jar-packages)
@@ -238,6 +239,25 @@ After importing the studio plugins, the Eclipse "Package Explorer" should look l
 [[https://github.com/magic-lantern-studio/mle-documentation/blob/master/images/MagicLanternJava2dStudioEclipsePackageExplorer.png|Eclipse Package Explorer]]
 
 Figure 1: Eclipse Package Explorer
+
+##### **Build codegen Library**
+
+The codegen JAR library needs to be built
+
+Library | Component | Directory Location | Jar Description File 
+------- | --------- | ------------------ | --------------------
+**com.wizzer.mle.codegen** | Code Generation Library | _$(MLE_HOME)\tools\java\com.wizzer.mle.codegen_ | _codegen.jardesc_, _codegen-linux.jardesc_
+
+To build the Java archive, JAR, file for this component, do the following: 
+
+  1. In Eclipse, open the _Jar Description File_ (e.g. codegen.jardesc) for the corresponding component by double-clicking on the resource in the **Package Explorer** view. This will bring up the **"JAR Export"** wizard. 
+  2. Select the _"Next&gt;"_ button which will display the **"JAR Packaging Options"** dialog page. 
+  3. Deselect the _"Save the description of this JAR in the workspace"_ button. 
+  4. Select the _"Finish"_ button. The corresponding component JAR will be generated and placed in _$MLE_HOME/lib/tools. 
+
+~~~~
+Note: Use the "-linux.jardesc" files when building on the Ubuntu Linux development platform.
+~~~~
 
 * * *
 
