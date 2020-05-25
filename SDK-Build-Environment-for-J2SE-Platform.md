@@ -14,8 +14,6 @@ This page discusses how to build the Magic Lantern SDK for Java Standard Edition
     * [Linux Host](#linux-host-3)
   * [Ant Build Environment](#ant-build-environment)
 
-* * *
-
 ## Dependencies
 
 This section identifies dependencies for building the Magic Lantern SDK. 
@@ -24,7 +22,6 @@ This section identifies dependencies for building the Magic Lantern SDK.
   2. Apache Ant, version 1.10.5 
   3. Oracle Java Development Kit (JDK), version 1.8.0_221 
 
-* * *
 ## Assumptions
 
 These instructions assume the following 
@@ -34,7 +31,6 @@ These instructions assume the following
   * You already know how to use the Eclipse IDE 
   * You already know how to create and use Ant build scripts 
 
-* * *
 ## Environment Variables
 
 ### **_MLE_HOME_ Environment Variable**
@@ -72,8 +68,6 @@ Note that this variable uses a canonical path style for the drive (i.e. //M/).
 
 Set the variable **MLE_WORKPRINTS** to the root directory where Magic Lantern Digital Workprints can be located. This document assumes that it is set to _$HOME/projects/MagicLantern_. 
 
-* * *
-
 ## Details
 
 This section discusses how to build the Magic Lantern SDK components targeting the Java Standard Edition (J2SE) platform. The Magic Lantern SDK is comprised of the following components: 
@@ -102,6 +96,8 @@ TBD
 #### **Linux Host**
 
 Before proceeding, make sure that you have installed and configured the [Common Build Environment for Linux Platform](https://github.com/magic-lantern-studio/mle-documentation/wiki/Common-Build-Environment-for-Linux-Platform).
+
+* * *
 
 ### **Install Eclipse IDE for RCP Developers**
 
