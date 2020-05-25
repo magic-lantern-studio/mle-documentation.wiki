@@ -11,7 +11,7 @@ This page discusses how to build the Magic Lantern SDK for Java Standard Edition
     * [Add SSH key to Github Account](#add-ssh-key-to-github-account)
     * [Retrieve the Source](#retrieve-the-source)
   * Build SDK Source Code
-    * [Eclipse Build Environment](#eclipse-build-environment)
+    * [Build SDK Jars](#build-sdk-jars)
     * [Construct Jar Packages](#construct-jar-packages)
       * [Windows Host](#windows-host-3)
       * [Linux Host](#linux-host-3)
