@@ -3,14 +3,18 @@ This page discusses how to build the Magic Lantern SDK for Java Standard Edition
 ## Table of Contents
 * [Dependencies](#dependencies)
 * [Assumptions](#assumptions)
-* [Install Common Build Environment Dependencies](#install-common-build-environment-dependencies)
 * [Environment Variables](#environment-variables)
+* Setup Build Environment
+  * [Install Common Build Environment Dependencies](#install-common-build-environment-dependencies)
+  * [Install Eclipse IDE for RCP Developers](#install-eclipse-ide-for-rcp_developers)
 * [Details](#details)
   * [Eclipse Build Environment](#eclipse-build-environment)
   * [Construct Jar Packages](#construct-jar-packages)
     * [Windows Host](#windows-host-3)
     * [Linux Host](#linux-host-3)
   * [Ant Build Environment](#ant-build-environment)
+
+* * *
 
 ## Dependencies
 
@@ -20,6 +24,7 @@ This section identifies dependencies for building the Magic Lantern SDK.
   2. Apache Ant, version 1.10.5 
   3. Oracle Java Development Kit (JDK), version 1.8.0_221 
 
+* * *
 ## Assumptions
 
 These instructions assume the following 
@@ -29,6 +34,7 @@ These instructions assume the following
   * You already know how to use the Eclipse IDE 
   * You already know how to create and use Ant build scripts 
 
+* * *
 ## Environment Variables
 
 ### **_MLE_HOME_ Environment Variable**
@@ -66,6 +72,8 @@ Note that this variable uses a canonical path style for the drive (i.e. //M/).
 
 Set the variable **MLE_WORKPRINTS** to the root directory where Magic Lantern Digital Workprints can be located. This document assumes that it is set to _$HOME/projects/MagicLantern_. 
 
+* * *
+
 ## Details
 
 This section discusses how to build the Magic Lantern SDK components targeting the Java Standard Edition (J2SE) platform. The Magic Lantern SDK is comprised of the following components: 
@@ -83,6 +91,8 @@ Component | Description | Location
 **com.wizzer.mle.parts.sets** | The Magic Lantern Core Set Library | _$(MLE_HOME)\Parts\sets\java\com.wizzer.mle.parts.sets_
 **com.wizzer.mle.parts.stages** | The Magic Lantern Core Stage Library | _$(MLE_HOME)\Parts\stages\java\com.wizzer.mle.parts.stages_
 
+* * *
+
 ### **Install Common Build Environment Dependencies**
 
 #### **Windows Host**
@@ -92,6 +102,18 @@ TBD
 #### **Linux Host**
 
 Before proceeding, make sure that you have installed and configured the [Common Build Environment for Linux Platform](https://github.com/magic-lantern-studio/mle-documentation/wiki/Common-Build-Environment-for-Linux-Platform).
+
+### **Install Eclipse IDE for RCP Developers**
+
+The Eclipse development toolchain needs to be installed on the Ubuntu host development platform:
+
+  1. tar -xvzf eclipse-inst-linux64.tar.gz -C ~/bin
+  2. cd ~/bin/eclipse-installer
+  3. ./eclipse-inst
+  4. Choose "Eclipse IDE for C/C++ Developers" from the list of choices in **eclipseinstaller** dialog.
+  5. Modify the configuration parameters in the C/C++ IDE installation page (if desired) and select **INSTALL**.
+
+* * *
 
 ### **Eclipse Build Environment**
 
