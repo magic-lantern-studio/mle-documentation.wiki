@@ -79,7 +79,7 @@ Set the variable **MLE_WORKPRINTS** to the root directory where Magic Lantern Di
 
 ### **_TCL_HOME_ Environment Variable**
 
-#### **_Windows Host**
+#### **Windows Host**
 
 TBD
 
