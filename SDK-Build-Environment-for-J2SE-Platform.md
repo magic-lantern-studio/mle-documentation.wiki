@@ -19,6 +19,7 @@ This page discusses how to build the Magic Lantern SDK for Java Standard Edition
       * [Windows Host](#windows-host-3)
       * [Linux Host](#linux-host-3)
     * [Generate Java Documentation](#generate-java-documentation)
+      * [Build Java Documentation Jar Packages](#build-java-documentation-jar-packages)
     * [Ant Build Environment](#ant-build-environment)
 * [IDE for J2SE 2D Platform](#ide-for-j2se-2d-platform)
 
@@ -233,6 +234,17 @@ For each component, do the following:
   2. Then choose "Run As->Ant Build" to run the XML Ant script.
 
 The HTML documentation will be generated under the package's "doc" directory.
+
+#### **Build Java Documentation Jar Packages**
+
+For distribution, the HTML documentation should be archived into Jar files.
+
+To build the Java documentation archive file for each component, do the following:
+
+  1. In Eclipse, open the Jar Description File (e.g. mlmathdoc.jardesc) for the corresponding component by double-clicking on the resource in the Package Explorer view. This will bring up the "JAR Export" wizard.
+  2. Select the "Next>" button which will display the "JAR Packaging Options" dialog page.
+  3. Deselect the "Save the description of this JAR in the workspace" button.
+  4. Select the "Finish" button. The corresponding component JAR will be generated and placed in $MLE_HOME/lib/runtime.
 
 * * *
 
