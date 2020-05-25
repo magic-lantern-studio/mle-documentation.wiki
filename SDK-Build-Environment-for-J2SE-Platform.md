@@ -20,9 +20,9 @@ This page discusses how to build the Magic Lantern SDK for Java Standard Edition
 This section identifies dependencies for building the Magic Lantern SDK for the J2SE Platform. 
 
   1. Ubuntu 18.04 LTS 64-bit operating system.
-  2. Eclipse IDE for RCP Developers, version 3.5.2
+  2. Eclipse IDE for RCP Developers, version 2020-03-R
       * Instructions assume that the installation directory is ~/bin/eclipse.
-      * The most recent version can be found at http://www.eclipse.org/downloads/.
+      * The most recent version can be found at https://www.eclipse.org/downloads/packages/.
   3. GNU g++ toolchain.
   4. Oracle Java Development Kit (JDK), version 1.8.0_221
   5. Apache Ant toolchain, version 1.10.5
@@ -112,11 +112,8 @@ Before proceeding, make sure that you have installed and configured the [Common 
 
 The Eclipse development toolchain needs to be installed on the Ubuntu host development platform:
 
-  1. tar -xvzf eclipse-inst-linux64.tar.gz -C ~/bin
-  2. cd ~/bin/eclipse-installer
-  3. ./eclipse-inst
-  4. Choose "Eclipse IDE for C/C++ Developers" from the list of choices in **eclipseinstaller** dialog.
-  5. Modify the configuration parameters in the C/C++ IDE installation page (if desired) and select **INSTALL**.
+  1. tar -xvzf eclipse-rcp-2020-03-R-linux-gtk-x86_64.tar.gz -C ~/bin
+  2. ~/bin/eclipse/eclipse
 
 * * *
 
