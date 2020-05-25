@@ -1,4 +1,4 @@
-This page discusses how to build the Magic Lantern SDK for Java Standard Edition platforms using Eclipse and Ant. 
+This page discusses how to build the Magic Lantern SDK for Java Standard Edition platforms using Eclipse and/or Ant. 
 
 ## Table of Contents
 * [Dependencies](#dependencies)
@@ -16,6 +16,7 @@ This page discusses how to build the Magic Lantern SDK for Java Standard Edition
       * [Windows Host](#windows-host-3)
       * [Linux Host](#linux-host-3)
     * [Ant Build Environment](#ant-build-environment)
+* [IDE for J2SE 2D Platform](#ide-for-j2se-2d-platform)
 
 ## Dependencies
 
@@ -175,7 +176,7 @@ By default, Eclipse will build the component when the project is imported.
 
 #### **Windows Host**
 
-The *.jar* files can be constructed by using the Eclispe Jar descriptors provided with the above Eclipse projects.
+The *.jar* files can be constructed by using the Eclipwe Jar descriptors provided with the above Eclipse projects.
 
 Component | Jar Descriptor | Location 
 --------- | ----------- | --------
@@ -191,7 +192,7 @@ Component | Jar Descriptor | Location
 
 #### **Linux Host**
 
-The *.jar* files can be constructed by using the Eclispe Jar descriptors provided with the above Eclipse projects.
+The *.jar* files can be constructed by using the Eclipse Jar descriptors provided with the above Eclipse projects.
 
 Component | Jar Descriptor | Location 
 --------- | ----------- | --------
@@ -205,10 +206,21 @@ Component | Jar Descriptor | Location
 **com.wizzer.mle.parts.sets** | setst-linux.desc | _$HOME/projects/MagicLantern/lib/java/sets.jar_
 **com.wizzer.mle.parts.stages** | stagest-linux.desc | _$HOME/projects/MagicLantern/lib/java/stages.jar_
 
+To build the Java archive, JAR, file for each component, do the following:
+
+  1. In Eclipse, open the Jar Description File (e.g. mlmath.jardesc) for the corresponding component by double-clicking on the resource in the Package Explorer view. This will bring up the "JAR Export" wizard.
+  2. Select the "Next>" button which will display the "JAR Packaging Options" dialog page.
+  3. Deselect the "Save the description of this JAR in the workspace" button.
+  4. Select the "Finish" button. The corresponding component JAR will be generated and placed in $MLE_HOME/lib/runtime.
+
+````
+Note: Use the "-linux.jardesc" files when building on the Ubuntu Linux development platform.
+````
+
 ### **Ant Build Environment**
 
-This section will describe how to use the Ant build scripts to build the Magic Lantern SDK for the J2SE Platform. 
+TBD - This section will describe how to use the Ant build scripts to build the Magic Lantern SDK for the J2SE Platform. 
 
-### **Build Mastering Tools**
+# **IDE for J2SE 2D Platform**
 
-TBD
+Instructions for building the Magic Lantern IDE for J2SE may be found on the [IDE Build Environment for Java2D Studio](https://github.com/magic-lantern-studio/mle-documentation/wiki/IDE-Build-Environment-for-Java2D-Studio) wiki page.
