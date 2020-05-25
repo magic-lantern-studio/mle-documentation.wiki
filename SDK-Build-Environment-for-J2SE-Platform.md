@@ -85,7 +85,7 @@ Component | Description | Location
 
 ### **Install Common Build Environment Dependencies**
 
-#### **Windows Host***
+#### **Windows Host**
 
 TBD
 
