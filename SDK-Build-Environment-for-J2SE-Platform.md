@@ -8,6 +8,8 @@ This page discusses how to build the Magic Lantern SDK for Java Standard Edition
   * Setup Build Environment
     * [Install Common Build Environment Dependencies](#install-common-build-environment-dependencies)
     * [Install Eclipse IDE for RCP Developers](#install-eclipse-ide-for-rcp-developers)
+    * [Add SSH key to Github Account](#add-ssh-key-to-github-account)
+    * [Retrieve the Source](#retrieve-the-source)
   * Build SDK Source Code
     * [Eclipse Build Environment](#eclipse-build-environment)
     * [Construct Jar Packages](#construct-jar-packages)
@@ -124,6 +126,33 @@ The Eclipse development toolchain needs to be installed on the Ubuntu host devel
 
   1. tar -xvzf eclipse-rcp-2020-03-R-linux-gtk-x86_64.tar.gz -C ~/bin
   2. ~/bin/eclipse/eclipse
+
+* * *
+
+### **Add SSH key to Github Account**
+
+The Magic Lantern repositories on Github are configured to use SSH. In order to retrieve the source, you will need to generate an SSH key and install the key in your Github user account. Instructions for doing this step may be found at [Adding a new SSH key to your Github account](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account)
+
+Note that in order to avoid entering your passphrase each time you access a repository, you will want to add the key to your ssh-agent. Instructions for doing this may be found at [Generating a new SSH key and adding it to the ssh-agent](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+
+* * *
+
+### **Retrieve the Source**
+
+Using the Google 'repo' command, retrieve the Magic Lantern source:
+
+~~~~~
+$ mkdir Github-MagicLantern
+$ cd Github-MagicLantern
+$ repo init -u git@github.com:magic-lantern-studio/mle-manifests
+$ repo sync
+~~~~~
+
+After the source code has been retrieved, it is necessary to stage the $MLE_HOME directory. To do this, links will be created from the MLE_HOME directory to the downloaded source located in _Github-MagicLantern_. Run the following script in the Github-MagicLantern directory:
+
+~~~~~
+$ ./mle-core-env/bin/scripts/stagemle.sh 
+~~~~~
 
 * * *
 
