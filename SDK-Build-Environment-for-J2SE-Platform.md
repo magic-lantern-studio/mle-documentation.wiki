@@ -1,4 +1,7 @@
-This page discusses how to build the Magic Lantern SDK for Java Standard Edition platforms using Eclipse and/or Ant. 
+This page discusses how to build the Magic Lantern SDK for Java Standard Edition platforms using Eclipse and/or Ant. The SDK is comprised of the following components:
+* Magic Lantern Java Runtime Engine
+* Magic Lantern Parts (actors, roles, sets, stages, and media references)
+* Magic Lantern Mastering Tools
 
 ## Table of Contents
 * [Dependencies](#dependencies)
@@ -15,6 +18,7 @@ This page discusses how to build the Magic Lantern SDK for Java Standard Edition
     * [Construct Jar Packages](#construct-jar-packages)
       * [Windows Host](#windows-host-3)
       * [Linux Host](#linux-host-3)
+    * [Generate Java Documentation](#generate-java-documentation)
     * [Ant Build Environment](#ant-build-environment)
 * [IDE for J2SE 2D Platform](#ide-for-j2se-2d-platform)
 
@@ -216,6 +220,21 @@ To build the Java archive, JAR, file for each component, do the following:
 ````
 Note: Use the "-linux.jardesc" files when building on the Ubuntu Linux development platform.
 ````
+
+* * *
+
+### Generate Java Documentation
+
+This section describes how to generate the Java documentation for the Runtime Engine and title parts.
+
+For each component, do the following:
+
+  1. In Eclipse, select the **javadoc.xml** (for linux: **javadoc-linux.xm**l) for the corresponding component by right-clicking on the resource in the Package Explorer view.
+  2. Then choose "Run As->Ant Build" to run the XML Ant script.
+
+The HTML documentation will be generated under the package's "doc" directory.
+
+* * *
 
 ### **Ant Build Environment**
 
