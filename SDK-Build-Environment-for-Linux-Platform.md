@@ -7,11 +7,6 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
 * [Details](#details)
   * Setup Build Environment
     * [Common Build Environment](#common-build-environment)
-    * [Set bash Shell](#set-bash-shell)
-    * [Install Git](#install-git)
-    * [Install Toolchain](#install-toolchain)
-    * [Install Java SDK](#install-java-sdk)
-    * [Install Ant](#install-ant)
     * [Install Eclipse IDE for C/C++ Developers](#install-eclipse-ide-for-cc-developers)
     * [Install Active TCL](#install-active-tcl)
     * [Install Coin 3D](#install-coin-3d)
@@ -124,17 +119,6 @@ The Eclipse development toolchain needs to be installed on the Ubuntu host devel
   3. ./eclipse-inst
   4. Choose "Eclipse IDE for C/C++ Developers" from the list of choices in **eclipseinstaller** dialog.
   5. Modify the configuration parameters in the C/C++ IDE installation page (if desired) and select **INSTALL**.
-
-* * *
-
-### **Install Active TCL**
-
-TCL is a requirement for the Magic Lantern mastering tools.
-
-1. tar -xvzf ActiveTcl8.6.4.1.299124-linux-x86_64-threaded.tar.gz -C ~/bin
-2. cd ~/bin/ActiveTcl8.6.4.1.299124-linux-x86_64-threaded
-3. sudo ./install.sh
-4. Follow the instructions in the installation dialogs.
 
 * * *
 
