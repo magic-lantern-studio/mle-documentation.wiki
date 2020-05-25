@@ -85,6 +85,12 @@ Component | Description | Location
 
 ### **Install Common Build Environment Dependencies**
 
+#### **Windows Host***
+
+TBD
+
+#### **Linux Host**
+
 Before proceeding, make sure that you have installed and configured the [Common Build Environment for Linux Platform](https://github.com/magic-lantern-studio/mle-documentation/wiki/Common-Build-Environment-for-Linux-Platform).
 
 ### **Eclipse Build Environment**
