@@ -156,7 +156,7 @@ $ ./mle-core-env/bin/scripts/stagemle.sh
 
 * * *
 
-### **Eclipse Build Environment**
+### **Build SDK Jars**
 
 This section describes how to use Eclipse to build the Magic Lantern SDK for the J2SE Platform. 
 
@@ -208,3 +208,7 @@ Component | Jar Descriptor | Location
 ### **Ant Build Environment**
 
 This section will describe how to use the Ant build scripts to build the Magic Lantern SDK for the J2SE Platform. 
+
+### **Build Mastering Tools**
+
+TBD
