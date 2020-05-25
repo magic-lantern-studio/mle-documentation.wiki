@@ -77,6 +77,16 @@ Note that this variable uses a canonical path style for the drive (i.e. //M/).
 
 Set the variable **MLE_WORKPRINTS** to the root directory where Magic Lantern Digital Workprints can be located. This document assumes that it is set to _$HOME/projects/MagicLantern_. 
 
+### **_TCL_HOME_ Environment Variable**
+
+#### **_Windows Host**
+
+TBD
+
+#### **Linux Host**
+
+Set the TCL_HOME variable to the installation directory for ActiveTcl. For these instructions, use ~/bin/ActiveTcl-8.6.
+
 ## Details
 
 This section discusses how to build the Magic Lantern SDK components targeting the Java Standard Edition (J2SE) platform. The Magic Lantern SDK is comprised of the following components: 
