@@ -183,7 +183,7 @@ Component | Jar Descriptor | Location
 **com.wizzer.mle.math** | mlmath.jardesc | _M:/projects/MagicLantern/lib/runtime/mlert.jar_
 **com.wizzer.mle.parts** | parts.jardesc | _M:/projects/MagicLantern/lib/runtime/parts.jar_
 **com.wizzer.mle.parts.actors** | actors.jardesc | _M:/projects/MagicLantern/lib/runtime/actors.jar_
-**com.wizzer.mle.parts.props** | parts.desc | _M:/projects/MagicLantern/lib/runtime/parts.jar_
+**com.wizzer.mle.parts.props** | props.desc | _M:/projects/MagicLantern/lib/runtime/props.jar_
 **com.wizzer.mle.parts.roles** | roles.desc | _M:/projects/MagicLantern/lib/runtime/roles.jar_
 **com.wizzer.mle.parts.mrefs** | mrefs.desc | _M:/projects/MagicLantern/lib/runtime/mrefs.jar_
 **com.wizzer.mle.parts.sets** | sets.desc | _M:/projects/MagicLantern/lib/runtime/sets.jar_
@@ -196,10 +196,10 @@ The *.jar* files can be constructed by using the Eclispe Jar descriptors provide
 Component | Jar Descriptor | Location 
 --------- | ----------- | --------
 **com.wizzer.mle.runtime** | mlert-linux.jardesc | _$HOME/projects/MagicLantern/lib/java/mlert.jar_
-**com.wizzer.mle.math** | mlmatht-linux.jardesc | _$HOME/projects/MagicLantern/lib/java/mlert.jar_
-**com.wizzer.mle.parts** | partst-linux.jardesc | _$HOME/projects/MagicLantern/lib/java/parts.jar_
+**com.wizzer.mle.math** | mlmath-linux.jardesc | _$HOME/projects/MagicLantern/lib/java/mlert.jar_
+**com.wizzer.mle.parts** | parts-linux.jardesc | _$HOME/projects/MagicLantern/lib/java/parts.jar_
 **com.wizzer.mle.parts.actors** | actorst-linux.jardesc | _$HOME/projects/MagicLantern/lib/java/actors.jar_
-**com.wizzer.mle.parts.props** | partst-linux.desc | _$HOME/projects/MagicLantern/lib/java/parts.jar_
+**com.wizzer.mle.parts.props** | props-linux.desc | _$HOME/projects/MagicLantern/lib/java/props.jar_
 **com.wizzer.mle.parts.roles** | rolest-linux.desc | _$HOME/projects/MagicLantern/lib/java/roles.jar_
 **com.wizzer.mle.parts.mrefs** | mrefst-linux.desc | _$HOME/projects/MagicLantern/lib/java/mrefs.jar_
 **com.wizzer.mle.parts.sets** | setst-linux.desc | _$HOME/projects/MagicLantern/lib/java/sets.jar_
