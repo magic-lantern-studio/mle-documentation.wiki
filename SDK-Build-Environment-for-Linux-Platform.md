@@ -8,7 +8,6 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
   * Setup Build Environment
     * [Common Build Environment](#common-build-environment)
     * [Install Eclipse IDE for C/C++ Developers](#install-eclipse-ide-for-cc-developers)
-    * [Install Active TCL](#install-active-tcl)
     * [Install Coin 3D](#install-coin-3d)
     * [Install FreeImage](#install-freeimage)
     * [Add SSH key to Github Account](#add-ssh-key-to-github-account)
