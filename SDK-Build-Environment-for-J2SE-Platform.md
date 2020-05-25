@@ -3,6 +3,7 @@ This page discusses how to build the Magic Lantern SDK for Java Standard Edition
 ## Table of Contents
 * [Dependencies](#dependencies)
 * [Assumptions](#assumptions)
+* [Install Common Build Environment Dependencies](#install-common-build-environment-dependencies)
 * [Environment Variables](#environment-variables)
 * [Details](#details)
   * [Eclipse Build Environment](#eclipse-build-environment)
@@ -16,8 +17,8 @@ This page discusses how to build the Magic Lantern SDK for Java Standard Edition
 This section identifies dependencies for building the Magic Lantern SDK. 
 
   1. Eclipse for RCP/Plug-in Developers, version 3.5.2 
-  2. Apache Ant, version 1.8.0 
-  3. Oracle Java Development Kit (JDK), version 1.6.0_16 
+  2. Apache Ant, version 1.10.5 
+  3. Oracle Java Development Kit (JDK), version 1.8.0_221 
 
 ## Assumptions
 
@@ -82,6 +83,9 @@ Component | Description | Location
 **com.wizzer.mle.parts.sets** | The Magic Lantern Core Set Library | _$(MLE_HOME)\Parts\sets\java\com.wizzer.mle.parts.sets_
 **com.wizzer.mle.parts.stages** | The Magic Lantern Core Stage Library | _$(MLE_HOME)\Parts\stages\java\com.wizzer.mle.parts.stages_
 
+### **Install Common Build Environment Dependencies**
+
+Before proceeding, make sure that you have installed and configured the [Common Build Environment for Linux Platform](https://github.com/magic-lantern-studio/mle-documentation/wiki/Common-Build-Environment-for-Linux-Platform).
 
 ### **Eclipse Build Environment**
 
