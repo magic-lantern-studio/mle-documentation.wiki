@@ -1,12 +1,16 @@
 This page identifies the common build environment configuration for developing Magic Lantern components on a Linux platform.
 
-# Table of Contents
+## Table of Contents
 * [Set bash Shell](#set-bash-shell)
 * [Install git](#install-git)
+* [Install Toolchain](#install-toolchain)
+* [Install Google repo](#install-google-repo)
+* [Install Java SDK](#install-java-sdk)
+* [Install Ant](#install-ant)
 
 * * *
 
-# **Set bash Shell**
+## **Set bash Shell**
 
 Make sure that __/bin/sh__ is linked to the _bash_ shell. The _dash_ shell default does not work with Magic Lantern scripts.
 
@@ -16,7 +20,7 @@ $ sudo ln -sf bash /bin/sh
 
 * * *
 
-# **Install Git**
+## **Install Git**
 
 Git is used for source code management. To install, use:
 
@@ -26,7 +30,7 @@ $ sudo apt-get install git
 
 * * *
 
-### **Install Toolchain**
+## **Install Toolchain**
 
 The following build toolchain is required:
 
@@ -36,7 +40,7 @@ $ sudo apt-get install build-essential g++ automake autoconf gnu-standards autoc
 
 * * *
 
-### **Install Google repo**
+## **Install Google repo**
 
 The Magic Lantern git repositories are retrieved using the Google 'repo' command. Use the following commands to install 'repo':
 
@@ -49,7 +53,7 @@ $ chmod a+x $HOME/bin/repo
 
 * * *
 
-### **Install Java SDK**
+## **Install Java SDK**
 
 The Java Development Kit is required to run the Eclipse IDE. These instructions may be used to install the JDK on an Ubuntu 14.04 LTS platform.
 
@@ -79,7 +83,7 @@ export PATH=$JAVA_HOME/bin:$PATH
 
 * * *
 
-### **Install Ant**
+## **Install Ant**
 
 Execute the following commands to install ant:
 
