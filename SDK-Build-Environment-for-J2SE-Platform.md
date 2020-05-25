@@ -21,15 +21,15 @@ This section identifies dependencies for building the Magic Lantern SDK for the 
 
   1. Ubuntu 18.04 LTS 64-bit operating system.
   2. Eclipse IDE for RCP Developers (version 3.5.2)
-  Instructions assume that the installation directory is ~/bin/eclipse.
-  The most recent version can be found at http://www.eclipse.org/downloads/.
+      * Instructions assume that the installation directory is ~/bin/eclipse.
+      * The most recent version can be found at http://www.eclipse.org/downloads/.
   3. GNU g++ toolchain.
   4. Oracle Java Development Kit (JDK), version 1.8.0_221
   5. Apache Ant toolchain (version 1.10.5)
   6. Version 8.6.4.1 of ActiveTcl from ActiveState is installed. This build environment has been tested with binary build 299124.
-  Instructions assume that the installation directory is ~/bin/ActiveTcl-8.6.
-  Tcl is required by the mastering process to create a Digital Playprint.
-  The most recent version can be found at http://www.activestate.com/activetcl/downloads
+      * Instructions assume that the installation directory is ~/bin/ActiveTcl-8.6.
+      * Tcl is required by the mastering process to create a Digital Playprint.
+      * The most recent version can be found at http://www.activestate.com/activetcl/downloads
 
 ## Assumptions
 
