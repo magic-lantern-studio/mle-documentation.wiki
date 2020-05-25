@@ -7,7 +7,7 @@ This page discusses how to build the Magic Lantern SDK for Java Standard Edition
 * [Details](#details)
   * Setup Build Environment
     * [Install Common Build Environment Dependencies](#install-common-build-environment-dependencies)
-    * [Install Eclipse IDE for RCP Developers](#install-eclipse-ide-for-rcp_developers)
+    * [Install Eclipse IDE for RCP Developers](#install-eclipse-ide-for-rcp-developers)
   * Build SDK Source Code
     * [Eclipse Build Environment](#eclipse-build-environment)
     * [Construct Jar Packages](#construct-jar-packages)
