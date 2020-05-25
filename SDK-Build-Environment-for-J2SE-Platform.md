@@ -4,15 +4,16 @@ This page discusses how to build the Magic Lantern SDK for Java Standard Edition
 * [Dependencies](#dependencies)
 * [Assumptions](#assumptions)
 * [Environment Variables](#environment-variables)
-* Setup Build Environment
-  * [Install Common Build Environment Dependencies](#install-common-build-environment-dependencies)
-  * [Install Eclipse IDE for RCP Developers](#install-eclipse-ide-for-rcp_developers)
 * [Details](#details)
-  * [Eclipse Build Environment](#eclipse-build-environment)
-  * [Construct Jar Packages](#construct-jar-packages)
-    * [Windows Host](#windows-host-3)
-    * [Linux Host](#linux-host-3)
-  * [Ant Build Environment](#ant-build-environment)
+  * Setup Build Environment
+    * [Install Common Build Environment Dependencies](#install-common-build-environment-dependencies)
+    * [Install Eclipse IDE for RCP Developers](#install-eclipse-ide-for-rcp_developers)
+  * Build Source
+    * [Eclipse Build Environment](#eclipse-build-environment)
+    * [Construct Jar Packages](#construct-jar-packages)
+      * [Windows Host](#windows-host-3)
+      * [Linux Host](#linux-host-3)
+    * [Ant Build Environment](#ant-build-environment)
 
 ## Dependencies
 
