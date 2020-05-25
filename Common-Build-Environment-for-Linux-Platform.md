@@ -96,7 +96,7 @@ $ sudo apt-get install ant-contrib
 
 * * *
 
-### **Install Active TCL**
+## **Install Active TCL**
 
 TCL is a requirement for the Magic Lantern mastering tools.
 
