@@ -7,6 +7,7 @@ This page identifies the common build environment configuration for developing M
 * [Install Google repo](#install-google-repo)
 * [Install Java SDK](#install-java-sdk)
 * [Install Ant](#install-ant)
+* [Install Active TCL](#install-active-tcl)
 
 * * *
 
@@ -92,3 +93,14 @@ $ sudo apt-get update
 $ sudo apt-get install ant
 $ sudo apt-get install ant-contrib
 ~~~~~
+
+* * *
+
+### **Install Active TCL**
+
+TCL is a requirement for the Magic Lantern mastering tools.
+
+1. tar -xvzf ActiveTcl8.6.4.1.299124-linux-x86_64-threaded.tar.gz -C ~/bin
+2. cd ~/bin/ActiveTcl8.6.4.1.299124-linux-x86_64-threaded
+3. sudo ./install.sh
+4. Follow the instructions in the installation dialogs.
