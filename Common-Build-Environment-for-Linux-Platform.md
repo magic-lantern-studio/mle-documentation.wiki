@@ -55,21 +55,21 @@ $ chmod a+x $HOME/bin/repo
 
 ## **Install Java SDK**
 
-The Java Development Kit is required to run the Eclipse IDE. These instructions may be used to install the JDK on an Ubuntu 14.04 LTS platform.
+The Java Development Kit is required to run the Eclipse IDE. These instructions may be used to install the JDK on an Ubuntu 18.04 LTS platform.
 
-Download JDK 8u111 from Oracle:
+Download JDK 8u221 from Oracle:
 
 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
-> Note that we are currently running with jdk-8u111-linux-i586.tar.gz (jdk-8u111-linux-x64.tar.gz for 64-bit platform).
+> Note that we are currently running with jdk-8u221-linux-i586.tar.gz (jdk-8u221-linux-x64.tar.gz for 64-bit platform).
 
 Execute the following commands to reference the new JDK environment:
 
 ~~~~~
 $ sudo mkdir /opt/java
-$ sudo tar zxvf jdk-8u111-linux-i586.tar.gz -C /opt/java
-$ sudo update-alternatives --install /usr/bin/java java /opt/java/jdk1.8.0_111/bin/java 0
-$ sudo update-alternatives --install /usr/bin/javac javac /opt/java/jdk1.8.0_111/bin/javac 0
+$ sudo tar zxvf jdk-8u221-linux-i586.tar.gz -C /opt/java
+$ sudo update-alternatives --install /usr/bin/java java /opt/java/jdk1.8.0_221/bin/java 0
+$ sudo update-alternatives --install /usr/bin/javac javac /opt/java/jdk1.8.0_221/bin/javac 0
 $ sudo update-alternatives --config javac
 $ sudo update-alternatives --config java
 ~~~~~
@@ -77,7 +77,7 @@ $ sudo update-alternatives --config java
 Update the environment by appending the following to "~/.bashrc":
 
 ~~~~~
-export JAVA_HOME=/opt/java/jdk1.8.0_111
+export JAVA_HOME=/opt/java/jdk1.8.0_221
 export PATH=$JAVA_HOME/bin:$PATH
 ~~~~~
 
