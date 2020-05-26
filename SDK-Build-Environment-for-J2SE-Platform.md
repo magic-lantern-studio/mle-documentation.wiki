@@ -256,7 +256,13 @@ Note: Use the "-linux.jardesc" files when building on the Ubuntu Linux developme
 
 ### **Ant Build Environment**
 
-TBD - This section will describe how to use the Ant build scripts to build the Magic Lantern SDK for the J2SE Platform. 
+TBD - This section will describe how to use the Ant build scripts to build the Magic Lantern SDK for the J2SE Platform.
+
+### **API Documentation**
+
+Online documentation for the Java SDK packages can be found on the following links:
+
+* [com.wizzer.mle.math](https://github.com/magic-lantern-studio/mle-documentation/tree/master/doc/java/com.wizzer.mle.math)
 
 # **IDE for J2SE 2D Platform**
 
