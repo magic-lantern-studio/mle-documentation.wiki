@@ -13,7 +13,7 @@ This page discusses how to build the Magic Lantern SDK for Java Standard Edition
     * [Install Eclipse IDE for RCP Developers](#install-eclipse-ide-for-rcp-developers)
     * [Add SSH key to Github Account](#add-ssh-key-to-github-account)
     * [Retrieve the Source](#retrieve-the-source)
-  * Build SDK Source Code
+  * Build Java SDK Source Code
     * [Build SDK Jars](#build-sdk-jars)
     * [Construct Jar Packages](#construct-jar-packages)
       * [Windows Host](#windows-host-3)
@@ -21,6 +21,8 @@ This page discusses how to build the Magic Lantern SDK for Java Standard Edition
     * [Generate Java Documentation](#generate-java-documentation)
       * [Build Java Documentation Jar Packages](#build-java-documentation-jar-packages)
     * [Ant Build Environment](#ant-build-environment)
+  * Build Mastering Tools
+    *
 * [IDE for J2SE 2D Platform](#ide-for-j2se-2d-platform)
 
 ## Dependencies
