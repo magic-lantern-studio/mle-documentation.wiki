@@ -21,10 +21,10 @@ This page discusses how to build the Magic Lantern SDK for Java Standard Edition
     * [Generate Java Documentation](#generate-java-documentation)
       * [Build Java Documentation Jar Packages](#build-java-documentation-jar-packages)
     * [Ant Build Environment](#ant-build-environment)
-    * [Java API Documentation](#java-api-documentation)
   * Build Mastering Tools
     * [Makefile Instructions](#makefile-instructions)
 * [IDE for J2SE 2D Platform](#ide-for-j2se-2d-platform)
+* [Java API Documentation](#java-api-documentation)
 
 ## Dependencies
 
@@ -259,12 +259,6 @@ Note: Use the "-linux.jardesc" files when building on the Ubuntu Linux developme
 
 TBD - This section will describe how to use the Ant build scripts to build the Magic Lantern SDK for the J2SE Platform.
 
-### **Java API Documentation**
-
-Online documentation for the Java SDK packages can be found on the following links:
-
-* [com.wizzer.mle.math](https://github.com/magic-lantern-studio/mle-documentation/tree/master/doc/java/com.wizzer.mle.math)
-
 ### **Makefile Instructions**
 
 The easiest way to build the mastering tools and libraries is to use the _master_ targets in the top-level Makefile.
@@ -280,3 +274,13 @@ This should build the C++ source and install the mastering tools and libraries i
 # **IDE for J2SE 2D Platform**
 
 Instructions for building the Magic Lantern IDE for J2SE may be found on the [IDE Build Environment for Java2D Studio](https://github.com/magic-lantern-studio/mle-documentation/wiki/IDE-Build-Environment-for-Java2D-Studio) wiki page.
+
+````
+Note: The IDE build instructions overlap the SDK instructions on this page; so there may be some duplicate information presented in those build instructions.
+````
+
+# **Java API Documentation**
+
+Online documentation for the Java SDK packages can be found on the following links:
+
+* [com.wizzer.mle.math](https://github.com/magic-lantern-studio/mle-documentation/tree/master/doc/java/com.wizzer.mle.math)
