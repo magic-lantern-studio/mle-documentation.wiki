@@ -1,6 +1,6 @@
 This page discusses how to build the Magic Lantern SDK for Java Standard Edition platforms using Eclipse and/or Ant. The SDK is comprised of the following components:
 * Magic Lantern Java Runtime Engine
-* Magic Lantern Parts (actors, roles, sets, stages, and media references)
+* Magic Lantern Java Parts (actors, roles, sets, stages, and media references)
 * Magic Lantern Mastering Tools
 
 ## Table of Contents
