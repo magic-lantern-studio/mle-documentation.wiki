@@ -123,4 +123,4 @@ TBD.
 
 # Coin 3D Documentation
 
-Documentation for the Coin API may be found on Github at https://coin3d.github.io/docs/.
+Documentation for the Coin API may be found on Github at https://coin3d.github.io/Coin/html/.
