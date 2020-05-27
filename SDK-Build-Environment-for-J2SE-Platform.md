@@ -283,4 +283,12 @@ Note: The IDE build instructions overlap the SDK instructions on this page; so t
 
 Online documentation for the Java SDK packages can be found on the following links:
 
-* [com.wizzer.mle.math](https://github.com/magic-lantern-studio/mle-documentation/tree/master/doc/java/com.wizzer.mle.math)
+* [com.wizzer.mle.math](https://magic-lantern-studio.github.io/doc/java/com.wizzer.mle.math/index.html)
+* [com.wizzer.mle.runtime](https://magic-lantern-studio.github.io/doc/java/com.wizzer.mle.runtime/index.html)
+* [com.wizzer.mle.parts](https://magic-lantern-studio.github.io/doc/java/com.wizzer.mle.parts/index.html)
+* [com.wizzer.mle.parts.actors](https://magic-lantern-studio.github.io/doc/java/com.wizzer.mle.parts.actors/index.html)
+* [com.wizzer.mle.parts.roles](https://magic-lantern-studio.github.io/doc/java/com.wizzer.mle.parts.roles/index.html)
+* [com.wizzer.mle.parts.mediaref](https://magic-lantern-studio.github.io/doc/java/com.wizzer.mle.parts.mediaref/index.html)
+* [com.wizzer.mle.parts.props](https://magic-lantern-studio.github.io/doc/java/com.wizzer.mle.parts.props/index.html)
+* [com.wizzer.mle.parts.sets](https://magic-lantern-studio.github.io/doc/java/com.wizzer.mle.parts.sets/index.html)
+* [com.wizzer.mle.parts.stages](https://magic-lantern-studio.github.io/doc/java/com.wizzer.mle.parts.stages/index.html)
