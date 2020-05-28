@@ -6,7 +6,7 @@
     void
     SoDragger::invalidateWorldConversionMatrices() 
     {
-      if (PRIVATE(this)-&gt;draggercache)
+      if (PRIVATE(this)->draggercache)
       {
     	SbMatrix m1 = PRIVATE(this)-&gt;draggercache-&gt;draggerToWorld;
         m1 = SbMatrix::identity();
