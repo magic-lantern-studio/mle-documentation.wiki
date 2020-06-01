@@ -1,4 +1,4 @@
-This discussion outlines the modifications made to the github Coin3D libraries. These modifications were made to version 4.0.0 of the Coin library. Some modifications were also made to version 1.5.0 of the SoWin library and version 1.4.0 of the SoXt library.
+This discussion outlines the modifications made to the Github Coin3D libraries. These modifications were made to version 4.0.0 of the Coin library. Some modifications were also made to version 1.5.0 of the SoWin library and version 1.4.0 of the SoXt library.
 
 ## Tale of Contents
 * [Coin Modifications](#coin-modifications)
@@ -6,7 +6,7 @@ This discussion outlines the modifications made to the github Coin3D libraries. 
 * [SoXt Modifications](#soxt-modifications)
 * [SoWin Modifications](#sowin-modifications)
 
-### **Coin Modifications**
+# **Coin Modifications**
 
 The following modifications were made to the *coin** library:
 
@@ -28,7 +28,7 @@ The following modifications were made to the *coin** library:
 
 These modifications are now available in the *magiclantern* branch in the **coin** Github project. Refer to https://github.com/magic-lantern-studio/coin for the source code.
 
-### **SoGui Modifications**
+# **SoGui Modifications**
 
 The following modifications were made to the **sogui** submodule:
 
@@ -37,7 +37,7 @@ The following modifications were made to the **sogui** submodule:
 
 These modifications are now available in the *magiclantern* branch in the **sogui** Github project. Refer to https://github.com/magic-lantern-studio/sogui for the source code.
 
-### **SoXt Modifications**
+# **SoXt Modifications**
 
 The following modifications were made to the **soxt** library:
 
@@ -46,7 +46,7 @@ The following modifications were made to the **soxt** library:
 
 These modifications are now available in the *magiclantern* branch in the **soxt** Github project. Refer to https://github.com/magic-lantern-studio/soxt for the source code.
 
-### **SoWin Modifications**
+# **SoWin Modifications**
 
   1. Moved _setSeekMode(SbBool enable)_ method in **SoWinViewer.h** from 'protected' to 'public'. This was done by modifying the template **SoGuiViewer.h.in** in the _sogui_ submodule since **SoWinViewer.h** is generated via **SoGuiViewer.h.in**. 
   2. Moved _isSeekMode()_ method in **SoWinViewer.h** from 'protected' to 'public'. This was done by modifying the template **SoGuiViewer.h.in** in the _sogui_submodule since **SoWinViewer.h** is generated via **SoGuiViewer.h.in**. 
