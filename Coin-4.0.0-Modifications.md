@@ -34,6 +34,10 @@ The following modifications were made to the **sogui** submodule:
 
   1. Moved _setSeekMode(SbBool enable)_ method in **SoGuiViewer.h.in** from 'protected' to 'public'. This template is used by the SoXt, SoWin, SoQt and SoGtk libraries. 
   2. Moved _isSeekMode()_ method in **SoGuiViewer.h.in** from 'protected' to 'public'. This template is used by the SoXt, SoWin, SoQt and SoGtk libraries.
+  3. Moved _setSeekMode(SbBool enable)_ method in **SoGuiExaminerViewer.h.in** from 'protected' to 'public'. This template is used by the SoXt, SoWin, SoQt and SoGtk libraries.
+  4. Moved _setSeekMode(SbBool enable)_ method in **SoGuiFlyViewer.h.in** from 'protected' to 'public'. This template is used by the SoXt, SoWin, SoQt and SoGtk libraries.
+  5. Moved _setSeekMode(SbBool enable)_ method in **SoGuiPlaneViewer.h.in** from 'protected' to 'public'. This template is used by the SoXt, SoWin, SoQt and SoGtk libraries.
+  6. Moved _setSeekMode(SbBool enable)_ method in **SoGuiWalkViewer.h.in** from 'protected' to 'public'. This template is used by the SoXt, SoWin, SoQt and SoGtk libraries.
 
 These modifications are now available in the *magiclantern* branch in the **sogui** Github project. Refer to https://github.com/magic-lantern-studio/sogui/tree/magiclantern for the source code.
 
@@ -43,13 +47,14 @@ The following modifications were made to the **soxt** library:
 
   1. Moved _setSeekMode(SbBool enable)_ method in **SoXtViewer.h** from 'protected' to 'public'. This was done by modifying the template **SoGuiViewer.h.in** in the _sogui_ submodule since **SoXtViewer.h** is generated via **SoGuiViewer.h.in**. 
   2. Moved _isSeekMode()_ method in **SoXtViewer.h** from 'protected' to 'public'. This was done by modifying the template **SoGuiViewer.h.in** in the _sogui_ submodule since **SoWinViewer.h** is generated via **SoGuiViewer.h.in**.
+  3. Moved _setSeekMode(SbBool enable)_ method in **SoExaminerViewer.h** from 'protected' to 'public'. This was done by modifying the template **SoGuiExaminerViewer.h.in** in the _sogui_ submodule since **SoXtExaminerViewer.h** is generated via **SoGuiExaminerViewer.h.in**. 
 
 These modifications are now available in the *magiclantern* branch in the **soxt** Github project. Refer to https://github.com/magic-lantern-studio/soxt/tree/magiclantern for the source code.
 
 # **SoWin Modifications**
 
   1. Moved _setSeekMode(SbBool enable)_ method in **SoWinViewer.h** from 'protected' to 'public'. This was done by modifying the template **SoGuiViewer.h.in** in the _sogui_ submodule since **SoWinViewer.h** is generated via **SoGuiViewer.h.in**. 
-  2. Moved _isSeekMode()_ method in **SoWinViewer.h** from 'protected' to 'public'. This was done by modifying the template **SoGuiViewer.h.in** in the _sogui_submodule since **SoWinViewer.h** is generated via **SoGuiViewer.h.in**. 
+  2. Moved _isSeekMode()_ method in **SoWinViewer.h** from 'protected' to 'public'. This was done by modifying the template **SoGuiViewer.h.in** in the _sogui_ submodule since **SoWinViewer.h** is generated via **SoGuiViewer.h.in**. 
   3. Added "_static int haveIdleTasks(void)_" to **SoWin.h** by modifying the **SoGui.h.in** template. **SoWin.h** is generated from **SoGui.h.in**. 
   4. Added "_static void doIdleTasks(void_" to **SoWin.h** by modifying the **SoGui.h.in** template. **SoWin.h** is generated from **SoGui.h.in**. 
   5. Implemented **[[SoWin::haveIdleTasks()]]** method in **SoWin.cpp**. 
