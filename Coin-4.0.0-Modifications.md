@@ -35,7 +35,7 @@ The following modifications were made to the **sogui** submodule:
   1. Moved _setSeekMode(SbBool enable)_ method in **SoGuiViewer.h.in** from 'protected' to 'public'. This template is used by the SoXt, SoWin, SoQt and SoGtk libraries. 
   2. Moved _isSeekMode()_ method in **SoGuiViewer.h.in** from 'protected' to 'public'. This template is used by the SoXt, SoWin, SoQt and SoGtk libraries.
 
-These modifications are now available in the *magiclantern* branch in the **sogui** Github project. Refer to https://github.com/magic-lantern-studio/sogui for the source code.
+These modifications are now available in the *magiclantern* branch in the **sogui** Github project. Refer to https://github.com/magic-lantern-studio/sogui/tree/magiclantern for the source code.
 
 # **SoXt Modifications**
 
