@@ -79,15 +79,15 @@ Figure 1: Run Configuration for libmlmath Google Test
 
 These instructions build the Core mlert unit test libraries for the Magic Lantern SDK. The Eclipse IDE development tool is used.
 
-  * Eclipse Makefile: _"$MLE_HOME/Core/mlert/linux/unittest/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Core/mlert/linux/runtime-unittest/.project"_
 
-Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libmlerttest* project.
+Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libmlert-runtime-test* project.
 
-In the Eclipse *ProjectExplorer*, right-click on the **libmlert-test** project and select **"Build Project"** from the pop-up menu.
+In the Eclipse *ProjectExplorer*, right-click on the **libmlert-runtime-test** project and select **"Build Project"** from the pop-up menu.
 
 > Note: Before building, you may need to first regenerate the autoconf environment. The easiest way to do this is from the command line. In a terminal, change to the project directory (i.e. *"cd $MLE_HOME/Core/math/linux/libmlerttest"*) and then run **"make distclean"**).
 
-To install the library, right-click on the **libmlert-test** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+To install the library, right-click on the **libmlert-runtime-test** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
 
 The library components that are built for the Magic Lantern SDK include 
 
