@@ -12,6 +12,8 @@ This page descibes how to build the SoQt GUI for Coin 3D.
     * [Update PATH Environment Variable](#update-path-environment-variable)
 * [SoQt Build Instructions](#soqt-build-instructions)
   * [Dependencies](#dependencies-1)
+  * [Building from tar Package](#building-from-tar-package-1)
+    * [Unpack the tar File](#unpack-the-tar-file-1)
 
 -----
 
