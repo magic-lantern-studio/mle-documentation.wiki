@@ -9,8 +9,9 @@ This page descibes how to build the SoQt GUI for Coin 3D.
     * [Build the Qt Libraries and Tools](#build-the-qt-libraries-and-tools)
     * [Install the Qt Libraries and Tools](#install-the-qt-libraries-and-tools)
     * [Set QTDIR Environment Variable](#set-qtdir-environment-variable)
-    * [Update PATH Environment Variable](update-path-environment-variable)
+    * [Update PATH Environment Variable](#update-path-environment-variable)
 * [SoQt Build Instructions](#soqt-build-instructions)
+  * [Dependencies](#dependencies-1)
 
 -----
 
