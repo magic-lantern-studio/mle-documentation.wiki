@@ -31,7 +31,7 @@ The build instructions for the Linux Platform can be found at https://github.com
 -----
 
 ## Building from tar Package
-The Coin 3D package can be downloaded from the Github mle-coin3d account: https://github.com/magic-lantern=studio/mle-coin3d/releases. The package is *Coin-3.1.3.tar.gz*.
+The Coin 3D package can be downloaded from the Github mle-coin3d account: https://github.com/magic-lantern-studio/mle-coin3d/releases. The package is *Coin-3.1.3.tar.gz*.
 
 ### Unpack the tar File
 Do the following to extract the source:
