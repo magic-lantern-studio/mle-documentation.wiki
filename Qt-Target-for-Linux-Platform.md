@@ -1,4 +1,4 @@
-This documentation discusses how to set up a Qt Runtime Target for the Ubuntu 16.04 LTS 64-bit platform.
+This documentation discusses how to set up a Qt Runtime Target for the Ubuntu 18.04 LTS 64-bit platform.
 
 ## Table of Contents
 * [Download Qt](#download-qt)
@@ -17,21 +17,28 @@ This documentation discusses how to set up a Qt Runtime Target for the Ubuntu 16
 -----
 
 ## Download Qt
-Download the Qt Online Installer, qt-unified-linux-x64-3.1.1-online.run installation script from [here](https://www.qt.io/download). You will need an account with Qt to obtain the open source.
+Download the Qt Online Installer, qt-unified-linux-x64-3.2.3-online.run installation script from [here](https://www.qt.io/download). You will need an account with Qt to obtain the open source.
 
 ## Install Qt
-To install Qt on the Ubuntu 16.04 LTS 64-bit platform, do the following:
+To install Qt on the Ubuntu 18.04 LTS 64-bit platform, do the following:
 
 ### Install Qt Creator and SDKs
 
 Use the following Qt installer to download and install Qt Creator and 5.x versions of the SDK.
 
 ~~~~~
-chmod +x qt-unified-linux-x64-3.1.1-online.run
-./qt-unified-linux-x64-3.1.1-online.run
+chmod +x qt-unified-linux-x64-3.2.3-online.run
+./qt-unified-linux-x64-3.2.3-online.run
 ~~~~~
 
-Make sure to install the "Desktop Qt 5.12.6 GCC 64bit" kit. The Magic Lantern Qt libraries have only been tested against this version of the Qt SDK.
+Make sure to install the "Desktop Qt 5.15.0 GCC 64bit" kit. The Magic Lantern Qt libraries have only been tested against this version of the Qt SDK.
+
+Make sure to also add the xinerama0 library:
+
+````
+$ sudo apt update
+$ sudo apt install libxcb-xinerama0
+````
 
 ### Add Missing Examples
 
