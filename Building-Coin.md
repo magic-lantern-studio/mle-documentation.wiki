@@ -13,7 +13,7 @@ The official source code for Coin 3D resides on Github (https://github.com/coin3
 # Coin 3D for Linux
 This section describes how to build Coin 3D for the Ubuntu 16.04 LTS operating system. There are two approaches that may be taken:
 
-1. Build from Coin3D Github project sponsored by Wizzer Works (https://github.com/coin3d/mle-coin3d).
+1. Build from Coin3D Github project sponsored by Wizzer Works (https://github.com/magic-lantern-studio/mle-coin3d).
 2. Build from the original source code tar package distribution.
 
 The first approach is strongly recommended because it is based on the tar package distribution from the last official release, prior to moving the source to the open source community. The Wizzer Works code base also contains all the modifications made to work with the Magic Lantern Inventor and Rehearsal Player targets.
