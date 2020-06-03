@@ -1,4 +1,4 @@
-The official source code for Coin 3D resides on Github (https://github.com/coin3d/coin). However, Wizzer Works has cloned this source to https://github.com/coin3d/mle-coin3d in order to control the integrity of the software that works with Magic Lantern (version 3.1.3).
+The official source code for Coin 3D resides on Github (https://github.com/coin3d/coin). However, Wizzer Works has cloned this source to https://github.com/magic-lantern-studio/mle-coin3d in order to control the integrity of the software that works with Magic Lantern (version 3.1.3).
 
 ## Table of Contents
 * [Coin 3D for Linux](#coin-3d-for-linux)
