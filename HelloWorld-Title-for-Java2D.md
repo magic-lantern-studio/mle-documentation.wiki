@@ -3,7 +3,7 @@ The HelloWorld Title is a smoke test for Magic Lantern. The HelloWorld Title exe
 ## Table of Contents
 * [Build the HelloWorld Title](#build-the-helloworld-title)
 * [Create a Jar Package](#create-a-jar-package)
-  * [Execute the HelloWorld Title](#execute-the-helloworld-title)
+* [Execute the HelloWorld Title](#execute-the-helloworld-title)
 
 # Build the HelloWorld Title
 
@@ -34,7 +34,7 @@ $ ant package
 
 The HelloWorld.jar package will be placed in the "build" directory.
 
-## Execute the HelloWorld Title
+# Execute the HelloWorld Title
 
 To run the title from a command shell:
 
