@@ -1,8 +1,11 @@
 The DPP Image Test Title is a smoke test for Magic Lantern. The DPP Image Test Title exercises a simple Digital Playprint containing a Stage, a 2D Set and a Scene that uses an Actor to display an image. This page discusses how to build the title and run it using the Magic Lantern SDK targeting the Java2D platform.
 
-[TOC]
+## Table of Contents
+* [Build the DPP Image Test Title](#build-the-dpp-image-test-title)
+* [Create a Jar Package](#create-a-jar-package)
+* [Execute the DPP Image Test Title](#execute-the-dpp-image-test-title)
 
-## Build the DPP Image Test Title
+# Build the DPP Image Test Title
 
 Ant may be used to build the DPP Image Test Title.
 
@@ -21,7 +24,7 @@ $ ant
 
 This will place the build artifacts (.class files) in the "bin" directory.
 
-## Create a Jar Package
+# Create a Jar Package
 A jar package, DppTest.jar, may be created by using the "package" target.
 
 ~~~~~
@@ -31,7 +34,7 @@ $ ant package
 
 The DppTest.jar package will be placed in the "build" directory.
 
-## Execute the DPP Image Test Title
+# Execute the DPP Image Test Title
 
 To run the title from a command shell:
 
