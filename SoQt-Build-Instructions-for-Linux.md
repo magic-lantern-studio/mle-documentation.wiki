@@ -15,8 +15,9 @@ This page descibes how to build the SoQt GUI for Coin 3D.
   * [Building from tar Package](#building-from-tar-package-1)
     * [Unpack the tar File](#unpack-the-tar-file-1)
     * [Configure the Build Directory](#configure-the-build-directory-1)
-    * [Build the SoQt Libraries and Tools](#build-the-soqt-libraries-and-tools)
-    * [Install the SoQt Libraries and Tools](#install-the-soqt-libraries-and-tools)
+    * [Build the SoQt Library](#build-the-soqt-library)
+    * [Install the SoQt Library](#install-the-soqt-library)
+* [Viewer Example Code](#viewer-example-code)
 
 -----
 
