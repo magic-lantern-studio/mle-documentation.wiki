@@ -1,6 +1,6 @@
 This page describes how to build a Docker image for the Magic Lantern host development environment targeting the Ubuntu 16.04 64-bit platform.
 
-# Table of Contents
+## Table of Contents
   * [Install Docker](#install-docker)
   * [Build Magic Lantern SDK Docker Image](#build-magic-lantern-sdk-docker-image)
   * [Run Magic Lantern SDK Docker Container](#run-magic-lantern-sdk-docker-container)
