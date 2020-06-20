@@ -1,7 +1,7 @@
 This document provides answers to frequently asked questions regarding the Magic Lantern Java2D Studio.
 
 ## Table of Contents
-* [Is there a console for output from the mastering tools?](#is-there-a-console-for-output-from-the-mastering-tools?)
+* [Is there a console for output from the mastering tools?](#is-there-a-console-for-output-from-the-mastering-tools)
 
 # Is there a console for output from the mastering tools?
 
