@@ -1,12 +1,23 @@
 This page describes how to build the Magic Lantern Java2D Studio distribution package.
 
-[TOC]
+## Table of Contents
+* [Eclipse Product Build Instructions](#eclipse-product-build-instructions)
 
 ## Eclipse Product Build Instructions
 
-The first phase for building the Magic Lantern Java2D Studio distribution package is to build the Eclipse product components. The product components are defined by the _java2dstudio.product_ file found in the _com.wizzer.mle.studio.java2d.branding_ plugin. 
+The first phase for building the Magic Lantern Java2D Studio distribution package is to build the Eclipse product components. The product components are defined by the _java2dstudio.product_ file found in the _com.wizzer.mle.studio.java2d.branding_ plugin.
 
-TBD - add steps for using the Eclipse Product export wizard here. 
+````
+Use the _java2dstudio_linux.product_ file to build a target distribution for the Ubuntu 18.04 LTS 64-bit platform.
+```` 
+
+In the **"Exporting"** section (lower right-hand corner of the dialog panel) select the **"Eclipse Product export wizard"**. Change the **"Root directory"** to _MagicLantern_. Set the **"Destination Directory"** to _$MLE_HOME/build/InstallBuilder/stage_.
+
+The wizard should look something like the following image:
+
+
+
+Select **"Finish"** to generate the Eclipse product components.
 
 ***
 
