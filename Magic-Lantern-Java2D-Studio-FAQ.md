@@ -2,11 +2,16 @@ This document provides answers to frequently asked questions regarding the Magic
 
 ## Table of Contents
 * [Is there a console for output from the mastering tools?](#is-there-a-console-for-output-from-the-mastering-tools)
+* [How do you change the mastering tools' input parameters?](#how-do-you-change-the-mastering-tools-input-parameters)
 * [How do you bring up the table editor for a Digital Workpint?](#how-do-you-bring-up-the-table-editor-for-a-digital-workpint)
 
 # Is there a console for output from the mastering tools?
 
 Yes, a console for tracking the output from the mastering tools is available. Use the _**"Window->Show View->Other..."**_ menu to bring up a list of views. Then select the _**"Magic Lantern Studio->DPP Mastering Console"**_ in the dialog panel.
+
+# How do you change the mastering tools' input parameters?
+
+To modify the argument values for the Digital Playprint mastering tools, right-click the Digital Workprint, _.dwp_, file in the **Project Explorer**. Select the **Properties** menu item to bring up the properties dialog panel. On the left-hand side of the panel, choose the **"Magic Lantern Mastering"** category. Six tabs will be displayed showing the parameters that may be modified to gauge the behavior of the mastering tools.
 
 # How do you bring up the table editor for a Digital Workpint?
 
