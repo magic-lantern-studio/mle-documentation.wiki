@@ -10,4 +10,4 @@ Yes, a console for tracking the output from the mastering tools is available. Us
 
 # How do you bring up the table editor for a Digital Workpint?
 
-To open the table editor for a Digital Workprint, simply right-click on a _.dwp_ file in the **Project Explorer**. then select the **DWP Table Editor** menu entry from the pop-up menu.
+To open the table editor for a Digital Workprint, simply right-click on a _.dwp_ file in the **Project Explorer**. Then select the **DWP Table Editor** menu entry from the pop-up menu.
