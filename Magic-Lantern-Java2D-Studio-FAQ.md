@@ -2,7 +2,12 @@ This document provides answers to frequently asked questions regarding the Magic
 
 ## Table of Contents
 * [Is there a console for output from the mastering tools?](#is-there-a-console-for-output-from-the-mastering-tools)
+* [How do you bring up the table editor for a Digital Workpint?](#how-do-you-bring-up-the-table-editor-for-a-digital-workpint)
 
 # Is there a console for output from the mastering tools?
 
 Yes, a console for tracking the output from the mastering tools is available. Use the _**"Window->Show View->Other..."**_ menu to bring up a list of views. Then select the _**"Magic Lantern Studio->DPP Mastering Console"**_ in the dialog panel.
+
+# How do you bring up the table editor for a Digital Workpint?
+
+To open the table editor for a Digital Workprint, simply right-click on a _.dwp_ file in the **Project Explorer**. then select the **DWP Table Editor** menu entry from the pop-up menu.
