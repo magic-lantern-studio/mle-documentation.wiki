@@ -7,6 +7,8 @@ This document provides answers to frequently asked questions regarding the Magic
 
 # How do I add a user to the wizzerworks group?
 
+On Linux, use
+
 ````
 sudo usermod -a -G wizzerworks <user>
 ````
