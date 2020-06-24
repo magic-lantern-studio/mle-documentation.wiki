@@ -1,6 +1,7 @@
 This document provides answers to frequently asked questions regarding the Magic Lantern Java2D Studio.
 
 ## Table of Contents
+* [How do I add a user to the wizzerworks group?](#how-do-i-add-a-user-to-the-wizzerworks-group)
 * [Is there a console for output from the mastering tools?](#is-there-a-console-for-output-from-the-mastering-tools)
 * [How do you change the mastering tools' input parameters?](#how-do-you-change-the-mastering-tools-input-parameters)
 * [How do you bring up the table editor for a Digital Workpint?](#how-do-you-bring-up-the-table-editor-for-a-digital-workpint)
