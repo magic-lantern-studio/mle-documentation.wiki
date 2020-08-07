@@ -30,7 +30,6 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
     * [Build the Magic Lantern SDK Actors](#build-the-magic-lantern-sdk-actors)
 * [Unit Testing](#unit-testing)
 * [Rehearsal Player](#rehearsal-player)
-* [Qt Runtime Target](#qt-runtime-target)
 
 ## Dependencies
 
