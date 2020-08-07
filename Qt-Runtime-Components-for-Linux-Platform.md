@@ -1,4 +1,4 @@
-This documentation discusses how to set up a Magic Lantern SDK Build Environment targeting the Ubuntu 18.04 LTS 64-bit platform.
+This documentation discusses how to build Qt components targeting the Ubuntu 18.04 LTS 64-bit platform. These components are not Rehearsal Player components since they utilize OpenGL directly (not Open Inventor).
 
 ## Table of Contents
 * [Download Qt](#download-qt)
