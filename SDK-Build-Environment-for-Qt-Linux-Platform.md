@@ -17,3 +17,17 @@ Build the following core components:
   * [Build the Digital Playprint Runtime Library for Tools](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-digital-playprint-runtime-library-for-tools)
   * [Build the Mastering Library and Tools](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-mastering-library-and-tools)
   * [Build the Magic Lantern Runtime Engine Libraries](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-magic-lantern-runtime-engine-libraries)
+
+# Details
+
+## Build the Magic Lantern SDK Stages
+
+These instructions build the Magic Lantern Stages for the Qt platform. There is one target for the Inventor components:
+
+* Qt Project: $MLE_HOME/Parts/stages/inventor/build/qt/ivstage_rehearsal/ivstage_rehearsal.pro
+
+### Build the ivstage_rehearsal Project
+
+In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Parts/stages/inventor/build/qt/ivstage_rehearsal_" and select the **ivstage_rehearsal.pro** project. Build the project by selecting the build icon in the loew-lef-hand corner of Qt Creator.
+
+The **libMleIvStage.so** dynamic shared object will be built in the "_$MLE_HOME/Parts/stages/inventor/build/qt/build-ivstage_rehearsal-Desktop_Qt_5_15_0_GCC_64bit-Debug_" directory.
