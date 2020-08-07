@@ -855,9 +855,3 @@ The Magic Lantern Rehearsal Player is based on Open Inventor as implemented by t
 
 [Rehearsal Player Build Environment for Linux Platform](https://github.com/magic-lantern-studio/mle-documentation/wiki/Rehearsal-Player-Build-Environment-for-Linux-Platform)
 
-* * *
-
-## Qt Runtime Target ##
-A Qt runtime targert for the Linux platform is currently under development. Instructions for this target can be found at
-
-[[Qt Target for Linux Platform]]
