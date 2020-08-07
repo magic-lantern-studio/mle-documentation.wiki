@@ -2,6 +2,8 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
 
 # Table of Contents
 * [Dependencies](#dependencies)
+* [Details](#details)
+  * [Build the ivstage_rehearsal Project](#build-theiivstage_rehearsal-project)
 
 # Dependencies
 
@@ -20,14 +22,16 @@ Build the following core components:
 
 # Details
 
+After building the core Magic Lantern components above, the Qt-specific components can be built.
+
 ## Build the Magic Lantern SDK Stages
 
 These instructions build the Magic Lantern Stages for the Qt platform. There is one target for the Inventor components:
 
-* Qt Project: $MLE_HOME/Parts/stages/inventor/build/qt/ivstage_rehearsal/ivstage_rehearsal.pro
+* Qt Project: _$MLE_HOME/Parts/stages/inventor/build/qt/ivstage_rehearsal/ivstage_rehearsal.pro_
 
 ### Build the ivstage_rehearsal Project
 
-In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Parts/stages/inventor/build/qt/ivstage_rehearsal_" and select the **ivstage_rehearsal.pro** project. Build the project by selecting the build icon in the loew-lef-hand corner of Qt Creator.
+In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Parts/stages/inventor/build/qt/ivstage_rehearsal_" and select the **ivstage_rehearsal.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
 
 The **libMleIvStage.so** dynamic shared object will be built in the "_$MLE_HOME/Parts/stages/inventor/build/qt/build-ivstage_rehearsal-Desktop_Qt_5_15_0_GCC_64bit-Debug_" directory.
