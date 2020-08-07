@@ -3,7 +3,8 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
 # Table of Contents
 * [Dependencies](#dependencies)
 * [Details](#details)
-  * [Build the ivstage_rehearsal Project](#build-theiivstage_rehearsal-project)
+  * [Build the Magic Lantern SDK Stages](#build-the-magic-lantern-sdk-stages)
+    * [Build the ivstage_rehearsal Project](#build-the-ivstage_rehearsal-project)
 
 # Dependencies
 
