@@ -1,4 +1,4 @@
-This documentation discusses how to set up a Qt Runtime Target for the Ubuntu 18.04 LTS 64-bit platform.
+This documentation discusses how to set up a Magic Lantern SDK Build Environment targeting the Ubuntu 18.04 LTS 64-bit platform.
 
 ## Table of Contents
 * [Download Qt](#download-qt)
