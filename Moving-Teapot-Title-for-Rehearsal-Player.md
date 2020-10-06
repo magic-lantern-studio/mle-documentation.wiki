@@ -2,16 +2,38 @@ The Moving Teapot Title is a smoke test for Magic Lantern. This page discusses h
 
 ## Table of Contents
 * [Build the Moving Teapot Title](#build-the-moving-teapot-title)
+  * [Build Instructions for Linux Platform](#build-instructions-for-linux-platform)
+  * [Build Instructions for Windows Platfrom](#build-instructions-for-windows-platform)
 * [Execute the Moving Teapot Title](#execute-the-moving-teapot-title)
+  * [Execution Instructions for Linux Platform](#execution-instructions-for-linux-platform)
+  * [Execution Instructions for Windows Platform](#execution-instructions-for-windows-platform)
 
 # Build the Moving Teapot Title
 
 These instructions are used to build the Moving Teapot demo for the Rehearsal Player. 
 
+## Build Instructions for Linux Platform
+
+  1. First build the Magic Lantern SDK for the Linux platform (see ).
+  2. To build the Moving Teapot demo artifacts for the Linux platform, go to _$MLE_HOME/build/linux_. Run "**make -f Makefile.titles mtea_install**". This will build and install the SpinnerActor component to the _$MLE_ROOT/lib/mle/rehearsal_ directory.
+
+## Build Instructions for Windows Platform
+
   1. Use _$MLE_HOME\Titles\mtea\build\msvc10\mtea.sln_ to build the Moving Teapot demo using Visual Studio 2010. The Rehearsal Player only requires the SpinnerActor component to be built since we will not be executing a mastered title. 
   2. Building the Moving Teapot Title for the Rehearsal Player does not involve mastering the title. A Digital Playprint, as discussed in _"$MLE_HOME\Titles\mtea\src\Readme.txt"_, is not required. The Rehearsal Player uses the Digital Workprint directly. 
 
 # Execute the Moving Teapot Title
+
+## Execution Instructions for Linux Platform
+
+To run from a command shell:
+
+  1. export LD_LIBRARY_PATH=$MLE_ROOT/lib:$MLE_ROOT/lib/mle/rehearsal:/usrlocal/lib
+  2. cd _$MLE_HOME\Titles\mtea\src_
+  3. run _"player mtea.dwp"_
+  4. you should see a rotating teapot with an SGI texture map.
+
+## Execution Instructions for Windows Platform
 
 To run from a command shell: 
 
