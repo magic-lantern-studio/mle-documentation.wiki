@@ -35,7 +35,10 @@ After building the core Magic Lantern components above, the Qt-specific componen
 
 ## Build the Magic Lantern SDK Runtime Engine
 
-  * [Build the Magic Lantern Runtime Engine Libraries](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-magic-lantern-runtime-engine-libraries)
+In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Core/mlert/qt/libmlert_rehearsal_" and select the **libmlert_rehearsal.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
+
+The **libmlert.so** dynamic shared object will be built in the "_$MLE_HOME/Core/mlert/qt/build-libmlert_rehearsal-Desktop_Qt_5_15_0_GCC_64bit-Debug_" directory.
+
 ## Build the Magic Lantern SDK Stages
 
 These instructions build the Magic Lantern Stages for the Qt platform. There is one target for the Inventor components:
