@@ -7,6 +7,7 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
     * [Build the ivstage_rehearsal Project](#build-the-ivstage_rehearsal-project)
     * [Build the ivset_rehearsal Project](#build-the-ivset_rehearsal-project)
     * [Build the ivrole_rehearsal Project](#build-the-ivrole_rehearsal-project)
+    * [Build the ivmref_rehearsal Project](#build-the-ivmref_rehearsal-project)
 
 # Dependencies
 
@@ -50,3 +51,9 @@ The **libMle2dSet.so** and **libMle3dSet.so** dynamic shared objects will be bui
 In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Parts/roles/inventor/build/qt/ivrole_rehearsal_" and select the **ivrole_rehearsal.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
 
 The **libivroles.so**, **libMle2dImgRole.so**, **libMle2dRole.so** and **libMle3dRole.so** dynamic shared objects will be built in the "_$MLE_HOME/Parts/roles/inventor/build/qt/build-ivrole_rehearsal-Desktop_Qt_5_15_0_GCC_64bit-Debug_" directory.
+
+### Build the ivmref_rehearsal Project
+
+In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Parts/mediaref/inventor/build/qt/ivmref_rehearsal_" and select the **ivmref_rehearsal.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
+
+The **libMle2dImageMediaRef.so**, **libMleIv3dColorMapMediaRef.so**, **libMleIv3dModelMediaRef.so.so** and **libMleIv3dTextureMapMediaRef.so.so** dynamic shared objects will be built in the "_$MLE_HOME/Parts/mediaref/inventor/build/qt/build-ivmref_rehearsal-Desktop_Qt_5_15_0_GCC_64bit-Debug_" directory.
