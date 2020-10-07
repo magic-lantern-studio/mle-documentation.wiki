@@ -6,7 +6,7 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
   * [Build the Magic Lantern SDK Runtime Engine](#build-the-magic-lantern-sdk-runtime-engine)
     * [Rehearsal Target Instructions](#rehearsal-target-instructions)
     * [Runtime Target Instructions](#runtime-target-instructions)
-    * [Inventor Target Instructions](#rinventor-target-instructions)
+    * [Inventor Target Instructions](#inventor-target-instructions)
   * [Build the Magic Lantern SDK Stages](#build-the-magic-lantern-sdk-stages)
     * [Build the ivstage_rehearsal Project](#build-the-ivstage_rehearsal-project)
   * [Build the Magic Lantern SDK Sets](#build-the-magic-lantern-sdk-sets)
