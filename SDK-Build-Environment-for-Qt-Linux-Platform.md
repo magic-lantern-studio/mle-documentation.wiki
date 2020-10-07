@@ -51,6 +51,21 @@ In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a
 
 The **libmlert.so** dynamic shared object will be built in the "_$MLE_HOME/Core/mlert/qt/build-libmlert_rehearsal-Desktop_Qt_5_15_0_GCC_64bit-Debug_" directory.
 
+#### Command-line Build Instructions
+
+The Rehearsal **libmlert.so** library may also be built using make. The **Makefile.qt** may be found in the "_$MLE_HOME/build/linux_" directory. Change to that directory and use the following command-line:
+
+`make -f Makefile.qt <target>`
+
+Makefile.qt offers the following build targets:
+
+| Build Target | Description |
+| ------------ | ----------- |
+| libmlert_rehearsal | Build **libmlert.so** |
+| libmlert_rehearsal_clean | Clean up the build artifacts |
+| libmlert_rehearsal_install | Install **libmlert.so** into _**$MLE_ROOT/lib/mle/qt/rehearsal**_ |
+| libmlert_rehearsal_uninstall | Uninstall **libmlert.so** from _**$MLE_ROOT/lib/mle/qt/rehearsal**_ |
+
 ### Runtime Target Instructions
 
 The Qt Runtime target is used to build the Runtime Engine for mastered titles that utilize Digital Playprints.
