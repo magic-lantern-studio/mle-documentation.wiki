@@ -4,6 +4,9 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
 * [Dependencies](#dependencies)
 * [Details](#details)
   * [Build the Magic Lantern SDK Runtime Engine](#build-the-magic-lantern-sdk-runtime-engine)
+    * [Rehearsal Target Instructions](#rehearsal-target-instructions)
+    * [Runtime Target Instructions](#runtime-target-instructions)
+    * [Inventor Target Instructions](#rinventor-target-instructions)
   * [Build the Magic Lantern SDK Stages](#build-the-magic-lantern-sdk-stages)
     * [Build the ivstage_rehearsal Project](#build-the-ivstage_rehearsal-project)
   * [Build the Magic Lantern SDK Sets](#build-the-magic-lantern-sdk-sets)
@@ -35,9 +38,34 @@ After building the core Magic Lantern components above, the Qt-specific componen
 
 ## Build the Magic Lantern SDK Runtime Engine
 
+There are three flavors of the SDK Runtime Engine for Qt:
+  1. Rehearsal Target
+  2. Runtime Target
+  3. Inventor Target
+
+### Rehearsal Target Instructions
+
+The Qt Rehearsal target is used to build the Runtime Engine utilized by a Rehearsal Player.
+
 In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Core/mlert/qt/libmlert_rehearsal_" and select the **libmlert_rehearsal.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
 
 The **libmlert.so** dynamic shared object will be built in the "_$MLE_HOME/Core/mlert/qt/build-libmlert_rehearsal-Desktop_Qt_5_15_0_GCC_64bit-Debug_" directory.
+
+### Runtime Target Instructions
+
+The Qt Runtime target is used to build the Runtime Engine for mastered titles that utilize Digital Playprints.
+
+In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Core/mlert/qt/libmlert_runtime_" and select the **libmlert_runtime.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
+
+The **libmlert.so** dynamic shared object will be built in the "_$MLE_HOME/Core/mlert/qt/build-libmlert_runtime-Desktop_Qt_5_15_0_GCC_64bit-Debug_" directory.
+
+### Inventor Target Instructions
+
+The Qt Inventor target is used to build the Runtime Engine that is used for Open Inventor titles. These components are used with titles that utilize Digital Workprints.
+
+In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Core/mlert/qt/libmlert_inventor_" and select the **libmlert_inventor.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
+
+The **libmlert.so** dynamic shared object will be built in the "_$MLE_HOME/Core/mlert/qt/build-libmlert_inventor-Desktop_Qt_5_15_0_GCC_64bit-Debug_" directory.
 
 ## Build the Magic Lantern SDK Stages
 
