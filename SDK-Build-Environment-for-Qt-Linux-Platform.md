@@ -3,12 +3,16 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
 # Table of Contents
 * [Dependencies](#dependencies)
 * [Details](#details)
+  * [Build the Magic Lantern SDK Runtime Engine](#build-the-magic-lantern-sdk-runtime-engine)
   * [Build the Magic Lantern SDK Stages](#build-the-magic-lantern-sdk-stages)
     * [Build the ivstage_rehearsal Project](#build-the-ivstage_rehearsal-project)
   * [Build the Magic Lantern SDK Sets](#build-the-magic-lantern-sdk-sets)
     * [Build the ivset_rehearsal Project](#build-the-ivset_rehearsal-project)
+  * [Build the Magic Lantern SDK Roles](#build-the-magic-lantern-sdk-roles)
     * [Build the ivrole_rehearsal Project](#build-the-ivrole_rehearsal-project)
+  * [Build the Magic Lantern SDK Media References](#build-the-magic-lantern-sdk-media-references)
     * [Build the ivmref_rehearsal Project](#build-the-ivmref_rehearsal-project)
+  * [Build the Magic Lantern SDK Actors](#build-the-magic-lantern-sdk-actors)
     * [Build the ivactor_rehearsal Project](#build-the-ivactor_rehearsal-project)
 
 # Dependencies
@@ -24,12 +28,14 @@ Build the following core components:
   * [Build the Digital Playprint Libraries](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-digital-playprint-libraries)
   * [Build the Digital Playprint Runtime Library for Tools](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-digital-playprint-runtime-library-for-tools)
   * [Build the Mastering Library and Tools](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-mastering-library-and-tools)
-  * [Build the Magic Lantern Runtime Engine Libraries](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-magic-lantern-runtime-engine-libraries)
 
 # Details
 
 After building the core Magic Lantern components above, the Qt-specific components can be built.
 
+## Build the Magic Lantern SDK Runtime Engine
+
+  * [Build the Magic Lantern Runtime Engine Libraries](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-magic-lantern-runtime-engine-libraries)
 ## Build the Magic Lantern SDK Stages
 
 These instructions build the Magic Lantern Stages for the Qt platform. There is one target for the Inventor components:
