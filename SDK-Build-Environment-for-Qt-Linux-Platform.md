@@ -55,7 +55,7 @@ The **libmlert.so** dynamic shared object will be built in the "_$MLE_HOME/Core/
 
 The Rehearsal **libmlert.so** library may also be built using make. The **Makefile.qt** may be found in the "_$MLE_HOME/build/linux_" directory. Change to that directory and use the following command-line:
 
-`make -f Makefile.qt <target>`
+`make -f Makefile.qt <build_target>`
 
 Makefile.qt offers the following build targets:
 
@@ -74,6 +74,21 @@ In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a
 
 The **libmlert.so** dynamic shared object will be built in the "_$MLE_HOME/Core/mlert/qt/build-libmlert_runtime-Desktop_Qt_5_15_0_GCC_64bit-Debug_" directory.
 
+#### Command-line Build Instructions
+
+The Runtime **libmlert.so** library may also be built using make. The **Makefile.qt** may be found in the "_$MLE_HOME/build/linux_" directory. Change to that directory and use the following command-line:
+
+`make -f Makefile.qt <build_target>`
+
+Makefile.qt offers the following build targets:
+
+| Build Target | Description |
+| ------------ | ----------- |
+| libmlert_runtime | Build **libmlert.so** |
+| libmlert_runtime_clean | Clean up the build artifacts |
+| libmlert_runtime_install | Install **libmlert.so** into _**$MLE_ROOT/lib/mle/qt/runtime**_ |
+| libmlert_runtime_uninstall | Uninstall **libmlert.so** from _**$MLE_ROOT/lib/mle/qt/runtime**_ |
+
 ### Inventor Target Instructions
 
 The Qt Inventor target is used to build the Runtime Engine that is used for Open Inventor titles. These components are used with titles that utilize Digital Workprints.
@@ -81,6 +96,21 @@ The Qt Inventor target is used to build the Runtime Engine that is used for Open
 In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Core/mlert/qt/libmlert_inventor_" and select the **libmlert_inventor.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
 
 The **libmlert.so** dynamic shared object will be built in the "_$MLE_HOME/Core/mlert/qt/build-libmlert_inventor-Desktop_Qt_5_15_0_GCC_64bit-Debug_" directory.
+
+#### Command-line Build Instructions
+
+The Inventor **libmlert.so** library may also be built using make. The **Makefile.qt** may be found in the "_$MLE_HOME/build/linux_" directory. Change to that directory and use the following command-line:
+
+`make -f Makefile.qt <build_target>`
+
+Makefile.qt offers the following build targets:
+
+| Build Target | Description |
+| ------------ | ----------- |
+| libmlert_inventor | Build **libmlert.so** |
+| libmlert_inventor_clean | Clean up the build artifacts |
+| libmlert_inventor_install | Install **libmlert.so** into _**$MLE_ROOT/lib/mle/qt/inventor**_ |
+| libmlert_inventor_uninstall | Uninstall **libmlert.so** from _**$MLE_ROOT/lib/mle/qt/inventor**_ |
 
 ## Build the Magic Lantern SDK Stages
 
