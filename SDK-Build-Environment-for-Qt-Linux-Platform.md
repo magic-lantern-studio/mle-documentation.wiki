@@ -5,6 +5,8 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
 * [Details](#details)
   * [Build the Magic Lantern SDK Stages](#build-the-magic-lantern-sdk-stages)
     * [Build the ivstage_rehearsal Project](#build-the-ivstage_rehearsal-project)
+    * [Build the ivset_rehearsal Project](#build-the-ivset_rehearsal-project)
+    * [Build the ivrole_rehearsal Project](#build-the-ivrole_rehearsal-project)
 
 # Dependencies
 
@@ -36,3 +38,15 @@ These instructions build the Magic Lantern Stages for the Qt platform. There is 
 In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Parts/stages/inventor/build/qt/ivstage_rehearsal_" and select the **ivstage_rehearsal.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
 
 The **libMleIvStage.so** dynamic shared object will be built in the "_$MLE_HOME/Parts/stages/inventor/build/qt/build-ivstage_rehearsal-Desktop_Qt_5_15_0_GCC_64bit-Debug_" directory.
+
+### Build the ivset_rehearsal Project
+
+In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Parts/sets/inventor/build/qt/ivset_rehearsal_" and select the **ivset_rehearsal.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
+
+The **libMle2dSet.so** and **libMle3dSet.so** dynamic shared objects will be built in the "_$MLE_HOME/Parts/sets/inventor/build/qt/build-ivset_rehearsal-Desktop_Qt_5_15_0_GCC_64bit-Debug_" directory.
+
+### Build the ivrole_rehearsal Project
+
+In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Parts/roles/inventor/build/qt/ivrole_rehearsal_" and select the **ivrole_rehearsal.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
+
+The **libivroles.so**, **libMle2dImgRole.so**, **libMle2dRole.so** and **libMle3dRole.so** dynamic shared objects will be built in the "_$MLE_HOME/Parts/roles/inventor/build/qt/build-ivrole_rehearsal-Desktop_Qt_5_15_0_GCC_64bit-Debug_" directory.
