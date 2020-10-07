@@ -207,7 +207,7 @@ The **libMle2dImageMediaRef.so**, **libMle3dColorMapMediaRef.so**, **libMle3dMod
 
 #### Command-line Build Instructions
 
-The media references libraries may also be built using make. The **Makefile.qt** may be found in the "_$MLE_HOME/build/linux_" directory. Change to that directory and use the following command-line:
+The media reference libraries may also be built using make. The **Makefile.qt** may be found in the "_$MLE_HOME/build/linux_" directory. Change to that directory and use the following command-line:
 
 `make -f Makefile.qt <build_target>`
 
@@ -231,3 +231,18 @@ These instructions build the Magic Lantern Actors for the Qt platform. There is 
 In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Parts/actors/inventor/build/qt/ivactor_rehearsal_" and select the **ivactor_rehearsal.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
 
 The **libMle2dImageActor.so**, **libMle3dCameraActor.so** and **libMleEscapeActor.so** dynamic shared objects will be built in the "_$MLE_HOME/Parts/actors/inventor/build/qt/build-ivactor_rehearsal-Desktop_Qt_5_15_0_GCC_64bit-Debug_" directory.
+
+#### Command-line Build Instructions
+
+The actor libraries may also be built using make. The **Makefile.qt** may be found in the "_$MLE_HOME/build/linux_" directory. Change to that directory and use the following command-line:
+
+`make -f Makefile.qt <build_target>`
+
+Makefile.qt offers the following build targets:
+
+| Build Target | Description |
+| ------------ | ----------- |
+| ivactor_rehearsal | Build **libMle2dImageActor.so**, **libMle3dCameraActor.so** and **libMleEscapeActor.so** |
+| ivactor_rehearsal_clean | Clean up the build artifacts |
+| ivactor_rehearsal_install | Install **libMle2dImageActor.so**, **libMle3dCameraActor.so** and **libMleEscapeActor.so** into _**$MLE_ROOT/lib/mle/qt/rehearsal**_ |
+| ivactor_rehearsal_uninstall | Uninstall **libMle2dImageActor.so**, **libMle3dCameraActor.so** and **libMleEscapeActor.so** from _**$MLE_ROOT/lib/mle/qt/rehearsal**_ |
