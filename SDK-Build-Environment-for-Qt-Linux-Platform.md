@@ -8,6 +8,7 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
     * [Build the ivset_rehearsal Project](#build-the-ivset_rehearsal-project)
     * [Build the ivrole_rehearsal Project](#build-the-ivrole_rehearsal-project)
     * [Build the ivmref_rehearsal Project](#build-the-ivmref_rehearsal-project)
+    * [Build the ivactor_rehearsal Project](#build-the-ivactor_rehearsal-project)
 
 # Dependencies
 
@@ -56,4 +57,10 @@ The **libivroles.so**, **libMle2dImgRole.so**, **libMle2dRole.so** and **libMle3
 
 In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Parts/mediaref/inventor/build/qt/ivmref_rehearsal_" and select the **ivmref_rehearsal.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
 
-The **libMle2dImageMediaRef.so**, **libMleIv3dColorMapMediaRef.so**, **libMleIv3dModelMediaRef.so.so** and **libMleIv3dTextureMapMediaRef.so.so** dynamic shared objects will be built in the "_$MLE_HOME/Parts/mediaref/inventor/build/qt/build-ivmref_rehearsal-Desktop_Qt_5_15_0_GCC_64bit-Debug_" directory.
+The **libMle2dImageMediaRef.so**, **libMle3dColorMapMediaRef.so**, **libMle3dModelMediaRef.so.so** and **libMle3dTextureMapMediaRef.so.so** dynamic shared objects will be built in the "_$MLE_HOME/Parts/mediaref/inventor/build/qt/build-ivmref_rehearsal-Desktop_Qt_5_15_0_GCC_64bit-Debug_" directory.
+
+### Build the ivactor_rehearsal Project
+
+In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Parts/actors/inventor/build/qt/ivactor_rehearsal_" and select the **ivactor_rehearsal.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
+
+The **libMle2dImageActor.so**, **libMle3dCameraActor.so** and **libMleEscapeActor.so** dynamic shared objects will be built in the "_$MLE_HOME/Parts/actors/inventor/build/qt/build-ivactor_rehearsal-Desktop_Qt_5_15_0_GCC_64bit-Debug_" directory.
