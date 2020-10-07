@@ -124,6 +124,21 @@ In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a
 
 The **libMleIvStage.so** dynamic shared object will be built in the "_$MLE_HOME/Parts/stages/inventor/build/qt/build-ivstage_rehearsal-Desktop_Qt_5_15_0_GCC_64bit-Debug_" directory.
 
+#### Command-line Build Instructions
+
+The **libMleIvStage.so** library may also be built using make. The **Makefile.qt** may be found in the "_$MLE_HOME/build/linux_" directory. Change to that directory and use the following command-line:
+
+`make -f Makefile.qt <build_target>`
+
+Makefile.qt offers the following build targets:
+
+| Build Target | Description |
+| ------------ | ----------- |
+| ivstage_rehearsal | Build **libMleIvStage.so** |
+| ivstage_rehearsal_clean | Clean up the build artifacts |
+| ivastage_rehearsal_install | Install **libMleIvStage.so** into _**$MLE_ROOT/lib/mle/qt/rehearsal**_ |
+| ivstage_rehearsal_uninstall | Uninstall **libMleIvStage.so** from _**$MLE_ROOT/lib/mle/qt/rehearsal**_ |
+
 ## Build the Magic Lantern SDK Sets
 
 These instructions build the Magic Lantern Sets for the Qt platform. There is one target for the Inventor components:
@@ -135,6 +150,21 @@ These instructions build the Magic Lantern Sets for the Qt platform. There is on
 In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Parts/sets/inventor/build/qt/ivset_rehearsal_" and select the **ivset_rehearsal.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
 
 The **libMle2dSet.so** and **libMle3dSet.so** dynamic shared objects will be built in the "_$MLE_HOME/Parts/sets/inventor/build/qt/build-ivset_rehearsal-Desktop_Qt_5_15_0_GCC_64bit-Debug_" directory.
+
+#### Command-line Build Instructions
+
+The set libraries may also be built using make. The **Makefile.qt** may be found in the "_$MLE_HOME/build/linux_" directory. Change to that directory and use the following command-line:
+
+`make -f Makefile.qt <build_target>`
+
+Makefile.qt offers the following build targets:
+
+| Build Target | Description |
+| ------------ | ----------- |
+| ivset_rehearsal | Build **libMle2dSet.so** and **libMle3dSet.so** |
+| ivset_rehearsal_clean | Clean up the build artifacts |
+| ivset_rehearsal_install | Install **libMle2dSet.so** and **libMle3dSet.so** into _**$MLE_ROOT/lib/mle/qt/rehearsal**_ |
+| ivset_rehearsal_uninstall | Uninstall **libMle2dSet.so** and **libMle3dSet.so** from _**$MLE_ROOT/lib/mle/qt/rehearsal**_ |
 
 ## Build the Magic Lantern SDK Roles
 
