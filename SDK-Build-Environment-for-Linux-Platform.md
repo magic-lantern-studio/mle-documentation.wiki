@@ -208,7 +208,7 @@ Use the following instructions to build the libmlutil libraries in batch mode (w
 
 These instructions build the Core math libraries for the Magic Lantern Studio tools, the Magic Lantern SDK for the OpenGL target, and the Magic Lantern Rehearsal Player. The Eclipse IDE development tool is used.
 
-  * Eclipse Makefile: _"$MLE_HOME/Core/math/linux/libmlmath/.project"_
+  * Eclipse Project: _"$MLE_HOME/Core/math/linux/libmlmath/.project"_
 
 Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libmlmath* project.
 
@@ -240,7 +240,7 @@ Use the following instructions to build the libmlmath libraries in batch mode (w
 
 These instructions build the Digital Workprint libraries for the Magic Lantern Studio tools and Rehearsal Player using the Eclipse IDE.
 
-  * Eclipse Makefile: _"$MLE_HOME/DigitalWorkprint/lib/linux/.project"_
+  * Eclipse Project: _"$MLE_HOME/DigitalWorkprint/lib/linux/.project"_
 
 Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libDWP* project.
 
@@ -280,7 +280,7 @@ Use the following instructions to build the libDWP libraries in batch mode (with
 
 These instructions build the Digital Playprint libraries for the Magic Lantern Studio tools using the Eclipse IDE.
 
-  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/lib/linux/.project"_
+  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/lib/linux/.project"_
  
 Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libDPP* project.
 
@@ -310,7 +310,7 @@ Use the following instructions to build the libDPP libraries in batch mode (with
 
 These instructions explain how to build the Digital Playprint runtime component employed by the Magic Lantern Studio mastering tools using the Eclipse IDE.
 
-  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/runtime/linux/.project"_
+  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/runtime/linux/.project"_
  
 Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libplayprint* project.
 
