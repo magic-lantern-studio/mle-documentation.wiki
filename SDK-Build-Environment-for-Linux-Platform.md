@@ -340,18 +340,18 @@ Use the following instructions to build the libplayprint libraries in batch mode
 
 These instructions explain how to build the Digital Playprint library employed by the Magic Lantern Studio mastering tools. It also explains how to build the mastering tools.
 
-  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/libDPPGen/.project"_
-  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/gentables/.project"_
-  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/gengroup/.project"_
-  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/genscene/.project"_
-  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/genmedia/.project"_
-  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/genmakefile/.project"_
-  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/genppscript/.project"_
-  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/gendpp/.project"_
-  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/dumpgroup/.project"_
-  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/dumpscene/.project"_
-  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/dumpmedia/.project"_
-  * Eclipse Makefile: _"$MLE_HOME/DigitalPlayprint/master/linux/dumpdpp/.project"_
+  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/master/linux/libDPPGen/.project"_
+  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/master/linux/gentables/.project"_
+  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/master/linux/gengroup/.project"_
+  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/master/linux/genscene/.project"_
+  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/master/linux/genmedia/.project"_
+  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/master/linux/genmakefile/.project"_
+  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/master/linux/genppscript/.project"_
+  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/master/linux/gendpp/.project"_
+  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/master/linux/dumpgroup/.project"_
+  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/master/linux/dumpscene/.project"_
+  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/master/linux/dumpmedia/.project"_
+  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/master/linux/dumpdpp/.project"_
  
 Import the above Eclipse projects by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above Eclipse project.
 
