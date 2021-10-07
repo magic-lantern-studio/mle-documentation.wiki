@@ -124,7 +124,7 @@ The Eclipse development toolchain needs to be installed on the Ubuntu host devel
 
 Coin and SoXt are requirements for building and running the Rehearsal Player on a Linux platform. Instructions for building these dependencies can be found at
 
-* Coin v4.0: [Coin3D 4.x Build Instructions for Linux](https://github.com/magic-lantern-studio/mle-coin3d/wiki/Coin3D-4.x-Build-Instructions-for-Linux)
+* Coin v4.0: [Coin3D 4.0.0 Build Instructions for Linux](https://github.com/magic-lantern-studio/coin/wiki/Coin-4.0.0-Build-Instructions-for-Linux)
 * Coin v3.1.3: [Coin3D Build Instructions For Linux](https://github.com/magic-lantern-studio/mle-coin3d/wiki/Coin3D-3.1.3-Build-Instructions-for-Linux)
 * SoXt v1.5.0: [SoXt Build Instructions](https://github.com/magic-lantern-studio/mle-SoXt/wiki/SoXt-Build-Environment)
 
