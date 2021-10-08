@@ -18,9 +18,9 @@ After building the Magic Lantern SDK, use the following instructions to build an
 ## Build the Magic Lantern Rehearsal Player
 These instructions build the Magic Lantern Rehearsal Player.
 
-* Qt Project: "$MLE_HOME/Players/rehearsal/build/qt/mleplayer/mleplayer.pro"
+* Qt Project: "_$MLE_HOME/Players/rehearsal/build/qt/mleplayer/mleplayer.pro_"
 
-In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Players/rehearsal/build/qt/mleplayer_" and select the **mleplayer.pro project**. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
+In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Players/rehearsal/build/qt/mleplayer_" and select the **mleplayer.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
 
 The libmlert.so dynamic shared object will be built in the "$MLE_HOME/Players/rehearsal/build/qt/build-mleplayer-Desktop_Qt_5_15_0_GCC_64bit-Debug" directory.
 
