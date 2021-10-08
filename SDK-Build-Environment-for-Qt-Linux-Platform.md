@@ -36,7 +36,14 @@ Build the following core components:
   * [Build the Digital Playprint Runtime Library for Tools](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-digital-playprint-runtime-library-for-tools)
     * A qmake project is also available under _$MLE_HOME/DigitalPlayprint/runtime/qt/playprint/playprint.pro_
   * [Build the Mastering Library and Tools](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-mastering-library-and-tools)
-    * A qmake project is also available under _$MLE_HOME/DigitalPlayprint/_
+    * A qmake project is also available under _$MLE_HOME/DigitalPlayprint/master/qt/DPPGen/DPPGen.pro_
+    * A qmake project is also available under _$MLE_HOME/DigitalPlayprint/master/qt/gentables/gentables.pro_
+    * A qmake project is also available under _$MLE_HOME/DigitalPlayprint/master/qt/gengroup/gengroup.pro_
+    * A qmake project is also available under _$MLE_HOME/DigitalPlayprint/master/qt/genscene/genscene.pro_
+    * A qmake project is also available under _$MLE_HOME/DigitalPlayprint/master/qt/genmedia/genmedia.pro_
+    * A qmake project is also available under _$MLE_HOME/DigitalPlayprint/master/qt/genmakefile/genmakefile.pro_
+    * A qmake project is also available under _$MLE_HOME/DigitalPlayprint/master/qt/genppscript/genppscript.pro_
+    * A qmake project is also available under _$MLE_HOME/DigitalPlayprint/master/qt/gendpp/gendpp.pro_
   * [Build the SDK Properties](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-magic-lantern-sdk-properties-distribution)
     * A qmake project is also available under _$MLE_HOME/Parts/props/qt/mleprops/mleprops.pro_
 
