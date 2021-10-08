@@ -9,7 +9,7 @@ This page describes how to build the Rehearsal Player for the Qt Linux Platform
 
 # Dependencies
 
-Before building the Magic Lantern Rehearsal Player for Linux, the Magic Lantern SDK for the Linux Platform must be constructed. Instructions for doing this may be found on the [SDK Build Environment for Qt Linux Platform](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Qt-Linux-Platform) wiki page.
+Before building the Magic Lantern Rehearsal Player for Linux, the Magic Lantern SDK for the Qt Linux Platform must be constructed. Instructions for doing this may be found on the [SDK Build Environment for Qt Linux Platform](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Qt-Linux-Platform) wiki page.
 
 # Details
 
