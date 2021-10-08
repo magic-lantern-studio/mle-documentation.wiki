@@ -264,6 +264,25 @@ Makefile.qt offers the following build targets:
 | ivactor_rehearsal_install | Install **libMle2dImageActor.so**, **libMle3dCameraActor.so** and **libMleEscapeActor.so** into _**$MLE_ROOT/lib/mle/qt/rehearsal**_ |
 | ivactor_rehearsal_uninstall | Uninstall **libMle2dImageActor.so**, **libMle3dCameraActor.so** and **libMleEscapeActor.so** from _**$MLE_ROOT/lib/mle/qt/rehearsal**_ |
 
+## Build the Magic Lantern Loaders
+
+These instructions build the Magic Lantern Loaders for the Qt platform. There is one target for the Inventor components:
+
+* Qt Project: _$MLE_HOME/Parts/loaders/build/qt/rehearsal/libmlloaders_rehearsal/libmlloaders_rehearsal.pro_
+
+### Build the libmlloaders_rehearsal Project
+
+In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Parts/loaders/build/qt/rehearsal/libmlloaders_rehearsal_" and select the **libmlloaders_rehearsal.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
+
+The library components that are built include
+
+| Library | Directory Location | Component |
+| ------- | ------------------ | --------- |
+| libmlloaders.a | "$MLE_ROOT/lib" | Magic Lantern Studio Loaders (Debug) |
+| libmlloaders.so | "$MLE_ROOT/lib" | Magic Lantern Studio Loaders (Debug) |
+
+where **MLE_ROOT** is currently _/opt/MagicLantern_.
+
 ## Build the Magic Lantern Authoring Toolkit
 
 These instructions build the Magic Lantern Studio Authoring Toolkit, ATK, for the Qt platform. There is one target for the Inventor components:
