@@ -26,11 +26,17 @@ When setting up the build environment, follow the instructions for Coin v4.0.0. 
 
 Build the following core components:
   * [Build the Core util Library for Tools](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-core-util-library-for-tools)
+    * A qmake project is also available under _$MLE_HOME/Core/util/qt/mlutil/mlutil.pro_
   * [Build the Core math Libraries](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-core-math-libraries)
+    * A qmake project is also available under _$MLE_HOME/Core/_
   * [Build the Digital Workprint Libraries](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-digital-workprint-libraries)
+    * A qmake project is also available under _$MLE_HOME/DigitalWorkprint/_
   * [Build the Digital Playprint Libraries](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-digital-playprint-libraries)
+    * A qmake project is also available under _$MLE_HOME/DigitalPlayprint/_
   * [Build the Digital Playprint Runtime Library for Tools](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-digital-playprint-runtime-library-for-tools)
+    * A qmake project is also available under _$MLE_HOME/DigitalPlayprint/_
   * [Build the Mastering Library and Tools](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-mastering-library-and-tools)
+    * A qmake project is also available under _$MLE_HOME/DigitalPlayprint/_
   * [Build the SDK Properties](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-magic-lantern-sdk-properties-distribution)
     * A qmake project is also available under _$MLE_HOME/Parts/props/qt/mleprops/mleprops.pro_
 
