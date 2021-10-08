@@ -28,9 +28,9 @@ Build the following core components:
   * [Build the Core util Library for Tools](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-core-util-library-for-tools)
     * A qmake project is also available under _$MLE_HOME/Core/util/qt/mlutil/mlutil.pro_
   * [Build the Core math Libraries](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-core-math-libraries)
-    * A qmake project is also available under _$MLE_HOME/Core/_
+    * A qmake project is also available under _$MLE_HOME/Core/math/qt/mlmath/mlmath.pro_
   * [Build the Digital Workprint Libraries](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-digital-workprint-libraries)
-    * A qmake project is also available under _$MLE_HOME/DigitalWorkprint/_
+    * A qmake project is also available under _$MLE_HOME/DigitalWorkprint/lib/qt/DWP/DWP.pro_
   * [Build the Digital Playprint Libraries](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-digital-playprint-libraries)
     * A qmake project is also available under _$MLE_HOME/DigitalPlayprint/_
   * [Build the Digital Playprint Runtime Library for Tools](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-digital-playprint-runtime-library-for-tools)
