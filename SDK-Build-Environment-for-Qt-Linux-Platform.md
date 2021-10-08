@@ -17,6 +17,8 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
     * [Build the ivrole_rehearsal Project](#build-the-ivrole_rehearsal-project)
   * [Build the Magic Lantern SDK Actors](#build-the-magic-lantern-sdk-actors)
     * [Build the ivactor_rehearsal Project](#build-the-ivactor_rehearsal-project)
+  * [Build the Magic Lantern SDK Loaders](#build-the-magic-lantern-sdk-loaders)
+    * [Build the libmlloaders_rehearsal Project](#build-the-libmlloaders_rehearsal-project)
   * [Build the Magic Lantern Authoring Toolkit](#build-the-magic-lantern-authoring-toolkit)
     * [Build the libmleatk_rehearsal Project](#build-the-libmleatk_rehearsal-project)
 
