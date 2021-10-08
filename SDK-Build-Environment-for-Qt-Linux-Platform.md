@@ -266,7 +266,7 @@ Makefile.qt offers the following build targets:
 | ivactor_rehearsal_install | Install **libMle2dImageActor.so**, **libMle3dCameraActor.so** and **libMleEscapeActor.so** into _**$MLE_ROOT/lib/mle/qt/rehearsal**_ |
 | ivactor_rehearsal_uninstall | Uninstall **libMle2dImageActor.so**, **libMle3dCameraActor.so** and **libMleEscapeActor.so** from _**$MLE_ROOT/lib/mle/qt/rehearsal**_ |
 
-## Build the Magic Lantern Loaders
+## Build the Magic Lantern SDK Loaders
 
 These instructions build the Magic Lantern Loaders for the Qt platform. There is one target for the Inventor components:
 
