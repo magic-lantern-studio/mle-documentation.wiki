@@ -18,6 +18,7 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
   * [Build the Magic Lantern SDK Actors](#build-the-magic-lantern-sdk-actors)
     * [Build the ivactor_rehearsal Project](#build-the-ivactor_rehearsal-project)
   * [Build the Magic Lantern Authoring Toolkit](#build-the-magic-lantern-authoring-toolkit)
+    * [Build the libmleatk_rehearsal Project](#build-the-libmleatk_rehearsal-project)
 
 # Dependencies
 
@@ -265,9 +266,11 @@ Makefile.qt offers the following build targets:
 
 ## Build the Magic Lantern Authoring Toolkit
 
-These instructions build the Magic Lantern Studio Authoring Toolkit, ATK, for the Inventor platform.
+These instructions build the Magic Lantern Studio Authoring Toolkit, ATK, for the Qt platform. There is one target for the Inventor components:
 
 * Qt Project: "$MLE_HOME/ATK/rehearsal/build/qt/libmleatk_rehearsal"
+
+## Build the libmleatk_rehearsal Project
 
 In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/ATK/rehearsal/build/qt/libmleatk_rehearsal_" and select the **libmleatk_rehearsal.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
 
