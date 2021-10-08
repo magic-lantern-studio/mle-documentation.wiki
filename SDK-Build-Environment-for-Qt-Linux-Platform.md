@@ -32,7 +32,7 @@ Build the following core components:
   * [Build the Digital Workprint Libraries](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-digital-workprint-libraries)
     * A qmake project is also available under _$MLE_HOME/DigitalWorkprint/lib/qt/DWP/DWP.pro_
   * [Build the Digital Playprint Libraries](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-digital-playprint-libraries)
-    * A qmake project is also available under _$MLE_HOME/DigitalPlayprint/_
+    * A qmake project is also available under _$MLE_HOME/DigitalPlayprint/lib/qt/DPP/DPP.pro_
   * [Build the Digital Playprint Runtime Library for Tools](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-digital-playprint-runtime-library-for-tools)
     * A qmake project is also available under _$MLE_HOME/DigitalPlayprint/_
   * [Build the Mastering Library and Tools](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-mastering-library-and-tools)
