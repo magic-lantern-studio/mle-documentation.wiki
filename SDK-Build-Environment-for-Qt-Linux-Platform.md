@@ -278,8 +278,8 @@ The library components that are built include
 
 | Library | Directory Location | Component |
 | ------- | ------------------ | --------- |
-| libmlloaders.a | "$MLE_ROOT/lib" | Magic Lantern Studio Loaders (Debug) |
-| libmlloaders.so | "$MLE_ROOT/lib" | Magic Lantern Studio Loaders (Debug) |
+| libmlloaders.a | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern Studio Loaders (Debug) |
+| libmlloaders.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern Studio Loaders (Debug) |
 
 where **MLE_ROOT** is currently _/opt/MagicLantern_.
 
@@ -297,7 +297,7 @@ The library components that are built include
 
 | Library | Directory Location | Component |
 | ------- | ------------------ | --------- |
-| libmleatk.a | "$MLE_ROOT/lib" | Magic Lantern Studio ATK (Debug) |
-| libmleatk.so | "$MLE_ROOT/lib" | Magic Lantern Studio ATK (Debug) |
+| libmleatk.a | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern Studio ATK (Debug) |
+| libmleatk.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern Studio ATK (Debug) |
 
 where **MLE_ROOT** is currently _/opt/MagicLantern_.
