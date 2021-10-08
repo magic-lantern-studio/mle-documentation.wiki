@@ -270,7 +270,7 @@ These instructions build the Magic Lantern Studio Authoring Toolkit, ATK, for th
 
 * Qt Project: "$MLE_HOME/ATK/rehearsal/build/qt/libmleatk_rehearsal"
 
-## Build the libmleatk_rehearsal Project
+### Build the libmleatk_rehearsal Project
 
 In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/ATK/rehearsal/build/qt/libmleatk_rehearsal_" and select the **libmleatk_rehearsal.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
 
