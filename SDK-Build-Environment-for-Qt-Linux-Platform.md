@@ -11,10 +11,10 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
     * [Build the ivstage_rehearsal Project](#build-the-ivstage_rehearsal-project)
   * [Build the Magic Lantern SDK Sets](#build-the-magic-lantern-sdk-sets)
     * [Build the ivset_rehearsal Project](#build-the-ivset_rehearsal-project)
-  * [Build the Magic Lantern SDK Roles](#build-the-magic-lantern-sdk-roles)
-    * [Build the ivrole_rehearsal Project](#build-the-ivrole_rehearsal-project)
   * [Build the Magic Lantern SDK Media References](#build-the-magic-lantern-sdk-media-references)
     * [Build the ivmref_rehearsal Project](#build-the-ivmref_rehearsal-project)
+  * [Build the Magic Lantern SDK Roles](#build-the-magic-lantern-sdk-roles)
+    * [Build the ivrole_rehearsal Project](#build-the-ivrole_rehearsal-project)
   * [Build the Magic Lantern SDK Actors](#build-the-magic-lantern-sdk-actors)
     * [Build the ivactor_rehearsal Project](#build-the-ivactor_rehearsal-project)
 
@@ -181,33 +181,6 @@ Makefile.qt offers the following build targets:
 | ivset_rehearsal_install | Install **libMle2dSet.so** and **libMle3dSet.so** into _**$MLE_ROOT/lib/mle/qt/rehearsal**_ |
 | ivset_rehearsal_uninstall | Uninstall **libMle2dSet.so** and **libMle3dSet.so** from _**$MLE_ROOT/lib/mle/qt/rehearsal**_ |
 
-## Build the Magic Lantern SDK Roles
-
-These instructions build the Magic Lantern Roles for the Qt platform. There is one target for the Inventor components:
-
-* Qt Project: _$MLE_HOME/Parts/roles/inventor/build/qt/ivrole_rehearsal/ivrole_rehearsal.pro_
-
-### Build the ivrole_rehearsal Project
-
-In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Parts/roles/inventor/build/qt/ivrole_rehearsal_" and select the **ivrole_rehearsal.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
-
-The **libivroles.so**, **libMle2dImgRole.so**, **libMle2dRole.so** and **libMle3dRole.so** dynamic shared objects will be built in the "_$MLE_HOME/Parts/roles/inventor/build/qt/build-ivrole_rehearsal-Desktop_Qt_5_15_0_GCC_64bit-Debug_" directory.
-
-#### Command-line Build Instructions
-
-The role libraries may also be built using make. The **Makefile.qt** may be found in the "_$MLE_HOME/build/linux_" directory. Change to that directory and use the following command-line:
-
-`make -f Makefile.qt <build_target>`
-
-Makefile.qt offers the following build targets:
-
-| Build Target | Description |
-| ------------ | ----------- |
-| ivrole_rehearsal | Build **libivroles.so**, **libMle2dImgRole.so**, **libMle2dRole.so** and **libMle3drole.so** |
-| ivrole_rehearsal_clean | Clean up the build artifacts |
-| ivrole_rehearsal_install | Install **libivroles.so**, **libMle2dImgRole.so**, **libMle2dRole.so** and **libMle3drole.so** into _**$MLE_ROOT/lib/mle/qt/rehearsal**_ |
-| ivrole_rehearsal_uninstall | Uninstall **libivroles.so**, **libMle2dImgRole.so**, **libMle2dRole.so** and **libMle3drole.so** from _**$MLE_ROOT/lib/mle/qt/rehearsal**_ |
-
 ## Build the Magic Lantern SDK Media References
 
 These instructions build the Magic Lantern Media References for the Qt platform. There is one target for the Inventor components:
@@ -234,6 +207,33 @@ Makefile.qt offers the following build targets:
 | ivmref_rehearsal_clean | Clean up the build artifacts |
 | ivmref_rehearsal_install | Install **libMle2dImageMediaRef.so**, **libMle3dColorMapMediaRef.so**, **libMle3dModelMediaRef.so.so** and **libMle3dTextureMapMediaRef.so.so** into _**$MLE_ROOT/lib/mle/qt/rehearsal**_ |
 | ivmref_rehearsal_uninstall | Uninstall **libMle2dImageMediaRef.so**, **libMle3dColorMapMediaRef.so**, **libMle3dModelMediaRef.so.so** and **libMle3dTextureMapMediaRef.so.so** from _**$MLE_ROOT/lib/mle/qt/rehearsal**_ |
+
+## Build the Magic Lantern SDK Roles
+
+These instructions build the Magic Lantern Roles for the Qt platform. There is one target for the Inventor components:
+
+* Qt Project: _$MLE_HOME/Parts/roles/inventor/build/qt/ivrole_rehearsal/ivrole_rehearsal.pro_
+
+### Build the ivrole_rehearsal Project
+
+In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Parts/roles/inventor/build/qt/ivrole_rehearsal_" and select the **ivrole_rehearsal.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
+
+The **libivroles.so**, **libMle2dImgRole.so**, **libMle2dRole.so** and **libMle3dRole.so** dynamic shared objects will be built in the "_$MLE_HOME/Parts/roles/inventor/build/qt/build-ivrole_rehearsal-Desktop_Qt_5_15_0_GCC_64bit-Debug_" directory.
+
+#### Command-line Build Instructions
+
+The role libraries may also be built using make. The **Makefile.qt** may be found in the "_$MLE_HOME/build/linux_" directory. Change to that directory and use the following command-line:
+
+`make -f Makefile.qt <build_target>`
+
+Makefile.qt offers the following build targets:
+
+| Build Target | Description |
+| ------------ | ----------- |
+| ivrole_rehearsal | Build **libivroles.so**, **libMle2dImgRole.so**, **libMle2dRole.so** and **libMle3drole.so** |
+| ivrole_rehearsal_clean | Clean up the build artifacts |
+| ivrole_rehearsal_install | Install **libivroles.so**, **libMle2dImgRole.so**, **libMle2dRole.so** and **libMle3drole.so** into _**$MLE_ROOT/lib/mle/qt/rehearsal**_ |
+| ivrole_rehearsal_uninstall | Uninstall **libivroles.so**, **libMle2dImgRole.so**, **libMle2dRole.so** and **libMle3drole.so** from _**$MLE_ROOT/lib/mle/qt/rehearsal**_ |
 
 ## Build the Magic Lantern SDK Actors
 
