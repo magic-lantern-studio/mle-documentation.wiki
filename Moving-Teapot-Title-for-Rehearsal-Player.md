@@ -8,7 +8,7 @@ The Moving Teapot Title is a smoke test for Magic Lantern. This page discusses h
 * [Execute the Moving Teapot Title](#execute-the-moving-teapot-title)
   * [Execution Instructions for Linux Platform](#execution-instructions-for-linux-platform)
   * [Execution Instructions for Windows Platform](#execution-instructions-for-windows-platform)
-  * [Execution Instructions for Windows Platform](#execution-instructions-for-qt-platform)
+  * [Execution Instructions for Qt Platform](#execution-instructions-for-qt-platform)
 
 # Build the Moving Teapot Title
 
