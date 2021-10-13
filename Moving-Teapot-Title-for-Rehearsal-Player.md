@@ -47,3 +47,12 @@ To run from a command shell:
   2. cd _$MLE_HOME\Titles\mtea\src_
   3. run _"player mtea.dwp"_
   4. you should see a rotating teapot with an SGI texture map. 
+
+## Execution Instructions for Qt Platform
+
+To run from a command shell:
+
+  1. export LD_LIBRARY_PATH=$MLE_ROOT/lib:$MLE_ROOT/lib/mle/rehearsal:/usr/local/lib
+  2. cd _$MLE_HOME/Titles/mtea/src_
+  3. run _"player mtea.dwp"_
+  4. you should see a rotating teapot with an SGI texture map.
