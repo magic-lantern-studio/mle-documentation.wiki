@@ -40,6 +40,21 @@ $ sudo apt update
 $ sudo apt install libxcb-xinerama0
 ````
 
+> ** _Note:_** You may also need to set the QT_PLUGIN_PATH environment variable if you see the following error while running your application
+
+````
+QFactoryLoader::QFactoryLoader() checking directory path "/media/workarea/msm/Projects/WizzerWorks/MagicLanternPython/mle-players/Players/rehearsal/build/qt/build-mleplayer-Desktop_Qt_5_12_11_GCC_64bit-Debug/platforms" ...
+qt.qpa.plugin: Could not find the Qt platform plugin "xcb" in ""
+This application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.
+````
+
+For example:
+
+````
+export QT_PLUGIN_PATH=/home/msm/binQt/5.12.11/gcc_64/plugins
+````
+
+
 ### Add Missing Examples
 
 The QtCreator installation does not install example code and documentation. So, do the following:
