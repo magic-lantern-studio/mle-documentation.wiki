@@ -3,7 +3,8 @@ The Moving Teapot Title is a smoke test for Magic Lantern. This page discusses h
 ## Table of Contents
 * [Build the Moving Teapot Title](#build-the-moving-teapot-title)
   * [Build Instructions for Linux Platform](#build-instructions-for-linux-platform)
-  * [Build Instructions for Windows Platfrom](#build-instructions-for-windows-platform)
+  * [Build Instructions for Windows Platform](#build-instructions-for-windows-platform)
+  * [Build Instructions for Qt Platform](#build-instructions-for-qt-platform)
 * [Execute the Moving Teapot Title](#execute-the-moving-teapot-title)
   * [Execution Instructions for Linux Platform](#execution-instructions-for-linux-platform)
   * [Execution Instructions for Windows Platform](#execution-instructions-for-windows-platform)
@@ -24,8 +25,8 @@ These instructions are used to build the Moving Teapot demo for the Rehearsal Pl
 
 ## Build Instructions for Qt Platform
 
-  1. First build the Magic Lantern SDK for the Qt platform.
-  2. To build the Moving Teapot demo artifacts for the Qt platform, use _$MLE_HOME/Titles/mtea/build/build/qt/SpinnerActor/SpinnerActor.pro_.
+  1. First build the Magic Lantern SDK for the Qt platform (see [SDK Build Environment for Qt Linux Platform](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Qt-Linux-Platform)
+  2. To build the Moving Teapot demo artifacts for the Qt platform, use _$MLE_HOME/Titles/mtea/build/build/qt/SpinnerActor/SpinnerActor.pro_. This will build the SpinnerActor DSO.
 
 # Execute the Moving Teapot Title
 
