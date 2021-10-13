@@ -39,6 +39,7 @@ Make sure to also add the xinerama0 library:
 $ sudo apt update
 $ sudo apt install libxcb-xinerama0
 ````
+
 #### Set QT_PLUGIN_PATH
 
 > **_Note:_** You may also need to set the QT_PLUGIN_PATH environment variable if you see the following error while running your application
