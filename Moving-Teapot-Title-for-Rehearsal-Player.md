@@ -22,6 +22,11 @@ These instructions are used to build the Moving Teapot demo for the Rehearsal Pl
   1. Use _$MLE_HOME\Titles\mtea\build\msvc10\mtea.sln_ to build the Moving Teapot demo using Visual Studio 2010. The Rehearsal Player only requires the SpinnerActor component to be built since we will not be executing a mastered title. 
   2. Building the Moving Teapot Title for the Rehearsal Player does not involve mastering the title. A Digital Playprint, as discussed in _"$MLE_HOME\Titles\mtea\src\Readme.txt"_, is not required. The Rehearsal Player uses the Digital Workprint directly. 
 
+## Build Instructions for Qt Platform
+
+  1. First build the Magic Lantern SDK for the Qt platform.
+  2. To build the Moving Teapot demo artifacts for the Qt platform, use _$MLE_HOME/Titles/mtea/build/build/qt/SpinnerActor/SpinnerActor.pro_.
+
 # Execute the Moving Teapot Title
 
 ## Execution Instructions for Linux Platform
