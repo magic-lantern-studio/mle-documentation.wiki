@@ -15,7 +15,7 @@ The following modifications were made to the *coin** library:
   3. Added **[[Transformer2Dragger.iv]]** to "_data/draggerDefaults_". 
   4. Added **[[Transformer2Dragger.h]]** to "_build/msvc8/data/draggerDefaults_". 
   5. Declared _invalidateWorldConversionMatrices()_ method in **SoDragger.h**. 
-  6. Implemented _[[InvalidateWorldConversionMatrices()]]_ method in **SoDragger.cpp**. 
+  6. Implemented _[[invalidateWorldConversionMatrices()]]_ method in **SoDragger.cpp**. 
   7. Added copy of **SoTransformer2Dragger.h** to **install-headers.bat** script. 
   8. Declared _setSwitchValue(SoNode *node, const int which)_ method to **SoTransformerDragger.h**. 
   9. Implemented _[[setSwitchValue]]_ method to **SoTransformerDragger.cpp**. 
