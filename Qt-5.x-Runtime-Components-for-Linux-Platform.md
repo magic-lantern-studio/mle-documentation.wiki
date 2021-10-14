@@ -67,6 +67,14 @@ The QtCreator installation does not install example code and documentation. So, 
 sudo apt-get install qtbase5-examples qtbase5-doc-html qt5-doc qt5-doc-html
 ~~~~~
 
+### Uninstall Qt
+
+To uninstall Qt, do the following
+
+1. Open a terminal.
+2. Go to the installed directory, for example "cd /opt/Qt".
+3. Run _**MaintenanceTools**_ using the following command "_./MaintenanceTool_". Follow the directions in the dialog.
+
 -----
 
 ## Build Generic Linux Modules
