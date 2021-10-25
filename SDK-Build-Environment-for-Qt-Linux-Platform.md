@@ -35,6 +35,7 @@ Build the following core components:
     * A qmake project is also available under _$MLE_HOME/Core/math/qt/mlmath/mlmath.pro_
   * [Build the Digital Workprint Libraries](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-digital-workprint-libraries)
     * A qmake project is also available under _$MLE_HOME/DigitalWorkprint/lib/qt/DWP/DWP.pro_
+    * A qmake project for DwpChecker is available under _$MLE_HOME/DigitalWorkprint/lib/qt/DwpChecker/DwpChecker.pro_
   * [Build the Digital Playprint Libraries](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-digital-playprint-libraries)
     * A qmake project is also available under _$MLE_HOME/DigitalPlayprint/lib/qt/DPP/DPP.pro_
   * [Build the Digital Playprint Runtime Library for Tools](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-digital-playprint-runtime-library-for-tools)
