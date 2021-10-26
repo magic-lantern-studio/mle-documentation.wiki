@@ -135,7 +135,7 @@ where MLE_ROOT is currently _/opt/MagicLantern_.
 
 To execute the unit tests, create a "Run Configuration" where the "C/C++ Application" is set to **"exampleProgram/.libs/exampleProgram"**. Output is generated in the **"Console"** window.
 
-## Google Test Resources
+# Google Test Resources
 
 * GitHub project: https://github.com/google/googletest
 * Google Test Primer: https://github.com/google/googletest/blob/master/googletest/docs/Primer.md
