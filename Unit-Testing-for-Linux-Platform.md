@@ -1,13 +1,14 @@
 This page discusses how to set up Google Test for Magic Lantern code targeting  the Linux platform.
 
-## Table of Contents
+# Table of Contents
 * [Setting up Google Test](#setting-up-google-test)
 * [Executing libmlmath Tests](#executing-libmlmath-tests)
 * [Executing libmlert Runtime Tests](#executing-libmlert-runtime-tests)
 * [Executing libDWP Tests](#executing-libDWP-tests)
 * [Google Test Resources](#google-test-resources)
+* [Using Google Test with Qt](#using-google-test-with-qt)
 
-## Setting up Google Test
+# Setting up Google Test
 
 Instructions for building and installing Google Test can be found in the README file (https://github.com/google/googletest/blob/master/googletest/README.md). The information in this wiki page supplements that document.
 
@@ -41,9 +42,9 @@ $ sudo make install
 ~~~~
 The library, _libgtest.a_, will be install in _/usr/local/lib_. The header files will be installed into _/usr/local/include/gtest_.
 
-## Executing libmlmath Tests
+# Executing libmlmath Tests
 
-### **Build the Core _math_ Unit Test Libraries**
+## **Build the Core _math_ Unit Test Libraries**
 
 These instructions build the Core math unit test libraries for the Magic Lantern Studio tools, the Magic Lantern SDK for the OpenGL target, and the Magic Lantern Rehearsal Player. The Eclipse IDE development tool is used.
 
@@ -66,16 +67,16 @@ _**libmlmathtest.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug)
   
 where MLE_ROOT is currently _/opt/MagicLantern_.
 
-### **Execute the Core _math_ Unit Test Libraries**
+## **Execute the Core _math_ Unit Test Libraries**
 
 To execute the unit tests, create a "Run Configuration" where the "C/C++ Application" is set to **"exampleProgram/.libs/exampleProgram"**. Output is generated in the **"Console"** window.
 
 [[https://github.com/magic-lantern-studio/mle-documentation/blob/master/images/libmlmath_Google_Test_Configuration.png|libmlmath Google Test]]
 Figure 1: Run Configuration for libmlmath Google Test
 
-## Executing libmlert Runtime Tests
+# Executing libmlert Runtime Tests
 
-### **Build the Core _mlert_ Unit Test Libraries**
+## **Build the Core _mlert_ Unit Test Libraries**
 
 These instructions build the Core mlert unit test libraries for the Magic Lantern SDK. The Eclipse IDE development tool is used.
 
@@ -98,16 +99,16 @@ _**libmlerttest.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug)
   
 where MLE_ROOT is currently _/opt/MagicLantern_.
 
-### **Execute the Core _mlert_ Unit Test Libraries**
+## **Execute the Core _mlert_ Unit Test Libraries**
 
 To execute the unit tests, create a "Run Configuration" where the "C/C++ Application" is set to **"exampleProgram/.libs/exampleProgram"**. Output is generated in the **"Console"** window.
 
 [[https://github.com/magic-lantern-studio/mle-documentation/blob/master/images/libmlert_Google_Test_Configuration.png|libmlert Google Test]]
 Figure 2: Run Configuration for libmlert Google Test
 
-## Executing libDWP Tests
+# Executing libDWP Tests
 
-### **Build the Digital Workprint _libDWP_ Unit Test Libraries**
+## **Build the Digital Workprint _libDWP_ Unit Test Libraries**
 
 These instructions build the Digital Workprint libDWP unit test libraries for the Magic Lantern SDK. The Eclipse IDE development tool is used.
 
@@ -130,7 +131,7 @@ _**libdwptest.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug)
   
 where MLE_ROOT is currently _/opt/MagicLantern_.
 
-### **Execute the Digital Workprint _libDWP_ Unit Test Libraries**
+## **Execute the Digital Workprint _libDWP_ Unit Test Libraries**
 
 To execute the unit tests, create a "Run Configuration" where the "C/C++ Application" is set to **"exampleProgram/.libs/exampleProgram"**. Output is generated in the **"Console"** window.
 
@@ -139,3 +140,7 @@ To execute the unit tests, create a "Run Configuration" where the "C/C++ Applica
 * GitHub project: https://github.com/google/googletest
 * Google Test Primer: https://github.com/google/googletest/blob/master/googletest/docs/Primer.md
 * Google Test Advanced Documentation: https://github.com/google/googletest/blob/master/googletest/docs/AdvancedGuide.md
+
+# Using Google Test with Qt
+
+To use Google Test with Qt Creator, you will need to set the **GOOGLETEST_DIR** environment variable to the directory where you installed the _googletest_ source (for example: /media/workarea/msm/Projects/googletest_
