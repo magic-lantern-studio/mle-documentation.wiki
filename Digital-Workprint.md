@@ -214,7 +214,7 @@ This would add one level of hierarchy to the workprint by putting the root item 
         MleDwpItem *item = root->getFirstChild(); // Get the first child.
         while ( item )
         {
-            item-&gt;write(out);
+            item->write(out);
             item = item->getNext();
         }
 ````
@@ -309,8 +309,8 @@ Creating new workprint item types is done by subclassing. The minimal workprint 
 The new class should be a descendant of MleDwpItem, and the MLE_DWP_HEADER() macro should be placed in the class definition. The unquoted name of the new class is the argument to the macro. The MLE_DWP_SOURCE() macro should be placed in the class implementation, normally the .c++ file. The arguments to this macro are the unquoted names of the new class and the immediate superclass of the new class. 
 
 For example: 
-    
-    
+
+````
     MinimalItem.h:
     
         #include "mle/MleDwpItem.h"
@@ -323,55 +323,55 @@ For example:
     
         #include "MinimalItem.h"
         MLE_DWP_SOURCE(MinimalItem,MleDwpItem);
-    
+````
 
 This defines a new workprint item called MinimalItem. There are several ways to activate this item. If this is a new basic system item type, then you can add it to the workprint library initialization function. Edit _Dwp.cpp_ and add the header file and a call to _MinimalItem::initClass()_ in _mleDwpInit()_. Alternatively, you can simply call the initClass function in every application that uses this type. The last method is to create a dynamic shared object (DSO), and let the code be loaded automatically when an item of that type is encountered. To do this, add MinimalItem.so to your Makefile targets and add the rule: 
-    
-    
+
+````
     .o.so:
         $(LD) $(LDDSOOPTS) -o $@ $?
-    
+````
 
 The workprint library is capable of reading in things it doesn't know about, so DSO loading probably shouldn't be needed very often. 
 
 Putting data for an item into the workprint requires adding two more member functions: 
-    
-    
+
+````
         virtual int readContents(MleDwpInput *in);
         virtual int writeContents(MleDwpOutput *out);
-    
+````
 
 The _readContents()_ and _writeContents()_ functions read and write any data specific to this type of item. Nonzero should be returned if there was an error. This is everything in a workprint file except the item type and any contained items. For example: 
-    
-    
+
+````
         (Actor foo MyActor
             (Property fuel 10.0)
         )
-    
+````
 
 The Actor _readContents()_ and _writeContents()_ is responsible for transcribing the actor name (foo) and the actor type (MyActor). These routines do not need to worry about anything else - the system will take care of reading or writing the item type and invoking the transcription of the Property subitem. 
 
 MleDwpInput and MleDwpOutput are abstract i/o objects that provide services to help with transcription of data. A string, int, float, or char can be read or written. Here are the i/o routines for MleDwpActor: 
     
-    
+````
         int MleDwpActor::readContents(MleDwpInput *in)
         {
             char buffer[MLE_DWP_INPUT_BUFSIZE];
     
             // Read the actor name.
-            if ( in-&gt;readString(buffer) )
+            if ( in->readString(buffer) )
             {
-                in-&gt;reportError("Actor couldn't read name");
-                in-&gt;skip();  // Try to skip to the end of this item.
+                in->reportError("Actor couldn't read name");
+                in->skip();  // Try to skip to the end of this item.
                 return 1;
             }
             setName(buffer);
     
             // Read the actor class.
-            if ( in-&gt;readString(buffer) )
+            if ( in->readString(buffer) )
             {
-                in-&gt;reportError("Actor couldn't read class");
-                in-&gt;skip(); // Try to skip to the end of this item.
+                in->reportError("Actor couldn't read class");
+                in->skip(); // Try to skip to the end of this item.
                 return 1;
             }
             setActorClass(buffer);
@@ -382,27 +382,27 @@ MleDwpInput and MleDwpOutput are abstract i/o objects that provide services to h
         int MleDwpActor::writeContents(MleDwpOutput *out)
         {
             // Write the actor name.
-            out-&gt;writeString(getName());
+            out->writeString(getName());
     
             // Write the actor class.
-            out-&gt;writeString(getActorClass());
+            out->writeString(getActorClass());
     
             return 0;
         }
-    
+````
 
 Note that you must supply your own buffer for string reading. Also, strings that may have embedded spaces or special characters should be written with _writeFancyString()_ instead of _writeString()_. The special characters in the workprint are '(' (open paren), ')' (close paren), '#' (hash), newline, and double quotes. 
 
 Large input lists can be handled with an input table mechanism. This is simply a table-driven sequence of reads. One additional type provided with the table is a MleDwpToken which will return an error if the input does not match the supplied string. 
-    
-    
+
+````
         // This is a member function for MleDwpInput.
         int readTable(const MleDwpInputTable *table,int n);
-    
+````
 
 The table definition is: 
-    
-    
+
+````
         // This is the enumeration for table driven input.
         typedef enum
         {
@@ -420,11 +420,11 @@ The table definition is:
             MleDwpInputType type;
             void *ptr;
         };
-    
+````
 
 Typical usage is to create a static array of MleDwpInputTable with initialized data, with the last element having a MleDwpInputEnd. This example shows how a new item might implement its _readContents()_ function using _readTable()_, where its input syntax has the string "test", an int, a float, and a string. 
-    
-    
+
+````
         int MinimalItem::readContents(MleDwpInput *in)
         {
             int d;
@@ -438,10 +438,10 @@ Typical usage is to create a static array of MleDwpInputTable with initialized d
                 MleDwpInputEnd
             };
     
-            if ( in-&gt;readTable(table) )
+            if ( in->readTable(table) )
             {
                 // The table handler will have already called reportError().
-                in-&gt;skip();
+                in->skip();
                 return 1;
             }
     
@@ -450,7 +450,7 @@ Typical usage is to create a static array of MleDwpInputTable with initialized d
     
             return 0;
         }
-    
+````
 
 If an unrecoverable error is discovered on read, the reading routine should report the error using the _reportError()_ member function on the input object and try to skip over the object using _skip()_. 
 
