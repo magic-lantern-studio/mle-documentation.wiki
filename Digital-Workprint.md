@@ -42,12 +42,12 @@ Containership is quite apparent in the workprint file, which uses a LISP-like sy
 The first word after a left parenthesis is always a workprint item type. After that comes data specific to that type (for example the Actor name and type),and then a list of contained items. 
 
 In a file, there may be several items at the top level: 
-    
-    
+
+````
         (Set ... )
         (Group group0 ... )
         (Group group1 ... )
-    
+````
 
 which makes this workprint look like a set of containers instead of a single container. However, it really is most appropriate to think of this as a single containership with the outermost container being the file. 
 
