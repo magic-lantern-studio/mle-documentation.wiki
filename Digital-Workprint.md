@@ -29,14 +29,14 @@ The term "_workprint_" is often used to refer to both the file system representa
 Containership is quite apparent in the workprint file, which uses a LISP-like syntax: 
 
 ````
-(Group group0
-    (ActorSet hudForum
-        (Actor speedometer Dial
-            (Property value 0.6)
+        (Group group0
+            (ActorSet hudForum
+                (Actor speedometer Dial
+                    (Property value 0.6)
+                )
+                (Actor target CrossHair)
+            )
         )
-        (Actor target CrossHair)
-    )
-)
 ````
 
 The first word after a left parenthesis is always a workprint item type. After that comes data specific to that type (for example the Actor name and type),and then a list of contained items. 
@@ -56,57 +56,57 @@ In the in-memory workprint, the workprint items have the same relationship as th
 ## Base Class
 
 The base class for all workprint items is MleDwpItem. The basic capabilities defined in the base class are identity, navigation, structure editing, and I/O. Identity functions are how an item describes itself. Because containership is generic, an application traversing a workprint has no idea what an item is when it encounters one. Member functions on the item allow querying the item for information to identify its type. 
-    
-    
+
+````
         virtual const char *getTypeName(void) const;
         virtual MleDwpType getTypeId(void) const;
         virtual int isa(const char *type) const;
         virtual int isa(MleDwpType) const;
-    
+````
 
 The _getTypeName()_ function returns the specific item type as a string. This is the full class name, not the truncated name used in the workprint file (e.g. MleDwpActor instead of Actor). The _isa()_ function returns nonzero if the item is an instance of the class whose name is passed in, or an instance of a class descendant of that class. Typically, however, new item classes will subclass directly from MleDwpItem. Here is an example of the use of these functions: 
-    
-    
+
+````
         // Assume item is a pointer to some MleDwpItem.
         // See if this is an actor.
-        if ( item-&gt;isa("MleDwpActor") )
+        if ( item->isa("MleDwpActor") )
             printf("Item is an actor.\n");
         else
-            printf("Item is a %s.\n",item-&gt;getTypeName());
-    
+            printf("Item is a %s.\n",item->getTypeName());
+````
 
 The alternate versions of these functions use a MleDwpType which is a unique type identifier (as opposed to a string). This makes type comparison more efficient as it can be equality testing instead of string matching. It also allows the compiler to catch type misspellings. A minor disadvantage is that the type ids are not easily interpreted in a debugger. 
 
 In addition, each item can optionally be given a string name. 
-    
-    
+
+````
         const char *getName(void) const;
         void setName(const char *name);
-    
+````
 
 The value that _getName()_ returns if _setName()_ has not been called is currently undefined. Do not assume that _getName()_ will return **NULL** (or anything else) if _setName(_) has not been called. The spaces of names beginning with "0x", "mle", "MLE", and "Mle" are reserved. 
 
 Beyond the reservation of some namespaces, the library has no policy on naming. Item subclasses and applications can define their own policy for names, such as how they are scoped and whether they must be defined. 
 
 Navigation refers to moving around the workprint structure from a given item. MleDwpItem uses a typical tree model of pointers to parent, previous sibling, next sibling, first child, and last child: 
-    
-    
+
+````
         MleDwpItem *getParent(void) const;
         MleDwpItem *getPrev(void) const;
         MleDwpItem *getNext(void) const;
         MleDwpItem *getFirstChild(void) const;
         MleDwpItem *getLastChild(void) const;
-    
+````
 
 A tree of items may be traversed using recursion: 
-    
-    
+
+````
         void traverse(MleDwpItem *item)
         {
             // Do stuff on item here for preorder traversal.
     
             // Get the list of children.
-            MleDwpItem *child = item-&gt;getFirstChild();
+            MleDwpItem *child = item->getFirstChild();
     
             // Loop through the children.
             while ( child )
@@ -115,46 +115,46 @@ A tree of items may be traversed using recursion:
                 traverse(child);
     
                 // Step to the next child.
-                child = child-&gt;getNext();
+                child = child->getNext();
             }
             // Do stuff on item here for postorder traversal.
         }
-    
+````
 
 Or the root of a tree can be found by iteration: 
-    
-    
+
+````
         // Start with the local item.
         MleDwpItem *root = item;
     
         // Loop while there is a parent.
-        while ( root-&gt;getParent() )
-            root = root-&gt;getParent();  // Become the parent.
+        while ( root->getParent() )
+            root = root->getParent();  // Become the parent.
     
         // Root is now the top of the tree.
-    
+````
 
 Convenience functions could be defined to perform common operations like this. At this time, however, such functions are not included in the item base class. 
 
 Structure editing allows insertion and removal of children on an item. 
     
-    
+````
         void insertChild(MleDwpItem *child,MleDwpItem *beforeChild = NULL);
         void removeChild(MleDwpItem *whichChild);
-    
+````
 
 The routine _insertChild()_ makes a linkage for a new subitem. The new item will be placed before the optionally indicated existing subitem in the subitem list, or at the end if omitted. The routine _removeChild()_ removes the linkage for a subitem. Note that _removeChild()_ does not delete the subitem. 
 
 ## Workprint IO Handling
 
 I/O routines convert between the in-memory workprint and the workprint file. Reading is done from a MleDwpInput object, which abstracts away whether the source of the workprint is a file, a pipe, a memory buffer, etc. For the purposes of this document, input is assumed to come from a file. The code to set up a MleDwpInput object to use a file looks like: 
-    
-    
+
+````
         #include "mle/DwpInput.h"
         ...
         MleDwpInput *in = new MleDwpInput; // Create the input object.
-        in-&gt;openFile(filename);            // Open a file, filename is a char *.
-    
+        in->openFile(filename);            // Open a file, filename is a char *.
+````
 
 _openFile()_ returns zero if the file was opened successfully, nonzero in the case of an error. 
 
@@ -162,13 +162,13 @@ _openFile()_ returns zero if the file was opened successfully, nonzero in the ca
 
 The routine to read an item from an input object is a static member function on MleDwpItem: 
     
-    
+````
         static MleDwpItem *read(MleDwpInput *in,MleDwpItem *parent = NULL);
-    
+````
 
 The _read()_ routine returns a pointer to the item it reads, **NULL** if an item could not be read (which is typically the end of file condition). An optional side effect is to make the item that was read the child of an item whose pointer is passed in. A succinct way to read in a workprint after setting up the input object is: 
-    
-    
+
+````
         // Assumes MleDwpInput object has been created and initialized.
     
         MleDwpItem *root = new MleDwpItem; // Create a root item.
@@ -176,48 +176,48 @@ The _read()_ routine returns a pointer to the item it reads, **NULL** if an item
         // Loop while we can read items.
         while ( MleDwpItem::read(in,root) )
             ;
-    
+````
 
 ### Writing a DWP
 
 Writing is done through a MleDwpOutput object, the dual of MleDwpInput. The output object abstracts away whether the output is to a file, a pipe, a memory buffer, etc. For the purposes of this document, output is assumed to go to a file. The code to set up a MleDwpOutput object to use a file looks like: 
-    
-    
+
+````
         #include "mle/DwpOutput.h"
         ...
         MleDwpOutput *out = new MleDwpOutput; // Create the output object.
-        out-&gt;openFile(filename);              // Open a file, filename is a char *.
-    
+        out->openFile(filename);              // Open a file, filename is a char *.
+````
 
 _openFile()_ returns zero if the file was opened successfully, nonzero in the case of an error. 
 
 The routine to write an item to an output object is a regular member function on the MleDwpItem (not a static member function like _read()_): 
-    
-    
+
+````
         virtual int write(MleDwpOutput *out);
-    
+````
 
 The _write()_ routine writes the item to the output and returns nonzero on an error. The workprint just read in the example above could be written out by: 
-    
-    
+
+````
         // Assumes MleDwpOutput object has been created and initialized.
     
-        root-&gt;write(out);
-    
+        root->write(out);
+````
 
 This would add one level of hierarchy to the workprint by putting the root item in the file. To preserve identical structure, the code would be: 
-    
-    
+
+````
         // Assumes MleDwpOutput object has been created and initialized.
     
         // Loop over all the children.
-        MleDwpItem *item = root-&gt;getFirstChild(); // Get the first child.
+        MleDwpItem *item = root->getFirstChild(); // Get the first child.
         while ( item )
         {
             item-&gt;write(out);
-            item = item-&gt;getNext();
+            item = item->getNext();
         }
-    
+````
 
 It is likely that convenience API will be written to take care of the details of reading and writing workprint files. For the present, however, this is how that should be accomplished. 
 
@@ -226,13 +226,13 @@ It is likely that convenience API will be written to take care of the details of
 Items of a particular type or name can be found by traversing the workprint and using the appropriate identity member functions to match data. However, because this is a common operation, a helper class called MleDwpFinder has been created to do this. 
 
 A finder is created, configured, executed, and queried. Creation is typically done by allocation on the stack. Configuration is accomplished either during construction or by member functions: 
-    
-    
+
+````
         void setType(MleDwpType type);
         void setName(const char *name);
         void setCallback(int (*cb)(MleDwpItem *,void *),void *data);
         void setFindAll(int findAllFlag);
-    
+````
 
 A search for item(s) of a particular item type is done by calling _setType()_ with the class type. The class type for any item is the static member variable typeId on the item class, e.g. _MleDwpProperty::typeId_. Omitting the call or passing **NULL** means that type will be disregarded in the find execution. 
 
@@ -246,31 +246,31 @@ An orthogonal configuration option is to specify whether the find execution term
 
 As a convenience, the constructor for MleDwpFindItem can be used to do some common configurations: 
     
-    
+````
         MleDwpFinder(MleDwpType type = NULL,const char *name = NULL,
             int findAll = 0);
-    
+````
 
 The effect of passing type, name, or findAll flag is the same as calling the respective configuration function. User discrimination functions cannot be specified in the constructor. 
 
 Finding is executed by a member function on the finder: 
-    
-    
+
+````
         MleDwpItem *find(const MleDwpItem *item);
-    
+````
 
 A pointer to the place in the workprint to begin the search for matching items is passed to the _find()_ function. The first item found, **NULL** if none, is returned by this function as a convenience. After the find has been executed, the finder may be queried to extract the items found. 
-    
-    
+
+````
         int getNumItems(void) const;
         const MleDwpItem **getItems(void) const;
-    
+````
 
 The number of items found is returned by _getNumItems()_. An array of the item pointers found can be obtained by calling _getItems()_. The array returned is in memory allocated by the finder object and will be deallocated when the finder is destroyed. 
 
 Here is an example that finds the Group item named group0 in a workprint: 
-    
-    
+
+````
         // Assume root is the workprint root item.
     
         // Create and configure the finder.
@@ -278,11 +278,11 @@ Here is an example that finds the Group item named group0 in a workprint:
     
         // Execute and retrieve the found item.
         MleDwpItem *group = finder.find(root);
-    
+````
 
 and here is an example that prints the names of all the Actor items in a workprint: 
     
-    
+````
         // Assume root is the workprint root item.
     
         // Create and configure the finder.
@@ -295,15 +295,16 @@ and here is an example that prints the names of all the Actor items in a workpri
         int numItems = finder.getNumItems();
         MleDwpItem **items = finder.getItems();
         for ( int i = 0; i 
+````
 
 ## Creating Workprint Item Types
 
 Creating new workprint item types is done by subclassing. The minimal workprint item class has no data of its own, acting only as a container for other items. This minimal class still needs to implement the basic identity functions, however, to be able to describe itself properly. There are macros in _MleDwpItem.h_ that make this easy: 
-    
-    
-        MLE_DWP_HEADER(&lt;class name&gt;);
-        MLE_DWP_SOURCE(&lt;class name&gt;,&lt;superclass name&gt;);
-    
+
+````
+        MLE_DWP_HEADER(<class name>);
+        MLE_DWP_SOURCE(<class name>,<superclass name>);
+````
 
 The new class should be a descendant of MleDwpItem, and the MLE_DWP_HEADER() macro should be placed in the class definition. The unquoted name of the new class is the argument to the macro. The MLE_DWP_SOURCE() macro should be placed in the class implementation, normally the .c++ file. The arguments to this macro are the unquoted names of the new class and the immediate superclass of the new class. 
 
