@@ -27,17 +27,17 @@ Workprint containership is generic, which simply means that there is no type dis
 The term "_workprint_" is often used to refer to both the file system representation and the in-memory representation of the structure. These representations store the same information, but it is often confusing when the context of the term requires a distinction. 
 
 Containership is quite apparent in the workprint file, which uses a LISP-like syntax: 
-    
-    
-        (Group group0
-            (ActorSet hudForum
-                (Actor speedometer Dial
-                   (Property value 0.6)
-                )
-                (Actor target CrossHair)
-            )
+
+````
+(Group group0
+    (ActorSet hudForum
+        (Actor speedometer Dial
+            (Property value 0.6)
         )
-    
+        (Actor target CrossHair)
+    )
+)
+````
 
 The first word after a left parenthesis is always a workprint item type. After that comes data specific to that type (for example the Actor name and type),and then a list of contained items. 
 
