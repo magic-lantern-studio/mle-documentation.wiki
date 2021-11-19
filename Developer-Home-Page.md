@@ -11,6 +11,7 @@ Welcome to the Magic Lantern Developer Wiki. This tool is used to provide docume
     * [Magic Lantern Studio IDE](#magic-lantern-studio-ide)
       * [Magic Lantern Java2D Studio IDE Build Environment](#magic-lantern-java2d-studio-ide-build-environment)
       * [Magic Lantern Android Studio IDE Build Environment](#magic-lantern-android-studio-ide-build-environment)
+* [Multiple Build Environments](#multiple-build-environments)
 * [Build Notes](#build-notes)
 * [Testing Magic Lantern](#testing-magic-lantern)
 
@@ -120,7 +121,7 @@ TBD
 
 * * *
 
-### ** Multiple Build Environments **
+### **Multiple Build Environments**
 
 It is possible to use multiple build environments in parallel (i.e. Linux autoconf build env and Linux Qt Studio build env). To do this, setup separate MLE_HOME directories and switch between them using a shell function.
 
@@ -174,6 +175,7 @@ function mleqtenv () {
     cd $MLE_HOME
 }
 ````
+* * *
 
 ### **Build Notes**
 
