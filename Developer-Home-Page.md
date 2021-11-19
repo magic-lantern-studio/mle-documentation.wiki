@@ -125,7 +125,7 @@ TBD
 
 It is possible to use multiple build environments in parallel (i.e. Linux autoconf build env and Linux Qt Studio build env). To do this, setup separate MLE_HOME directories and switch between them using a shell function.
 
-> :information_source: Note
+> :information_source: **Note**
 >
 > These environment variables need to also be configured in the respective IDEs (e.g. Eclipse, Qt Studio)
 
