@@ -3,7 +3,7 @@ The Magic Lantern Software Development Kit provides a library of math utilities 
 ## Table of Contents
 * [Documentation](#documentation)
 * [API for Java Packages](#api-for-java-packages)
-* [API for C++ Libraries](#api-for-c\+\+-libraries)
+* [API for C++ Libraries](#api-for-c-libraries)
 
 ## Documentation
 
