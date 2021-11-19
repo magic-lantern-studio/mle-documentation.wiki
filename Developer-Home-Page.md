@@ -143,15 +143,6 @@ The following titles may be used to test the Magic Lantern Java2D Target:
   * [[HelloWorld Title for Java2D]]
   * [[DPP Image Test Title for Java2D]]
 
-### Testing the Android Target
-
-The following titles may be used to test the Magic Lantern Android Target:
-
-  * Image Test Title
-  * Cube Test Title
-  * Model Test Title
-  * HelloCube Title
-
 ### Testing the BRender Target
 
 The following titles may be used to test the Magic Lantern BRender Target: 
