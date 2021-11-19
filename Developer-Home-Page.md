@@ -121,7 +121,7 @@ TBD
 
 * * *
 
-### **Multiple Build Environments**
+## **Multiple Build Environments**
 
 It is possible to use multiple build environments in parallel (i.e. Linux autoconf build env and Linux Qt Studio build env). To do this, setup separate MLE_HOME directories and switch between them using a shell function.
 
@@ -129,7 +129,9 @@ It is possible to use multiple build environments in parallel (i.e. Linux autoco
 >
 > These environment variables need to also be configured in the respective IDEs (e.g. Eclipse, Qt Studio)
 
-#### Linux autoconf Environment
+### Linux autoconf Environment
+
+The following is a bash shell function for setting up an Eclipse autoconf build environment.
 
 ````
 function mlestudioenv () {
@@ -152,7 +154,9 @@ function mlestudioenv () {
 }
 ````
 
-#### Linux Qt Studio Environment
+### Linux Qt Studio Environment
+
+The following is a bash shell function for setting up a Qt build environment.
 
 ````
 function mleqtenv () {
@@ -177,7 +181,7 @@ function mleqtenv () {
 ````
 * * *
 
-### **Build Notes**
+## **Build Notes**
 
   * [[Microsoft Visual Studio 2005 Notes]]
   * **Turn off the Microsoft UAC**. These build instructions are based on using mapped network drives ("M:") in Microssoft Windows. If you are building on the Vista and Windows 7 platforms, you will probably run into issues with the post-build events that copy the header files and binaries to $MLE_HOME. You will most-likely see errors about an "Invalid drive specification". This is the Windows UAC (User Account Control) getting in the way (for more information, see this [article](http://blogs.msdn.com/b/cjacks/archive/2007/02/19/mapped-network-drives-with-uac-on-windows-vista.aspx)). 
@@ -186,6 +190,8 @@ function mleqtenv () {
     * set MSBuildEmitSolution=1 
     * msbuild &lt;your project&gt;&gt;.sln 
   * **Turn off parallel builds**. Visual Studio will attempt to build projects in parallel if you hav a multi-processor computer. This may cause problems with temporary locked files. Turning off parallel builds seems to fix most things. Go to _Tools-&gt;Options-&gt;Project and Solutions-&gt;Build and Run_. Then set maximum number of parallel project builds to 1. 
+
+* * *
 
 ## Testing Magic Lantern
 
