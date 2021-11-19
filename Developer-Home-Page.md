@@ -156,7 +156,7 @@ function mlestudioenv () {
 
 ### Linux Qt Studio Environment
 
-The following is a bash shell function for setting up a Qt build environment.
+The following is a bash shell function for setting up a Qt Studio build environment.
 
 ````
 function mleqtenv () {
