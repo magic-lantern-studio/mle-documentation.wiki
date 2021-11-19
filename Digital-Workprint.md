@@ -463,37 +463,37 @@ Magic Lantern provides multiple workprint items for constructing a Digital Workp
 Item | Description | Component
 ---- | ----------- | ---------
 **Actor** | The basic unit of action and presentation within a title. | DwpActor
-**ActorDef** | | DwpActorDef
-**ActorSet** | |
-**ActorTemplate** | |
-**Boot** | The first scene loaded from the Digital Workprint. |
-**Container** | |
-**Converter** | A Media Reference conversion engine. |
-**DSOFile ** | |
-**EnumDef** | |
-**File** | |
-**FileType** | |
-**Group** | |
-**GroupRef** | |
-**HeaderFile** | |
-**Include** | |
-**Limits** | |
+**ActorDef** | A type definition for an Actor. It is used primarily for authoring Actors and defines the Properties of an Actor. | DwpActorDef
+**ActorSet** | | Not implemented yet.
+**ActorTemplate** | | Not implemented yet.
+**Boot** | The first scene loaded from the Digital Workprint. | DwpBoot
+**Container** | | Not implemented yet.
+**Converter** | A Media Reference conversion engine. | Not implemented yet.
+**DSOFile ** | | DwpDSOFile
+**EnumDef** | | Not implemented yet.
+**File** | | Not implemented yet.
+**FileType** | | Not implemented yet.
+**Group** | A collection of Actors. | DwpGroup
+**GroupRef** | A reference to a Group | DwpGroupRef
+**HeaderFile** | A reference to a header file (C/C++ target) | DwpHeaderFile
+**Include** | A reference to another Digital Workprint to include. | DwpInclude
+**Limits** | | Not implemented yet.
 **Media** | |
-**MediaRef** | |
-**MediaRefSource** | |
-**MediaRefTarget** | |
+**MediaRef** | A Media Reference | DwpMediaRef
+**MediaRefSource** | A reference to a Media's source asset content. | DwpMediaRefSource
+**MediaRefTarget** | A reference to a Media's target asset content. | DwpMediaRefTarget
 **MediaRefClass** | |
-**Property** | |
+**Property** | A Property | DwpProperty
 **PropertyDef** | |
 **RoleAttachment** | |
 **RoleBinding** | |
 **RoleDef** | |
 **RoleSetMapping** | |
-**Scene** | |
-**Set** | |
+**Scene** | | DwpScene
+**Set** | | DwpSet
 **SetDef** | |
-**SourceFile** | |
-**Stage** | |
+**SourceFile** | | DwpSourceFile
+**Stage** | | DwpStage
 
 ## Digital Workprint SDK
 
