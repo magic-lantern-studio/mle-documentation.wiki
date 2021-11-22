@@ -444,6 +444,25 @@ Use the following instructions to build the runtime engine libraries in batch mo
 1. cd $MLE_HOME/build/linux
 2. make libmlert_install
 
+## Build the Magic Lantern SDK Loaders
+
+These instructions build the Magic Lantern Loaders for the Linux platform. There is one target for the Inventor components:
+
+* Qt Project: _$MLE_HOME/Parts/loaders/build/qt/rehearsal/libmlloaders_rehearsal/libmlloaders_rehearsal.pro_
+
+### Build the libmlloaders_rehearsal Project
+
+In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Parts/loaders/build/qt/rehearsal/libmlloaders_rehearsal_" and select the **libmlloaders_rehearsal.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
+
+The library components that are built include
+
+| Library | Directory Location | Component |
+| ------- | ------------------ | --------- |
+| libmlloaders.a | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern Studio Loaders (Debug) |
+| libmlloaders.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern Studio Loaders (Debug) |
+
+where **MLE_ROOT** is currently _/opt/MagicLantern_.
+
 * * *
 
 ### **Build the Magic Lantern Authoring Toolkit**
