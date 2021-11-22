@@ -20,6 +20,7 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
     * [Build the Digital Playprint Runtime Library for Tools](#build-the-digital-playprint-runtime-library-for-tools)
     * [Build the Mastering Library and Tools](#build-the-mastering-library-and-tools)
     * [Build the Magic Lantern Runtime Engine Libraries](#build-the-magic-lantern-runtime-engine-libraries)
+    * [Build the Magic Lantern Loader Libraries](#build-the-magic-lantern-loader-libraries)
   * Build Studio Source Code
     * [Build the Magic Lantern Authoring Toolkit](#build-the-magic-lantern-authoring-toolkit)
     * [Build the Magic Lantern SDK Properties Distribution](#build-the-magic-lantern-sdk-properties-distribution)
@@ -444,22 +445,30 @@ Use the following instructions to build the runtime engine libraries in batch mo
 1. cd $MLE_HOME/build/linux
 2. make libmlert_install
 
-## Build the Magic Lantern SDK Loaders
+* * *
 
-These instructions build the Magic Lantern Loaders for the Linux platform. There is one target for the Inventor components:
+## Build the Magic Lantern Loader Libraries
 
-* Qt Project: _$MLE_HOME/Parts/loaders/build/qt/rehearsal/libmlloaders_rehearsal/libmlloaders_rehearsal.pro_
+These instructions build the Magic Lantern SDK loader libraries for the Rehearsal, Runtime and Inventor platforms using the Eclipse IDE. 
+
+  * Eclipse Makefile: _"$MLE_HOME/Parts/loaders/build/rehearsal/.project"_
+  * Eclipse Makefile (TBD): _"$MLE_HOME/Parts/loaders/build/runtime/.project"_
+  * Eclipse Makefile (TBD: _"$MLE_HOME/Parts/loaders/build/inventor/.project"_
+ 
+Import the above Eclipse projects by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libmlloaders* projects.
 
 ### Build the libmlloaders_rehearsal Project
 
-In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Parts/loaders/build/qt/rehearsal/libmlloaders_rehearsal_" and select the **libmlloaders_rehearsal.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
+Build for the Rehearsal targets. The Rehearsal Player is an Inventor target utilizing the Coin3D implementation for Inventor. In the Eclipse *ProjectExplorer*, right-click on the **libmlloaders-rehearsal** project and select **"Build Project"** from the pop-up menu.
+
+To install the library, right-click on the **libmlloaders-rehearsal** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
 
 The library components that are built include
 
 | Library | Directory Location | Component |
 | ------- | ------------------ | --------- |
-| libmlloaders.a | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern Studio Loaders (Debug) |
-| libmlloaders.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern Studio Loaders (Debug) |
+| libmlloaders.a | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern Studio Loaders (Debug) |
+| libmlloaders.so | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern Studio Loaders (Debug) |
 
 where **MLE_ROOT** is currently _/opt/MagicLantern_.
 
