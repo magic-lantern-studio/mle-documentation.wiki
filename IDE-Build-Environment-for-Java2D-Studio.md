@@ -242,7 +242,7 @@ Figure 1: Eclipse Package Explorer
 
 #### **com.wizzer.mle.studio JAXB Dependency**
 
-The **com.wizzer.mle.studio plugin is dependent upon JAXB. It this plugin fails to build because of this dependency. Try following the instructions described in the https://github.com/magic-lantern-studio/mle-documentation/wiki/JAXB-Dependency wiki.
+The **com.wizzer.mle.studio plugin** is dependent upon JAXB. It this plugin fails to build because of this dependency. Try following the instructions described in the "https://github.com/magic-lantern-studio/mle-documentation/wiki/JAXB-Dependency" wiki.
 
 #### **Build codegen Library**
 
