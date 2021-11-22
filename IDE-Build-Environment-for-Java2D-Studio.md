@@ -255,7 +255,7 @@ To build the Java archive, JAR, file for this component, do the following:
   3. Deselect the _"Save the description of this JAR in the workspace"_ button. 
   4. Select the _"Finish"_ button. The corresponding component JAR will be generated and placed in _$MLE_HOME/lib/tools. 
 
->> :information_source: **Note**: Use the "-linux.jardesc" files when building on the Ubuntu Linux development platform.
+> :information_source: **Note**: Use the "-linux.jardesc" files when building on the Ubuntu Linux development platform.
 
 * * *
 
@@ -285,7 +285,7 @@ To build the Java archive, JAR, file for each component, do the following:
   3. Deselect the _"Save the description of this JAR in the workspace"_ button. 
   4. Select the _"Finish"_ button. The corresponding component JAR will be generated and placed in _$MLE_HOME/lib/runtime_. 
 
->> :information_source: **Note**: Use the "-linux.jardesc" files when building on the Ubuntu Linux development platform.
+> :information_source: **Note**: Use the "-linux.jardesc" files when building on the Ubuntu Linux development platform.
 
 * * *
 
@@ -300,9 +300,8 @@ For each component, do the following:
 
 The HTML documentation will be generated under the package's _"doc"_ directory.
 
-~~~~
-Note: you may need to refresh the "Package Explorer" view in Eclipse to see the new "doc" directory containing the new HTML documentation.
-~~~~
+> :information_source: **Note**: you may need to refresh the "Package Explorer" view in Eclipse
+> to see the new "doc" directory containing the new HTML documentation.
 
 Package | Directory Location | Ant Build File 
 ------- | ------------------ | --------------------
