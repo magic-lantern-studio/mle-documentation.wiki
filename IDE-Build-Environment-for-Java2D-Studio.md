@@ -240,7 +240,11 @@ After importing the studio plugins, the Eclipse "Package Explorer" should look l
 
 Figure 1: Eclipse Package Explorer
 
-##### **Build codegen Library**
+#### **com.wizzer.mle.studio JAXB Dependency**
+
+The **com.wizzer.mle.studio plugin is dependent upon JAXB. It this plugin fails to build because of this dependency. Try following the instructions described in the https://github.com/magic-lantern-studio/mle-documentation/wiki/JAXB-Dependency wiki.
+
+#### **Build codegen Library**
 
 The codegen JAR library needs to be built
 
