@@ -447,7 +447,7 @@ Use the following instructions to build the runtime engine libraries in batch mo
 
 * * *
 
-## Build the Magic Lantern Loader Libraries
+### Build the Magic Lantern Loader Libraries
 
 These instructions build the Magic Lantern SDK loader libraries for the Rehearsal, Runtime and Inventor platforms using the Eclipse IDE. 
 
@@ -457,7 +457,7 @@ These instructions build the Magic Lantern SDK loader libraries for the Rehearsa
  
 Import the above Eclipse projects by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libmlloaders* projects.
 
-### Build the libmlloaders_rehearsal Project
+#### Build the libmlloaders_rehearsal Project
 
 Build for the Rehearsal targets. The Rehearsal Player is an Inventor target utilizing the Coin3D implementation for Inventor. In the Eclipse *ProjectExplorer*, right-click on the **libmlloaders-rehearsal** project and select **"Build Project"** from the pop-up menu.
 
@@ -471,6 +471,13 @@ The library components that are built include
 | libmlloaders.so | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern Studio Loaders (Debug) |
 
 where **MLE_ROOT** is currently _/opt/MagicLantern_.
+
+#### Batch Build Instructions for _Runtime Engine_
+
+Use the following instructions to build the runtime engine libraries in batch mode (without Eclipse):
+
+1. cd $MLE_HOME/build/linux
+2. make libmlloaders_install
 
 * * *
 
