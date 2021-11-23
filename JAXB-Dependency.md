@@ -2,7 +2,7 @@ The **com.wizzer.mle.studio** Eclipse plugin has a dependency on **JAXB**. Later
 
 # Resources
 
-* [Setup Eclipse for JASB](https://consulting-bolte.de/index.php/jaxb/123-setup-eclipse-for-jaxb)
+* [Setup Eclipse for JAXB](https://consulting-bolte.de/index.php/jaxb/123-setup-eclipse-for-jaxb)
 
 # Details
 
