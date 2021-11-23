@@ -68,7 +68,7 @@ Set the variable **MLE_HOME** to reference the home of the Magic Lantern source.
 #### **Windows Host**
 Set the variable **MLE_ROOT** to reference the root directory where the Magic Lantern components will be installed. This document assumes that it is set to _"M:/projects/MagicLantern"_. 
 
-Note that this variable uses the UNIX-style path delimiter ('/'). 
+> :information_source: **Note**: this variable uses the UNIX-style path delimiter ('/'). 
 
 #### **Linux Host**
 
@@ -82,7 +82,7 @@ Set the variable **MLE_WORKPRINTS** to the root directory where Magic Lantern Di
 
 The Magic Lantern Studio assumes that the Digital Workprints will be located under the _$MLE_WORKPRINTS/workprints_ directory. 
 
-Note that this variable uses a canonical path style for the drive (i.e. //M/). 
+> :information_source: **Note**: this variable uses a canonical path style for the drive (i.e. //M/). 
 
 #### **Linux Host**
 
@@ -249,8 +249,7 @@ To build the Java documentation archive file for each component, do the followin
   3. Deselect the "Save the description of this JAR in the workspace" button.
   4. Select the "Finish" button. The corresponding component JAR will be generated and placed in $MLE_HOME/lib/runtime.
 
-````
-Note: Use the "-linux.jardesc" files when building on the Ubuntu Linux development platform.
+> :information_source: **Note**: Use the "-linux.jardesc" files when building on the Ubuntu Linux development platform.
 ````
 
 * * *
@@ -275,9 +274,8 @@ This should build the C++ source and install the mastering tools and libraries i
 
 Instructions for building the Magic Lantern IDE for J2SE may be found on the [IDE Build Environment for Java2D Studio](https://github.com/magic-lantern-studio/mle-documentation/wiki/IDE-Build-Environment-for-Java2D-Studio) wiki page.
 
-````
-Note: The IDE build instructions overlap the SDK instructions on this page; so there may be some duplicate information presented in those build instructions.
-````
+> :information_source: **Note**: The IDE build instructions overlap the SDK instructions on this page;
+> so there may be some duplicate information presented in those build instructions.
 
 # **Java API Documentation**
 
