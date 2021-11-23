@@ -250,7 +250,6 @@ To build the Java documentation archive file for each component, do the followin
   4. Select the "Finish" button. The corresponding component JAR will be generated and placed in $MLE_HOME/lib/runtime.
 
 > :information_source: **Note**: Use the "-linux.jardesc" files when building on the Ubuntu Linux development platform.
-````
 
 * * *
 
