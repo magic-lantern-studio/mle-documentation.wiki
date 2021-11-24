@@ -24,6 +24,8 @@ This page discusses how to build the Magic Lantern IDE for Java Standard Edition
   * [Generate Java Documentation](#generate-java-documentation)
     * [Build Java Documentation Jar Packages](#build-java-documentation-jar-packages)
   * [Ant Build Environment](#ant-build-environment)
+    * [Linux Build Environment](#linux-build-environment)
+    * [Windows Build Environment](#windows-build-environment)
   * [Unit Testing](#unit-testing)
 * [Test Magic Lantern Java2D Studio](#test-magic-lantern-java2d-studio)
 * [Generate Product Package](#generate-product-package)
@@ -350,7 +352,20 @@ To build the Java documentation archive file for each component, do the followin
 
 ### **Ant Build Environment**
 
-TBD - This section will describe how to use the Ant build scripts to build the Magic Lantern IDE for the J2SE Platform. 
+This section describes how to use the Ant build scripts to build the Magic Lantern IDE for the J2SE Platform.
+
+#### **Linux Build Environment**
+
+On Linux, make sure to install the ant libraries:
+
+````
+sudo apt update
+sudo apt install ant ant-contrib
+````
+
+### ** Windows Build Environment**
+
+TBD
 
 * * *
 
