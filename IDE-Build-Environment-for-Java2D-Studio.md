@@ -363,6 +363,13 @@ sudo apt update
 sudo apt install ant ant-contrib
 ````
 
+##### **Build com.wizzer.mle.parts** Jar
+
+````
+cd $MLE_HOME/Parts/base/java/com.wizzer.mle.parts
+ant
+````
+
 ### ** Windows Build Environment**
 
 TBD
