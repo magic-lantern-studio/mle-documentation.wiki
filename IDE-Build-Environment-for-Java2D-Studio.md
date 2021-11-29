@@ -363,9 +363,20 @@ sudo apt update
 sudo apt install ant ant-contrib
 ````
 
-##### **Build com.wizzer.mle.parts** Jar
+##### **Generate Ant build.xml Configurations**
 
-These instructions use the Eclipse environment to build the Jar. Because Eclipse may be installed in different locations for individual, local development platforms, the _build.xml_ file must first be created for the project. Use these instructions to generate an Ant build configuration.
+These instructions use the Eclipse environment to build the Jars. Because Eclipse may be installed in different locations for individual, local development platforms, the _build.xml_ file must first be created for the project. Use the [Ant build.xml File Generation](https://github.com/magic-lantern-studio/mle-documentation/wiki/Ant-build.xml-File-Generation) instructions to generate an Ant build configuration.
+
+> :information_source: **Note**: The must be done for each of the Java projects.
+
+##### **Build com.wizzer.mle.math** Jar
+
+````
+cd $MLE_HOME/Core/math/java/com.wizzer.mle.math
+ant
+````
+
+##### **Build com.wizzer.mle.parts** Jar
 
 ````
 cd $MLE_HOME/Parts/base/java/com.wizzer.mle.parts
