@@ -365,6 +365,8 @@ sudo apt install ant ant-contrib
 
 ##### **Build com.wizzer.mle.parts** Jar
 
+These instructions use the Eclipse environment to build the Jar. Because Eclipse may be installed in different locations for individual, local development platforms, the _build.xml_ file must first be created for the project. Use these instructions to generate an Ant build configuration.
+
 ````
 cd $MLE_HOME/Parts/base/java/com.wizzer.mle.parts
 ant
