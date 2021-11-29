@@ -371,16 +371,20 @@ These instructions use the Eclipse environment to build the Jars. Because Eclips
 
 ##### **Build com.wizzer.mle.math** Jar
 
+The following instructions will build the project, if necessary, and then create the **mlmath.jar** file in _$MLE_HOME/lib/java/runtime_.
+
 ````
 cd $MLE_HOME/Core/math/java/com.wizzer.mle.math
-ant
+ant create-jar
 ````
 
 ##### **Build com.wizzer.mle.parts** Jar
 
+The following instructions will build the project, if necessary, and then create the **parts.jar** file in _$MLE_HOME/lib/java/runtime_.
+
 ````
 cd $MLE_HOME/Parts/base/java/com.wizzer.mle.parts
-ant
+ant create-jar
 ````
 
 ### ** Windows Build Environment**
