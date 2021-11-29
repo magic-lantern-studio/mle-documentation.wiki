@@ -446,7 +446,7 @@ ant create-jar
 The following instructions will build the project, if necessary, and then create the **stages.jar** file in _$MLE_HOME/lib/java/runtime_.
 
 ````
-cd $MLE_HOME/Parts/actors/java/com.wizzer.mle.parts.stages
+cd $MLE_HOME/Parts/stages/java/com.wizzer.mle.parts.stages
 ant create-jar
 ````
 
