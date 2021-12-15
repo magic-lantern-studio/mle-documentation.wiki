@@ -1,6 +1,6 @@
 This page discusses how to build the Magic Lantern IDE for Java Standard Edition titles using Eclipse and Ant. 
 
-## Table of Contents
+# Table of Contents
 * [Dependencies](#dependencies)
   * [Windows Host Development Dependencies](#windows-host-development-dependencies)
   * [Linux Host Development Dependencies](#linux-host-development-dependencies)
@@ -24,15 +24,13 @@ This page discusses how to build the Magic Lantern IDE for Java Standard Edition
   * [Generate Java Documentation](#generate-java-documentation)
     * [Build Java Documentation Jar Packages](#build-java-documentation-jar-packages)
   * [Ant Build Environment](#ant-build-environment)
-    * [Linux Build Environment](#linux-build-environment)
-    * [Windows Build Environment](#windows-build-environment)
   * [Unit Testing](#unit-testing)
 * [Test Magic Lantern Java2D Studio](#test-magic-lantern-java2d-studio)
 * [Generate Product Package](#generate-product-package)
 
 * * *
 
-## Dependencies
+# Dependencies
 
 This section identifies dependencies for building the Magic Lantern IDE. 
 
@@ -41,21 +39,21 @@ This section identifies dependencies for building the Magic Lantern IDE.
 2.   **Apache Ant**, version 1.8.0 
 3.   **Oracle Java Development Kit (JDK)**, version 1.8.0_111 
 
-### Windows Host Development Dependencies
+## Windows Host Development Dependencies
 If Microsoft Windows is being used to develop the Magic Lantern Java2D Studio toolchain, then the following dependencies are requried:
 
 1. **Microsoft Visual Studio 2010** is installed with *Service Pack 1* applied. Note that **Microsoft Visual Studio C++ v6.0** and **Microsoft Visual Studio C++ 2005** are no longer being supported.
 
-### Linux Host Development Dependencies
+## Linux Host Development Dependencies
 If Ubuntu Linux is being used to develop the Magic Lantern Java2D Studio toolchain, then the following dependencies are required:
 
 TBD - add sudo calls here.
 
 * * *
 
-## Assumptions
+# Assumptions
 
-### Windows Host Development Assumptions
+## Windows Host Development Assumptions
 
 Windows platform development makes the following assumptions: 
 
@@ -64,7 +62,7 @@ Windows platform development makes the following assumptions:
   * You already know how to use the Eclipse IDE .
   * You already know how to create and use Ant build scripts.
 
-### Linux Host Development Assumptions
+## Linux Host Development Assumptions
 
 Linux platform development makes the following assumptions:
 
@@ -74,19 +72,19 @@ Linux platform development makes the following assumptions:
 
 * * *
 
-## Environment Variables
+# Environment Variables
 
-### **_MLE_HOME_ Environment Variable**
+## **_MLE_HOME_ Environment Variable**
 
 Set the variable **MLE_HOME** to reference the home of the Magic Lantern source. This document assumes that it is set to _"M:\Projects\MagicLantern"_ (for Windows) or _"$HOME/Projects/MagicLantern"_ (for Linux). 
 
-### **_MLE_ROOT_ Environment Variable**
+## **_MLE_ROOT_ Environment Variable**
 
 Set the variable **MLE_ROOT** to reference the root directory where the Magic Lantern components will be installed. This document assumes that it is set to _"M:/Projects/MagicLantern"_ (for Windows) or _"/opt/MagicLantern"_ (for Linux). 
 
 Note that this variable uses the UNIX-style path delimiter ('/'). 
 
-### **_MLE_WORKPRINTS_ Environment Variable**
+## **_MLE_WORKPRINTS_ Environment Variable**
 
 Set the variable **MLE_WORKPRINTS** to the root directory where Magic Lantern Digital Workprints can be located. This document assumes that it is set to _//M/Projects/MagicLantern_ (for Windows) or _"$HOME/Projects/MagicLantern"_ (for Linux). 
 
@@ -96,7 +94,7 @@ Note that this variable uses a canonical path style for the drive (i.e. //M/).
 
 * * *
 
-## Details
+# Details
 
 This section discusses how to build the Magic Lantern IDE components targeting the Java Standard Edition (J2SE) platform. The Magic Lantern IDE is comprised of the following components: 
 
@@ -126,11 +124,11 @@ Component | Description | Location
 
 * * *
 
-### **Build the Core _util_ Library for Tools**
+## **Build the Core _util_ Library for Tools**
 
 These libraries are required by the Digital Workprint Reader below.
 
-#### **Windows Platform Build Instructions**
+### **Windows Platform Build Instructions**
 
 The following Visual Studio solution will build the Core util libraries for the Magic Lantern Studio tools. 
   
@@ -145,17 +143,17 @@ Library | Directory Location | Component
 _**util.lib**_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern Studio (Release) 
 _**utild.lib**_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern Studio (Debug) 
 
-#### **Linux Platform Build Instructions**
+### **Linux Platform Build Instructions**
 
 The instructions for building the Core _util_ library for a Linux platform may be found on the [Build the Core _util_ Library for Tools](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-core-util-library-for-tools) wiki.
 
 * * *
 
-### **Build the Core _math_ Libraries**
+## **Build the Core _math_ Libraries**
 
 These libraries are required by the Digital Workprint Reader below. 
 
-#### **Windows Platform Build Instructions**
+### **Windows Platform Build Instructions**
 
 The following Visual Studio solution will build the Core math libraries for the Magic Lantern Studio tools. 
 
@@ -172,17 +170,17 @@ _**mlmath.lib**_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern Studio (Floating-poin
 _**mlmathd.lib**_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern Studio (Floating-point Debug DLL)
 _**mlmathd.lib**_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern Studio (Floating-point Debug DLL Symbols)
 
-#### **Linux Platform Build Instructions**
+### **Linux Platform Build Instructions**
 
 The instructions for building the Core _math_ library for a Linux platform may be found on the [Build the Core _math_ Library for Tools](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-core-math-libraries) wiki.
 
 * * *
 
-### **Build Digital Workprint Reader**
+## **Build Digital Workprint Reader**
 
 This section describes how to build the native, DWP Reader component used by the Java2D Studio.
 
-#### **Windows Platform Build Instructions**
+### **Windows Platform Build Instructions**
 
 The following Visual Studio solution will build the DWP Reader.
 
@@ -196,7 +194,7 @@ Executable | Directory Location | Component
 ---------- | ------------------ | ---------
 **DwpReader.dll** | _"$MLE_HOME\Studio\plugins\com.wizzer.mle.studio.dwp\os\win32\x86"_ | Magic Lantern Digital Workprint Reader (Release) 
 
-#### **Linux Platform Build Instructions**
+### **Linux Platform Build Instructions**
 
 Use these instructions for building the DWP Reader library for the Linux platform.
 
@@ -221,7 +219,7 @@ _libDwpReader.so_ will be installed into the _"$MLE_HOME/Studio/plugins/com.wizz
 
 * * *
 
-### **Build Plugins for Eclipse IDE**
+## **Build Plugins for Eclipse IDE**
 
 This section describes how to use Eclipse to build the Magic Lantern IDE for the J2SE Platform. 
 
@@ -242,11 +240,11 @@ After importing the studio plugins, the Eclipse "Package Explorer" should look l
 
 Figure 1: Eclipse Package Explorer
 
-#### **com.wizzer.mle.studio JAXB Dependency**
+### **com.wizzer.mle.studio JAXB Dependency**
 
 The **com.wizzer.mle.studio** plugin is dependent upon JAXB. If this plugin fails to build because of this dependency, try following the instructions described in the [JAXB Dependency](https://github.com/magic-lantern-studio/mle-documentation/wiki/JAXB-Dependency) wiki.
 
-#### **Build codegen Library**
+### **Build codegen Library**
 
 The codegen JAR library needs to be built
 
@@ -265,7 +263,7 @@ To build the Java archive, JAR, file for this component, do the following:
 
 * * *
 
-### **Build Java2D Runtime Engine Libraries**
+## **Build Java2D Runtime Engine Libraries**
 
 This section describes how to build the Java libraries for the Runtime Engine and title parts. 
 
@@ -295,7 +293,7 @@ To build the Java archive, JAR, file for each component, do the following:
 
 * * *
 
-### **Generate Java Documentation**
+## **Generate Java Documentation**
 
 This section describes how to generate the Java documentation for the Runtime Engine and title parts.
 
@@ -321,7 +319,7 @@ Package | Directory Location | Ant Build File
 **com.wizzer.mle.parts.sets** | _$MLE_HOME\Parts\sets\java\com.wizzer.mle.parts.sets\doc_ | _javadoc.xml_, _javadoc-linux.xml_
 **com.wizzer.mle.parts.stages** | _$MLE_HOME\Parts\stages\java\com.wizzer.mle.parts.stages\doc_ | _javadoc.xml_, _javadoc-linux.xml_
 
-#### **Build Java Documentation Jar Packages**
+### **Build Java Documentation Jar Packages**
 
 For distribution, the HTML documentation should be archived into Jar files.
 
@@ -350,13 +348,13 @@ To build the Java documentation archive file for each component, do the followin
 
 * * *
 
-### **Ant Build Environment**
+## **Ant Build Environment**
 
 See the instructions on the [Ant BuildEnvironment for IDE J2SE Platform](https://github.com/magic-lantern-studio/mle-documentation/wiki/Ant-Build-Environment-for-IDE-J2SE-Platform) wiji page.
 
 * * *
 
-### **Unit Testing**
+## **Unit Testing**
 
 The following unit tests are available for testing the Java2D Runtime Engine components:
 
