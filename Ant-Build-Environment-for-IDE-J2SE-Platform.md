@@ -100,6 +100,6 @@ cd $MLE_HOME/Parts/stages/java/com.wizzer.mle.parts.stages
 ant create-jar
 ````
 
-# ** Windows Build Environment**
+# **Windows Build Environment**
 
 TBD
