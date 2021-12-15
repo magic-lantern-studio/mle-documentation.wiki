@@ -350,7 +350,7 @@ To build the Java documentation archive file for each component, do the followin
 
 ## **Ant Build Environment**
 
-See the instructions on the [Ant BuildEnvironment for IDE J2SE Platform](https://github.com/magic-lantern-studio/mle-documentation/wiki/Ant-Build-Environment-for-IDE-J2SE-Platform) wiji page.
+See the instructions on the [Ant Build Environment for IDE J2SE Platform](https://github.com/magic-lantern-studio/mle-documentation/wiki/Ant-Build-Environment-for-IDE-J2SE-Platform) wiki page for details.
 
 * * *
 
