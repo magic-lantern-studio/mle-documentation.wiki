@@ -2,9 +2,9 @@ This page describes how to use the Ant _build.xml_ file to build the Magic Lante
 
 # **Table of Contents**
 * [Linux Build Environment](#linux-build-environment)
-  * [Generate Ant build.xml Configurations](#generate-ant-build.xml-configurations)
+  * [Generate Ant build.xml Configurations](#generate-ant-buildxml-configurations)
   * [Top-level Build Instructions](#top-level-build-instructions)
-  * [Detailed Jar Build Instrtuctions]
+  * [Detailed Jar Build Instructions](#detailed-jar-build-instructions)
 * [Windows Build Environment](#windows-build-environment)
 
 # **Linux Build Environment**
