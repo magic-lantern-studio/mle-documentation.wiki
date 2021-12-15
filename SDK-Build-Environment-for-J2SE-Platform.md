@@ -255,6 +255,7 @@ To build the Java documentation archive file for each component, do the followin
 
 ### **Ant Build Environment**
 
+See the instructions on the Ant Build Environment for IDE J2SE Platform wiki page for details.
 TBD - This section will describe how to use the Ant build scripts to build the Magic Lantern SDK for the J2SE Platform.
 
 ### **Makefile Instructions**
