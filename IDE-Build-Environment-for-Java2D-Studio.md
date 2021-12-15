@@ -352,7 +352,7 @@ To build the Java documentation archive file for each component, do the followin
 
 ### **Ant Build Environment**
 
-This section describes how to use the Ant build scripts to build the Magic Lantern IDE for the J2SE Platform.
+See the instructions on the [Ant BuildEnvironment for IDE J2SE Platform](https://github.com/magic-lantern-studio/mle-documentation/wiki/Ant-Build-Environment-for-IDE-J2SE-Platform) wiji page.
 
 #### **Linux Build Environment**
 
