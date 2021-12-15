@@ -3,7 +3,7 @@ This page discusses how to build the Magic Lantern SDK for Java Standard Edition
 * Magic Lantern Java Parts (actors, roles, sets, stages, and media references)
 * Magic Lantern Mastering Tools
 
-## Table of Contents
+# Table of Contents
 * [Dependencies](#dependencies)
 * [Assumptions](#assumptions)
 * [Environment Variables](#environment-variables)
@@ -26,7 +26,7 @@ This page discusses how to build the Magic Lantern SDK for Java Standard Edition
 * [IDE for J2SE 2D Platform](#ide-for-j2se-2d-platform)
 * [Java API Documentation](#java-api-documentation)
 
-## Dependencies
+# Dependencies
 
 This section identifies dependencies for building the Magic Lantern SDK for the J2SE Platform. 
 
@@ -42,7 +42,7 @@ This section identifies dependencies for building the Magic Lantern SDK for the 
       * Tcl is required by the mastering process to create a Digital Playprint.
       * The most recent version can be found at http://www.activestate.com/activetcl/downloads
 
-## Assumptions
+# Assumptions
 
 These instructions assume the following 
 
@@ -51,32 +51,32 @@ These instructions assume the following
   * You already know how to use the Eclipse IDE 
   * You already know how to create and use Ant build scripts 
 
-## Environment Variables
+# Environment Variables
 
-### **_MLE_HOME_ Environment Variable**
+## **_MLE_HOME_ Environment Variable**
 
-#### **Windows Host**
+### **Windows Host**
 
 Set the variable **MLE_HOME** to reference the home of the Magic Lantern source. This document assumes that it is set to _"M:\projects\MagicLantern"_. 
 
-#### **Linux Host**
+### **Linux Host**
 
 Set the variable **MLE_HOME** to reference the home of the Magic Lantern source. This document assumes that it is set to _"$HOME/projects/MagicLantern"_. 
 
-### **_MLE_ROOT_ Environment Variable**
+## **_MLE_ROOT_ Environment Variable**
 
-#### **Windows Host**
+### **Windows Host**
 Set the variable **MLE_ROOT** to reference the root directory where the Magic Lantern components will be installed. This document assumes that it is set to _"M:/projects/MagicLantern"_. 
 
 > :information_source: **Note**: this variable uses the UNIX-style path delimiter ('/'). 
 
-#### **Linux Host**
+### **Linux Host**
 
 Set the variable **MLE_ROOT** to reference the root directory where the Magic Lantern components will be installed. This document assumes that it is set to _"/opt/MagicLantern"_. 
 
-### **_MLE_WORKPRINTS_ Environment Variable**
+## **_MLE_WORKPRINTS_ Environment Variable**
 
-#### **Windows Host**
+### **Windows Host**
 
 Set the variable **MLE_WORKPRINTS** to the root directory where Magic Lantern Digital Workprints can be located. This document assumes that it is set to _//M/projects/MagicLantern_. 
 
@@ -84,21 +84,21 @@ The Magic Lantern Studio assumes that the Digital Workprints will be located und
 
 > :information_source: **Note**: this variable uses a canonical path style for the drive (i.e. //M/). 
 
-#### **Linux Host**
+### **Linux Host**
 
 Set the variable **MLE_WORKPRINTS** to the root directory where Magic Lantern Digital Workprints can be located. This document assumes that it is set to _$HOME/projects/MagicLantern_. 
 
-### **_TCL_HOME_ Environment Variable**
+## **_TCL_HOME_ Environment Variable**
 
-#### **Windows Host**
+### **Windows Host**
 
 TBD
 
-#### **Linux Host**
+### **Linux Host**
 
 Set the TCL_HOME variable to the installation directory for ActiveTcl. For these instructions, use ~/bin/ActiveTcl-8.6.
 
-## Details
+# Details
 
 This section discusses how to build the Magic Lantern SDK components targeting the Java Standard Edition (J2SE) platform. The Magic Lantern SDK is comprised of the following components: 
 
@@ -117,19 +117,19 @@ Component | Description | Location
 
 * * *
 
-### **Install Common Build Environment Dependencies**
+## **Install Common Build Environment Dependencies**
 
-#### **Windows Host**
+### **Windows Host**
 
 TBD
 
-#### **Linux Host**
+### **Linux Host**
 
 Before proceeding, make sure that you have installed and configured the [Common Build Environment for Linux Platform](https://github.com/magic-lantern-studio/mle-documentation/wiki/Common-Build-Environment-for-Linux-Platform).
 
 * * *
 
-### **Install Eclipse IDE for RCP Developers**
+## **Install Eclipse IDE for RCP Developers**
 
 The Eclipse development toolchain needs to be installed on the Ubuntu host development platform:
 
@@ -138,7 +138,7 @@ The Eclipse development toolchain needs to be installed on the Ubuntu host devel
 
 * * *
 
-### **Add SSH key to Github Account**
+## **Add SSH key to Github Account**
 
 The Magic Lantern repositories on Github are configured to use SSH. In order to retrieve the source, you will need to generate an SSH key and install the key in your Github user account. Instructions for doing this step may be found at [Adding a new SSH key to your Github account](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account)
 
@@ -146,7 +146,7 @@ Note that in order to avoid entering your passphrase each time you access a repo
 
 * * *
 
-### **Retrieve the Source**
+## **Retrieve the Source**
 
 Using the Google 'repo' command, retrieve the Magic Lantern source:
 
@@ -165,7 +165,7 @@ $ ./mle-core-env/bin/scripts/stagemle.sh
 
 * * *
 
-### **Build SDK Jars**
+## **Build SDK Jars**
 
 This section describes how to use Eclipse to build the Magic Lantern SDK for the J2SE Platform. 
 
@@ -180,9 +180,9 @@ Each component provides an Eclipse project to facilitate building the component 
 
 By default, Eclipse will build the component when the project is imported. 
 
-### **Construct Jar Packages**
+## **Construct Jar Packages**
 
-#### **Windows Host**
+### **Windows Host**
 
 The *.jar* files can be constructed by using the Eclipwe Jar descriptors provided with the above Eclipse projects.
 
@@ -198,7 +198,7 @@ Component | Jar Descriptor | Location
 **com.wizzer.mle.parts.sets** | sets.desc | _M:/projects/MagicLantern/lib/runtime/sets.jar_
 **com.wizzer.mle.parts.stages** | stages.desc | _M:/projects/MagicLantern/lib/runtime/stages.jar_
 
-#### **Linux Host**
+### **Linux Host**
 
 The *.jar* files can be constructed by using the Eclipse Jar descriptors provided with the above Eclipse projects.
 
@@ -227,7 +227,7 @@ Note: Use the "-linux.jardesc" files when building on the Ubuntu Linux developme
 
 * * *
 
-### Generate Java Documentation
+## Generate Java Documentation
 
 This section describes how to generate the Java documentation for the Runtime Engine and title parts.
 
@@ -238,7 +238,7 @@ For each component, do the following:
 
 The HTML documentation will be generated under the package's "doc" directory.
 
-#### **Build Java Documentation Jar Packages**
+### **Build Java Documentation Jar Packages**
 
 For distribution, the HTML documentation should be archived into Jar files.
 
@@ -253,12 +253,11 @@ To build the Java documentation archive file for each component, do the followin
 
 * * *
 
-### **Ant Build Environment**
+## **Ant Build Environment**
 
-See the instructions on the Ant Build Environment for IDE J2SE Platform wiki page for details.
-TBD - This section will describe how to use the Ant build scripts to build the Magic Lantern SDK for the J2SE Platform.
+See the instructions on the [Ant Build Environment for IDE J2SE Platform](#https://github.com/magic-lantern-studio/mle-documentation/wiki/Ant-Build-Environment-for-IDE-J2SE-Platform) wiki page for details.
 
-### **Makefile Instructions**
+## **Makefile Instructions**
 
 The easiest way to build the mastering tools and libraries is to use the _master_ targets in the top-level Makefile.
 
