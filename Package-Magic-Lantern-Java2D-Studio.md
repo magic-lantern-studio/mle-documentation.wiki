@@ -2,6 +2,7 @@ This page describes how to create a Eclipse product for Magic Lantern Java2D Stu
 
 # Table of Contents
 * [Overview](#overview)
+  * [Resources](#resources)
 * [Eclipse product dialog](#eclipse-product-dialog)
 
 # Overview
@@ -12,6 +13,9 @@ Select the **Eclipse Product export wizard** link found in the ***Exporting*** s
 
 :information_source: **Note**: For Linux packaging, use the _**java2dstudio-linux.product**_ definition.
 
+## Resources
+
+A good tutorial on how to create an Eclipse product can be found at [Eclipse product and application deployment - Tutorial](https://www.vogella.com/tutorials/EclipseProductDeployment/article.html)
 # Eclipse product dialog
 
 The following figure shows the dialog used to generate a Magic Lantern Java2d Studio Eclipse product.
@@ -21,7 +25,7 @@ Figure 1: Eclipse product dialog
 
 The product will be created in the root directory, **MagicLantern**, in the destination directory, _/home/msm/Projects/Github-MagicLantern/mle-core-env/build/InstallBuilder/Java2D/stage_.
 
-ℹ️ **Note**: Change the destination directory to one that is local on your development platform.
+:information_source: *Note**: Change the destination directory to one that is local on your development platform.
 
 The destination directory will contain three main artifacts when the build is complete:
 
