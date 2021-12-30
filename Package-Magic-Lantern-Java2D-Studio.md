@@ -3,20 +3,21 @@ This page describes how to create a Eclipse product for Magic Lantern Java2D Stu
 # Table of Contents
 * [Overview](#overview)
   * [Resources](#resources)
-* [Eclipse product dialog](#eclipse-product-dialog)
+* [Export Eclipse Product](#export-eclipse-product)
 
 # Overview
 
 A distributable package for the Magic Lantern Java2D Studio IDE may be created by using the ***java2dstudio.product*** definition found in the **com.wizzer.mle.studio.java2d.branding** plugin.
 
-Select the **Eclipse Product export wizard** link found in the ***Exporting*** section of the *java2dstudio.product* tool. Use the wizard to package and export the product defined by this configuration.
+Bring up the product wizard by double-clicking on the file in the _**Package Explorer**_. Select the **Eclipse Product export wizard** link found in the ***Exporting*** section of the *java2dstudio.product* wizard. Use the wizard to package and export the product defined by this configuration.
 
 :information_source: **Note**: For Linux packaging, use the _**java2dstudio-linux.product**_ definition.
 
 ## Resources
 
-A good tutorial on how to create an Eclipse product can be found at [Eclipse product and application deployment - Tutorial](https://www.vogella.com/tutorials/EclipseProductDeployment/article.html)
-# Eclipse product dialog
+A good tutorial on how to create an Eclipse product can be found at [Eclipse product and application deployment - Tutorial](https://www.vogella.com/tutorials/EclipseProductDeployment/article.html). This tutorial also identifies the information contained in the product wizard tabs.
+
+# Export Eclipse Product
 
 The following figure shows the dialog used to generate a Magic Lantern Java2d Studio Eclipse product.
 
