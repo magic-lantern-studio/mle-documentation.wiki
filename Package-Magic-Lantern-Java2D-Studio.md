@@ -14,3 +14,11 @@ Figure 1: Eclipse product dialog
 The product will be created in the root directory, **MagicLantern**, in the destination directory, _/home/msm/Projects/Github-MagicLantern/mle-core-env/build/InstallBuilder/Java2D/stage_.
 
 ℹ️ **Note**: Change the destination directory to one that is local on your development platform.
+
+The destination directory will contain three main artifacts:
+
+| Artifact | Description |
+|----------|-------------|
+| logs.zip | A zip file containing logs that were generated while creating the product. |
+| MagicLantern | The root directory for the product. |
+| repository | The directory containing |
