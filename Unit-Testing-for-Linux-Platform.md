@@ -143,4 +143,4 @@ To execute the unit tests, create a "Run Configuration" where the "C/C++ Applica
 
 # Using Google Test with Qt
 
-To use Google Test with Qt Creator, you will need to set the **GOOGLETEST_DIR** environment variable to the directory where you installed the _googletest_ source (for example: /media/workarea/msm/Projects/googletest_
+To use Google Test with Qt Creator, you will need to set the **GOOGLETEST_DIR** environment variable to the directory where you installed the _googletest_ source (for example: _/media/workarea/msm/Projects/googletest_)
