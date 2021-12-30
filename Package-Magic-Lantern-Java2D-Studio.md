@@ -21,6 +21,7 @@ A good tutorial on how to create an Eclipse product can be found at [Eclipse pro
 The following figure shows the dialog used to generate a Magic Lantern Java2d Studio Eclipse product.
 
 ![Eclipse Product Wizard for Magic Lantern Java2D Studio](https://github.com/magic-lantern-studio/mle-documentation/blob/master/images/EclipseProductWizardForMagicLanternJava2DStudio.png)
+
 _Figure 1: Eclipse product dialog_
 
 The product will be created in the root directory, **MagicLantern**, in the destination directory, _/home/msm/Projects/MagicLanternStudio/build/InstallBuilder/Java2D/stage_.
