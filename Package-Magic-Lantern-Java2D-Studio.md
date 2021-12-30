@@ -4,6 +4,7 @@ This page describes how to create a Eclipse product for Magic Lantern Java2D Stu
 * [Overview](#overview)
   * [Resources](#resources)
 * [Export Eclipse Product](#export-eclipse-product)
+  * [Run mlestudio](#run-mlestudio)
 
 # Overview
 
@@ -49,3 +50,5 @@ cd /home/msm/Projects/MagicLanternStudio/build/InstallBuilder/Java2D/stage/Magic
 ````
 
 Make sure that **$MLE_ROOT/bin** (i.e. /opt/MagicLantern/bin) is in your _PATH_ so that the mastering tools can be found.
+
+:information_source: **Note**: Selecting _mlestudio_ from the File Browser may not work since _$MLE_ROOT/bin_ may not be in the PATH variable when launching the product this way.
