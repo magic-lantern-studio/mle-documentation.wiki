@@ -2,4 +2,4 @@ A distributable package for the Magic Lantern Java2D Studio IDE may be created b
 
 Select the **Eclipse Product export wizard** link found in the ***Exporting*** section of the *java2dstudio.product* tool. Use the wizard to package and export the product defined by this configuration.
 
-:information_source: **Note**: For Linux packaging, use the java2dstudio-linux.product definition.
+:information_source: **Note**: For Linux packaging, use the _**java2dstudio-linux.product**_ definition.
