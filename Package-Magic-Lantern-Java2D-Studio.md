@@ -3,3 +3,14 @@ A distributable package for the Magic Lantern Java2D Studio IDE may be created b
 Select the **Eclipse Product export wizard** link found in the ***Exporting*** section of the *java2dstudio.product* tool. Use the wizard to package and export the product defined by this configuration.
 
 :information_source: **Note**: For Linux packaging, use the _**java2dstudio-linux.product**_ definition.
+
+# Eclipse product dialog
+
+The following figure shows the dialog used to generate a Magic Lantern Java2d Studio Eclipse product.
+
+TBD - insert image here.
+Figure 1: Eclipse product dialog
+
+The product will be created in the root directory, **MagicLantern**, in the destination directory, _/home/msm/Projects/Github-MagicLantern/mle-core-env/build/InstallBuilder/Java2D/stage_.
+
+ℹ️ **Note**: Change the destination directory to one that is local on your development platform.
