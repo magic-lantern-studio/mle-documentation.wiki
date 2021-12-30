@@ -20,7 +20,7 @@ sudo apt install ant ant-contrib
 
 These instructions use the Eclipse environment to build the Jars. Because Eclipse may be installed in different locations for individual, local development platforms, the _build.xml_ file must first be created for the project. Use the [Ant build.xml File Generation](https://github.com/magic-lantern-studio/mle-documentation/wiki/Ant-build.xml-File-Generation) instructions to generate an Ant build configuration.
 
-> :information_source: **Note**: The must be done for each of the Java projects.
+> :information_source: **Note**: This must be done for each of the Java projects.
 
 ## Top-level Build Instructions
 
