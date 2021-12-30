@@ -38,3 +38,14 @@ The destination directory will contain three main artifacts when the build is co
 | repository | The directory containing the generated (p2) update site. |
 
 The generated executable for the product will be found in the _MagicLantern_ directory. It is named _**mlestudio**_.
+
+## Run mlestudio
+
+To execute the Magic Lantern Java2D Studio IDE, start the studio from the command line.
+
+````
+cd /home/msm/Projects/MagicLanternStudio/build/InstallBuilder/Java2D/stage/MagicLantern
+./mlestudio
+````
+
+Make sure that **$MLE_ROOT/bin** (i.e. /opt/MagicLantern/bin) is in your _PATH_ so that the mastering tools can be found.
