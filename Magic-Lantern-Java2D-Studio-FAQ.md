@@ -29,3 +29,7 @@ For example, you should see the following for the _Simple_ project (_Simple.dwp_
 # How do you bring up the table editor for a Digital Workpint?
 
 To open the table editor for a Digital Workprint, simply right-click on a _.dwp_ file in the **Project Explorer**. Then select the **DWP Table Editor** menu entry from the pop-up menu.
+
+In addition to the **Table Editor** view, you should also see a **Properties** view and an **Outline** view. You can use the _Outline_ view to navigate the Digital Workprint entries.
+
+Click on the value in the **Attribute Value** column to modify a DWP item value.
