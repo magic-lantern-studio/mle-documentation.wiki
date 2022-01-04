@@ -22,6 +22,10 @@ Yes, a console for tracking the output from the mastering tools is available. Us
 
 To modify the argument values for the Digital Playprint mastering tools, right-click the Digital Workprint, _.dwp_, file in the **Project Explorer**. Select the **Properties** menu item to bring up the properties dialog panel. On the left-hand side of the panel, choose the **"Magic Lantern Mastering"** category. Six tabs will be displayed showing the parameters that may be modified to gauge the behavior of the mastering tools.
 
+For example, you should see the following for the _Simple_ project (_Simple.dwp_):
+
+![Mastering Properties Dialog Example](https://github.com/magic-lantern-studio/mle-documentation/blob/master/images/MagicLanternStudioMasteringProperties.png)
+
 # How do you bring up the table editor for a Digital Workpint?
 
 To open the table editor for a Digital Workprint, simply right-click on a _.dwp_ file in the **Project Explorer**. Then select the **DWP Table Editor** menu entry from the pop-up menu.
