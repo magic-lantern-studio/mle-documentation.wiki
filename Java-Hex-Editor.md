@@ -1,9 +1,15 @@
 The Java Hex Editor may be used to inspect the Magic Lantern Digital Playprint and mastering artifacts (**.chk** files) that are used to build the playprint file. It may be used as a Magic Lantern Studio Eclipse plugin or as a standalone application.
 
+# Table of Contents
+* [Resources](#resources)
+* [Build Source Code](#build-source-code)
+  * [Retrieve the Source](#retrieve-the-source)
+
 # Resources
 
 * Sourceforge Web Site: https://sourceforge.net/projects/javahexeditor/
 * wudsn-base Dependency: https://github.com/peterdell/wudsn-base
+* javahexeditor User Guide: https://javahexeditor.sourceforge.io./
 
 # Build Source Code
 
@@ -28,4 +34,4 @@ Import the following Eclipse projects:
 * net.sourceforge.javahexeditor.feature
 * net.sourceforge.javahexeditor.site (optional)
 
-The code should automatically build
+The code should automatically build upon import.
