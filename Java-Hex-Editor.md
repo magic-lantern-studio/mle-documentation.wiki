@@ -3,12 +3,29 @@ The Java Hex Editor may be used to inspect the Magic Lantern Digital Playprint a
 # Resources
 
 * Sourceforge Web Site: https://sourceforge.net/projects/javahexeditor/
+* wudsn-base Dependency: https://github.com/peterdell/wudsn-base
 
 # Build Source Code
 
-To build the plugin from source, use these instructions.
+To build the plugin from source, use these instructions. The Java Hex Editor is dependent upon the **com.wudsn.tools.base** code.
 
 ## Retrieve the Source
+
 ````
 git clone https://git.code.sf.net/p/javahexeditor/git javahexeditor
+git clone git@github.com:peterdell/wudsn-base.git
 ````
+
+## Import and Build the Projects
+
+Import the following Eclipse projects:
+
+* com.wudsn.tools.base
+* com.wudsn.tools.base.standalone
+* net.sourceforge.javahexeditor
+* net.sourceforge.javahexeditor.standalone
+* net.sourceforge.javahexeditor.plugin
+* net.sourceforge.javahexeditor.feature
+* net.sourceforge.javahexeditor.site (optional)
+
+The code should automatically build
