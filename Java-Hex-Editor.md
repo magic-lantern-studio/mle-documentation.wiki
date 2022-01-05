@@ -4,6 +4,7 @@ The Java Hex Editor may be used to inspect the Magic Lantern Digital Playprint a
 * [Resources](#resources)
 * [Build Source Code](#build-source-code)
   * [Retrieve the Source](#retrieve-the-source)
+  * [Import and Build the Projects](#import-and-build-the-projects)
 
 # Resources
 
