@@ -5,6 +5,8 @@ The Open Source Java Hex Editor may be used to inspect the Magic Lantern Digital
 # Table of Contents
 * [Resources](#resources)
 * [Install Plugin](#install-plugin)
+* [User Guide](#user-guide)
+  * [Associate Digital Playprint Files](#associate-digital-playprint-files)
 * [Build Source Code](#build-source-code)
   * [Retrieve the Source](#retrieve-the-source)
   * [Import and Build the Projects](#import-and-build-the-projects)
@@ -19,9 +21,13 @@ The Open Source Java Hex Editor may be used to inspect the Magic Lantern Digital
 
 To install the Java Hex Editor Eclipse plugin into a Magic Lantern product, use the update site at https://javahexeditor.sourceforge.io/update.
 
-# Associate Digital Playprint Files
+# User Guide
 
-To associate a mastering file (i.e. *.dpp, *.chk) with the Java Hex Editor, open up the **Preferences** dialog panel in Eclipse (_Window->Preferences_).
+## Associate Digital Playprint Files
+
+To associate a mastering file (i.e. *.dpp, *.chk) with the Java Hex Editor, open up the **Preferences** dialog panel in Eclipse (_Window->Preferences_). Then add the file types under **General->Editors->File Associations**. See figure below for example:
+
+![DPP Java Hex Editor File Assocations](https://github.com/magic-lantern-studio/mle-documentation/blob/master/images/DppHexEditorAssociationPreferences.png)
 
 # Build Source Code
 
