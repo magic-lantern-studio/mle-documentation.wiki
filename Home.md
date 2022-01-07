@@ -7,3 +7,7 @@ Additional Magic Lantern Studio Organization documentation can be found on the [
 Legacy documentation can still be found on the SourceForge wikis at:
 * [SourceForge Project Wiki](https://sourceforge.net/p/wz-mle/wiki/Home)
 * [SourceForge Developer Wiki](https://sourceforge.net/p/wz-mle/mlewiki/Main_Page)
+
+# Software Download
+
+[![Download Magic Lantern](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/wz-mle/files/latest/download)
