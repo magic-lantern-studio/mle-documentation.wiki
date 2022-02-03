@@ -1,4 +1,4 @@
-This page describes how to build the SoWin GUI library for the Windows 10 operating system.
+This page describes how to build the SoWin GUI library for the Windows 10 operating system. These instructions use the new CMake build environment (autoconf support has been deprecated)
 
 ##  Table of Contents
 * [SoWin Build Instructions](#sowin-build-instructions)
