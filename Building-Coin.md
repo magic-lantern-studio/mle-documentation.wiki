@@ -13,16 +13,12 @@ The official source code for Coin 3D resides on Github (https://github.com/coin3
 # Coin 3D for Linux
 This section describes how to build Coin 3D for the Ubuntu 18.04 LTS. Magic Lantern is currently using Coin 4.0.0.
 
------
-
 ## Building from Coin3D Github Project
 
 The build instructions for the Linux Platform can be found at [Coin 4.0.0 Build Instructions For Linux](https://github.com/magic-lantern-studio/coin/wiki/Coin-4.0.0-Build-Instructions-for-Linux).
 
 > This is the preferred method since the Github project source requires modifications (see [Coin 4.0.0 Modifications](https://github.com/magic-lantern-studio/mle-documentation/wiki/Coin-4.0.0-Modifications))
 > to work with the Magic Lantern components.
-
------
 
 ## Linux Coin 3D GUI Libraries
 
@@ -41,15 +37,11 @@ These libraries may be built by following the corresponding build instructions:
 # Coin 3D for Windows
 This section describes how to build Coin 3D for the Windows 10 platform. Magic Lantern is currently using Coin 4.0.0.
 
------
-
 ## Building from Coin3D Github Project
 The build instructions for the Windows Platform can be found at [Coin 4.0.0 Build Instructions For Windows](https://github.com/magic-lantern-studio/coin/wiki/Coin-4.0.0-Build-Instructions-for-Windows).
 
 > This is the preferred method since the Github project source requires modifications (see [Coin 4.0.0 Modifications](https://github.com/magic-lantern-studio/mle-documentation/wiki/Coin-4.0.0-Modifications))
 > to work with the Magic Lantern components.
-
------
 
 ## Windows Coin 3D GUI Libraries
 
