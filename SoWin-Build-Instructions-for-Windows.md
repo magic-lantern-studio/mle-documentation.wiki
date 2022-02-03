@@ -2,12 +2,12 @@ This page describes how to build the SoWin GUI library for the Windows 10 operat
 
 ##  Table of Contents
 * [SoWin Build Instructions](#sowin-build-instructions)
-  * [Building from Github Project](#building-from-github-project)
+  * [Building from SoWin Github Project](#building-from-sowin-github-project)
 * [Viewer Example Code](#viewer-example-code)
 
 # SoWin Build Instructions
 
-## Building from Github Project
+## Building from SoWin Github Project
 
 The build instructions for utilizing the WizzerWorks sponsored code base can be found at [SoWin 1.6.1 Build Environment](https://github.com/magic-lantern-studio/sowin/wiki/SoWin-1.6.1-Build-Environment).
 
