@@ -1,4 +1,6 @@
-The official source code for Coin 3D resides on Github (https://github.com/coin3d/coin). However, Wizzer Works has cloned this source to https://github.com/magic-lantern-studio/mle-coin3d in order to control the integrity of the software that works with Magic Lantern (version 3.1.3).
+The official source code for Coin 3D resides on Github (https://github.com/coin3d/coin). However, Wizzer Works has forked this source to https://github.com/magic-lantern-studio/coin in order to control the integrity of the software that works with Magic Lantern. Modifications to Coin source code are managed in a separate branch called _magiclantern_.
+
+> ℹ️ Note: Magic Lantern is now using Coin v4.0.0 and support for version 3.1.3 has been deprecated.
 
 ## Table of Contents
 * [Coin 3D for Linux](#coin-3d-for-linux)
@@ -109,7 +111,7 @@ This section describes how to build Coin 3D for the Windows platform. Magic Lant
 -----
 
 ## Building from Coin3D Github Project
-The build instructions for the Windows Platform can be found at [Coin3D Build Instructions For Windows](https://github.com/magic-lantern-studio/mle-coin3d/wiki/Coin3D-Build-Instructions-For-Windows).
+The build instructions for the Windows Platform can be found at [Coin 4.0.0 Build Instructions For Windows](https://github.com/magic-lantern-studio/coin/wiki/Coin-4.0.0-Build-Instructions-for-Windows).
 
 > This is the preferred method since the Github project source requires modifications (see [Coin 4.0.0 Modifications](https://github.com/magic-lantern-studio/mle-documentation/wiki/Coin-4.0.0-Modifications))
 > to work with Magic Lantern components.
