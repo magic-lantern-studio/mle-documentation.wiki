@@ -9,7 +9,7 @@ This page describes how to build the SoQt GUI library for the Windows 10 operati
 
 ## Building from SoQt Github Project
 
-The build instructions for utilizing the WizzerWorks sponsored code base can be found at [SoQt 1.6.1 Build Environment for Windows](https://github.com/magic-lantern-studio/soqt/wiki/SoQt-1.6.1-Build-Environment-for-Windows).
+The build instructions for utilizing the WizzerWorks sponsored code base can be found at [SoQt 1.6.0 Build Environment for Windows](https://github.com/magic-lantern-studio/soqt/wiki/SoQt-1.6.0-Build-Environment-for-Windows).
 
 # Viewer Example Code
 
