@@ -23,7 +23,7 @@ The official Github source code has moved to the the CMake toolchain. The Autoco
 -----
 
 ## Building from Coin3D Github Project
-The build instructions for the Linux Platform can be found at https://github.com/magic-lantern-studio/mle-coin3d/wiki/Coin3D-Build-Instructions-For-Linux.
+The build instructions for the Linux Platform can be found at [Coin3D Build Instructions For Linux](https://github.com/magic-lantern-studio/mle-coin3d/wiki/Coin3D-Build-Instructions-For-Linux).
 
 > This is the preferred method since the Github project source does not require any modifications
 > to work with Magic Lantern components.
@@ -104,12 +104,12 @@ These libraries may be built by following the corresponding build instructions:
 -----
 
 # Coin 3D for Windows
-This section describes how to build Coin 3D for the Windows platform.
+This section describes how to build Coin 3D for the Windows platform. Magic Lantern is currently using Coin 4.0.0.
 
 -----
 
 ## Building from Coin3D Github Project
-The build instructions for the Windows Platform can be found at https://github.com/magic-lantern-studio/mle-coin3d/wiki/Coin3D-Build-Instructions-For-Windows.
+The build instructions for the Windows Platform can be found at [Coin3D Build Instructions For Windows](https://github.com/magic-lantern-studio/mle-coin3d/wiki/Coin3D-Build-Instructions-For-Windows).
 
 > This is the preferred method since the Github project source requires modifications (see [Coin 4.0.0 Modifications](https://github.com/magic-lantern-studio/mle-documentation/wiki/Coin-4.0.0-Modifications))
 > to work with Magic Lantern components.
