@@ -24,8 +24,8 @@ The build instructions for the Linux Platform can be found at [Coin 4.0.0 Build 
 
 Coin 3D supports two Graphical User Interface libraries for Linux. These are
 
-* SoXt - A GUI library for X11 Motif (legacy)
-* SoQt - A cross-platform GUI library (legacy)
+* SoXt - A GUI library for X11 Motif (legacy library)
+* SoQt - A cross-platform GUI library (legacy library)
 
 These libraries may be built by following the corresponding build instructions:
 
@@ -47,7 +47,7 @@ The build instructions for the Windows Platform can be found at [Coin 4.0.0 Buil
 
 Coin 3D supports two Graphical User Interface libraries for Windows. These are
 
-* SoWin - A GUI library for X11 Motif (legacy library)
+* SoWin - A GUI library for Windows (legacy library)
 * SoQt - A cross-platform GUI library (legacy library)
 
 These libraries may be built by following the corresponding build instructions:
