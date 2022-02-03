@@ -111,7 +111,7 @@ This section describes how to build Coin 3D for the Windows platform.
 ## Building from Coin3D Github Project
 The build instructions for the Windows Platform can be found at https://github.com/magic-lantern-studio/mle-coin3d/wiki/Coin3D-Build-Instructions-For-Windows.
 
-> This is the preferred method since the Github project source requires modifications
+> This is the preferred method since the Github project source requires modifications (see [Coin 4.0.0 Modifications](https://github.com/magic-lantern-studio/mle-documentation/wiki/Coin-4.0.0-Modifications))
 > to work with Magic Lantern components.
 
 -----
