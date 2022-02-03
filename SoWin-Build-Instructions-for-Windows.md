@@ -15,7 +15,7 @@ The build instructions for utilizing the WizzerWorks sponsored code base can be 
 
 The following is an example on how to use the SoWin library
 
-`
+````
 #include <Inventor/Win/SoWin.h>
 #include <Inventor/Win/viewers/SoWinExaminerViewer.h>
 #include <Inventor/nodes/SoSeparator.h>
@@ -54,4 +54,4 @@ main(int, char ** argv)
 
     return 0;
 }
-`
+````
