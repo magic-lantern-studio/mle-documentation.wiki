@@ -1,4 +1,4 @@
-This page discusses how to build the Magic Lantern SDK for Microsoft Win32 platforms using Visual Studio. Instructions for building the Magic Lantern SDK for Microsoft platforms using MSBuild can be found at [[SDK Build Environment using Microsoft MSBuild]].
+This page discusses how to build the Magic Lantern SDK for Microsoft 32-bit and 64-bit platforms using Visual Studio. Instructions for building the Magic Lantern SDK for Microsoft platforms using MSBuild can be found at [[SDK Build Environment using Microsoft MSBuild]].
 
 ## Table of Contents
 * [Dependencies](#dependencies)
@@ -28,25 +28,22 @@ This page discusses how to build the Magic Lantern SDK for Microsoft Win32 platf
 
 This section identifies dependencies for building the Magic Lantern SDK. 
 
-  1. Version 5.8.8 of **ActivePerl** from _ActiveState_ is installed. This build environment has been tested with binary build 820. 
-    * Instructions assume that the installation directory is _M:\Perl_. 
-    * The most recent version can be found at http://www.activestate.com/activeperl/downloads . 
-  2. Version 8.6.4.1 of **ActiveTcl** from _ActiveState_ is installed. This build environment has been tested with binary build 298624. 
-    * Instructions assume that the installation directory is _M:\Tcl_. 
-    * Tcl is required by the mastering process to create a Digital Playprint. 
+  1. Version 3.7.7 of **Python** is installed. 
+    * Instructions assume that the installation directory is the default location chosen by the installer. The **PYTHON_HOME** environment variable will need to be set to indicate this location. 
+    * Python is required by the mastering process to create a Digital Playprint. 
     * The most recent version can be found at http://www.activestate.com/activetcl/downloads . 
-  3. **Microsoft Visual Studio 2010** is installed with _Service Pack 1_ applied. Note that **Microsoft Visual Studio C++ v6.0** and **Microsoft Visual Studio C++ 2005** are no longer being supported. 
-  4. Version 2.4.4 of **Coin 3D** is built and installed. 
-    * Instructions assume that the installation directory is _M:\Coin3D_. 
-    * Coin3D is an implementation of the SGI Inventor framework. It is required by the Magic Lantern Rehearsal Player. Note that the Rehearsal Player will be bound to the GNU General Public License if built with Coin3D. Alternative options are currently being investigated. 
-    * The most recent version can be found at http://www.coin3d.org/lib/downloads . 
+  2. **Microsoft Visual Studio 2017** is installed with _Service Pack 1_ applied. Note that **Microsoft Visual Studio C++ v6.0**, **Microsoft Visual Studio C++ 2005**, and **Microsoft Visual Studio C++ 2010** are no longer being supported. 
+  3. Version 4.0.0 of **Coin 3D** is built and installed. 
+    * Instructions assume that the installation directory is _M:\Coin3D_. The **COINDIR** environment variable will need to be set to indicate this location.
+    * Coin3D is an implementation of the SGI Inventor framework. It is required by the Magic Lantern Rehearsal Player. 
+    * The most recent version can be found at https://github.com/magic-lantern-studio/coin . 
     * To build the source, use _Coin3D\Coin-2.4.4\build\msvc6\coin2.dsw_. 
-  5. Version 1.3.0 of **SoWin** is built and installed. 
+  5. Version 1.6.0 of **SoWin** is built and installed. 
     * Instructions assume that the installation directory is _M:\Coin3D_. 
     * The most recent version can be found at http://www.coin3d.org/lib/downloads . 
     * To build the source , use _Coin3D\SoWin-1.3.0\build\msvc6\sowin1.dsw_. 
-  6. Version 3.1.5.0 of **FreeImage**
-    * Instructions assume that the installation directory is _M:\FreeImage_. 
+  6. Version 3.18.0 of **FreeImage**
+    * Instructions assume that the installation directory is _M:\FreeImage_. The **FREEIMAGEDIR** environment variable will need to be set to indicate this location
     * The most recent version can be found at http://freeimage.sourceforge.net/download.html . 
 
 ## Assumptions
@@ -422,14 +419,14 @@ To break this dependency chain, we need to generate the .lib files independently
 
   1. Build the MleIvStage object files first. This will generate the .obj files but fail to create the MleIvStage\[d\].dll and MleIvStage\[d\].lib files. See section [Build the Magic Lantern SDK Stages](#build-the-magic-lantern-sdk-stages) below for the Microsoft workspace location. 
   2. In a shell window, _cd "$MLE_HOME\Parts\stages\rehearsal\build\msvc15\Win32\Debug_. 
-  3. Run **"lib.exe /out:MleIvStaged.lib /def *.obj C:\Coin3D\lib\Coin4.lib"**. This will generate the MleIvStaged.lib file. Copy the library to _$MLE_HOME\lib\rehearsal_. 
+  3. Run **"lib.exe /out:MleIvStaged.lib /def *.obj C:\Coin3D\lib\Coin4.lib"**. This will generate the MleIvStaged.lib file. Copy the library to _$MLE_ROOT\lib64\rehearsal_. 
   4. cd _"$MLE_HOME\Parts\stages\rehearsal\build\msvc15\Win32\Release_. 
-  5. Run **"lib.exe /out:MleIvStage.lib /def *.obj C:\Coin3D\lib\Coin4.lib"**. This will generate the MleIvStage.lib file. Copy the library to _$MLE_HOME\lib\rehearsal_. 
+  5. Run **"lib.exe /out:MleIvStage.lib /def *.obj C:\Coin3D\lib\Coin4.lib"**. This will generate the MleIvStage.lib file. Copy the library to _$MLE_ROOT\lib64\rehearsal_. 
   6. Build the Mle2dRole object files. This will generate the .obj files but fail to create the Mle2dRole\[d\].dll and Mle2dRole\[d\].lib files. See section [Build the Magic Lantern SDK Roles](#build-the-magic-lantern-sdk-roles) below for the Microsoft workspace location. 
   7. In a shell window, cd _"$MLE_HOME\Parts\roles\win32\build\msvc15\Win32\Mle2dRoleDebug"_. 
-  8. Run **"lib.exe /out:Mle2dRoled.lib /def *.obj C:\Coin3D\lib\Coin4.lib"**. This will generate the Mle2dRoled.lib file. Copy the library to _$MLE_HOME\lib\rehearsal_. 
+  8. Run **"lib.exe /out:Mle2dRoled.lib /def *.obj C:\Coin3D\lib\Coin4.lib"**. This will generate the Mle2dRoled.lib file. Copy the library to _$MLE_ROOT\lib64\rehearsal_. 
   9. cd _"$MLE_HOME\Parts\roles\win32\build\msvc15\Win32\Mle2dRoleRelease_. 
-  10. Run **"lib.exe /out:Mle2dRole.lib /def *.obj C:\Coin3D\lib\Coin4.lib"**. This will generate the Mle2dRole.lib file. Copy the library to _$MLE_HOME\lib\rehearsal_. 
+  10. Run **"lib.exe /out:Mle2dRole.lib /def *.obj C:\Coin3D\lib\Coin4.lib"**. This will generate the Mle2dRole.lib file. Copy the library to _$MLE_ROOT\lib64\rehearsal_. 
   11. Build the Sets. See section [Build the Magic Lantern SDK Sets](#build-the-magic-lantern-sdk-sets) below for the Microsoft workspace location. 
 
 OR 
