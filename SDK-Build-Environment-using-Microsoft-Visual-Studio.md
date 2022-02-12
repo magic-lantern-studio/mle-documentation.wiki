@@ -160,6 +160,15 @@ $ git clone git@github.com:magic-lantern-studio/mle-titles.git
 $ git clone git@github.com:magic-lantern-studio/mle-documentation.git
 ~~~~~
 
+#### Stage the Build Environment
+
+The $MLE_HOME directory needs to be staged to the source code downloaded to _Github-MagicLanternStudio_. Use the DOS batch script, _**stagemle.bat**_, found in the _mle-core-env/bin/_ scripts directory:
+
+~~~~~
+cd Github-MagicLanternStudio
+.\mle-core-env\bin\scripts\stagemle.bat
+~~~~~
+
 ### **Build the Core _util_ Library for Tools**
 
 These instructions build the Core util libraries for the Magic Lantern Studio tools. 
