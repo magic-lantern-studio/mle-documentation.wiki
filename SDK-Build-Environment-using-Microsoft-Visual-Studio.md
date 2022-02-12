@@ -1,5 +1,7 @@
 This page discusses how to build the Magic Lantern SDK for Microsoft 32-bit and 64-bit platforms using Visual Studio. Instructions for building the Magic Lantern SDK for Microsoft platforms using MSBuild can be found at [[SDK Build Environment using Microsoft MSBuild]].
 
+> ℹ️ **Note**: The current project directories are usually located under a _win32_ directory, even though the Visual Studio solutions and projects are configured for both 32-bi and 64-bit architectures.
+
 ## Table of Contents
 * [Dependencies](#dependencies)
 * [Assumptions](#assumptions)
@@ -31,19 +33,19 @@ This section identifies dependencies for building the Magic Lantern SDK.
   1. Version 3.7.7 of **Python** is installed. 
     * Instructions assume that the installation directory is the default location chosen by the installer. The **PYTHON_HOME** environment variable will need to be set to indicate this location. 
     * Python is required by the mastering process to create a Digital Playprint. 
-    * The most recent version can be found at http://www.activestate.com/activetcl/downloads . 
+    * Instructions can be found at https://github.com/magic-lantern-python-studio/mle-documentation/wiki/Python-Development-Environment . 
   2. **Microsoft Visual Studio 2017** is installed with _Service Pack 1_ applied. Note that **Microsoft Visual Studio C++ v6.0**, **Microsoft Visual Studio C++ 2005**, and **Microsoft Visual Studio C++ 2010** are no longer being supported. 
   3. Version 4.0.0 of **Coin 3D** is built and installed. 
     * Instructions assume that the installation directory is _M:\Coin3D_. The **COINDIR** environment variable will need to be set to indicate this location.
     * Coin3D is an implementation of the SGI Inventor framework. It is required by the Magic Lantern Rehearsal Player. 
     * The most recent version can be found at https://github.com/magic-lantern-studio/coin . 
-    * To build the source, use _Coin3D\Coin-2.4.4\build\msvc6\coin2.dsw_. 
+    * Instructions to build the source can be found at https://github.com/magic-lantern-python-studio/mle-documentation/wiki/Python-Development-Environment. 
   5. Version 1.6.0 of **SoWin** is built and installed. 
     * Instructions assume that the installation directory is _M:\Coin3D_. 
-    * The most recent version can be found at http://www.coin3d.org/lib/downloads . 
-    * To build the source , use _Coin3D\SoWin-1.3.0\build\msvc6\sowin1.dsw_. 
+    * The most recent version can be found at https://github.com/magic-lantern-studio/sowin . 
+    * Instructions to build the source can be found at https://github.com/magic-lantern-studio/mle-documentation/wiki/SoWin-Build-Instructions-for-Windows. 
   6. Version 3.18.0 of **FreeImage**
-    * Instructions assume that the installation directory is _M:\FreeImage_. The **FREEIMAGEDIR** environment variable will need to be set to indicate this location
+    * Instructions assume that the installation directory is _M:\FreeImage_. The **FREEIMAGEDIR** environment variable will need to be set to indicate this location.
     * The most recent version can be found at http://freeimage.sourceforge.net/download.html . 
 
 ## Assumptions
