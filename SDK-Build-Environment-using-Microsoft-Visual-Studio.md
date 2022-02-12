@@ -194,11 +194,11 @@ _**utild.lib**_ | _"$MLE_HOME\lib64\tools"_ | Magic Lantern Studio (Debug)
 
 These instructions build the Core math libraries for the Magic Lantern Studio tools, the Magic Lantern SDK for the BRender target, and the Magic Lantern Rehearsal Player. 
 
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Core\math\win32\build\msvc10\mlmath.sln"_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Core\math\win32\build\msvc15\mlmath.sln"_
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Core\math\win32\build\msvc10\mlmath.sln"_ (**Obsolete**)
   * Visual Studio 2005 Solution: _"$MLE_HOME\Core\math\win32\build\msvc8\mlmath.sln"_ (**Obsolete**)
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\Core\math\win32\build\msvc6\mlmath.dsw"_ (**Obsolete**) 
 
-  
 The library components that are built for the Magic Lantern SDK (BRender Target Platform) include 
 
 Library | Directory Location | Component 
@@ -213,19 +213,19 @@ The library components that are built for the Magic Lantern Studio include
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**mlmath.lib**_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern Studio (Floating-point Release) 
-_**mlmath.lib**_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern Studio (Floating-point Release)
-_**mlmathd.lib**_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern Studio (Floating-point Debug)
-_**mlmathd.lib**_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern Studio (Floating-point Debug) 
+_**mlmath.lib**_ | _"$MLE_HOME\lib64\runtime\cdecl"_ | Magic Lantern Studio (Floating-point Release) 
+_**mlmath.lib**_ | _"$MLE_HOME\lib64\tools"_ | Magic Lantern Studio (Floating-point Release)
+_**mlmathd.lib**_ | _"$MLE_HOME\lib64\runtime\cdecl"_ | Magic Lantern Studio (Floating-point Debug)
+_**mlmathd.lib**_ | _"$MLE_HOME\lib64\tools"_ | Magic Lantern Studio (Floating-point Debug) 
 
 The library components that are built for the Magic Lantern Rehearsal Player include 
 
 Library | Directory Location | Component
 ------- | ------------------ | ---------
-_**mlmath.dll**_ | _"$MLE_HOME\bin\rehearsal"_  | Magic Lantern Studio (Floating-point Release DLL) 
-_**mlmath.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Studio (Floating-point Release DLL Symbols) 
-_**mlmathd.dll**_ | _"$MLE_HOME\bin\rehearsal"_ | Magic Lantern Studio (Floating-point Debug DLL)
-_**mlmathd.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Studio (Floating-point Debug DLL Symbols) 
+_**mlmath.dll**_ | _"$MLE_HOME\bin64\rehearsal"_  | Magic Lantern Studio (Floating-point Release DLL) 
+_**mlmath.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | Magic Lantern Studio (Floating-point Release DLL Symbols) 
+_**mlmathd.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | Magic Lantern Studio (Floating-point Debug DLL)
+_**mlmathd.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | Magic Lantern Studio (Floating-point Debug DLL Symbols) 
 
 * * *
 
@@ -233,40 +233,40 @@ _**mlmathd.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Studio (Floating
 
 These instructions build the Digital Workprint libraries for the Magic Lantern Studio tools and Rehearsal Player. 
 
-  * Visual Studio 2010 Solution: _"$MLE_HOME\DigitalWorkprint\lib\win32\build\msvc10\DWPAccess.sln"_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\DigitalWorkprint\lib\win32\build\msvc15\DWPAccess.sln"_
+  * Visual Studio 2010 Solution: _"$MLE_HOME\DigitalWorkprint\lib\win32\build\msvc10\DWPAccess.sln"_ (**Obsolete**)
   * Visual Studio 2005 Solution: _"$MLE_HOME\DigitalWorkprint\lib\win32\build\msvc8\DWPAccess.sln"_ (**Obsolete**)
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\DigitalWorkprint\lib\win32\build\msvc6\DWPAccess.dsw"_ (**Obsolete**) 
-
-  
+ 
 The library components that are built (using **DWP** project) for the Magic Lantern Studio include 
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**DWPBase.lib**_ | _"$MLE_HOME\lib\tools"_ | DWP Base library, Magic Lantern Studio (Release) 
-_**DWPBased.lib**_ | _"$MLE_HOME\lib\tools"_ | DWP Base library, Magic Lantern Studio (Debug) 
-_**DWPType.lib**_ | _"$MLE_HOME\lib\tools"_ | DWP Type library, Magic Lantern Studio (Release) 
-_**DWPTyped.lib**_ | _"$MLE_HOME\lib\tools"_ | DWP Type library, Magic Lantern Studio (Debug) 
-_**DWPModel.lib**_ | _"$MLE_HOME\lib\tools"_ | DWP Model library, Magic Lantern Studio (Release) 
-_**DWPModeld.lib**_ | _"$MLE_HOME\lib\tools"_ | DWP Model library, Magic Lantern Studio (Debug) 
-_**DWP.lib**_ | _"$MLE_HOME\lib\tools"_ | DWP SDK library, Magic Lantern Studio (Release) In VC6 build, this library contains the DWPBase.lib, DWPType.lib, DWPModel.lib Release libraries 
-_**DWPd.lib**_ | _"$MLE_HOME\lib\tools"_ |DWP SDK library, Magic Lantern Studio (Debug) In VC6 build, this library contains the DWPBased.lib, DWPTyped.lib, DWPModeld.lib Debug libraries 
+_**DWPBase.lib**_ | _"$MLE_HOME\lib64\tools"_ | DWP Base library, Magic Lantern Studio (Release) 
+_**DWPBased.lib**_ | _"$MLE_HOME\lib64\tools"_ | DWP Base library, Magic Lantern Studio (Debug) 
+_**DWPType.lib**_ | _"$MLE_HOME\lib64\tools"_ | DWP Type library, Magic Lantern Studio (Release) 
+_**DWPTyped.lib**_ | _"$MLE_HOME\lib64\tools"_ | DWP Type library, Magic Lantern Studio (Debug) 
+_**DWPModel.lib**_ | _"$MLE_HOME\lib64\tools"_ | DWP Model library, Magic Lantern Studio (Release) 
+_**DWPModeld.lib**_ | _"$MLE_HOME\lib64\tools"_ | DWP Model library, Magic Lantern Studio (Debug) 
+_**DWP.lib**_ | _"$MLE_HOME\lib64\tools"_ | DWP SDK library, Magic Lantern Studio (Release) In VC6 build, this library contains the DWPBase.lib, DWPType.lib, DWPModel.lib Release libraries 
+_**DWPd.lib**_ | _"$MLE_HOME\lib64\tools"_ |DWP SDK library, Magic Lantern Studio (Debug) In VC6 build, this library contains the DWPBased.lib, DWPTyped.lib, DWPModeld.lib Debug libraries 
 
   
 The library components that are built (using **DwpDso** project) for the Magic Lantern Rehearsal Player include 
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**DWP.dll**_ | _"$MLE_HOME\bin\rehearsal"_ | DWP SDK library, Magic Lantern Studio (Release DLL)
-_**DWP.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | DWP SDK library, Magic Lantern Studio (Release DLL Symbols) 
-_**DWPd.dll**_ | _"$MLE_HOME\bin\rehearsal_ | DWP SDK library, Magic Lantern Studio (Debug DLL) 
-_**DWPd.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | DWP SDK library, Magic Lantern Studio (Debug DLL Symbols) 
+_**DWP.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | DWP SDK library, Magic Lantern Studio (Release DLL)
+_**DWP.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | DWP SDK library, Magic Lantern Studio (Release DLL Symbols) 
+_**DWPd.dll**_ | _"$MLE_HOME\bin64\rehearsal_ | DWP SDK library, Magic Lantern Studio (Debug DLL) 
+_**DWPd.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | DWP SDK library, Magic Lantern Studio (Debug DLL Symbols) 
 
   
 The executable components that are built (using **DwpChecker** project) for the Magic Lantern SDK include 
 
 Executable | Directory Location | Component 
 ---------- | ------------------ | ---------
-_**DWPChecker.exe**_ | _"$MLE_HOME\bin"_ | DWP Validation tool, Magic Lantern Studio (Release) 
+_**DWPChecker.exe**_ | _"$MLE_HOME\bin64"_ | DWP Validation tool, Magic Lantern Studio (Release) 
 
 * * *
 
@@ -274,23 +274,23 @@ _**DWPChecker.exe**_ | _"$MLE_HOME\bin"_ | DWP Validation tool, Magic Lantern St
 
 These instructions build the Digital Playprint libraries for the Magic Lantern Studio tools. 
 
-  * Visual Studio 2010 Solution: _"$MLE_HOME\DigitalPlayprint\lib\win32\build\msvc10\DPPAccess.sln"_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\DigitalPlayprint\lib\win32\build\msvc15\DPPAccess.sln"_
+  * Visual Studio 2010 Solution: _"$MLE_HOME\DigitalPlayprint\lib\win32\build\msvc10\DPPAccess.sln"_ (**Obsolete**)
   * Visual Studio 2005 Solution: _"$MLE_HOME\DigitalPlayprint\lib\win32\build\msvc8\DPPAccess.sln"_ (**Obsolete**)
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\DigitalPlayprint\lib\win32\build\msvc6\DPPAccess.dsw"_ (**Obsolete**) 
 
-  
 The library components that are built (using **DPP** project) for the Magic Lantern Studio include 
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**DPPBase.lib**_ | _"$MLE_HOME\lib\tools"_ | DPP Base library, Magic Lantern Studio (Release) 
-_**DPPBased.lib**_ | _"$MLE_HOME\lib\tools"_ | DPP Base library, Magic Lantern Studio (Debug) 
-_**DPPType.lib**_ | _"$MLE_HOME\lib\tools"_ | DPP Type library, Magic Lantern Studio (Release) 
-_**DPPTyped.lib**_ | _"$MLE_HOME\lib\tools"_ |DPP Type library, Magic Lantern Studio (Debug) 
-_**DPPModel.lib**_ | _"$MLE_HOME\lib\tools"_ | DPP Model library, Magic Lantern Studio (Release) 
-_**DPPModeld.lib**_ | _"$MLE_HOME\lib\tools"_ | DPP Model library, Magic Lantern Studio (Debug) 
-_**DPP.lib**_ | _"$MLE_HOME\lib\tools"_ | DPP SDK library, Magic Lantern Studio (Release) In VC6 build, this library contains the DPPBase.lib, DPPType.lib, DPPModel.lib Release libraries 
-_**DPPd.lib**_ | _"$MLE_HOME\lib\tools"_ | DPP SDK library, Magic Lantern Studio (Debug) In VC6 build, this library contains the DPPBased.lib, DPPTyped.lib, DPPModeld.lib Debug libraries
+_**DPPBase.lib**_ | _"$MLE_HOME\lib64\tools"_ | DPP Base library, Magic Lantern Studio (Release) 
+_**DPPBased.lib**_ | _"$MLE_HOME\lib64\tools"_ | DPP Base library, Magic Lantern Studio (Debug) 
+_**DPPType.lib**_ | _"$MLE_HOME\lib64\tools"_ | DPP Type library, Magic Lantern Studio (Release) 
+_**DPPTyped.lib**_ | _"$MLE_HOME\lib64\tools"_ |DPP Type library, Magic Lantern Studio (Debug) 
+_**DPPModel.lib**_ | _"$MLE_HOME\lib64\tools"_ | DPP Model library, Magic Lantern Studio (Release) 
+_**DPPModeld.lib**_ | _"$MLE_HOME\lib64\tools"_ | DPP Model library, Magic Lantern Studio (Debug) 
+_**DPP.lib**_ | _"$MLE_HOME\lib64\tools"_ | DPP SDK library, Magic Lantern Studio (Release) In VC6 build, this library contains the DPPBase.lib, DPPType.lib, DPPModel.lib Release libraries 
+_**DPPd.lib**_ | _"$MLE_HOME\lib64\tools"_ | DPP SDK library, Magic Lantern Studio (Debug) In VC6 build, this library contains the DPPBased.lib, DPPTyped.lib, DPPModeld.lib Debug libraries
 
 * * *
 
@@ -298,21 +298,21 @@ _**DPPd.lib**_ | _"$MLE_HOME\lib\tools"_ | DPP SDK library, Magic Lantern Studio
 
 These instructions explain how to build the Digital Playprint runtime component employed by the Magic Lantern Studio mastering tools. 
 
-  * Visual Studio 2010 Solution: _"$MLE_HOME\DigitalPlayprint\runtime\win32\build\msv10\DPPRuntime.sln"_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\DigitalPlayprint\runtime\win32\build\msv15\DPPRuntime.sln"_
+  * Visual Studio 2010 Solution: _"$MLE_HOME\DigitalPlayprint\runtime\win32\build\msv10\DPPRuntime.sln"_ (**Obsolete**)
   * Visual Studio 2005 Solution: _"$MLE_HOME\DigitalPlayprint\runtime\win32\build\msv8\DPPRuntime.sln"_ (**Obsolete**)
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\DigitalPlayprint\runtime\win32\build\msv6\DPPRuntime.dsw"_ (**Obsolete**) 
 
-  
 The library components that are built (using **playprint** and **runtime** projects) include 
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**playprint.lib**_ | _"$MLE_HOME\lib\tools"_  | Magic Lantern Studio (Release) 
-_**playprint.lib**_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern SDK (BRender Release)
-_**playprint.lib**_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern SDK (Other Release) 
-_**playprintd.lib**_ |_"$MLE_HOME\lib\tools"_  | Magic Lantern Studio (Debug) 
-_**playprintd.lib**_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern SDK (BRender Debug) 
-_**playprintd.lib**_ | _"$MLE_HOME\lib\runtime\cdecl"_ |Magic Lantern SDK (Other Debug) 
+_**playprint.lib**_ | _"$MLE_HOME\lib64\tools"_  | Magic Lantern Studio (Release) 
+_**playprint.lib**_ | _"$MLE_HOME\lib64\runtime\stdcall"_ | Magic Lantern SDK (BRender Release)
+_**playprint.lib**_ | _"$MLE_HOME\lib64\runtime\cdecl"_ | Magic Lantern SDK (Other Release) 
+_**playprintd.lib**_ |_"$MLE_HOME\lib64\tools"_  | Magic Lantern Studio (Debug) 
+_**playprintd.lib**_ | _"$MLE_HOME\lib64\runtime\stdcall"_ | Magic Lantern SDK (BRender Debug) 
+_**playprintd.lib**_ | _"$MLE_HOME\lib64\runtime\cdecl"_ |Magic Lantern SDK (Other Debug) 
 
 * * *
 
@@ -320,7 +320,8 @@ _**playprintd.lib**_ | _"$MLE_HOME\lib\runtime\cdecl"_ |Magic Lantern SDK (Other
 
 These instructions explain how to build the Digital Playprint library employed by the Magic Lantern Studio mastering tools. It also explains how to build the mastering tools. 
 
-  * Visual Studio 2010 Solution: _$MLE_HOME\DigitalPlayprint\master\win32\build\msvc10\DPPMaster.sln_
+  * Visual Studio 2017 Solution: _$MLE_HOME\DigitalPlayprint\master\win32\build\msvc15\DPPMaster.sln_
+  * Visual Studio 2010 Solution: _$MLE_HOME\DigitalPlayprint\master\win32\build\msvc10\DPPMaster.sln_ (**Obsolete**)
   * Visual Studio 2005 Solution: _$MLE_HOME\DigitalPlayprint\master\win32\build\msvc8\DPPMaster.sln_ (**Obsolete**)
   * Visual Studio v6.0 Workspace: _$MLE_HOME\DigitalPlayprint\master\win32\build\msvc6\DPPMaster.dsw_ (**Obsolete**) 
 
@@ -329,25 +330,25 @@ The library components that are built include
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**DPPGen.lib**_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern Studio Mastering Library (Release) 
-_**DPPGend.lib**_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern Studio Mastering Library (Debug) 
+_**DPPGen.lib**_ | _"$MLE_HOME\lib64\tools"_ | Magic Lantern Studio Mastering Library (Release) 
+_**DPPGend.lib**_ | _"$MLE_HOME\lib64\tools"_ | Magic Lantern Studio Mastering Library (Debug) 
 
   
 The executable tools that are built include 
 
 Exectuable | Directory Location | Component
 ---------- | ------------------ | ---------
-_**gentables.exe**_ | _"$MLE_HOME\bin"_ | Generates the tables (source code) for the title (Release) 
-_**gengroup.exe**_ | _"$MLE_HOME\bin"_ | Generates the Group chunks for the DPP (Release) 
-_**genscene.exe**_ | _"$MLE_HOME\bin"_ | Generates the Scene chunks for the DPP (Release) 
-_**genmedia.exe**_ | _"$MLE_HOME\bin"_ | Generates the MediaRef chunks for the DPP (Release) 
-_**gendppscript.exe**_ | _"$MLE_HOME\bin"_ | Generates a TCL script for laying out the DPP (Release) 
-_**gendpp.exe**_ | _"$MLE_HOME\bin"_ | Generates a DPP using the TCL script (Release) 
-_**genmakefile.exe**_ | _"$MLE_HOME\bin"_ | Generates a Makefile for the title (Release)
-_**dumpgroup.exe**_ | _"$MLE_HOME\bin"_ | Dump the contents of a Group chunk (Release) 
-_**dumpmedia.exe**_ | _"$MLE_HOME\bin"_ | Dump the contents of a MediaRef chunk (Release) 
-_**dumpscene.exe**_ | _"$MLE_HOME\bin"_ | Dump the contenst of a Scene chunk (Release) 
-_**dumpdpp.exe**_ | _"$MLE_HOME\bin"_ | Dump the contents of a Digital Playprint (Release)
+_**gentables.exe**_ | _"$MLE_HOME\bin64"_ | Generates the tables (source code) for the title (Release) 
+_**gengroup.exe**_ | _"$MLE_HOME\bin64"_ | Generates the Group chunks for the DPP (Release) 
+_**genscene.exe**_ | _"$MLE_HOME\bin64"_ | Generates the Scene chunks for the DPP (Release) 
+_**genmedia.exe**_ | _"$MLE_HOME\bin64"_ | Generates the MediaRef chunks for the DPP (Release) 
+_**gendppscript.exe**_ | _"$MLE_HOME\bin64"_ | Generates a TCL script for laying out the DPP (Release) 
+_**gendpp.exe**_ | _"$MLE_HOME\bin64"_ | Generates a DPP using the TCL script (Release) 
+_**genmakefile.exe**_ | _"$MLE_HOME\bin64"_ | Generates a Makefile for the title (Release)
+_**dumpgroup.exe**_ | _"$MLE_HOME\bin64"_ | Dump the contents of a Group chunk (Release) 
+_**dumpmedia.exe**_ | _"$MLE_HOME\bin64"_ | Dump the contents of a MediaRef chunk (Release) 
+_**dumpscene.exe**_ | _"$MLE_HOME\bin64"_ | Dump the contenst of a Scene chunk (Release) 
+_**dumpdpp.exe**_ | _"$MLE_HOME\bin64"_ | Dump the contents of a Digital Playprint (Release)
 
 
 * * *
@@ -356,28 +357,28 @@ _**dumpdpp.exe**_ | _"$MLE_HOME\bin"_ | Dump the contents of a Digital Playprint
 
 These instructions build the Magic Lantern SDK Runtime Engine libraries for the Win32 platform. 
 
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Core\mlert\win32\build\msvc10\MleRT.sln"_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Core\mlert\win32\build\msvc15\MleRT.sln"_
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Core\mlert\win32\build\msvc10\MleRT.sln"_ (**Obsolete**)
   * Visual Studio 2005 Solution: _"$MLE_HOME\Core\mlert\win32\build\msvc8\MleRT.sln"_ (**Obsolete**)
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\Core\mlert\win32\build\msvc6\MleRT.dsw"_ (**Obsolete**) 
 
-  
 The library components that are built include 
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**mlert.lib**_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern Runtime Engine (Release) 
-_**mlert.lib**_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern Runtime Engine (Release) 
-_**mlertd.lib**_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern Runtime Engine (Debug)
-_**mlertd.lib**_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern Runtime Engine (Debug)
+_**mlert.lib**_ | _"$MLE_HOME\lib64\runtime\stdcall"_ | Magic Lantern Runtime Engine (Release) 
+_**mlert.lib**_ | _"$MLE_HOME\lib64\runtime\cdecl"_ | Magic Lantern Runtime Engine (Release) 
+_**mlertd.lib**_ | _"$MLE_HOME\lib64\runtime\stdcall"_ | Magic Lantern Runtime Engine (Debug)
+_**mlertd.lib**_ | _"$MLE_HOME\lib64\runtime\cdecl"_ | Magic Lantern Runtime Engine (Debug)
   
 The library components that are built for the Rehearsal Player include 
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**mlert.dll**_ | _"$MLE_HOME\bin\rehearsal"_ | Magic Lantern Runtime Engine (Release DLL) 
-_**mlert.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Runtime Engine (Release DLL Symbols) 
-_**mlertd.dll**_ | _"$MLE_HOME\bin\rehearsal"_ | Magic Lantern Runtime Engine (Debug DLL)
-_**mlertd.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Runtime Engine (Debug DLL Symbols)
+_**mlert.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | Magic Lantern Runtime Engine (Release DLL) 
+_**mlert.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | Magic Lantern Runtime Engine (Release DLL Symbols) 
+_**mlertd.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | Magic Lantern Runtime Engine (Debug DLL)
+_**mlertd.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | Magic Lantern Runtime Engine (Debug DLL Symbols)
 
 * * *
 
@@ -385,17 +386,17 @@ _**mlertd.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Runtime Engine (D
 
 These instructions build the Magic Lantern Studio Authoring Toolkit, ATK, for the Inventor platform. 
 
-  * Visual Studio 2010 Solution: _"$MLE_HOME\ATK\win32\build\msvc10\ATK.sln"_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\ATK\win32\build\msvc15\ATK.sln"_
+  * Visual Studio 2010 Solution: _"$MLE_HOME\ATK\win32\build\msvc10\ATK.sln"_ (**Obsolete**)
   * Visual Studio 2005 Solution: _"$MLE_HOME\ATK\win32\build\msvc8\ATK.sln"_ (**Obsolete **)
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\ATK\win32\build\msvc6\ATK.dsw"_ (**Obsolete**) 
-
-  
+ 
 The library components that are built include 
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**mleatk.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Studio ATK (Release) 
-_**mleatkd.lib**_ |  _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Studio ATK (Debug) 
+_**mleatk.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | Magic Lantern Studio ATK (Release) 
+_**mleatkd.lib**_ |  _"$MLE_HOME\lib64\rehearsal"_ | Magic Lantern Studio ATK (Debug) 
 
 * * *
 
@@ -410,7 +411,7 @@ These instructions discuss how to build the Properties and Digital Workprints fo
 OR 
 
   1. cd _$MLE_HOME\build\win32_
-  2. msbuild build.msvc10.proj /t:BuildProperties32 
+  2. msbuild build.msvc15.proj /t:BuildProperties64 
 
 This distributes the props header files to _"$MLE_HOME\include\mle"_ and the props workprint files to _"$MLE_HOME\include\workprints"_. 
 
