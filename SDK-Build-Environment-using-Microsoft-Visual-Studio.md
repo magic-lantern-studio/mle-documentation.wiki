@@ -54,7 +54,7 @@ These instructions assume the following
 
   * The dependencies above are installed under a Windows drive labeled _"M"_ (e.g. M:). You can use the Microsoft Command, **subst**, to point "M:" to a file directory that will be the root of the Magic Lantern build environment. For example, _"subst M: F:/"_ will cause M: to reference the F drive. Or, _"subst M: C:\Users\msm"_ will cause M: to reference the "Users\msm" directory on the C drive.
   * The Magic Lantern software has been downloaded into the _"M:\projects\MagicLantern"_ directory and the **MLE_HOME** environment variable is set to _"M:\projects\MagicLantern"_. 
-  * You already know how to use Microsoft Visual Studio 2010 (Microsoft Visual Studio C++ v6.0 and 2005 are not longer supported). 
+  * You already know how to use Microsoft Visual Studio 2017 (Microsoft Visual Studio C++ v6.0, 2005 and 2010 are not longer supported). 
 
 ## Environment Variables
 
@@ -66,7 +66,7 @@ Set the variable **MLE_HOME** to reference the home of the Magic Lantern source.
 
 Set the variable **MLE_ROOT** to reference the root directory where the Magic Lantern components will be installed. This document assumes that it is set to _"M:/projects/MagicLantern"_. 
 
-Note that this variable uses the UNIX-style path delimiter ('/'). 
+> ℹ️ **Note**: this variable uses the UNIX-style path delimiter ('/'). 
 
 ### **_MLE_WORKPRINTS_ Environment Variable**
 
@@ -74,7 +74,7 @@ Set the variable **MLE_WORKPRINTS** to the root directory where Magic Lantern Di
 
 The Magic Lantern Studio assumes that the Digital Workprints will be located under the _$MLE_WORKPRINTS/workprints_ directory. 
 
-Note that this variable uses a canonical path style for the drive (i.e. //M/). 
+> ℹ️ **Note**: this variable uses a canonical path style for the drive (i.e. //M/). 
 
 ### **_MLEDEV_CORE_ Environment Variable**
 
@@ -88,9 +88,9 @@ Set the **MLEDEV_DWP** variable to the development directory where the Digital W
 
 Set the **MLEDEV_DPP** variable to the development directory where the Digital Playprint library source is. This value will most likely be _$MLE_HOME\DigitalPlayprint_. 
 
-### **_TCL_HOME_ Environment Variable**
+### **_PYTHON_HOME_ Environment Variable**
 
-Set the **TCL_HOME** variable to the installation directory for _ActiveTcl_. For these instructions, use _M:\Tcl_. 
+Set the **PYTHON_HOME** variable to the installation directory for _Python_. For these instructions, use _M:\Python_. 
 
 ### **_COINDIR_ Environment Variable**
 
@@ -104,7 +104,7 @@ Set the **FREEIMAGEDIR** variable to the installation directory for _FreeImage_.
 
 Set the **BRENDER_PATH** variable to the installation directory for _BRender_. For these instructions, use _M:\BRENDER\V1_2_1\DAT_. 
 
-Note that the BRender target is **Obsolete** and only availabe on a 32-bit platform.
+Note that the BRender target is **Obsolete** and only available on a 32-bit platform.
 
 ### **_PATH_ Environment Variable**
 
@@ -113,14 +113,13 @@ Make sure the following paths are part of the **PATH** environment variable.
   * _M:\projects\MagicLantern\bin_
   * _M:\projects\MagicLantern\bin\rehearsal_
   * _M:\Coin3d\bin_
-  * _M:\Perl\bin_
-  * _M:\Tcl\bin_
+  * _M:\Python\bin_
 
 ## Details
 
-To build the Magic Lantern components using Microsoft Visual Studio 2005, use the following instructions. Note that the Microsoft Visual Studio C++ v6.0 and 2005 instructions may no longer work, but are provided here for historical perspective.
+To build the Magic Lantern components using Microsoft Visual Studio 2017, use the following instructions. Note that the Microsoft Visual Studio C++ v6.0, 2005 and 2010 instructions may no longer work, but are provided here for historical perspective.
 
-Note that the build artifacts for the 32-bit platform are installed in the "bin" and "lib" directories under $MLE_HOME. 64-bit builds are staged in the "bin64" and "lib64" directories under $MLE_HOME. The tables below only specify the 32-bit build results.
+Note that the build artifacts for the 32-bit platform are installed in the "bin" and "lib" directories under $MLE_HOME. 64-bit builds are staged in the "bin64" and "lib64" directories under $MLE_HOME. The tables below only specify the 64-bit build results.
 
 * * *
 
@@ -165,8 +164,8 @@ $ git clone git@github.com:magic-lantern-studio/mle-documentation.git
 
 These instructions build the Core util libraries for the Magic Lantern Studio tools. 
 
-
-  * Visual Studio 2010 Solution&nbsp;: _"$MLE_HOME\Core\util\win32\build\msvc10\mleutil.sln"_
+  * Visual Studio 2017 Solution&nbsp;: _"$MLE_HOME\Core\util\win32\build\msvc15\mleutil.sln"_
+  * Visual Studio 2010 Solution&nbsp;: _"$MLE_HOME\Core\util\win32\build\msvc10\mleutil.sln"_ (**Obsolete**)
   * Visual Studio 2005 Solution&nbsp;: _"$MLE_HOME\Core\util\win32\build\msvc8\mleutil.sln"_ (**Obsolete**)
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\Core\util\win32\build\msvc6\MleUtil.dsw"_ (**Obsolete**) 
 
@@ -175,8 +174,8 @@ The library components that are built include
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**util.lib**_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern Studio (Release) 
-_**utild.lib**_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern Studio (Debug) 
+_**util.lib**_ | _"$MLE_HOME\lib64\tools"_ | Magic Lantern Studio (Release) 
+_**utild.lib**_ | _"$MLE_HOME\lib64\tools"_ | Magic Lantern Studio (Debug) 
 
 * * *
 
