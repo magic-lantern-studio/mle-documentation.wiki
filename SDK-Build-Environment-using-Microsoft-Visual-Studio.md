@@ -8,6 +8,7 @@ This page discusses how to build the Magic Lantern SDK for Microsoft 32-bit and 
 * [Environment Variables](#environment-variables)
 * [Details](#details)
   * [Download Source](#download-source)
+    * [Stage the Build Environment](#stage-the-build-environment)
   * [Build the Core util Library for Tools](#build-the-core-util-library-for-tools)
   * [Build the Core math Libraries](#build-the-core-math-libraries)
   * [Build the Digital Workprint Libraries](#build-the-digital-workprint-libraries)
@@ -124,6 +125,7 @@ Note that the build artifacts for the 32-bit platform are installed in the "bin"
 * * *
 
 ### Download Source
+
 The source for the Magic Lantern projects is hosted at Github on the [magic-lantern-studio Organization](https://github.com/orgs/magic-lantern-studio/dashboard). The repositories are set up to use SSH.
 
 The best way to utilize git on Windows platforms is to install the "Git for Windows" [toolchain](https://git-scm.com/download/win). Then use the Github instructions at _[Generating a new SSH key and adding it to the ssh-agent](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)_ to manage your SSH key.
@@ -162,7 +164,7 @@ $ git clone git@github.com:magic-lantern-studio/mle-documentation.git
 
 #### Stage the Build Environment
 
-The $MLE_HOME directory needs to be staged to the source code downloaded to _Github-MagicLanternStudio_. Use the DOS batch script, _**stagemle.bat**_, found in the _mle-core-env/bin/_ scripts directory:
+The $MLE_HOME directory needs to be staged to the source code downloaded to _Github-MagicLanternStudio_. Use the DOS batch script, _**stagemle.bat**_, found in the _mle-core-env/bin/scripts_ directory:
 
 ~~~~~
 cd Github-MagicLanternStudio
