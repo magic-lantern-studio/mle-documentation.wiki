@@ -35,9 +35,9 @@ This section identifies dependencies for building the Magic Lantern SDK.
     * Python is required by the mastering process to create a Digital Playprint. 
     * Instructions can be found at https://github.com/magic-lantern-python-studio/mle-documentation/wiki/Python-Development-Environment . 
   2. **Microsoft Visual Studio 2017** is installed with _Service Pack 1_ applied. Note that **Microsoft Visual Studio C++ v6.0**, **Microsoft Visual Studio C++ 2005**, and **Microsoft Visual Studio C++ 2010** are no longer being supported. 
-  3. Version 4.0.0 of **Coin 3D** is built and installed. 
+  3. Version 4.0.0 of **Coin** is built and installed. 
     * Instructions assume that the installation directory is _M:\Coin3D_. The **COINDIR** environment variable will need to be set to indicate this location.
-    * Coin3D is an implementation of the SGI Inventor framework. It is required by the Magic Lantern Rehearsal Player. 
+    * Coin is an implementation of the SGI Inventor framework. It is required by the Magic Lantern Rehearsal Player. 
     * The most recent version can be found at https://github.com/magic-lantern-studio/coin . 
     * Instructions to build the source can be found at https://github.com/magic-lantern-python-studio/mle-documentation/wiki/Python-Development-Environment. 
   5. Version 1.6.0 of **SoWin** is built and installed. 
