@@ -39,7 +39,7 @@ This section identifies dependencies for building the Magic Lantern SDK.
    * Instructions assume that the installation directory is _M:\Coin3D_. The **COINDIR** environment variable will need to be set to indicate this location.
    * Coin is an implementation of the SGI Inventor framework. It is required by the Magic Lantern Rehearsal Player. 
    * The most recent version can be found at https://github.com/magic-lantern-studio/coin . 
-   * Instructions to build the source can be found at https://github.com/magic-lantern-python-studio/mle-documentation/wiki/Python-Development-Environment. 
+   * Instructions to build the source can be found at https://github.com/magic-lantern-studio/coin/wiki/Coin-4.0.0-Build-Instructions-for-Windows. 
 4. Version 1.6.0 of **SoWin** is built and installed. 
    * Instructions assume that the installation directory is _M:\Coin3D_. 
    * The most recent version can be found at https://github.com/magic-lantern-studio/sowin . 
