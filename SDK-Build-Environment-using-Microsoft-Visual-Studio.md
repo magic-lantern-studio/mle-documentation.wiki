@@ -505,7 +505,7 @@ _**Mle2dImageRoled.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | Role for 2-dimension
 _**Mle3dRole.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ |Role for 3-dimensional rendering (Release DLL)
 _**Mle3dRole.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | Role for 3-dimensional rendering (Release DLL Symbols) 
 _**Mle3dRoled.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | Role for 3-dimensional rendering (Debug DLL)
-_**Mle3dRoled.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Role for 3-dimensional rendering (Debug DLL Symbols)
+_**Mle3dRoled.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | Role for 3-dimensional rendering (Debug DLL Symbols)
 
 * * *
 
@@ -531,7 +531,7 @@ The library components that are built for the BRender platform include
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**brsets.lib**_ | _"$MLE_HOME\li64b\brender"_ | Magic Lantern Studio SDK (BRender Release - **Deprecated**) 
+_**brsets.lib**_ | _"$MLE_HOME\lib64\brender"_ | Magic Lantern Studio SDK (BRender Release - **Deprecated**) 
 _**brsetsd.lib**_ | _"$MLE_HOME\lib64\brender"_ | Magic Lantern Studio SDK (BRender Debug - **Deprecated**) 
 
   
