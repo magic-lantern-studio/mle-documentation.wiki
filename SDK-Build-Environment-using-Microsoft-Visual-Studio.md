@@ -431,7 +431,7 @@ To break this dependency chain, we need to generate the .lib files independently
 **Manual Steps**
 
   1. Build the MleIvStage object files first. This will generate the .obj files but fail to create the MleIvStage\[d\].dll and MleIvStage\[d\].lib files. See section [Build the Magic Lantern SDK Stages](#build-the-magic-lantern-sdk-stages) below for the Microsoft workspace location. 
-  2. In a shell window, _cd "$MLE_HOME\Parts\stages\rehearsal\build\msvc15\Win32\Debug_. 
+  2. In a shell window, _cd "$MLE_HOME\Parts\stages\rehearsal\build\msvc15\x64\Debug_. 
   3. Run **"lib.exe /out:MleIvStaged.lib /def *.obj C:\Coin3D\lib\Coin4.lib"**. This will generate the MleIvStaged.lib file. Copy the library to _$MLE_ROOT\lib64\rehearsal_. 
   4. cd _"$MLE_HOME\Parts\stages\rehearsal\build\msvc15\x64\Release_. 
   5. Run **"lib.exe /out:MleIvStage.lib /def *.obj C:\Coin3D\lib\Coin4.lib"**. This will generate the MleIvStage.lib file. Copy the library to _$MLE_ROOT\lib64\rehearsal_. 
