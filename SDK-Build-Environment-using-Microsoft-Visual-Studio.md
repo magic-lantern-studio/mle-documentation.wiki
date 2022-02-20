@@ -103,6 +103,8 @@ Set the **FREEIMAGEDIR** variable to the installation directory for _FreeImage_.
 
 ### **_BRENDER_PATH_ Environment Variable**
 
+> ℹ️ **Note**: The _BRender_ platform has been deprecated.
+
 Set the **BRENDER_PATH** variable to the installation directory for _BRender_. For these instructions, use _M:\BRENDER\V1_2_1\DAT_. 
 
 Note that the BRender target is **Obsolete** and only available on a 32-bit platform.
@@ -192,7 +194,8 @@ _**utild.lib**_ | _"$MLE_HOME\lib64\tools"_ | Magic Lantern Studio (Debug)
 
 ### **Build the Core _math_ Libraries**
 
-These instructions build the Core math libraries for the Magic Lantern Studio tools, the Magic Lantern SDK for the BRender target, and the Magic Lantern Rehearsal Player. 
+These instructions build the Core math libraries for the Magic Lantern Studio tools and the Magic Lantern Rehearsal Player. 
+> ℹ️ **Note**: The _BRender_ platform has been deprecated.
 
   * Visual Studio 2017 Solution: _"$MLE_HOME\Core\math\win32\build\msvc15\mlmath.sln"_
   * Visual Studio 2010 Solution: _"$MLE_HOME\Core\math\win32\build\msvc10\mlmath.sln"_ (**Obsolete**)
@@ -200,6 +203,8 @@ These instructions build the Core math libraries for the Magic Lantern Studio to
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\Core\math\win32\build\msvc6\mlmath.dsw"_ (**Obsolete**) 
 
 The library components that are built for the Magic Lantern SDK (BRender Target Platform) include 
+
+> ℹ️ **Note**: The _BRender_ platform has bee deprecated.
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
@@ -308,10 +313,10 @@ The library components that are built (using **playprint** and **runtime** proje
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
 _**playprint.lib**_ | _"$MLE_HOME\lib64\tools"_  | Magic Lantern Studio (Release) 
-_**playprint.lib**_ | _"$MLE_HOME\lib64\runtime\stdcall"_ | Magic Lantern SDK (BRender Release)
+_**playprint.lib**_ | _"$MLE_HOME\lib64\runtime\stdcall"_ | Magic Lantern SDK (BRender Release - **Deprecated**)
 _**playprint.lib**_ | _"$MLE_HOME\lib64\runtime\cdecl"_ | Magic Lantern SDK (Other Release) 
 _**playprintd.lib**_ |_"$MLE_HOME\lib64\tools"_  | Magic Lantern Studio (Debug) 
-_**playprintd.lib**_ | _"$MLE_HOME\lib64\runtime\stdcall"_ | Magic Lantern SDK (BRender Debug) 
+_**playprintd.lib**_ | _"$MLE_HOME\lib64\runtime\stdcall"_ | Magic Lantern SDK (BRender Debug - **Deprecated**) 
 _**playprintd.lib**_ | _"$MLE_HOME\lib64\runtime\cdecl"_ |Magic Lantern SDK (Other Debug) 
 
 * * *
@@ -447,19 +452,24 @@ OR
 **Using MSBuild**
 
   1. cd _$MLE_HOME\build\win32_
-  2. msbuild build.msvc10.proj /t:_processStage32 
-  3. msbuild build.msvc10.proj /t:_processRoles32 
-  4. msbuild build.msvc10.proj /t:BuildRehearsalSets32 
+  2. msbuild build.msvc15.proj /t:_processStage64 
+  3. msbuild build.msvc15.proj /t:_processRoles64 
+  4. msbuild build.msvc15.proj /t:BuildRehearsalSets64 
 
 * * *
 
 ### **Build the Magic Lantern SDK Roles**
 
-These instructions build the Magic Lantern Roles for the Inventor (Rehearsal) and BRender platforms. 
+These instructions build the Magic Lantern Roles for the Inventor (Rehearsal) platforms. 
 
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\roles\brender\build\msvc10\brender.sln"_
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\roles\inventor\build\msvc10\inventor.sln"_
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\roles\win32\build\msvc10\MleRoles.sln"_
+> ℹ️ **Note**: The BRender platform has been deprecated.
+
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\roles\inventor\build\msvc15\inventor.sln"_
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\roles\win32\build\msvc15\MleRoles.sln"_
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\roles\brender\build\msvc15\brender.sln"_ (_Deprecated_)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\roles\brender\build\msvc10\brender.sln"_ (**Obsolete**)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\roles\inventor\build\msvc10\inventor.sln"_ (**Obsolete**)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\roles\win32\build\msvc10\MleRoles.sln"_ (**Obsolete**)
   * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\roles\brender\build\msvc8\brender.sln"_ (**Obsolete**)
   * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\roles\inventor\build\msvc8\inventor.sln"_ (**Obsolete**)
   * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\roles\win32\build\msvc8\MleRoles.sln"_ (**Obsolete**)
