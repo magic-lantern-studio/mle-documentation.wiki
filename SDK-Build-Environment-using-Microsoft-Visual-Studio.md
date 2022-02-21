@@ -515,8 +515,8 @@ These instructions build the Magic Lantern Sets for the Inventor (Rehearsal) pla
 
 > ℹ️ **Note**: The _BRender_ platform has been deprecated.
 
-  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\sets\brender\build\msvc15\MleSets.sln"_
   * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\sets\win32\build\msvc15\MleSets.sln"_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\sets\brender\build\msvc15\MleSets.sln"_ (**Deprecated**)
   * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\sets\brender\build\msvc10\MleSets.sln"_ (**Obsolete**)
   * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\sets\win32\build\msvc10\MleSets.sln"_ (**Obsolete**)
   * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\sets\brender\build\msvc8\MleSets.sln"_ (**Obsolete**)
@@ -557,9 +557,7 @@ These instructions build the Magic Lantern Behavior Packages for the BRender pla
 > ℹ️ **Note**: The _BRender_ platform has been deprecated.
 
   * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\packages\win32\build\msvc15\MlePackages.sln"_
-  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\packages\win32\build\msvc15\MlePackages.sln"_
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\packages\win32\build\msvc10\MlePackages.sln"_ (**Deprecated**)
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\packages\win32\build\msvc10\MlePackages.sln"_ (**Deprecated**)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\packages\win32\build\msvc10\MlePackages.sln"_ (**Obsolete**)
   * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\packages\win32\build\msvc8\MlePackages.sln"_ (**Obsolete**)
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\packages\win32\build\msvc6\MlePackages.dsw"_ (**Obsolete**) 
 
@@ -577,10 +575,14 @@ _**fpkgsd.lib**_ | _"$MLE_HOME\lib64\runtime\cdecl"_ | Magic Lantern Studio SDK 
 
 ### **Build the Magic Lantern SDK Actors**
 
-These instructions build the Magic Lantern Actors for the Inventor and BRender platforms. 
+These instructions build the Magic Lantern Actors for the Inventor platform. 
 
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\actors\brender\build\msvc10\MleActors.sln"_
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\actors\rehearsal\build\msvc10\MleActors.sln"_
+> ℹ️ **Note**: The _BRender_ platform has been deprecated.
+
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\actors\rehearsal\build\msvc15\MleActors.sln"_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\actors\brender\build\msvc15\MleActors.sln"_ (**Deprecated**)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\actors\brender\build\msvc10\MleActors.sln"_ (**Obsolete**)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\actors\rehearsal\build\msvc10\MleActors.sln"_ (**Obsolete**)
   * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\actors\brender\build\msvc8\MleActors.sln"_ (**Obsolete**)
   * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\actors\rehearsal\build\msvc8\MleActors.sln"_ (**Obsolete**)
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\actors\brender\build\msvc6\MleActors.dsw"_ (**Obsolete**) 
@@ -591,36 +593,38 @@ The library components that are built include
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**actors.lib**_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern Studio SDK (Release) 
-_**actors.lib**_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern Studio SDK (Release) 
-_**actorsd.lib**_ | _"$MLE_HOME\lib\runtime\stdcall"_ | Magic Lantern Studio SDK (Debug)
-_**actorsd.lib**_  | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern Studio SDK (Debug)
+_**actors.lib**_ | _"$MLE_HOME\lib64\runtime\stdcall"_ | Magic Lantern Studio SDK (Release) 
+_**actors.lib**_ | _"$MLE_HOME\lib64\runtime\cdecl"_ | Magic Lantern Studio SDK (Release) 
+_**actorsd.lib**_ | _"$MLE_HOME\lib64\runtime\stdcall"_ | Magic Lantern Studio SDK (Debug)
+_**actorsd.lib**_  | _"$MLE_HOME\lib64\runtime\cdecl"_ | Magic Lantern Studio SDK (Debug)
   
 The actors that are built for the Magic Lantern Rehearsal Player include 
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**MleEscapeActor.dll**_  | _"$MLE_HOME\bin\rehearsal"_ | Escape Key Actor (Release DLL)
-_**MleEscapeActor.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Escape Key Actor (Release DLL Symbols)
-_**MleEscapeActord.dll**_ | _"$MLE_HOME\bin\rehearsal"_  | Escape Key Actor (Debug DLL) 
-_**MleEscapeActord.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Escape Key Actor (Debug DLL Symbols) 
-_**Mle3dCameraActor.dl**l_ | _"$MLE_HOME\bin\rehearsal"_ | 3D Camera Actor (Release DLL)
-_**Mle3dCameraActor.lib**_ | _"$MLE_HOME\lib\rehearsal"_ |3D Camera Actor (Release DLL Symbols)
-_**Mle3dCameraActord.dll**_ | _"$MLE_HOME\bin\rehearsal"_ | 3D Camera Actor (Debug DLL)
-_**Mle3dCameraActord.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | 3D Camera Actor (Debug DLL Symbols) 
-_**Mle2dImageActor.dll**_ | _"$MLE_HOME\bin\rehearsal"_ | Image Actor (Release DLL)
-_**Mle2dImageActor.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Image Actor (Release DLL Symbols)
-_**Mle2dImageActord.dll**_ | _"$MLE_HOME\bin\rehearsal"_ | Image Actor (Debug DLL)
-_**Mle2dImageActord.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Image Actor (Debug DLL Symbols)
+_**MleEscapeActor.dll**_  | _"$MLE_HOME\bin64\rehearsal"_ | Escape Key Actor (Release DLL)
+_**MleEscapeActor.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | Escape Key Actor (Release DLL Symbols)
+_**MleEscapeActord.dll**_ | _"$MLE_HOME\bin64\rehearsal"_  | Escape Key Actor (Debug DLL) 
+_**MleEscapeActord.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | Escape Key Actor (Debug DLL Symbols) 
+_**Mle3dCameraActor.dl**l_ | _"$MLE_HOME\bin64\rehearsal"_ | 3D Camera Actor (Release DLL)
+_**Mle3dCameraActor.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ |3D Camera Actor (Release DLL Symbols)
+_**Mle3dCameraActord.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | 3D Camera Actor (Debug DLL)
+_**Mle3dCameraActord.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | 3D Camera Actor (Debug DLL Symbols) 
+_**Mle2dImageActor.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | Image Actor (Release DLL)
+_**Mle2dImageActor.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | Image Actor (Release DLL Symbols)
+_**Mle2dImageActord.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | Image Actor (Debug DLL)
+_**Mle2dImageActord.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | Image Actor (Debug DLL Symbols)
 
 * * *
 
 ### **Build the Magic Lantern SDK MediaRefs**
 
-These instructions build the Magic Lantern Media References for the Inventor (Rehearsal) and BRender platforms. 
+These instructions build the Magic Lantern Media References for the Inventor (Rehearsal) platform. 
 
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\mediaref\brender\build\msvc10\MleMediaRefs.sln"_
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\mediaref\rehearsal\build\msvc10\MleMediaRefs.sln"_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\mediaref\rehearsal\build\msvc15\MleMediaRefs.sln"_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\mediaref\brender\build\msvc15\MleMediaRefs.sln"_ (**Deprecated**)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\mediaref\brender\build\msvc10\MleMediaRefs.sln"_ (**Obsolete**)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\mediaref\rehearsal\build\msvc10\MleMediaRefs.sln"_ (**Obsolete**)
   * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\mediaref\brender\build\msvc8\MleMediaRefs.sln"_ (**Obsolete**)
   * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\mediaref\rehearsal\build\msvc8\MleMediaRefs.sln"_ (**Obsolete**)
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\mediaref\brender\build\msvc6\MleMediaRefs.dsw"_ (**Obsolete**) 
@@ -631,39 +635,41 @@ The library components that are built for the BRender platform include
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**brmrefs.lib**_ | _"$MLE_HOME\lib\brender"_ | Magic Lantern Studio SDK (BRender Release) 
-_**brmrefsd.lib**_ | _"$MLE_HOME\lib\brender"_ | Magic Lantern Studio SDK (BRender Debug) 
+_**brmrefs.lib**_ | _"$MLE_HOME\lib64\brender"_ | Magic Lantern Studio SDK (BRender Release - **Deprecated**) 
+_**brmrefsd.lib**_ | _"$MLE_HOME\lib64\brender"_ | Magic Lantern Studio SDK (BRender Debug - **Deprecated**) 
 
   
 The media references that are built for the Magic Lantern Rehearsal Player include 
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**Mle2dImageMediaRef.dll**_ | _"$MLE_HOME\bin\rehearsal"_ | 2D Image MediaRef (Release DLL)
-_**Mle2dImageMediaRef.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | 2D Image MediaRef (Release DLL Symbols)
-_**Mle2dImageMediaRefd.dll**_ | _"$MLE_HOME\bin\rehearsal"_ | 2D Image MediaRef (Debug DLL)
-_**Mle2dImageMediaRefd.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | 2D Image MediaRef (Debug DLL Symbols)
-_**Mle3dColorMapMediaRef.dll**_ | _"$MLE_HOME\bin\rehearsal"_ | 3D Color Map MediaRef (Release DLL)
-_**Mle3dColorMapMediaRef.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | 3D Color Map MediaRef (Release DLL Symbols)
-_**Mle3dColorMapMediaRefd.dll**_ | _"$MLE_HOME\bin\rehearsal"_ | 3D Color Map MediaRef (Debug DLL)
-_**Mle3dColorMapMediaRefd.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | 3D Color Map MediaRef (Debug DLL Symbols)
-_**Mle3dModelMediaRef.dll**_ | _"$MLE_HOME\bin\rehearsal"_ | 3D Model MediaRef (Release DLL)
-_**Mle3dModelMediaRef.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | 3D Model MediaRef (Release DLL Symbols)
-_**Mle3dModelMediaRefd.dll**_ | _"$MLE_HOME\bin\rehearsal"_ | 3D Model MediaRef (Debug DLL)
-_**Mle3dModelMediaRefd.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | 3D Model MediaRef (Debug DLL Symbols)
-_**Mle3dTextureMapMediaRef.dll**_ | _"$MLE_HOME\bin\rehearsal"_ | 3D Texture Map MediaRef (Release DLL)
-_**Mle3dTextureMapMediaRef.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | 3D Texture Map MediaRef (Release DLL Symbols)
-_**Mle3dTextureMapMediaRefd.dll**_ | _"$MLE_HOME\bin\rehearsal"_ | 3D Texture Map MediaRef (Debug DLL)
-_**Mle3dTextureMapMediaRefd.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | 3D Texture Map MediaRef (Debug DLL Symbols)
+_**Mle2dImageMediaRef.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | 2D Image MediaRef (Release DLL)
+_**Mle2dImageMediaRef.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | 2D Image MediaRef (Release DLL Symbols)
+_**Mle2dImageMediaRefd.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | 2D Image MediaRef (Debug DLL)
+_**Mle2dImageMediaRefd.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | 2D Image MediaRef (Debug DLL Symbols)
+_**Mle3dColorMapMediaRef.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | 3D Color Map MediaRef (Release DLL)
+_**Mle3dColorMapMediaRef.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | 3D Color Map MediaRef (Release DLL Symbols)
+_**Mle3dColorMapMediaRefd.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | 3D Color Map MediaRef (Debug DLL)
+_**Mle3dColorMapMediaRefd.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | 3D Color Map MediaRef (Debug DLL Symbols)
+_**Mle3dModelMediaRef.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | 3D Model MediaRef (Release DLL)
+_**Mle3dModelMediaRef.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | 3D Model MediaRef (Release DLL Symbols)
+_**Mle3dModelMediaRefd.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | 3D Model MediaRef (Debug DLL)
+_**Mle3dModelMediaRefd.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | 3D Model MediaRef (Debug DLL Symbols)
+_**Mle3dTextureMapMediaRef.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | 3D Texture Map MediaRef (Release DLL)
+_**Mle3dTextureMapMediaRef.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | 3D Texture Map MediaRef (Release DLL Symbols)
+_**Mle3dTextureMapMediaRefd.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | 3D Texture Map MediaRef (Debug DLL)
+_**Mle3dTextureMapMediaRefd.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | 3D Texture Map MediaRef (Debug DLL Symbols)
 
 * * *
 
 ### **Build the Magic Lantern SDK Stages**
 
-These instructions build the Magic Lantern Stages for the Inventor and BRender platforms. 
+These instructions build the Magic Lantern Stages for the Inventor platform. 
 
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\stages\brender\build\msvc10\MleStages.sln"_
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\stages\rehearsal\build\msvc10\MleStages.sln"_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\stages\rehearsal\build\msvc15\MleStages.sln"_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\stages\brender\build\msvc15\MleStages.sln"_ (**Deprecated**)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\stages\brender\build\msvc10\MleStages.sln"_ (**Obsolete**)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\stages\rehearsal\build\msvc10\MleStages.sln"_ (**Obsolete**)
   * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\stages\brender\build\msvc8\MleStages.sln"_ (**Obsolete**)
   * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\stages\rehearsal\build\msvc8\MleStages.sln"_ (**Obsolete**)
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\stages\brender\build\msvc6\MleStages.dsw"_ (**Obsolete**) 
@@ -674,20 +680,20 @@ The library components that are built for the BRender platform include
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**pcstage.lib**_ | _"$MLE_HOME\lib\brender"_ | A common stage library for the Win32 platform (BRender Release) 
-_**pcstaged.lib**_ | _"$MLE_HOME\lib\brender"_ | A common stage library for the Win32 platform (BRender Debug) 
-_**brstage.lib**_ | _"$MLE_HOME\lib\brender"_ | Magic Lantern Studio SDK (BRender Release) 
-_**brstaged.lib**_ | _"$MLE_HOME\lib\brender"_ |Magic Lantern Studio SDK (Brender Debug) 
+_**pcstage.lib**_ | _"$MLE_HOME\lib64\brender"_ | A common stage library for the Win32 platform (BRender Release - **Deprecated**) 
+_**pcstaged.lib**_ | _"$MLE_HOME\lib64\brender"_ | A common stage library for the Win32 platform (BRender Debug - **Deprecated**) 
+_**brstage.lib**_ | _"$MLE_HOME\lib64\brender"_ | Magic Lantern Studio SDK (BRender Release - **Deprecated**) 
+_**brstaged.lib**_ | _"$MLE_HOME\lib64\brender"_ |Magic Lantern Studio SDK (Brender Debug - **Deprecated**) 
 
   
 The stages that are built for the Magic Lantern Rehearsal Player include 
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**MleIvStage.dll**_ | _"$MLE_HOME\bin\rehearsal"_  | Inventor Stage (Release DLL)
-_**MleIvStage.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Inventor Stage (Release DLL Symbols)
-_**MleIvStaged.dll**_ | _"$MLE_HOME\bin\rehearsal"_ | Inventor Stage (Debug DLL)
-_**MleIvStaged.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Inventor Stage (Debug DLL Symbols)
+_**MleIvStage.dll**_ | _"$MLE_HOME\bin64\rehearsal"_  | Inventor Stage (Release DLL)
+_**MleIvStage.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | Inventor Stage (Release DLL Symbols)
+_**MleIvStaged.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | Inventor Stage (Debug DLL)
+_**MleIvStaged.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | Inventor Stage (Debug DLL Symbols)
 
 * * *
 
@@ -695,7 +701,8 @@ _**MleIvStaged.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Inventor Stage (Debug DLL 
 
 These instructions are used to build the Magic Lantern Rehearsal Player. 
 
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Players\rehearsal\build\msvc10\MlePlayers.sln_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Players\rehearsal\build\msvc15\MlePlayers.sln_
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Players\rehearsal\build\msvc10\MlePlayers.sln_ (**Obsolete**)
   * Visual Studio 2005 Solution: _"$MLE_HOME\Players\rehearsal\build\msvc8\MlePlayers.sln_ (**Obsolete**)
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\Players\rehearsal\build\msvc6\MlePlayers.dsw_ (**Obsolete**) 
 
@@ -704,9 +711,9 @@ The executable components that are built for the Magic Lantern SDK include
 
 Executable | Directory Location | Component 
 ---------- | ------------------ | ---------
-_**player.exe**_ | _"$MLE_HOME\bin\rehearsal"_ | Magic Lantern Rehearsal Player (Release) 
+_**player.exe**_ | _"$MLE_HOME\bin64\rehearsal"_ | Magic Lantern Rehearsal Player (Release) 
 
   
-Note: Make sure that _$MLE_HOME\bin\rehearsal_ is in your environment **PATH**. 
+Note: Make sure that _$MLE_HOME\bin64\rehearsal_ is in your environment **PATH**. 
 
 * * *
