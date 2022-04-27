@@ -7,6 +7,12 @@ This page provides a portal into organizations and projects targeting the field 
 * [Universal Scene Description](https://graphics.pixar.com/usd/release/index.html)
   * [USD Github Source](https://github.com/PixarAnimationStudios/USD)
 
+# Avatars
+
+* MakeHuman
+  * [MakeHuman Github Source](https://github.com/makehumancommunity/makehuman)
+  * [MakeHuman Community Wiki](http://www.makehumancommunity.org)
+
 # ATSC 3.0 Resources
 
 * [ATSC 3.0 Industry Standards](https://alticast.atlassian.net/wiki/spaces/A30/pages/545161230/Industry+Standard+Documentation)
