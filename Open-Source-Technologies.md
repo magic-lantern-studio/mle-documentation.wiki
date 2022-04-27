@@ -2,6 +2,7 @@ This page provides a portal into organizations and projects targeting the field 
 
 # Resources
 
-[Academy Software Foundation](https://www.aswf.io/)
-Blender: https://www.blender.org/f
-Universal Scene Description: https://graphics.pixar.com/usd/release/index.html
+* [Academy Software Foundation](https://www.aswf.io/)
+* [Blender](https://www.blender.org/)
+* [Universal Scene Description](https://graphics.pixar.com/usd/release/index.html)
+  * [USD Github Source](https://github.com/PixarAnimationStudios/USD)
