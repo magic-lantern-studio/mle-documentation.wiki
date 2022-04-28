@@ -12,6 +12,8 @@ This page provides a portal into organizations and projects targeting the field 
 * MakeHuman
   * [MakeHuman Github Source](https://github.com/makehumancommunity/makehuman)
   * [MakeHuman Community Wiki](http://www.makehumancommunity.org)
+* [Alter Avatars](https://alter.xyz/)
+  * [mocap4face Github Source] (https://github.com/facemoji/mocap4face)
 
 # ATSC 3.0 Resources
 
