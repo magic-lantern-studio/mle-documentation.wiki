@@ -525,8 +525,8 @@ The library components that are built include
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**libmleatk.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern Studio ATK (Debug) 
-_**libmleatk.so**_ |  _"$MLE_ROOT/lib"_ | Magic Lantern Studio ATK (Debug) 
+_**libmleatk.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio ATK (Debug) 
+_**libmleatk.so**_ |  _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio ATK (Debug) 
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
 
