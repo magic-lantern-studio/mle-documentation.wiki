@@ -452,8 +452,8 @@ Use the following instructions to build the runtime engine libraries in batch mo
 These instructions build the Magic Lantern SDK loader libraries for the Rehearsal, Runtime and Inventor platforms using the Eclipse IDE. 
 
   * Eclipse Makefile: _"$MLE_HOME/Parts/loaders/build/rehearsal/.project"_
-  * Eclipse Makefile (TBD): _"$MLE_HOME/Parts/loaders/build/runtime/.project"_
-  * Eclipse Makefile (TBD: _"$MLE_HOME/Parts/loaders/build/inventor/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Parts/loaders/build/runtime/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Parts/loaders/build/inventor/.project"_
  
 Import the above Eclipse projects by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libmlloaders* projects.
 
@@ -472,9 +472,39 @@ The library components that are built include
 
 where **MLE_ROOT** is currently _/opt/MagicLantern_.
 
+#### Build the libmlloaders-runtime Project
+
+Build for the Runtime targets. In the Eclipse *ProjectExplorer*, right-click on the **libmlloaders-runtime** project and select **"Build Project"** from the pop-up menu.
+
+To install the library, right-click on the **libmlloaders-runtime** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+
+The library components that are built include
+
+| Library | Directory Location | Component |
+| ------- | ------------------ | --------- |
+| libmlloaders.a | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern Studio Loaders (Debug) |
+| libmlloaders.so | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern Studio Loaders (Debug) |
+
+where **MLE_ROOT** is currently _/opt/MagicLantern_.
+
+#### Build the libmlloaders-inventor Project
+
+Build for the Runtime targets. In the Eclipse *ProjectExplorer*, right-click on the **libmlloaders-inventor** project and select **"Build Project"** from the pop-up menu.
+
+To install the library, right-click on the **libmlloaders-inventor** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+
+The library components that are built include
+
+| Library | Directory Location | Component |
+| ------- | ------------------ | --------- |
+| libmlloaders.a | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern Studio Loaders (Debug) |
+| libmlloaders.so | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern Studio Loaders (Debug) |
+
+where **MLE_ROOT** is currently _/opt/MagicLantern_.
+
 #### Batch Build Instructions for _Runtime Engine_
 
-Use the following instructions to build the runtime engine libraries in batch mode (without Eclipse):
+Use the following instructions to build the loader libraries in batch mode (without Eclipse):
 
 1. cd $MLE_HOME/build/linux
 2. make libmlloaders_install
