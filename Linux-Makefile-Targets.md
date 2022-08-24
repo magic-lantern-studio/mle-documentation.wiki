@@ -19,6 +19,7 @@ This page describes the Makefile targets for building the Magic Lantern componen
 * [genppscript Application](#genppscript-application)
 * [gendpp Application](#gendpp-application)
 * [genmakefile Application](#genmakefile-application)
+* [libmlert Library](#libmlert-library)
 
 # Available Build Targets
 
@@ -218,3 +219,17 @@ Target | Components | Location | Description
 **genmakefile_install** |   |   | Install the genmakefile application for the 64-bit platform
   | genmakefile | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
 **genmakefile_uninstall** |   |   | Uninstall the genmakefile application for the 64-bit platform
+
+## libmlert Library
+
+This library provides the runtime engine for the Magic Lantern titles and tools.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**libmlert_rehearsal_stage** |   |   | Generate Makefiles for libmlert libraries used for Rehearsal targets.
+**libmlert_rehearsal** |   |   | Build all the libmlert Rehearsal components for the 64-bit platform
+**libmlert_rehearsal_clean** |   |   | Clean up all the libmlert Rehearsal component build artifacts
+**libmlert_rehearsal_install** |   |   | Install all the libmlert Rehearsal components for the 64-bit platform
+  | libmlert.so | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | libmlert.a | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio static library (Debug)
+**libmlert_rehearsa_uninstall** |   |   | Uninstall all the libmlert Rehearsal components for the 64-bit platform
