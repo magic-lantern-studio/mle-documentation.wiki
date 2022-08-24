@@ -50,7 +50,19 @@ Target | Components | Location | Description
 **libDPP_stage** |   |   | Generate Makefiles for libDPP
 **libDPP** |   |   | Build all the Digital Playprint components for the 64-bit platform
 **libDPP_clean** |   |   | Clean up all the Digital Playprint component build artifacts
-**libDPP_install** |   |   | Install all the Digital Workprint components for the 64-bit platform
+**libDPP_install** |   |   | Install all the Digital Playprint components for the 64-bit platform
   | libDPP.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio (Debug)
   | libDPP.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio (Debug)
 **libDPP_uninstall** |   |   | Uninstall all the Digital Playprint components for the 64-bit platform
+
+## libplayprint Library
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**libplayprint_stage** |   |   | Generate Makefiles for libplayprint
+**libplayprint** |   |   | Build all the Digital Playprint runtime components for the 64-bit platform
+**libplayprint_clean** |   |   | Clean up all the Digital Playprint runtime component build artifacts
+**libplayprint_install** |   |   | Install all the Digital Playprint runtime components for the 64-bit platform
+  | libplayprint.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio (Debug)
+  | libplayprint.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio (Debug)
+**libplayprint_uninstall** |   |   | Uninstall all the Digital Playprint runtime components for the 64-bit platform
