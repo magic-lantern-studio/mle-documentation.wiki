@@ -5,6 +5,7 @@ This page describes the Makefile targets for building the Magic Lantern componen
 
 # Table of Contents
 
+* [Mastering Components](#mastering-components)
 * [libmlutil Library](#libmlutil-library)
 * [libmlmath Library](#libmlmath-library)
 * [libmlDWP Library](#libdwp-library)
@@ -22,6 +23,26 @@ This page describes the Makefile targets for building the Magic Lantern componen
 # Available Build Targets
 
 The following build targets are available:
+
+## Mastering Components
+
+This target is used to build all of the Magic Lantern mastering components and applications.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**master** |   |   | Build all the mastering components for the 64-bit platform
+**master_clean** |   |   | Clean up all the mastering component build artifacts
+**master_install** |   |   | Install all the mastering components for the 64-bit platform
+  | libDPPGen.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libDPPGen.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio static library (Debug)
+  | gentables | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
+  | gengroup | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
+  | genscene | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
+  | genmedia | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
+  | genppscript | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
+  | gendpp | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
+  | genmakefile | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
+**master_uninstall** |   |   | Uninstall all the mastering components for the 64-bit platform
 
 ## libmlutil Library
 
@@ -184,3 +205,16 @@ Target | Components | Location | Description
 **gendpp_install** |   |   | Install the gendpp application for the 64-bit platform
   | gendpp | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
 **gendpp_uninstall** |   |   | Uninstall the gendpp application for the 64-bit platform
+
+## genmakefile Application
+
+This application is used to generate a Makefile used by Magic Lantern Titles.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**genmakefile_stage** |   |   | Generate Makefiles for genmakefile application
+**genmakefile** |   |   | Build the genmakefile application for the 64-bit platform
+**genmakefile_clean** |   |   | Clean up all the genmakefile build artifacts
+**genmakefile_install** |   |   | Install the genmakefile application for the 64-bit platform
+  | genmakefile | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
+**genmakefile_uninstall** |   |   | Uninstall the genmakefile application for the 64-bit platform
