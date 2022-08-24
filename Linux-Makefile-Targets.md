@@ -9,7 +9,7 @@ The following build targets are available:
 
 ## libmlutil Library
 
-Provides common utility functionality employed by Magic Lantern libraries and applications.
+This library provides common utility functionality employed by Magic Lantern libraries and applications.
 
 Target | Components | Location | Description
 -- | -- | -- | --
@@ -17,13 +17,13 @@ Target | Components | Location | Description
 **libmlutil** |   |   | Build all the util components for the 64-bit platform
 **libmlutil_clean** |   |   | Clean up all the util component build artifacts
 **libmlutil_install** |   |   | Install all the util components for the 64-bit platform
-  | libmlutil.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio (Debug)
-  | libmlutil.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio (Debug)
+  | libmlutil.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libmlutil.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio static library (Debug)
 **libmlutil_uninstall** |   |   | Uninstall all the util components for the 64-bit platform
 
 ## libmlmath Library
 
-Provides math utilities used by Magic Lantern tools and titles.
+This library provides math utilities used by Magic Lantern tools and titles.
 
 Target | Components | Location | Description
 -- | -- | -- | --
@@ -31,13 +31,13 @@ Target | Components | Location | Description
 **libmlmath** |   |   | Build all the math components for the 64-bit platform
 **libmlmlmath_clean** |   |   | Clean up all the util component build artifacts
 **libmlmath_install** |   |   | Install all the util components for the 64-bit platform
-  | libmlmath.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio (Debug)
-  | libmlmath.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio (Debug)
+  | libmlmath.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | libmlmath.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio static library (Debug)
 **libmlmath_uninstall** |   |   | Uninstall all the math components for the 64-bit platform
 
 ## libDWP Library
 
-Provides functionality for processing Magic Lantern Digital Workprints.
+This library provides functionality for processing Magic Lantern Digital Workprints.
 
 Target | Components | Location | Description
 -- | -- | -- | --
@@ -45,13 +45,13 @@ Target | Components | Location | Description
 **libDWP** |   |   | Build all the Digital Workprint components for the 64-bit platform
 **libDWP_clean** |   |   | Clean up all the Digital Workprint component build artifacts
 **libDWP_install** |   |   | Install all the Digital Workprint components for the 64-bit platform
-  | libDWP.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio (Debug)
-  | libDWP.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio (Debug)
+  | libDWP.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | libDWP.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio static library (Debug)
 **libDWP_uninstall** |   |   | Uninstall all the Digital Workprint components for the 64-bit platform
 
 ## libDPP Library
 
-Provides functionality for processing Magic Lantern Digital Playprints.
+This library provides functionality for processing Magic Lantern Digital Playprints.
 
 Target | Components | Location | Description
 -- | -- | -- | --
@@ -59,13 +59,13 @@ Target | Components | Location | Description
 **libDPP** |   |   | Build all the Digital Playprint components for the 64-bit platform
 **libDPP_clean** |   |   | Clean up all the Digital Playprint component build artifacts
 **libDPP_install** |   |   | Install all the Digital Playprint components for the 64-bit platform
-  | libDPP.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio (Debug)
-  | libDPP.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio (Debug)
+  | libDPP.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | libDPP.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio static library (Debug)
 **libDPP_uninstall** |   |   | Uninstall all the Digital Playprint components for the 64-bit platform
 
 ## libplayprint Library
 
-Provides support for processing Digital Playprints by the Magic Lantern runtime engine.
+This library provides support for processing Digital Playprints by the Magic Lantern runtime engine.
 
 Target | Components | Location | Description
 -- | -- | -- | --
@@ -73,13 +73,13 @@ Target | Components | Location | Description
 **libplayprint** |   |   | Build all the Digital Playprint runtime components for the 64-bit platform
 **libplayprint_clean** |   |   | Clean up all the Digital Playprint runtime component build artifacts
 **libplayprint_install** |   |   | Install all the Digital Playprint runtime components for the 64-bit platform
-  | libplayprint.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio (Debug)
-  | libplayprint.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio (Debug)
+  | libplayprint.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio runtime engine and mastering DSO library (Debug)
+  | libplayprint.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio runtime engine and mastering static library (Debug)
 **libplayprint_uninstall** |   |   | Uninstall all the Digital Playprint runtime components for the 64-bit platform
 
 ## libDPPGen Library
 
-Provides functionality for generating Magic Lantern Digital Playprints.
+This library provides functionality for generating Magic Lantern Digital Playprints.
 
 Target | Components | Location | Description
 -- | -- | -- | --
@@ -87,6 +87,32 @@ Target | Components | Location | Description
 **libDPPGen** |   |   | Build all the Digital Playprint components for the 64-bit platform
 **libDPPGen_clean** |   |   | Clean up all the Digital Playprint component build artifacts
 **libDPPGen_install** |   |   | Install all the Digital Playprint components for the 64-bit platform
-  | libDPPGen.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio (Debug)
-  | libDPPGen.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio (Debug)
+  | libDPPGen.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio mastering DSO library (Debug)
+  | libDPPGen.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio mastering static library (Debug)
 **libDPPGen_uninstall** |   |   | Uninstall all the Digital Playprint components for the 64-bit platform
+
+## gentables Application
+
+This application is used to generate tables and source used by the Magic Lantern titles.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**gentables_stage** |   |   | Generate Makefiles for gentables application
+**gentables** |   |   | Build the gentables application for the 64-bit platform
+**gentables_clean** |   |   | Clean up all the gentables build artifacts
+**gentables_install** |   |   | Install the gentables application for the 64-bit platform
+  | gentables | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
+**gentables_uninstall** |   |   | Uninstall the gentables application for the 64-bit platform
+
+## gengroup Application
+
+This application is used to generate group chunks used by the Magic Lantern titles.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**gengroup_stage** |   |   | Generate Makefiles for gengroup application
+**gengroup** |   |   | Build the gengroup application for the 64-bit platform
+**gengroup_clean** |   |   | Clean up all the gengroup build artifacts
+**gengroup_install** |   |   | Install the gengroup application for the 64-bit platform
+  | gengroup | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
+**gengroup_uninstall** |   |   | Uninstall the gengroup application for the 64-bit platform
