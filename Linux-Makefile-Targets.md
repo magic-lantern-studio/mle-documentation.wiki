@@ -7,6 +7,12 @@ This page describes the Makefile targets for building the Magic Lantern componen
 
 * [libmlutil Library](#libmlutil-library)
 * [libmlmath Library](#libmlmath-library)
+* [libmlDWP Library](#libdwp-library)
+* [libmlDPP Library](#libdpp-library)
+* [libplayprint Library](#libplayprint-library)
+* [libDPPGen Library](#libdppgen-library)
+* [gentables Application](#gentables-application)
+* [gengroup Application](#gengroup-application)
 
 # Available Build Targets
 
