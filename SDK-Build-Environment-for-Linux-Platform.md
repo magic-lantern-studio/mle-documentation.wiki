@@ -203,6 +203,8 @@ Use the following instructions to build the libmlutil libraries in batch mode (w
 1. cd $MLE_HOME/build/linux
 2. make libmlutil_install
 
+See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
+
 * * *
 
 ### **Build the Core _math_ Libraries**
@@ -234,6 +236,8 @@ Use the following instructions to build the libmlmath libraries in batch mode (w
 
 1. cd $MLE_HOME/build/linux
 2. make libmlmath_install
+
+See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
 
 * * *
 
@@ -275,6 +279,8 @@ Use the following instructions to build the libDWP libraries in batch mode (with
 1. cd $MLE_HOME/build/linux
 2. make libDWP_install
 
+See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
+
 * * *
 
 ### **Build the Digital Playprint Libraries**
@@ -305,6 +311,8 @@ Use the following instructions to build the libDPP libraries in batch mode (with
 1. cd $MLE_HOME/build/linux
 2. make libDPP_install
 
+See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
+
 * * *
 
 ### **Build the Digital Playprint Runtime Library for Tools**
@@ -334,6 +342,8 @@ Use the following instructions to build the libplayprint libraries in batch mode
 
 1. cd $MLE_HOME/build/linux
 2. make libplayprint_install
+
+See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
 
 * * *
 
@@ -405,6 +415,8 @@ Use the following instructions to build the mastering libraries and tools in bat
 11. make dumpmedia_install
 12. make dumpdpp_install
 
+See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
+
 * * *
 
 ### **Build the Magic Lantern Runtime Engine Libraries**
@@ -444,6 +456,8 @@ Use the following instructions to build the runtime engine libraries in batch mo
 
 1. cd $MLE_HOME/build/linux
 2. make libmlert_install
+
+See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
 
 * * *
 
@@ -502,12 +516,14 @@ The library components that are built include
 
 where **MLE_ROOT** is currently _/opt/MagicLantern_.
 
-#### Batch Build Instructions for _Runtime Engine_
+#### Batch Build Instructions for _Loaders_
 
 Use the following instructions to build the loader libraries in batch mode (without Eclipse):
 
 1. cd $MLE_HOME/build/linux
 2. make libmlloaders_install
+
+See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
 
 * * *
 
@@ -537,6 +553,8 @@ Use the following instructions to build the ATK libraries in batch mode (without
 1. cd $MLE_HOME/build/linux
 2. make libmleatk_install
 
+See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
+
 * * *
 
 ### **Build the Magic Lantern SDK Properties Distribution**
@@ -557,6 +575,8 @@ Use the following instructions to build the properties libraries in batch mode (
 
 1. cd $MLE_HOME/build/linux
 2. make props_install
+
+See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
 
 * * *
 
@@ -632,6 +652,8 @@ Use the following instructions to build the roles libraries in batch mode (witho
 1. cd $MLE_HOME/build/linux
 2. make roles_install
 
+See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
+
 * * *
 
 ### **Build the Magic Lantern SDK Sets**
@@ -693,6 +715,8 @@ Use the following instructions to build the sets libraries in batch mode (withou
 
 1. cd $MLE_HOME/build/linux
 2. make sets_install
+
+See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
 
 * * *
 
@@ -768,6 +792,8 @@ Use the following instructions to build the mediarefs libraries in batch mode (w
 1. cd $MLE_HOME/build/linux
 2. make mediarefs_install
 
+See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
+
 * * *
 
 ### **Build the Magic Lantern SDK Stages**
@@ -829,6 +855,8 @@ Use the following instructions to build the stages libraries in batch mode (with
 
 1. cd $MLE_HOME/build/linux
 2. make stages_install
+
+See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
 
 * * *
 
@@ -903,6 +931,8 @@ Use the following instructions to build the actors libraries in batch mode (with
 
 1. cd $MLE_HOME/build/linux
 2. make actors_install
+
+See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
 
 * * *
 
