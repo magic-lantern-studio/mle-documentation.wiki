@@ -3,6 +3,11 @@ This page describes the Makefile targets for building the Magic Lantern componen
 > :information_source: **Note**
 > These targets have only been tested on the Ubuntu 18.04 LTS 64-bit platform
 
+# Table of Contents
+
+* [libmlutil Library](#libmlutil-library)
+* [libmlmath Library](#libmlmath-library)
+
 # Available Build Targets
 
 The following build targets are available:
