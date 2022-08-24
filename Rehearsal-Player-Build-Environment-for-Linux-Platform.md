@@ -41,6 +41,15 @@ _**player**_ | _"$MLE_ROOT/bin"_ | Magic Lantern Rehearsal Player (Debug)
 
 Note: Make sure that *$MLEROOT/bin* is in your environment **PATH**.
 
+#### Batch Build Instructions for players
+
+Use the following instructions to build the players in batch mode (without Eclipse):
+
+~~~~
+cd $MLE_HOME/build/linux
+make players_install
+~~~~
+
 ### **Running the Magic Lantern Rehearsal Player**
 
 To run the Rehearsal Player on Linux, the **LD_LIBRARY_PATH** environment variable must be set to reference where the Magic Lantern components have been installed. For example:
