@@ -7,9 +7,9 @@ This page describes how to use the Microsoft build tool, **msbuild**.
   * [Top Level Targets](#top-level-targets)
   * [util Libraries](#util-libraries)
   * [math Libraries](#math-libraries)
-  * [Digital Workprint Libraries](#digital-workprint-(dwp)-libraries)
-  * [Digital Playprint Libraries)(#digital-playprint-(dpp)-libraries)
-  * [playprint Libraries](#playprint-libraries
+  * [Digital Workprint Libraries](#digital-workprint-dwp-libraries)
+  * [Digital Playprint Libraries)(#digital-playprint-dpp-libraries)
+  * [playprint Libraries](#playprint-libraries)
 
 # Build Instructions
 
