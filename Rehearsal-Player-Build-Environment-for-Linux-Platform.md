@@ -45,10 +45,8 @@ Note: Make sure that *$MLEROOT/bin* is in your environment **PATH**.
 
 Use the following instructions to build the players in batch mode (without Eclipse):
 
-~~~~
-cd $MLE_HOME/build/linux
-make players_install
-~~~~
+1. cd $MLE_HOME/build/linux
+2. make players_install
 
 ### **Running the Magic Lantern Rehearsal Player**
 
