@@ -35,7 +35,7 @@ In the Eclipse *ProjectExplorer*, right-click on the **MlePlayers** project and 
   
 The executable components that are built include 
 
-Library | Directory Location | Component 
+Executable | Directory Location | Component 
 ------- | ------------------ | ---------
 _**player**_ | _"$MLE_ROOT/bin"_ | Magic Lantern Rehearsal Player (Debug) 
 
