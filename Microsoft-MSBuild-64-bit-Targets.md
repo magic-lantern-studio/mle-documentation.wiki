@@ -12,13 +12,14 @@ This page describes how to use the Microsoft build tool, **msbuild**.
   * [playprint Libraries](#playprint-libraries)
   * [Mastering Applications](#mastering-applications)
   * [Runtime Engine Libraries](#runtime-engine-libraries)
-  * [Authoring Toolkit Libraries]((#authoring-toolkit-libraries)
+  * [Authoring Toolkit Libraries](#authoring-toolkit-libraries)
   * [property Headers](#property-headers)
   * [Set Libraries](#set-libraries)
   * [Role Libraries](#role-libraries)
   * [Media Reference Libraries](#media-reference-libraries)
   * [Actor Libraries](#actor-libraries)
   * [Stage Libraries](#stage-libraries)
+  * [Player Applications](#player-applications)
 
 # Build Instructions
 
@@ -250,7 +251,7 @@ _**BuildRehearsal64**_ | | | **Build all the Rehearsal Player components for the
 | | _MleIvStaged.dll_ | _"$MLE_HOME\bin64\rehearsal"_ | Inventor 64-bit Stage (Debug DLL) |
 | | _MleIvStaged.lib_ | _"$MLE_HOME\lib64rehearsal"_ | Inventor 64-bit Stage (Debug DLL Symbols) |
 
-# Player Applications
+## Player Applications
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
