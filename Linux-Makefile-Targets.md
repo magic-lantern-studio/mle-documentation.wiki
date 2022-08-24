@@ -9,6 +9,8 @@ The following build targets are available:
 
 ## libmlutil Library
 
+Provides common utility functionality employed by Magic Lantern libraries and applications.
+
 Target | Components | Location | Description
 -- | -- | -- | --
 **libmlutil_stage** |   |   | Generate Makefiles for libmlutil
@@ -20,6 +22,8 @@ Target | Components | Location | Description
 **libmlutil_uninstall** |   |   | Uninstall all the util components for the 64-bit platform
 
 ## libmlmath Library
+
+Provides math utilities used by Magic Lantern tools and titles.
 
 Target | Components | Location | Description
 -- | -- | -- | --
@@ -33,6 +37,8 @@ Target | Components | Location | Description
 
 ## libDWP Library
 
+Provides functionality for processing Magic Lantern Digital Workprints.
+
 Target | Components | Location | Description
 -- | -- | -- | --
 **libDWP_stage** |   |   | Generate Makefiles for libDWP
@@ -44,6 +50,8 @@ Target | Components | Location | Description
 **libDWP_uninstall** |   |   | Uninstall all the Digital Workprint components for the 64-bit platform
 
 ## libDPP Library
+
+Provides functionality for processing Magic Lantern Digital Playprints.
 
 Target | Components | Location | Description
 -- | -- | -- | --
@@ -57,6 +65,8 @@ Target | Components | Location | Description
 
 ## libplayprint Library
 
+Provides support for processing Digital Playprints by the Magic Lantern runtime engine.
+
 Target | Components | Location | Description
 -- | -- | -- | --
 **libplayprint_stage** |   |   | Generate Makefiles for libplayprint
@@ -66,3 +76,17 @@ Target | Components | Location | Description
   | libplayprint.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio (Debug)
   | libplayprint.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio (Debug)
 **libplayprint_uninstall** |   |   | Uninstall all the Digital Playprint runtime components for the 64-bit platform
+
+## libDPPGen Library
+
+Provides functionality for generating Magic Lantern Digital Playprints.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**libDPPGen_stage** |   |   | Generate Makefiles for libDPPGen
+**libDPPGen** |   |   | Build all the Digital Playprint components for the 64-bit platform
+**libDPPGen_clean** |   |   | Clean up all the Digital Playprint component build artifacts
+**libDPPGen_install** |   |   | Install all the Digital Playprint components for the 64-bit platform
+  | libDPPGen.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio (Debug)
+  | libDPPGen.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio (Debug)
+**libDPPGen_uninstall** |   |   | Uninstall all the Digital Playprint components for the 64-bit platform
