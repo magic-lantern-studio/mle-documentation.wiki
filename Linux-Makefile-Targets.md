@@ -20,6 +20,7 @@ This page describes the Makefile targets for building the Magic Lantern componen
 * [gendpp Application](#gendpp-application)
 * [genmakefile Application](#genmakefile-application)
 * [libmlert Library](#libmlert-library)
+* [property Headers](#property-headers)
 
 # Available Build Targets
 
@@ -250,4 +251,15 @@ Target | Components | Location | Description
 **libmlert** |   |   | Build all libmlert target components for the 64-bit platform
 **libmlert_clean** |   |   | Clean up all the libmlert component build artifacts
 **libmlert_install** |   |   | Install all the libmlert target components for the 64-bit platform
-**libmlert_uninstall |   |   | Uninstall all the libmlert target components for the 64-bit platform
+**libmlert_uninstall** |   |   | Uninstall all the libmlert target components for the 64-bit platform
+
+## property Headers
+
+This target is used to install the Magic Lantern property header files.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**props** |   |   | Build all the property components for the 64-bit platform
+**props_clean** |   |   | Clean up all the property component build artifacts
+**props_install** |   | $MLE_ROOT/include/mle | Install all the property components for the 64-bit platform
+**props_uninstall** |   |   | Uninstall all the property components for the 64-bit platform
