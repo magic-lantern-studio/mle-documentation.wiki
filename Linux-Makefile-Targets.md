@@ -1,6 +1,6 @@
 This page describes the Makefile targets for building the Magic Lantern components on Linux.
 
-> :information_source: **Note**
+> :information_source: **Note**:
 > These targets have only been tested on the Ubuntu 18.04 LTS 64-bit platform
 
 # Table of Contents
@@ -127,3 +127,29 @@ Target | Components | Location | Description
 **gengroup_install** |   |   | Install the gengroup application for the 64-bit platform
   | gengroup | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
 **gengroup_uninstall** |   |   | Uninstall the gengroup application for the 64-bit platform
+
+## genscene Application
+
+This application is used to generate scene chunks used by the Magic Lantern titles.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**genscene_stage** |   |   | Generate Makefiles for genscene application
+**genscene** |   |   | Build the genscene application for the 64-bit platform
+**genscene_clean** |   |   | Clean up all the genscene build artifacts
+**genscene_install** |   |   | Install the genscene application for the 64-bit platform
+  | genscene | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
+**genscene_uninstall** |   |   | Uninstall the genscene application for the 64-bit platform
+
+## genmedia Application
+
+This application is used to generate media reference chunks used by the Magic Lantern titles.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**genmedia_stage** |   |   | Generate Makefiles for genmedia application
+**genmedia** |   |   | Build the genmedia application for the 64-bit platform
+**genmedia_clean** |   |   | Clean up all the genmedia build artifacts
+**genmedia_install** |   |   | Install the genmedia application for the 64-bit platform
+  | genmedia | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
+**genmedia_uninstall** |   |   | Uninstall the genmedia application for the 64-bit platform
