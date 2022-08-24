@@ -1,4 +1,16 @@
-This page describes how to use the Microsoft build tool, **msbuild**. Use the following:
+This page describes how to use the Microsoft build tool, **msbuild**.
+
+# Table of Contents
+
+* [Build Instructions](#build-instructions)
+* [Available Build Targets](#available-build-targets)
+  * [Top Level Targets](#top-level-targets)
+  * [util Libraries](#util-libraries)
+  * [math Libraries](#math-libraries)
+
+# Build Instructions
+
+Use the following command to build Magic Lantern components:
 
 ~~~
 msbuild build.msvc10.proj /t:<target>
@@ -10,11 +22,11 @@ where *\<target\>* is one of the supported targets listed below. For example
 msbuild build.msvc10.proj /t:BuildSDK64
 ~~~
 
-## Available Build Targets
+# Available Build Targets
 
 The following build targets are available:
 
-### Top-level Targets
+## Top Level Targets
 
 These targets are used to build the SDK, Studio and Rehearsal Player components.
 
@@ -24,7 +36,7 @@ _**BuildSDK64**_ | | | **Build all the SDK components for the 64-bit platform**
 _**BuildStudio64**_ | | | **Build all the Studio components for the 64-bit platform**
 _**BuildRehearsal64**_ | | | **Build all the Rehearsal Player components for the 64-bit platform**
 
-### util Libraries
+## util Libraries
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
@@ -32,7 +44,7 @@ _**BuildRehearsal64**_ | | | **Build all the Rehearsal Player components for the
 | | _util.lib_ | _"$MLE_HOME\lib64\tools"_ | Magic Lantern 64-bit Studio (Release) |
 | | _utild.lib_ | _"$MLE_HOME\lib64\tools"_ | Magic Lantern 64-bit Studio (Debug) |
 
-### math Libraries
+## math Libraries
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
@@ -50,7 +62,7 @@ _**BuildRehearsal64**_ | | | **Build all the Rehearsal Player components for the
 | | _mlmathd.dl*_ | _"$MLE_HOME\bin64\rehearsal"_ | Magic Lantern 64-bit Studio (Floating-point Debug DLL) |
 | | _mlmathd.lib_ | _"$MLE_HOME\lib64\rehearsal"_ | Magic Lantern 64-bit Studio (Floating-point Debug DLL Symbols) |
 
-### Digital Workprint (DWP) Libraries
+## Digital Workprint (DWP) Libraries
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
@@ -69,7 +81,7 @@ _**BuildRehearsal64**_ | | | **Build all the Rehearsal Player components for the
 | | _DWPd.lib_ | _"$MLE_HOME\lib64\rehearsal"_ | DWP SDK library, Magic Lantern 64-bit Studio (Debug DLL Symbols) |
 | | _DWPChecker.exe_ | _"$MLE_HOME\bin64"_ | DWP Validation tool, Magic Lantern 64-bit Studio (Release) |
 
-### Digital Playprint (DPP) Libraries
+## Digital Playprint (DPP) Libraries
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
@@ -83,7 +95,7 @@ _**BuildRehearsal64**_ | | | **Build all the Rehearsal Player components for the
 | | _DPP.lib_ | _"$MLE_HOME\lib64\tools"_ | DPP SDK library, Magic Lantern 64-bit Studio (Release) |
 | | _DPPd.lib_ | _"$MLE_HOME\lib64\tools"_ | DPP SDK library, Magic Lantern 64-bit Studio (Debug) |
 
-### playprint Library
+## playprint Libraries
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
@@ -95,7 +107,7 @@ _**BuildRehearsal64**_ | | | **Build all the Rehearsal Player components for the
 | | _playprintd.lib_ | _"$MLE_HOME\lib64\runtime\stdcall"_ | Magic Lantern 64-bit SDK (BRender Debug - not used) |
 | | _playprintd.lib_ | _"$MLE_HOME\lib64\runtime\cdecl"_ |Magic Lantern 64-bit SDK (Other Debug) |
 
-### Mastering Applications
+## Mastering Applications
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
@@ -114,7 +126,7 @@ _**BuildRehearsal64**_ | | | **Build all the Rehearsal Player components for the
 | | _dumpscene.exe_ | _"$MLE_HOME\bin64"_ | Dump the contenst of a Scene chunk (Release) |
 | | _dumpdpp.exe_ | _"$MLE_HOME\bin64"_ | Dump the contents of a Digital Playprint (Release) |
 
-### Runtime Engine Libraries
+## Runtime Engine Libraries
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
@@ -128,7 +140,7 @@ _**BuildRehearsal64**_ | | | **Build all the Rehearsal Player components for the
 | | _mlertd.dll_ | _"$MLE_HOME\bin64\rehearsal"_ | Magic Lantern 64-bit Runtime Engine (Debug DLL) |
 | | _mlertd.lib_ | _"$MLE_HOME\lib64\rehearsal"_ | Magic Lantern 64-bit Runtime Engine (Debug DLL Symbols) |
 
-### Authoring Toolkit Libraries
+## Authoring Toolkit Libraries
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
@@ -136,13 +148,13 @@ _**BuildRehearsal64**_ | | | **Build all the Rehearsal Player components for the
 | | _mleatk.lib_ | _"$MLE_HOME\lib64\rehearsal"_ | Magic Lantern 64-bit Studio ATK (Release) |
 | | _mleatkd.lib_ |  _"$MLE_HOME\lib64\rehearsal"_ | Magic Lantern 64-bit Studio ATK (Debug) |
 
-### Property Headers
+## Property Headers
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
 | _**BuildProperties64**_ | | | **Build all the props components for the 64-bit platform** |
 
-### Set Libraries
+## Set Libraries
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
@@ -156,7 +168,7 @@ _**BuildRehearsal64**_ | | | **Build all the Rehearsal Player components for the
 | | _Mle3dSetd.dll_ | _"$MLE_HOME\bin64\rehearsal"_ | Set for 3-dimensional rendering (Debug DLL) |
 | | _Mle3dSetd.lib_ | _"$MLE_HOME\lib64\rehearsal"_ | Set for 3-dimensional rendering (Debug DLL Symbols) |
 
-### Role Libraries
+## Role Libraries
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
@@ -176,7 +188,7 @@ _**BuildRehearsal64**_ | | | **Build all the Rehearsal Player components for the
 | | _Mle3dRoled.dll_ | _"$MLE_HOME\bin64\rehearsal"_ | Role for 3-dimensional rendering (Debug DLL) |
 | | _Mle3dRoled.lib_ | _"$MLE_HOME\lib64\rehearsal"_ | Role for 3-dimensional rendering (Debug DLL Symbols) |
 
-### Media Reference Libraries
+## Media Reference Libraries
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
@@ -198,7 +210,7 @@ _**BuildRehearsal64**_ | | | **Build all the Rehearsal Player components for the
 | | _Mle3dTextureMapMediaRefd.dll_ | _"$MLE_HOME\bin64\rehearsal"_ | 3D Texture Map MediaRef (Debug DLL) |
 | | _Mle3dTextureMapMediaRefd.lib_ | _"$MLE_HOME\lib64\rehearsal"_ | 3D Texture Map MediaRef (Debug DLL Symbols) |
 
-### Actor Libraries
+## Actor Libraries
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
@@ -216,7 +228,7 @@ _**BuildRehearsal64**_ | | | **Build all the Rehearsal Player components for the
 | | _Mle2dImageActord.dll_ | _"$MLE_HOME\bin64\rehearsal"_ | Image Actor (Debug DLL) |
 | | _Mle2dImageActord.lib_ | _"$MLE_HOME\lib64\rehearsal"_ | Image Actor (Debug DLL Symbols) |
 
-#### Stage Libraries
+## Stage Libraries
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
@@ -226,7 +238,7 @@ _**BuildRehearsal64**_ | | | **Build all the Rehearsal Player components for the
 | | _MleIvStaged.dll_ | _"$MLE_HOME\bin64\rehearsal"_ | Inventor 64-bit Stage (Debug DLL) |
 | | _MleIvStaged.lib_ | _"$MLE_HOME\lib64rehearsal"_ | Inventor 64-bit Stage (Debug DLL Symbols) |
 
-### Player Applications
+# Player Applications
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
