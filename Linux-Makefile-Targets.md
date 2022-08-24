@@ -13,6 +13,11 @@ This page describes the Makefile targets for building the Magic Lantern componen
 * [libDPPGen Library](#libdppgen-library)
 * [gentables Application](#gentables-application)
 * [gengroup Application](#gengroup-application)
+* [genscene Application](#genscene-application)
+* [genmedia Application](#genmedia-application)
+* [genppscript Application](#genppscript-application)
+* [gendpp Application](#gendpp-application)
+* [genmakefile Application](#genmakefile-application)
 
 # Available Build Targets
 
@@ -153,3 +158,29 @@ Target | Components | Location | Description
 **genmedia_install** |   |   | Install the genmedia application for the 64-bit platform
   | genmedia | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
 **genmedia_uninstall** |   |   | Uninstall the genmedia application for the 64-bit platform
+
+## genppscript Application
+
+This application is used to generate Digital Playprint scripts used by the Magic Lantern mastering tools.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**genppscript_stage** |   |   | Generate Makefiles for genppscript application
+**genppscript** |   |   | Build the genppscript application for the 64-bit platform
+**genppscript_clean** |   |   | Clean up all the genppscript build artifacts
+**genppscript_install** |   |   | Install the genppscript application for the 64-bit platform
+  | genppscript | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
+**genppscript_uninstall** |   |   | Uninstall the genppscript application for the 64-bit platform
+
+## gendpp Application
+
+This application is used to generate a Magic Lantern Digital Playprint.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**gendpp_stage** |   |   | Generate Makefiles for gendpp application
+**gendpp** |   |   | Build the gendpp application for the 64-bit platform
+**gendpp_clean** |   |   | Clean up all the gendpp build artifacts
+**gendpp_install** |   |   | Install the gendpp application for the 64-bit platform
+  | gendpp | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
+**gendpp_uninstall** |   |   | Uninstall the gendpp application for the 64-bit platform
