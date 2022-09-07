@@ -5,6 +5,8 @@ This page describes how to install the **log4cxx** library.
 * [Resources](#resources)
 * [Build Instructions](#build-instructions)
   * [Dependencies](#dependencies)
+  * [Retrieve the Source](#retrieve-the-source)
+  * [Build the Source](#build-the-source)
 
 # Resources
 
