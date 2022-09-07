@@ -1,5 +1,9 @@
 This page describes how to install the **log4cxx** library.
 
+# Resources
+
+* [Apache log4cxx Documentation](https://logging.apache.org/log4cxx/latest_stable/)
+
 # Build Instructions
 
 ## Retrieve the Source
