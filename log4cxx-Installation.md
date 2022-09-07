@@ -4,6 +4,17 @@ This page describes how to install the **log4cxx** library.
 
 ## Retrieve the Source
 
+Obtain the source from Github. Use the _**latest_stable**_ branch.
+
+~~~~~
+$ git clone git@github.com:apache/logging-log4cxx.git
+$ cd logging-log4cxx.
+$ checkout latest_stable
 ~~~~~
 
+## Build the Source
+
+Build and install the source.
+
+~~~~~
 ~~~~~
