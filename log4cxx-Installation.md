@@ -12,7 +12,7 @@ Obtain the source from Github. Use the _**latest_stable**_ branch.
 
 ~~~~~
 $ git clone git@github.com:apache/logging-log4cxx.git
-$ cd logging-log4cxx.
+$ cd logging-log4cxx
 $ checkout latest_stable
 ~~~~~
 
@@ -21,4 +21,10 @@ $ checkout latest_stable
 Build and install the source.
 
 ~~~~~
+$ cd logging-log4cxx
+$ mkdir build
+$ cd build
+$ ccmake ..
+$ make
+$ sudo make install
 ~~~~~
