@@ -137,9 +137,10 @@ To execute the unit tests, create a "Run Configuration" where the "C/C++ Applica
 
 # Google Test Resources
 
-* GitHub project: https://github.com/google/googletest
-* Google Test Primer: https://github.com/google/googletest/blob/master/googletest/docs/Primer.md
-* Google Test Advanced Documentation: https://github.com/google/googletest/blob/master/googletest/docs/AdvancedGuide.md
+* [GitHub project](https://github.com/google/googletest)
+* [Google Test User's Guide](https://google.github.io/googletest/)
+* [Google Test Primer](https://github.com/google/googletest/blob/master/googletest/docs/Primer.md)
+* [Google Test Advanced Documentation](https://github.com/google/googletest/blob/master/googletest/docs/AdvancedGuide.md)
 
 # Using Google Test with Qt
 
