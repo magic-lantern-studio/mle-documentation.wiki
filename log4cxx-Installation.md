@@ -24,7 +24,7 @@ Build and install the source.
 $ cd logging-log4cxx
 $ mkdir build
 $ cd build
-$ ccmake ..
+$ cmake ..
 $ make
 $ sudo make install
 ~~~~~
