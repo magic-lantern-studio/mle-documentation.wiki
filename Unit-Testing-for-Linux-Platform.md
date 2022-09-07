@@ -1,4 +1,4 @@
-This page discusses how to set up Google Test for Magic Lantern code targeting  the Linux platform.
+This page discusses how to set up Google Test for Magic Lantern code targeting the Linux platform.
 
 # Table of Contents
 * [Setting up Google Test](#setting-up-google-test)
@@ -41,6 +41,37 @@ $ make -j
 $ sudo make install
 ~~~~
 The library, _libgtest.a_, will be install in _/usr/local/lib_. The header files will be installed into _/usr/local/include/gtest_.
+
+# Executing libmlutil Tests
+
+## **Build the Core _util_ Unit Test Libraries**
+
+These instructions build the Core util unit test libraries for the Magic Lantern Studio tools, the Magic Lantern SDK for the OpenGL target, and the Magic Lantern Rehearsal Player. The Eclipse IDE development tool is used.
+
+  * Eclipse Makefile: _"$MLE_HOME/Core/util/linux/test/.project"_
+
+Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libmlutil-test* project.
+
+In the Eclipse *ProjectExplorer*, right-click on the **libmlutil-test** project and select **"Build Project"** from the pop-up menu.
+
+> Note: Before building, you may need to first regenerate the autoconf environment. The easiest way to do this is from the command line. In a terminal, change to the project directory (i.e. *"cd $MLE_HOME/Core/util/linux/test"*) and then run **"make distclean"**).
+
+To install the library, right-click on the **libmlutil-test** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+
+The library components that are built for the Magic Lantern SDK (OpenGL Target Platform) include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**libmlutiltest.a**_ | _"$MLE_ROOT/lib/"_ | Magic Lantern SDK (Debug) 
+_**libmlutiltest.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) 
+  
+where MLE_ROOT is currently _/opt/MagicLantern_.
+
+## **Execute the Core _util_ Unit Test Libraries**
+
+To execute the unit tests, create a "Run Configuration" where the "C/C++ Application" is set to **"exampleProgram/.libs/exampleProgram"**. Output is generated in the **"Console"** window.
+
+Todo: provide a screen shot of the Run Configuration here.
 
 # Executing libmlmath Tests
 
