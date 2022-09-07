@@ -2,6 +2,7 @@ This page discusses how to set up Google Test for Magic Lantern code targeting t
 
 # Table of Contents
 * [Setting up Google Test](#setting-up-google-test)
+* [Executing libmlutil Tests](#executing-libmlutil-tests)
 * [Executing libmlmath Tests](#executing-libmlmath-tests)
 * [Executing libmlert Runtime Tests](#executing-libmlert-runtime-tests)
 * [Executing libDWP Tests](#executing-libDWP-tests)
