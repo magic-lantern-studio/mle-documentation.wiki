@@ -7,6 +7,7 @@ This page describes how to install the **log4cxx** library.
   * [Dependencies](#dependencies)
   * [Retrieve the Source](#retrieve-the-source)
   * [Build the Source](#build-the-source)
+*[Troubleshooting](#troubleshooting)
 
 # Resources
 
@@ -46,3 +47,12 @@ $ cmake ..
 $ make
 $ sudo make install
 ~~~~~
+
+# Troubleshooting
+
+## Unresolved wwww-us.apache.org
+
+Hack your _/etc/hosts_ file to spoof www-us.apache.org to actually go to [www.apache.org](http://www.apache.org/) (where you will find a redirect for the link)..
+
+~~~~~
+sudo echo '151.101.2.132  www-us.apache.org' >> /etc/hosts
