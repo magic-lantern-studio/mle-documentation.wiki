@@ -21,6 +21,7 @@ These instructions use the Ubuntu 20.04 LTS 64-bit Linux platform for building t
 sudo apt-get update
 sudo apt-get install build-essential chrpath diffstat gawk libncurses5-dev python3-distutils texinfo
 ````
+
 ### Configure for Bash Shell
 
 Change the default Ubuntu shell from _dash_ to _bash_ by running this command from a shell:
@@ -32,3 +33,14 @@ sudo dpkg-reconfigure dash
 Choose **No** to dash when prompted.
 
 ### Install Yocto Build System
+
+For all upstream repositories, use the **dunfell** branch.
+
+The directory layout described here is my preference. All of the paths to the meta-layers are configurable. If you choose something different, adjust the following instructions accordingly.
+
+First retrieve the main Yocto project _**poky**_ layer:
+
+````
+git clone -b dunfell git://git.yoctoproject.org/poky.git poky-dunfell
+````
+
