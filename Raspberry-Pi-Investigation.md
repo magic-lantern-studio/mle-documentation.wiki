@@ -53,3 +53,10 @@ git clone -b dunfell https://github.com/meta-qt5/meta-qt5
 git clone -b dunfell git://git.yoctoproject.org/meta-raspberrypi
 git clone -b dunfell git://git.yoctoproject.org/meta-security.git
 ````
+These repositories shouldn’t need modifications other then periodic updates and can be reused for different projects or different boards.
+
+Retrieve Magic Lantern common meta-layer changing some upstream package defaults and adding a few custom recipes.
+
+````
+git clone -b dunfell https://github.com/jumpnow/meta-jumpnow
+````
