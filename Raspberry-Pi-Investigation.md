@@ -60,3 +60,13 @@ Retrieve Magic Lantern common meta-layer changing some upstream package defaults
 ````
 git clone -b dunfell https://github.com/jumpnow/meta-jumpnow
 ````
+
+Create a separate sub-directory for the meta-rpi repository before cloning. This is where you will be doing your customization.
+
+````
+mkdir ~/rpi
+cd ~/rpi
+git clone -b dunfell git://github.com/jumpnow/meta-rpi
+````
+
+The _**meta-rpi/README.md**_ file has the last commits from the dependency repositories that I tested. You can always checkout those commits explicitly if you run into problems.
