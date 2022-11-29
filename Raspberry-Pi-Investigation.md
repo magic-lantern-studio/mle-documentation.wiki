@@ -18,5 +18,17 @@ These instructions use the Ubuntu 20.04 LTS 64-bit Linux platform for building t
 ### Install Linux packages on Host Development Machine
 
 ````
+sudo apt-get update
 sudo apt-get install build-essential chrpath diffstat gawk libncurses5-dev python3-distutils texinfo
 ````
+### Configure for Bash Shell
+
+Change the default Ubuntu shell from _dash_ to _bash_ by running this command from a shell:
+
+````
+sudo dpkg-reconfigure dash
+````
+
+Choose **No** to dash when prompted.
+
+### Install Yocto Build System
