@@ -19,7 +19,7 @@ These instructions use the Ubuntu 20.04 LTS 64-bit Linux platform for building t
 
 ````
 sudo apt-get update
-sudo apt-get install build-essential chrpath diffstat gawk libncurses5-dev python3-distutils texinfo
+sudo apt-get install build-essential chrpath diffstat gawk libncurses5-dev python3-distutils texinfo git
 ````
 
 ### Configure for Bash Shell
