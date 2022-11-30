@@ -110,3 +110,68 @@ If you used the _oe-init-build-env_ script to create the build directory, it gen
 It is not necessary, but you may want to customize the configuration files before your first build.
 
 > Warning: Do not use the ‘~’ character when defining directory paths in the Yocto configuration files.
+
+#### Edit bblayers.conf
+
+In bblayers.conf file replace _**${HOME}**_ with the appropriate path to the meta-layer repositories on your system if you modified any of the paths in the previous instructions.
+
+> Warning: Do not include _meta-yocto-bsp_ in your _bblayers.conf_. The Yocto BSP requirements for the Raspberry Pi are in _meta-raspberrypi_.
+
+For example, if your directory structure does not look exactly like this, you will need to modify _bblayers.conf_
+
+````
+~/poky-dunfell/
+    meta-jumpnow/
+    meta-openembedded/
+    meta-qt5/
+    meta-raspberrypi
+    ...
+````
+
+````
+~/rpi/
+    meta-rpi/
+    build/
+        conf/
+````
+
+#### Edit local.conf
+
+The variables you may want to customize are the following:
+
+* MACHINE
+* TMPDIR
+* DL_DIR
+* SSTATE_DIR
+
+The defaults for all of these work fine with the exception of **MACHINE**.
+
+##### MACHINE
+
+The **MACHINE** variable is used to determine the target architecture and various compiler tuning flags.
+
+See the conf files under _meta-raspberrypi/conf/machine_ for details.
+
+The choices for MACHINE are
+
+* raspberrypi (BCM2835)
+* raspberrypi0 (BCM2835)
+* raspberrypi0-wifi (BCM2835)
+* raspberrypi2 (BCM2836 or BCM2837 v1.2+)
+* raspberrypi3 (BCM2837)
+* raspberrypi4 (BCM2838)
+* raspberrypi-cm (BCM2835)
+* raspberrypi-cm3 (BCM2837)
+
+You can only build for one type of MACHINE at a time.
+
+There are really just two tuning families using the default Yocto configuration files
+
+* arm1176jzfshf - for the the BCM2835 boards
+* cortexa7thf-neon-vfpv4 - for the BCM2836 and BCM2837 boards
+
+Boards in the same family can generally run the same software.
+
+One exception is **u-boot**, which is NOT the default for the systems being built here.
+
+One of the reasons you would want to use **u-boot** with the RPIs is to work with the [Mender](https://mender.io/) upgrade system.
