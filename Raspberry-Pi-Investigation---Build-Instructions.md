@@ -5,6 +5,12 @@ This page describes work being done to bring up the Magic Lantern Studio SDK and
 * [Dependencies](#dependencies)
 * [Details](#details)
   * [Setup Host Development Machine](#setup-host-development-machine)
+    * [Install Linux packages on Host Development Machine](#install-linux-packages-on-host-development-machine)
+    * [Configure for Bash Shell](#configure-for-bash-shell)
+    * [Configure Yocto Build System](#configure-yocto-build-system)
+      * [Clone the dependency repositories](#clone-the-dependency-repositories)
+      * [Clone the meta-rpi repositories](#clone-the-meta-rpi-repositories)
+  * [Build the Raspberry Pi Image](#build-the-raspberry-pi-image)
 
 # Resources
 
@@ -41,6 +47,7 @@ Choose **No** to dash when prompted.
 
 ### Configure Yocto Build System
 
+These instructions describe how to build the Raspberry Pi images using the Yocto build system.
 
 #### Clone the dependency repositories
 
@@ -71,7 +78,7 @@ Retrieve Magic Lantern common meta-layer changing some upstream package defaults
 git clone -b dunfell https://github.com/jumpnow/meta-jumpnow
 ````
 
-#### Clone the meta-rpi repository
+#### Clone the meta-rpi repositories
 
 Create a separate sub-directory for the _**meta-rpi**_ repository before cloning. This is where you will be doing your customization.
 
