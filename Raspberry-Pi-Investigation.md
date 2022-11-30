@@ -32,7 +32,10 @@ sudo dpkg-reconfigure dash
 
 Choose **No** to dash when prompted.
 
-### Install Yocto Build System
+### Configure Yocto Build System
+
+
+#### Clone the dependency repositories
 
 For all upstream repositories, use the **dunfell** branch.
 
@@ -61,6 +64,8 @@ Retrieve Magic Lantern common meta-layer changing some upstream package defaults
 git clone -b dunfell https://github.com/jumpnow/meta-jumpnow
 ````
 
+#### Clone the meta-rpi repository
+
 Create a separate sub-directory for the _**meta-rpi**_ repository before cloning. This is where you will be doing your customization.
 
 ````
@@ -70,3 +75,21 @@ git clone -b dunfell git@github.com:jumpnow/meta-rpi.git
 ````
 
 The _**meta-rpi/README.md**_ file has the last commits from the dependency repositories that I tested. You can always checkout those commits explicitly if you run into problems.
+
+#### Initialize the build directory
+
+Choose a build directory. I tend to do this on a per board and/or per project basis so I can quickly switch between projects. For this example I’ll put the build directory under _~/rpi/_ with the _meta-rpi_ layer.
+
+You could manually create the directory structure like this
+
+````
+mkdir -p ~/rpi/build/conf
+````
+
+Or you could use the Yocto environment script _**oe-init-build-env**_ like this passing in the path to the build directory
+
+````
+source poky-dunfell/oe-init-build-env ~/rpi/build
+````
+
+The Yocto environment script will create the build directory if it does not already exist.
