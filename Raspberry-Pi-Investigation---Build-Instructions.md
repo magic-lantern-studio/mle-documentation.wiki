@@ -266,3 +266,5 @@ To build the _console-image_ run the following command in the _~/rpi/build_ dire
 ````
 bitbake console-image
 ````
+
+The results will be found in the _**$TMPDIR/deploy/images/$MACHINE**_ directory. For example, _~/rpi/build/tmp/deploy/images/raspberrypi3_
