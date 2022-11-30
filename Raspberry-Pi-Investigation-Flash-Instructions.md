@@ -1,11 +1,11 @@
 This page provides information on how to flash the Raspberry Pi images built using the instructions found on the [Raspberry Pi Investigation Build Instructions](https://github.com/magic-lantern-studio/mle-documentation/wiki/Raspberry-Pi-Investigation-Build-Instructions) wiki page. These instructions assume you are updating the SD card from the Ubuntu 20.04 LTS 64-bit Host Development Platform.
 
 ## Table of Contents
-* [Copying the binaries to an SD card (or eMMC)](#copying-the-binaries-to-an-sd-card-(or-emmc))
-  * [mk2parts.sh Script](#mk2parts.sh-script)
+* [Copying the binaries to an SD card (or eMMC)](#copying-the-binaries-to-an-sd-card-or-emmc)
+  * [mk2parts.sh Script](#mk2partssh-script)
   * [Temporary mount point](#temporary-mount-point)
-  * [copy_boot.sh Script](#copy_boot.sh-script)
-  * [copy_rootfs.sh Script](#copy_rootfs.sh-script)
+  * [copy_boot.sh Script](#copy_bootsh-script)
+  * [copy_rootfs.sh Script](#copy_rootfssh-script)
 
 # Copying the binaries to an SD card (or eMMC)
 
