@@ -175,3 +175,23 @@ Boards in the same family can generally run the same software.
 One exception is **u-boot**, which is NOT the default for the systems being built here.
 
 One of the reasons you would want to use **u-boot** with the RPIs is to work with the [Mender](https://mender.io/) upgrade system.
+
+##### TMPDIR
+
+This is where temporary build files and the final build binaries will end up. Expect to use at least 50GB.
+
+The default location is under the **build** directory, in this example _~/rpi/build/tmp_.
+
+If you specify an alternate location as I do in the example conf file make sure the directory is writable by the user running the build.
+
+##### DL_DIR
+
+This is where the downloaded source files will be stored. You can share this among configurations and builds so I always create a general location for this outside the project directory. Make sure the build user has write permission to the directory you decide on.
+
+The default location is in the **build** directory, _~/rpi/build/sources_.
+
+##### SSTATE_DIR
+
+This is another Yocto build directory that can get pretty big, greater then 8GB. I often put this somewhere else other then my home directory as well.
+
+The default location is in the **build** directory, _~/rpi/build/sstate-cache_.
