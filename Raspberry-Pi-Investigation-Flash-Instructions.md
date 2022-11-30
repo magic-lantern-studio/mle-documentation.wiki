@@ -1,5 +1,12 @@
 This page provides information on how to flash the Raspberry Pi images built using the instructions found on the [Raspberry Pi Investigation Build Instructions](https://github.com/magic-lantern-studio/mle-documentation/wiki/Raspberry-Pi-Investigation-Build-Instructions) wiki page. These instructions assume you are updating the SD card from the Ubuntu 20.04 LTS 64-bit Host Development Platform.
 
+## Table of Contents
+* [Copying the binaries to an SD card (or eMMC)](#copying-the-binaries-to-an-sd-card-(or-emmc))
+  * [mk2parts.sh Script](#mk2parts.sh-script)
+  * [Temporary mount point](#temporary-mount-point)
+  * [copy_boot.sh Script](#copy_boot.sh-script)
+  * [copy_rootfs.sh Script](#copy_rootfs.sh-script)
+
 # Copying the binaries to an SD card (or eMMC)
 
 After the build completes, the bootloader, kernel and rootfs image files can be found in **/deploy/images/$MACHINE** with **MACHINE** is coming from your **local.conf**.
@@ -111,3 +118,45 @@ This script should run very fast.
 If you want to customize the _config.txt_ or _cmdline.txt_ files for the system, you can place either of those files in the _meta-rpi/scripts_ directory and the _copy_boot.sh_ script will copy them as well.
 
 Take a look at the script if this is unclear.
+
+## copy_rootfs.sh Script
+
+This script copies the root file system to the second partition of the SD card.
+
+The _copy_rootfs.sh_ script needs the same **OETMP** and **MACHINE** environment variables.
+
+The script accepts an optional command line argument for the image type, for example **console** or **qt5**. The default is **console** if no argument is provided.
+
+The script also accepts a **hostname** argument if you want the host name to be something other then the default **MACHINE**.
+
+Here’s an example of how you would run _copy_rootfs.sh_
+
+````
+./copy_rootfs.sh sdb console
+````
+
+or
+
+````
+./copy_rootfs.sh sdb qt5 rpi3
+````
+
+The _copy_rootfs.sh_ script will take longer to run and depends a lot on the quality of your SD card. With a good Class 10 card it should take less then 30 seconds.
+
+The copy scripts will NOT unmount partitions automatically. If an SD card partition is already mounted, the script will complain and abort. This is for safety, mine mostly, since I run these scripts many times a day on different machines and the SD cards show up in different places.
+
+Here’s a realistic example session where I want to copy already built images to a second SD card that I just inserted.
+
+````
+sudo umount /dev/sdb1
+sudo umount /dev/sdb2
+export OETMP=/oe4/rpi/tmp-dunfell
+export MACHINE=raspberrypi2
+cd rpi/meta-rpi/scripts
+./copy_boot.sh sdb
+./copy_rootfs.sh sdb console rpi3
+````
+
+Once past the development stage I usually wrap all of the above in another script for convenience.
+
+Both _copy_boot.sh_ and _copy_rootfs.sh_ are simple scripts, easily customized.
