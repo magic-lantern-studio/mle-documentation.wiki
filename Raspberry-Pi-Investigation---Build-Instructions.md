@@ -18,7 +18,10 @@ This page describes work being done to bring up the Magic Lantern Studio SDK and
         * [TMPDIR](#tmpdir)
         * [DL_DIR](#dl_dir)
         * [SSTATE_DIR](#sstate_dir)
+        * [ROOT PASSWORD](#root-password)
   * [Build the Raspberry Pi Image](#build-the-raspberry-pi-image)
+    * [Initialize build environment](#initialize-build-environment)
+    * [Build the image](#build-the-image)
 
 # Resources
 
