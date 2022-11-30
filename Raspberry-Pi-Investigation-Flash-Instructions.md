@@ -49,3 +49,65 @@ sudo ./mk2parts.sh sdb
 ````
 
 You only have to format the SD card once.
+
+## Temporary mount point
+
+You will need to create a mount point on your workstation for the copy scripts to use.
+
+This is the default
+
+````
+sudo mkdir /media/card
+````
+
+You only have to create this directory once.
+
+If you don’t want that location, you will have to edit the following scripts to use the mount point you choose.
+
+## copy_boot.sh Script
+
+This script copies the GPU firmware, the Linux kernel, dtbs and overlays, config.txt and cmdline.txt to the boot partition of the SD card.
+
+This _copy_boot.sh_ script needs to know the **TMPDIR** to find the binaries. It looks for an environment variable called **OETMP**.
+
+For instance, if I had this in _build/conf/local.conf_
+
+````
+TMPDIR = "/oe4/rpi/tmp-dunfell"
+````
+
+Then I would export this environment variable before running _copy_boot.sh_
+
+````
+export OETMP=/oe4/rpi/tmp-dunfell
+````
+
+If you didn’t override the default **TMPDIR** in _local.conf_, then set it to the default **TMPDIR**
+
+````
+export OETMP=~/rpi/build/tmp
+````
+
+The _copy_boot.sh_ script also needs a **MACHINE** environment variable specifying the type of RPI board.
+
+````
+export MACHINE=raspberrypi3
+````
+
+or
+
+````
+export MACHINE=raspberrypi0-wifi
+````
+
+Then run the _copy_boot.sh_ script passing the location of SD card
+
+````
+./copy_boot.sh sdb
+````
+
+This script should run very fast.
+
+If you want to customize the _config.txt_ or _cmdline.txt_ files for the system, you can place either of those files in the _meta-rpi/scripts_ directory and the _copy_boot.sh_ script will copy them as well.
+
+Take a look at the script if this is unclear.
