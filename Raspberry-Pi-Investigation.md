@@ -93,3 +93,20 @@ source poky-dunfell/oe-init-build-env ~/rpi/build
 ````
 
 The Yocto environment script will create the build directory if it does not already exist.
+
+#### Customize the configuration files
+
+There are some sample configuration files in the _meta-rpi/conf_ directory.
+
+Copy them to the _build/conf_ directory (removing the ‘_-sample_’)
+
+````
+cp meta-rpi/conf/local.conf.sample build/conf/local.conf
+cp meta-rpi/conf/bblayers.conf.sample build/conf/bblayers.conf
+````
+
+If you used the _oe-init-build-env_ script to create the build directory, it generated some generic configuration files in the _build/conf_ directory. If you want to look at them, save them with a different name before overwriting.
+
+It is not necessary, but you may want to customize the configuration files before your first build.
+
+> Warning: Do not use the ‘~’ character when defining directory paths in the Yocto configuration files.
