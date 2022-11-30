@@ -10,6 +10,14 @@ This page describes work being done to bring up the Magic Lantern Studio SDK and
     * [Configure Yocto Build System](#configure-yocto-build-system)
       * [Clone the dependency repositories](#clone-the-dependency-repositories)
       * [Clone the meta-rpi repositories](#clone-the-meta-rpi-repositories)
+      * [Initialize the build directory](#initialize-the-build-directory)
+      * [Customize the configuration files](#customize-the-configuration-files)
+      * [Edit bblayers.conf](#edit-bblayers.conf)
+      * [Edit local.conf](#edit-local.conf)
+        * [MACHINE](#machine)
+        * [TMPDIR](#tmpdir)
+        * [DL_DIR](#dl_dir)
+        * [SSTATE_DIR](#sstate_dir)
   * [Build the Raspberry Pi Image](#build-the-raspberry-pi-image)
 
 # Resources
@@ -23,6 +31,8 @@ This page describes work being done to bring up the Magic Lantern Studio SDK and
 * Ubuntu 20.04 LTS 64-bit Linux OS
 
 # Details
+
+These instructions are derived from the [Jumpnowtek Yocto Build Instructions](https://jumpnowtek.com/rpi/Raspberry-Pi-Systems-with-Yocto.html)
 
 ## Setup Host Development Machine
 
