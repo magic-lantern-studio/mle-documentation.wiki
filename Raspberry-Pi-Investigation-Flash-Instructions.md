@@ -1,4 +1,4 @@
-This page provides information on how to flash the Raspberry Pi images built using the instructions found on the [[Raspberry PI Investigation Build Instructions]] wiki page.
+This page provides information on how to flash the Raspberry Pi images built using the instructions found on the [[Raspberry Pi Investigation Build Instructions]] wiki page.
 
 # Copying the binaries to an SD card (or eMMC)
 
