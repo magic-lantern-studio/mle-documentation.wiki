@@ -195,3 +195,65 @@ The default location is in the **build** directory, _~/rpi/build/sources_.
 This is another Yocto build directory that can get pretty big, greater then 8GB. I often put this somewhere else other then my home directory as well.
 
 The default location is in the **build** directory, _~/rpi/build/sstate-cache_.
+
+##### ROOT PASSWORD
+
+There is only one login user by default, **root**.
+
+The default password is set to **jumpnowtek** by these two lines in the _local.conf_ file
+
+````
+INHERIT += "extrausers"
+EXTRA_USERS_PARAMS = "usermod -P jumpnowtek root; "
+````
+
+These two lines force a password change on first login
+
+````
+INHERIT += "chageusers"
+CHAGE_USERS_PARAMS = "chage -d0 root; "
+````
+
+You can comment them out if you do not want that behavior.
+
+If you want no password at all (development only hopefully), comment those four lines and uncomment this line
+
+````
+EXTRA_IMAGE_FEATURES = "debug-tweaks"
+
+#INHERIT += "extrausers"
+#EXTRA_USERS_PARAMS = "usermod -P jumpnowtek root; "
+
+#INHERIT += "chageusers"
+#CHAGE_USERS_PARAMS = "chage -d0 root; "
+````
+
+You can always add or change the password once logged in.
+
+## Build the Raspberry Pi Image
+
+### Run build
+
+You need to [source](http://stackoverflow.com/questions/4779756/what-is-the-difference-between-source-script-sh-and-script-sh) the Yocto environment into your shell before you can use [bitbake](http://www.yoctoproject.org/docs/2.1/bitbake-user-manual/bitbake-user-manual.html). The _oe-init-build-env_ will not overwrite your customized conf files.
+
+````
+source poky-dunfell/oe-init-build-env ~/rpi/build
+
+### Shell environment set up for builds. ###
+
+You can now run 'bitbake '
+
+Common targets are:
+    core-image-minimal
+    core-image-sato
+    meta-toolchain
+    meta-toolchain-sdk
+    adt-installer
+    meta-ide-support
+
+You can also run generated qemu images with a command like 'runqemu qemux86'
+````
+
+I don’t use any of those Common targets, but instead always write my own custom image recipes.
+
+The _meta-rpi_ layer has some examples under _meta-rpi/images/_.
