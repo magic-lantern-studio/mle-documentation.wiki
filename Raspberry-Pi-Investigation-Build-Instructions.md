@@ -14,10 +14,10 @@ This page describes work being done to bring up the Magic Lantern Studio SDK and
       * [Customize the configuration files](#customize-the-configuration-files)
       * [Edit bblayers.conf](#edit-bblayers.conf)
       * [Edit local.conf](#edit-local.conf)
-        * [MACHINE](#machine)
-        * [TMPDIR](#tmpdir)
-        * [DL_DIR](#dl_dir)
-        * [SSTATE_DIR](#sstate_dir)
+        * [MACHINE Environment Variable](#machine-environment-variable)
+        * [TMPDIR Environment Variable](#tmpdir-environment-variable)
+        * [DL_DIR Environment Variable](#dl_dir-environment-variable)
+        * [SSTATE_DIR Environment Variable](#sstate_dir-environment-variable)
         * [ROOT PASSWORD](#root-password)
   * [Build the Raspberry Pi Image](#build-the-raspberry-pi-image)
     * [Initialize build environment](#initialize-build-environment)
@@ -173,7 +173,7 @@ The variables you may want to customize are the following:
 
 The defaults for all of these work fine with the exception of **MACHINE**.
 
-##### MACHINE
+##### MACHINE Environment Variable
 
 The **MACHINE** variable is used to determine the target architecture and various compiler tuning flags.
 
@@ -203,7 +203,7 @@ One exception is **u-boot**, which is NOT the default for the systems being buil
 
 One of the reasons you would want to use **u-boot** with the RPIs is to work with the [Mender](https://mender.io/) upgrade system.
 
-##### TMPDIR
+##### TMPDIR Environment Variable
 
 This is where temporary build files and the final build binaries will end up. Expect to use at least 50GB.
 
@@ -211,13 +211,13 @@ The default location is under the **build** directory, in this example _~/rpi/bu
 
 If you specify an alternate location as I do in the example conf file make sure the directory is writable by the user running the build.
 
-##### DL_DIR
+##### DL_DIR Environment Variable
 
 This is where the downloaded source files will be stored. You can share this among configurations and builds so I always create a general location for this outside the project directory. Make sure the build user has write permission to the directory you decide on.
 
 The default location is in the **build** directory, _~/rpi/build/sources_.
 
-##### SSTATE_DIR
+##### SSTATE_DIR Environment Variable
 
 This is another Yocto build directory that can get pretty big, greater then 8GB. I often put this somewhere else other then my home directory as well.
 
