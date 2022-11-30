@@ -3,6 +3,7 @@ This page describes work being done to bring up the Magic Lantern Studio SDK and
 # Resources
 
 * [Raspberry Pi home site](https://www.raspberrypi.com/software/)
+* [Jumpnowtek Yocto Build Instructions](https://jumpnowtek.com/rpi/Raspberry-Pi-Systems-with-Yocto.html)
 * [Cross compile Qt 5 for Raspberry Pi 3](http://heavybaremetal.com/index.php/blog/6-how-to-cross-compile-qt-5-for-raspberry-pi-3)
 
 # Dependencies
@@ -232,7 +233,7 @@ You can always add or change the password once logged in.
 
 ## Build the Raspberry Pi Image
 
-### Run build
+### Initialize build environment
 
 You need to [source](http://stackoverflow.com/questions/4779756/what-is-the-difference-between-source-script-sh-and-script-sh) the Yocto environment into your shell before you can use [bitbake](http://www.yoctoproject.org/docs/2.1/bitbake-user-manual/bitbake-user-manual.html). The _oe-init-build-env_ will not overwrite your customized conf files.
 
@@ -257,3 +258,11 @@ You can also run generated qemu images with a command like 'runqemu qemux86'
 I don’t use any of those Common targets, but instead always write my own custom image recipes.
 
 The _meta-rpi_ layer has some examples under _meta-rpi/images/_.
+
+### Build the image
+
+To build the _console-image_ run the following command in the _~/rpi/build_ directory.
+
+````
+bitbake console-image
+````
