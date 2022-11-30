@@ -1,5 +1,11 @@
 This page describes work being done to bring up the Magic Lantern Studio SDK and Titles on a Raspberry Pi platform.
 
+## Table of Contents
+* [Resources](#resources)
+* [Dependencies](#dependencies)
+* [Details](#details)
+  * [Setup Host Development Machine](#setup-host-development-machine)
+
 # Resources
 
 * [Raspberry Pi home site](https://www.raspberrypi.com/software/)
