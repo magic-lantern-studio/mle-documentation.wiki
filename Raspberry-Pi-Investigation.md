@@ -66,7 +66,7 @@ Create a separate sub-directory for the _**meta-rpi**_ repository before cloning
 ````
 mkdir ~/rpi
 cd ~/rpi
-git clone -b dunfell git://github.com/jumpnow/meta-rpi
+git clone -b dunfell git@github.com:jumpnow/meta-rpi.git
 ````
 
 The _**meta-rpi/README.md**_ file has the last commits from the dependency repositories that I tested. You can always checkout those commits explicitly if you run into problems.
