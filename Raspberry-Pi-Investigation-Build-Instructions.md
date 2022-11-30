@@ -293,4 +293,19 @@ To build the _console-image_ run the following command in the _~/rpi/build_ dire
 bitbake console-image
 ````
 
-The results will be found in the _**$TMPDIR/deploy/images/$MACHINE**_ directory. For example, _~/rpi/build/tmp/deploy/images/raspberrypi3_
+The results will be found in the _**$TMPDIR/deploy/images/$MACHINE**_ directory. For example, _~/rpi/build/tmp/deploy/images/raspberrypi3_. You should see a file called _**console-image-raspberrypi3.tar.xz**_
+
+If you want to generate an **.img** file, then add it to the **IMAGE_FSTYPES** variable in _local.conf_. For example
+
+````
+IMAGE_FSTYPES = "tar.xz ext3 rpi-sdimg"
+````
+
+#### Additional build targets
+
+In addition to the **console-image** target, you can also build the following:
+
+* audio-image
+* py3qt-image
+* qt5-basic-image
+* qt5-image
