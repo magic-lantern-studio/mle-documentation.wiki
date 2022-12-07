@@ -22,6 +22,7 @@ This page describes work being done to bring up the Magic Lantern Studio SDK and
   * [Build the Raspberry Pi Image](#build-the-raspberry-pi-image)
     * [Initialize build environment](#initialize-build-environment)
     * [Build the image](#build-the-image)
+    * [Flash the image](#flash-the-image)
 
 # Resources
 
@@ -309,3 +310,7 @@ In addition to the **console-image** target, you can also build the following:
 * py3qt-image
 * qt5-basic-image
 * qt5-image
+
+### Flash the image
+
+Instructions for writing the image to an SD card may be found on the [Raspberry Pi Investigation Flash Instructions](https://github.com/magic-lantern-studio/mle-documentation/wiki/Raspberry-Pi-Investigation-Flash-Instructions) wiki page.
