@@ -10,7 +10,7 @@ This page describes work being done to bring up the Magic Lantern Studio SDK and
     * [Configure Yocto Build System](#configure-yocto-build-system)
       * [Clone the dependency repositories](#clone-the-dependency-repositories)
       * [Clone the meta-rpi repositories](#clone-the-meta-rpi-repositories)
-      * [Clone the meta-magic-lantern repositories](#clone-the-meta-magic-lanern-repositories)
+      * [Clone the meta-magic-lantern repositories](#clone-the-meta-magic-lantern-repositories)
       * [Initialize the build directory](#initialize-the-build-directory)
       * [Customize the configuration files](#customize-the-configuration-files)
       * [Edit bblayers.conf](#edit-bblayers.conf)
