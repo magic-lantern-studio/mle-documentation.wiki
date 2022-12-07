@@ -10,6 +10,7 @@ This page describes work being done to bring up the Magic Lantern Studio SDK and
     * [Configure Yocto Build System](#configure-yocto-build-system)
       * [Clone the dependency repositories](#clone-the-dependency-repositories)
       * [Clone the meta-rpi repositories](#clone-the-meta-rpi-repositories)
+      * [Clone the meta-magic-lantern repositories](#clone-the-meta-magic-lanern-repositories)
       * [Initialize the build directory](#initialize-the-build-directory)
       * [Customize the configuration files](#customize-the-configuration-files)
       * [Edit bblayers.conf](#edit-bblayers.conf)
@@ -104,6 +105,14 @@ git clone -b dunfell git@github.com:jumpnow/meta-rpi.git
 
 The _**meta-rpi/README.md**_ file has the last commits from the dependency repositories that I tested. You can always checkout those commits explicitly if you run into problems.
 
+#### Clone the meta-magic-lantern repositories
+
+Download the _**meta-magic-lantern**_ repository in the _~/rpi_ directory.
+
+````
+git clone git@github.com:magic-lantern-studio/meta-magic-lantern.git
+````
+
 #### Initialize the build directory
 
 Choose a build directory. I tend to do this on a per board and/or per project basis so I can quickly switch between projects. For this example I’ll put the build directory under _~/rpi/_ with the _meta-rpi_ layer.
@@ -158,9 +167,30 @@ For example, if your directory structure does not look exactly like this, you wi
 
 ````
 ~/rpi/
+    meta-magic-lantern/
     meta-rpi/
     build/
         conf/
+````
+
+Add the _**meta-magic-lantern**_ layer to the _build/conf/bblayers.conf_ configuration file:
+
+````
+BBLAYERS ?= " \
+    ${HOME}/Projects/poky-dunfell/meta \
+    ${HOME}/Projects/poky-dunfell/meta-poky \
+    ${HOME}/Projects/poky-dunfell/meta-openembedded/meta-oe \
+    ${HOME}/Projects/poky-dunfell/meta-openembedded/meta-multimedia \
+    ${HOME}/Projects/poky-dunfell/meta-openembedded/meta-networking \
+    ${HOME}/Projects/poky-dunfell/meta-openembedded/meta-perl \
+    ${HOME}/Projects/poky-dunfell/meta-openembedded/meta-python \
+    ${HOME}/Projects/poky-dunfell/meta-qt5 \
+    ${HOME}/Projects/poky-dunfell/meta-raspberrypi \
+    ${HOME}/Projects/poky-dunfell/meta-security \
+    ${HOME}/Projects/poky-dunfell/meta-jumpnow \
+    ${HOME}/Projects/rpi/meta-rpi \
+    ${HOME}/Projects/rpi/meta-magic-lantern \
+"
 ````
 
 #### Edit local.conf
