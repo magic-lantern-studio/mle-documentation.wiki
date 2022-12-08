@@ -13,13 +13,14 @@ This page describes work being done to bring up the Magic Lantern Studio SDK and
       * [Clone the meta-magic-lantern repositories](#clone-the-meta-magic-lantern-repositories)
       * [Initialize the build directory](#initialize-the-build-directory)
       * [Customize the configuration files](#customize-the-configuration-files)
-      * [Edit bblayers.conf](#edit-bblayers.conf)
-      * [Edit local.conf](#edit-local.conf)
+      * [Edit bblayers.conf](#edit-bblayersconf)
+      * [Edit local.conf](#edit-localconf)
         * [MACHINE Environment Variable](#machine-environment-variable)
         * [TMPDIR Environment Variable](#tmpdir-environment-variable)
         * [DL_DIR Environment Variable](#dl_dir-environment-variable)
         * [SSTATE_DIR Environment Variable](#sstate_dir-environment-variable)
         * [ROOT PASSWORD](#root-password)
+        * [Add Magic Lantern Packages](#add-magic-lantern-packages)
   * [Build the Raspberry Pi Image](#build-the-raspberry-pi-image)
     * [Initialize build environment](#initialize-build-environment)
     * [Build the image](#build-the-image)
@@ -287,6 +288,15 @@ EXTRA_IMAGE_FEATURES = "debug-tweaks"
 ````
 
 You can always add or change the password once logged in.
+
+#### Add Magic Lantern Packages
+
+Add the Magic Lantern Studio components to the image. In _local.conf_ add the following:
+
+````
+# Add Magic Lantern packages.
+IMAGE_INSTALL_append = " libmlutil"
+````
 
 ## Build the Raspberry Pi Image
 
