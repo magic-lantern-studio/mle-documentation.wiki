@@ -31,3 +31,11 @@ The following targets may be used to build and stage the Magic Lantern component
 | **bitbake -c install libmlutil** | Installs libmlutil. | Artifacts are installed in _tmp/MagicLantern_ |
 
 Logs for the bitbake command execution may be found in the _tmp/work/cortexa7t2hf-neon-vfpv4-poky-linux-gnueabi/libmlutil/1.0-r0/temp_ directory.
+
+Packages that are built include:
+| Package | Description |
+| ---- | ---- |
+| tmp/deploy/ipk/cortexa7t2hf-neon-vfpv4/libmlutil-dbg_1.0-r0_cortexa7t2hf-neon-vfpv4.ipk | |
+| tmp/deploy/ipk/cortexa7t2hf-neon-vfpv4/libmlutil-dev_1.0-r0_cortexa7t2hf-neon-vfpv4.ipk | |
+| tmp/deploy/ipk/cortexa7t2hf-neon-vfpv4/libmlutil-src_1.0-r0_cortexa7t2hf-neon-vfpv4.ipk | |
+| tmp/deploy/ipk/cortexa7t2hf-neon-vfpv4/libmlutil-staticdev_1.0-r0_cortexa7t2hf-neon-vfpv4.ipk | |
