@@ -21,5 +21,7 @@ The following targets may be used to build and stage the Magic Lantern component
 ### libmlutil Library
 
 | Bitbake Command | Description | Notes|
-----------------------------------------
-| bitbake -c clean libmlutil | Clean and remove build artifacts. ||
+| ---- | ---- | ----|
+| bitbake -c cleanall libmlutil | Removes all output files, shared state (sstate) cache, and downloaded source files for libmlutil. | the contents of DL_DIR |
+| bitbake -c clean libmlutil | Clean and remove build artifacts for libmlutil. ||
+| bitbake -c compile libmlutil | Compile libmlutil ||
