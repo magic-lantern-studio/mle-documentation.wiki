@@ -22,11 +22,12 @@ The following targets may be used to build and stage the Magic Lantern component
 
 | Bitbake Command | Description | Notes|
 | ---- | ---- | ----|
-| bitbake -c cleanall libmlutil | Removes all output files, shared state (sstate) cache, and downloaded source files for libmlutil. | Cleans the contents of DL_DIR. |
-| bitbake -c clean libmlutil | Clean and remove build artifacts for libmlutil. ||
-| bitbake -c fetch libmlutil | Download and unpack the libmlutil source code. | Downloaded into the _downloads/git2_ directory. |
-| bitbake -c configure libmlutil | Configure libmlutil build directory. | Runs autoconf tools; result is in _tmp/work/cortexa7t2hf-neon-vfpv4-poky-linux-gnueabi/libmlutil/1.0-r0/git/util/linux/build/_ directory.|
-| bitbake -c compile libmlutil | Compile libmlutil. ||
-| *bitbake -c install libmlutil | Installs libmlutil. | Artifacts are installed in _tmp/MagicLantern_ |
+| **bitbake libmlutil** | Runs all Yocto phases. ||
+| **bitbake -c cleanall libmlutil** | Removes all output files, shared state (sstate) cache, and downloaded source files for libmlutil. | Cleans the contents of DL_DIR. |
+| **bitbake -c clean libmlutil **| Clean and remove build artifacts for libmlutil. ||
+| **bitbake -c fetch libmlutil** | Download and unpack the libmlutil source code. | Downloaded into the _downloads/git2_ directory. |
+| **bitbake -c configure libmlutil** | Configure libmlutil build directory. | Runs autoconf tools; result is in _tmp/work/cortexa7t2hf-neon-vfpv4-poky-linux-gnueabi/libmlutil/1.0-r0/git/util/linux/build/_ directory.|
+| **bitbake -c compile libmlutil** | Compile libmlutil. ||
+| **bitbake -c install libmlutil** | Installs libmlutil. | Artifacts are installed in _tmp/MagicLantern_ |
 
 Logs for the bitbake command execution may be found in the _tmp/work/cortexa7t2hf-neon-vfpv4-poky-linux-gnueabi/libmlutil/1.0-r0/temp_ directory.
