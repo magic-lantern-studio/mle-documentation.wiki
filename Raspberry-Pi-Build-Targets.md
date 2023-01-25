@@ -27,5 +27,6 @@ The following targets may be used to build and stage the Magic Lantern component
 | bitbake -c fetch libmlutil | Download and unpack the libmlutil source code. | Downloaded into the _downloads/git2_ directory. |
 | bitbake -c configure libmlutil | Configure libmlutil build directory. | Runs autoconf tools; result is in _tmp/work/cortexa7t2hf-neon-vfpv4-poky-linux-gnueabi/libmlutil/1.0-r0/git/util/linux/build/_ directory.|
 | bitbake -c compile libmlutil | Compile libmlutil. ||
+| *bitbake -c install libmlutil | Installs libmlutil. | Artifacts are installed in _tmp/MagicLantern_ |
 
 Logs for the bitbake command execution may be found in the _tmp/work/cortexa7t2hf-neon-vfpv4-poky-linux-gnueabi/libmlutil/1.0-r0/temp_ directory.
