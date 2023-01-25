@@ -1,0 +1,25 @@
+This page provides information about building the Magic Lantern image and artifacts (i.e. executable, libraries, etc.) for the Raspberry Pi platform.
+
+# Dependencies
+
+The Magic Lantern SDK uses the Yocto build environment for targeting the Raspberry Pi platform. Instructions for setting up the Yocto environment can be found on the [Raspberry Pi Investigation Build Instructions](https://github.com/magic-lantern-studio/mle-documentation/wiki/Raspberry-Pi-Investigation-Build-Instructions#add-magic-lantern-packages) wiki page.
+
+# Bitbake
+
+This information assumes that the build environment discussed on the [Raspberry Pi Investigation Build Instructions](https://github.com/magic-lantern-studio/mle-documentation/wiki/Raspberry-Pi-Investigation-Build-Instructions#add-magic-lantern-packages) wiki page is being used.
+
+## Run Build Environment Script
+
+````
+source poky-dunfell/oe-init-build-env ~/rpi/build
+````
+
+## Build Targets
+
+The following targets may be used to build and stage the Magic Lantern components.
+
+### libmlutil Library
+
+| Bitbake Command | Description | Notes|
+----------------------------------------
+| bitbake -c clean libmlutil | Clean and remove build artifacts. ||
