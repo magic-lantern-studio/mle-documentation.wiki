@@ -22,6 +22,9 @@ The following targets may be used to build and stage the Magic Lantern component
 
 | Bitbake Command | Description | Notes|
 | ---- | ---- | ----|
-| bitbake -c cleanall libmlutil | Removes all output files, shared state (sstate) cache, and downloaded source files for libmlutil. | the contents of DL_DIR |
+| bitbake -c cleanall libmlutil | Removes all output files, shared state (sstate) cache, and downloaded source files for libmlutil. | cleans the contents of DL_DIR |
 | bitbake -c clean libmlutil | Clean and remove build artifacts for libmlutil. ||
+| bitbake -c fetch libmlutil | Download and unpack the libmlutil source code | downloaded into the _downloads/git2_ directory |
 | bitbake -c compile libmlutil | Compile libmlutil ||
+
+Logs for the bitbake command execution may be found in the _tmp/work/cortexa7t2hf-neon-vfpv4-poky-linux-gnueabi/libmlutil/1.0-r0/temp_ directory.
