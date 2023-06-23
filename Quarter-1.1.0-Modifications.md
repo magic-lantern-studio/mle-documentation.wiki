@@ -1,0 +1,1 @@
+No modifications have been made to support Magic Lantern Studio.
