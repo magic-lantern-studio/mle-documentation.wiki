@@ -93,6 +93,10 @@ Retrieve Magic Lantern common meta-layer changing some upstream package defaults
 ````
 git clone -b dunfell https://github.com/jumpnow/meta-jumpnow
 ````
+or, the Wizzerworks Magic Lantern fork
+````
+git clone -b dunfell https://github.com/WizzerWorks/meta-jumpnow.git
+````
 
 #### Clone the meta-rpi repositories
 
