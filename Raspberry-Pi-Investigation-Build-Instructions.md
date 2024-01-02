@@ -350,6 +350,8 @@ If you want to generate an **.img** file, then add it to the **IMAGE_FSTYPES** v
 IMAGE_FSTYPES = "tar.xz ext3 rpi-sdimg"
 ````
 
+will create _**console-image-raspberrypi3.rpi-sdimg**_.
+
 #### Additional build targets
 
 In addition to the **console-image** target, you can also build the following:
