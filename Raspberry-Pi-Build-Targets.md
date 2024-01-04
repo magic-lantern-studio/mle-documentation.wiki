@@ -39,3 +39,19 @@ Packages that are built include:
 | tmp/deploy/ipk/cortexa7t2hf-neon-vfpv4/libmlutil-dev_1.0-r0_cortexa7t2hf-neon-vfpv4.ipk | |
 | tmp/deploy/ipk/cortexa7t2hf-neon-vfpv4/libmlutil-src_1.0-r0_cortexa7t2hf-neon-vfpv4.ipk | |
 | tmp/deploy/ipk/cortexa7t2hf-neon-vfpv4/libmlutil-staticdev_1.0-r0_cortexa7t2hf-neon-vfpv4.ipk | |
+
+### List ipk Package Contents
+
+To list the contents of a package, you must first extract the file using "_ar -xv <ipk_file>_".
+
+For example:
+
+`
+ar -xv libmlutil-staticdev_1.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+`
+
+Then use "**tar**" on _data.tar.xz_ to list the contents
+
+`
+tar -tvf data.tar.xz
+`
