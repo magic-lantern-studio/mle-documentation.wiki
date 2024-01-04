@@ -310,7 +310,7 @@ IMAGE_INSTALL_append = " libmlutil"
 
 ### Initialize build environment
 
-You need to [source](http://stackoverflow.com/questions/4779756/what-is-the-difference-between-source-script-sh-and-script-sh) the Yocto environment into your shell before you can use [bitbake](http://www.yoctoproject.org/docs/2.1/bitbake-user-manual/bitbake-user-manual.html). The _oe-init-build-env_ will not overwrite your customized conf files.
+You need to source the Yocto environment into your shell before you can use [bitbake](http://www.yoctoproject.org/docs/2.1/bitbake-user-manual/bitbake-user-manual.html). The _oe-init-build-env_ will not overwrite your customized conf files.
 
 ````
 source poky-dunfell/oe-init-build-env ~/rpi/build
