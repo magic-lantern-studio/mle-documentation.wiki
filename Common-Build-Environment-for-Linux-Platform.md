@@ -39,8 +39,7 @@ The following build toolchain is required:
 $ sudo apt-get install build-essential g++ automake autoconf gnu-standards autoconf-doc libtool gettext autoconf-archive gawk libxt-dev curl python
 ~~~~~
 
-> [!NOTE]
-> On Ubuntu 22.04.3 LTS, **python** should be replaced by **python3**
+> [!NOTE] On Ubuntu 22.04.3 LTS, **python** should be replaced by **python3**
 
 * * *
 
