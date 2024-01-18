@@ -102,8 +102,7 @@ $ sudo apt-get install ant-contrib
 
 ## **Install Active TCL**
 
-> :information_source: **Note**
->
+> [!NOTE]
 > The Tcl requirement is being deprecated. Instead, the mastering toolchain will be using Python in the future.
 > See the wiki page [Python Development Environment](https://github.com/magic-lantern-python-studio/mle-documentation/wiki/Python-Development-Environment)
 > for more information on how to install Python 3.
