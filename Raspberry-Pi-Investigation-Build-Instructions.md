@@ -352,7 +352,7 @@ IMAGE_FSTYPES = "tar.xz ext3 rpi-sdimg"
 
 will create _**console-image-raspberrypi3.rpi-sdimg**_.
 
-#### Additional build targets
+#### Additional image targets
 
 In addition to the **console-image** target, you can also build the following:
 
@@ -360,6 +360,10 @@ In addition to the **console-image** target, you can also build the following:
 * py3qt-image
 * qt5-basic-image
 * qt5-image
+
+#### Bitbake build targets
+
+Useful bitbake build target information can be found on the [Raspberry Pi Build Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Raspberry-Pi-Build-Targets) wiki.
 
 ### Flash the image
 
