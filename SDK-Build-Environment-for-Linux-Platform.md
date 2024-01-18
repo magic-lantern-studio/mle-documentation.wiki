@@ -113,7 +113,7 @@ Start by installing the [Common Build Environment for Linux Platform](https://gi
 
 The Eclipse development toolchain needs to be installed on the Ubuntu host development platform:
 
-  1. tar -xvzf eclipse-inst-linux64.tar.gz -C ~/bin
+  1. tar -xvzf eclipse-inst-jre-linux64.tar.gz -C ~/bin
   2. cd ~/bin/eclipse-installer
   3. ./eclipse-inst
   4. Choose "Eclipse IDE for C/C++ Developers" from the list of choices in **eclipseinstaller** dialog.
