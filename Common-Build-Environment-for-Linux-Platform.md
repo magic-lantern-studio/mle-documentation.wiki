@@ -39,7 +39,8 @@ The following build toolchain is required:
 $ sudo apt-get install build-essential g++ automake autoconf gnu-standards autoconf-doc libtool gettext autoconf-archive gawk libxt-dev curl python
 ~~~~~
 
-> [!NOTE] On Ubuntu 22.04.3 LTS, **python** should be replaced by **python3**
+> [!NOTE]
+> On Ubuntu 22.04.3 LTS, **python** should be replaced by **python3**
 
 * * *
 
@@ -64,7 +65,8 @@ Download JDK 8u221 from Oracle:
 
 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
-> Note that we are currently running with jdk-8u221-linux-i586.tar.gz (jdk-8u221-linux-x64.tar.gz for 64-bit platform).
+> [!NOTE]
+> We are currently running with jdk-8u221-linux-i586.tar.gz (jdk-8u221-linux-x64.tar.gz for 64-bit platform).
 
 Execute the following commands to reference the new JDK environment:
 
