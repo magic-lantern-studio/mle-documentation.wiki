@@ -37,10 +37,17 @@ Logs for the bitbake command execution may be found in the _tmp/work/cortexa7t2h
 Packages that are built include:
 | Package | Description |
 | ---- | ---- |
-| tmp/deploy/ipk/cortexa7t2hf-neon-vfpv4/libmlutil-dbg_1.0-r0_cortexa7t2hf-neon-vfpv4.ipk | |
-| tmp/deploy/ipk/cortexa7t2hf-neon-vfpv4/libmlutil-dev_1.0-r0_cortexa7t2hf-neon-vfpv4.ipk | |
-| tmp/deploy/ipk/cortexa7t2hf-neon-vfpv4/libmlutil-src_1.0-r0_cortexa7t2hf-neon-vfpv4.ipk | |
-| tmp/deploy/ipk/cortexa7t2hf-neon-vfpv4/libmlutil-staticdev_1.0-r0_cortexa7t2hf-neon-vfpv4.ipk | |
+| tmp/deploy/ipk/cortexa7t2hf-neon-vfpv4/libmlutil-dbg_1.0-r0_cortexa7t2hf-neon-vfpv4.ipk | The debug package for libmlutil |
+| tmp/deploy/ipk/cortexa7t2hf-neon-vfpv4/libmlutil-dev_1.0-r0_cortexa7t2hf-neon-vfpv4.ipk | The development package for libmlutil |
+| tmp/deploy/ipk/cortexa7t2hf-neon-vfpv4/libmlutil-src_1.0-r0_cortexa7t2hf-neon-vfpv4.ipk | The source package for libmlutil |
+| tmp/deploy/ipk/cortexa7t2hf-neon-vfpv4/libmlutil-staticdev_1.0-r0_cortexa7t2hf-neon-vfpv4.ipk | The static development package for libmlutil |
+
+> [!NOTE]
+> The default listing of packages is
+>
+> PACKAGES = "${PN}-dbg ${PN} ${PN}-doc ${PN}-dev ${PN}-locale"
+>
+> The order of packages is important: the packages are processed in the listed order. So if two packages specify the same file then the first package listed in packages will get the file. This is important when packages use wildcards to specify their contents.
 
 ### List ipk Package Contents
 
