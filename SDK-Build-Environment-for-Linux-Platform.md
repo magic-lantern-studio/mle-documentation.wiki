@@ -10,6 +10,7 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
     * [Install Eclipse IDE for C/C++ Developers](#install-eclipse-ide-for-cc-developers)
     * [Install Coin 3D](#install-coin-3d)
     * [Install FreeImage](#install-freeimage)
+    * [Install log4cxx](#install-log4cxx)
     * [Add SSH key to Github Account](#add-ssh-key-to-github-account)
     * [Retrieve the Source](#retrieve-the-source)
   * Build SDK Source Code
@@ -150,7 +151,9 @@ Note that FreeImage v3.18.0 is required for Ubuntu 18.04 platform (earlier versi
 
 To install the log4cxx library, use
 
-sudo apt-get install liblog4cxx-dev
+~~~~~
+$ sudo apt-get install liblog4cxx-dev
+~~~~~
 
 * * *
 
