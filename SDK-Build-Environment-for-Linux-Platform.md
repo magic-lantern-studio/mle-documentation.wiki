@@ -149,7 +149,7 @@ Note that FreeImage v3.18.0 is required for Ubuntu 18.04 platform (earlier versi
 
 ### **Install log4cxx**
 
-To install the log4cxx library, use
+The log4cxx library is used by the Digital Workprint library to log debug messages. To install the log4cxx library, use
 
 ~~~~~
 $ sudo apt-get install liblog4cxx-dev
