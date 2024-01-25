@@ -133,7 +133,7 @@ Coin and SoXt are requirements for building and running the Rehearsal Player on 
 
 ### **Install FreeImage**
 
-To install FreeImage, follow the instructions in the *README.linux* file distrubuted with the FreeImage package. Essentially, the instructions are:
+To install FreeImage, follow the instructions in the *README.linux* file distributed with the FreeImage package. Essentially, the instructions are:
 
 1.  make
 2.  sudo make install
@@ -143,6 +143,14 @@ This will install FreeImage into* /usr/lib* with accompanying headers files loca
 Note that on Linux, the FREEIMAGEDIR environment variable is not currently being used by the Magic Lantern build system.
 
 Note that FreeImage v3.18.0 is required for Ubuntu 18.04 platform (earlier versions fail to build).
+
+* * *
+
+### **Install log4cxx**
+
+To install the log4cxx library, use
+
+sudo apt-get install liblog4cxx-dev
 
 * * *
 
