@@ -952,6 +952,7 @@ See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documen
 ## Unit Testing
 
 Magic Lantern uses the Google Test framework to perform unit testing. For more information on setting up Google Test and executing test cases developed for Magic Lantern, please go to
+
 [[Unit Testing for Linux Platform]]
 
 * * *
