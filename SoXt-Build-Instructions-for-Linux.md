@@ -1,4 +1,4 @@
-> [!WARN]
+> [!NOTE]
 > Magic Lantern SDK is now using SoXt v1.4.0. See [SoXt 1.4.0 Build Environment](https://github.com/magic-lantern-studio/soxt/wiki/SoXt-1.4.0-Build-Environment) for instructions on how to build and install this version.
 
 This page describes how to build the SoXt GUI for Coin 3D.
