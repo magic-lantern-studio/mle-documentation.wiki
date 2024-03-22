@@ -23,13 +23,13 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
     * [Build the Magic Lantern Runtime Engine Libraries](#build-the-magic-lantern-runtime-engine-libraries)
     * [Build the Magic Lantern Loader Libraries](#build-the-magic-lantern-loader-libraries)
   * Build Studio Source Code
-    * [Build the Magic Lantern Authoring Toolkit](#build-the-magic-lantern-authoring-toolkit)
     * [Build the Magic Lantern SDK Properties Distribution](#build-the-magic-lantern-sdk-properties-distribution)
     * [Build the Magic Lantern SDK Roles](#build-the-magic-lantern-sdk-roles)
     * [Build the Magic Lantern SDK Mediarefs](#build-the-magic-lantern-sdk-mediarefs)
     * [Build the Magic Lantern SDK Sets](#build-the-magic-lantern-sdk-sets)
     * [Build the Magic Lantern SDK Stages](#build-the-magic-lantern-sdk-stages)
     * [Build the Magic Lantern SDK Actors](#build-the-magic-lantern-sdk-actors)
+    * [Build the Magic Lantern Authoring Toolkit](#build-the-magic-lantern-authoring-toolkit)
 * [Unit Testing](#unit-testing)
 * [Rehearsal Player](#rehearsal-player)
 
@@ -535,36 +535,6 @@ Use the following instructions to build the loader libraries in batch mode (with
 
 1. cd $MLE_HOME/build/linux
 2. make libmlloaders_install
-
-See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
-
-* * *
-
-### **Build the Magic Lantern Authoring Toolkit**
-
-These instructions build the Magic Lantern Studio Authoring Toolkit, ATK, for the Inventor platform. 
-
-  * Eclipse Makefile: _"$MLE_HOME/ATK/linux/rehearsal/.project"_
- 
-Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *rehearsal* project.
-
-In the Eclipse *ProjectExplorer*, right-click on the **libmleatk** project and select **"Build Project"** from the pop-up menu.
-  
-The library components that are built include 
-
-Library | Directory Location | Component 
-------- | ------------------ | ---------
-_**libmleatk.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio ATK (Debug) 
-_**libmleatk.so**_ |  _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio ATK (Debug) 
-
-where MLE_ROOT is currently _/opt/MagicLantern_.
-
-#### Batch Build Instructions for _ATK_
-
-Use the following instructions to build the ATK libraries in batch mode (without Eclipse):
-
-1. cd $MLE_HOME/build/linux
-2. make libmleatk_install
 
 See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
 
