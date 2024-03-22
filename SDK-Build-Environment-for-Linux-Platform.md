@@ -55,7 +55,7 @@ The Linux build of the Magic Lantern SDK has the following dependencies:
   7. Version 1.4.0 of **SoXt** is built and installed. 
       * Instructions assume that the installation directory is _~/bin/Coin3D_. 
       * The most recent version can be found at https://github.com/magic-lantern-studio/soxt.
-      * To build the source, use the instructions on [[SoXt Build Instructions For Linux]]. 
+      * To build the source, use the instructions on [SoXt 1.4.0 Build environment](https://github.com/magic-lantern-studio/soxt/wiki/SoXt-1.4.0-Build-Environment). 
   8. Version 3.18.0 of **FreeImage**
       * Instructions assume that the installation directory is _~/bin/FreeImage_. 
       * The most recent version can be found at https://github.com/magic-lantern-studio/freeimage.
