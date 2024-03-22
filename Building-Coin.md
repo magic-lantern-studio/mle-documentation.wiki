@@ -30,6 +30,10 @@ Coin 3D supports two Graphical User Interface libraries for Linux. These are
 
 These libraries may be built by following the corresponding build instructions:
 
+* [SoXt 14.0 Build Environment](https://github.com/magic-lantern-studio/soxt/wiki/SoXt-1.4.0-Build-Environment)
+
+### Deprecated Instructions
+
 * [[SoXt Build Instructions for Linux]]
 * [[SoQt Build Instructions for Linux]]
 
