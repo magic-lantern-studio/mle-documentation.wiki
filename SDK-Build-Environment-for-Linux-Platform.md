@@ -949,10 +949,39 @@ See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documen
 
 * * *
 
+### **Build the Magic Lantern Authoring Toolkit**
+
+These instructions build the Magic Lantern Studio Authoring Toolkit, ATK, for the Inventor platform. 
+
+  * Eclipse Makefile: _"$MLE_HOME/ATK/linux/rehearsal/.project"_
+ 
+Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *rehearsal* project.
+
+In the Eclipse *ProjectExplorer*, right-click on the **libmleatk** project and select **"Build Project"** from the pop-up menu.
+  
+The library components that are built include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**libmleatk.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio ATK (Debug) 
+_**libmleatk.so**_ |  _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio ATK (Debug) 
+
+where MLE_ROOT is currently _/opt/MagicLantern_.
+
+#### Batch Build Instructions for _ATK_
+
+Use the following instructions to build the ATK libraries in batch mode (without Eclipse):
+
+1. cd $MLE_HOME/build/linux
+2. make libmleatk_install
+
+See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
+
+* * *
+
 ## Unit Testing
 
 Magic Lantern uses the Google Test framework to perform unit testing. For more information on setting up Google Test and executing test cases developed for Magic Lantern, please go to
-
 [[Unit Testing for Linux Platform]]
 
 * * *
