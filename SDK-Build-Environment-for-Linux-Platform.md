@@ -143,7 +143,7 @@ To install FreeImage, follow the instructions in the *README.linux* file distrib
 1.  make
 2.  sudo make install
 
-This will install FreeImage into* /usr/lib* with accompanying headers files located in */usr/include.*
+This will install FreeImage into */usr/lib* with accompanying headers files located in */usr/include*.
 
 Note that on Linux, the FREEIMAGEDIR environment variable is not currently being used by the Magic Lantern build system.
 
