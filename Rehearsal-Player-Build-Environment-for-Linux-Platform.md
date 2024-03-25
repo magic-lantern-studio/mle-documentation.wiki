@@ -17,7 +17,7 @@ In addition to the SDK dependencies, the Rehearsal Player has the following depe
 1. Version 1.7.0 of **simage** is built and installed. 
       * Instructions assume that the installation directory is _~/bin/Coin3D_. 
       * The most recent version can be found at https://github.com/magic-lantern-studio/simage. 
-      * To build the source , use the instructions on [[simage Build Instructions For Linux]]. 
+      * To build the source , use the instructions on [simage 1.8.0 Build Instructions For Linux](https://github.com/magic-lantern-studio/simage/wiki/simage-1.8.0-Build-Instructions-for-Linux). 
 
 ## Details
 
