@@ -23,6 +23,16 @@ To run from a command shell:
   3. run _"player workprints/null.dwp"_
   4. you should see a black screen in a window (the Inventor Stage).
 
+### Troubleshooting
+
+If you see the following DWP error:
+
+~~~~~
+DWP input error: error opening included file $MLE_WORKPRINTS/Parts/sets/workprints/MleIv2dSet.wpf at line 2 of ./workprints/null.dwp
+~~~~~
+
+Then set MLE_WORKPRINTS to "export MLE_WORKPRINTS=/opt/MagicLantern/include/"
+
 ## Execution Instructions for Windows Platform
 
 To run from a command shell: 
