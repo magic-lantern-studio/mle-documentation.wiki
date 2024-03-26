@@ -60,12 +60,12 @@ The Rehearsal Player has the following dependencies:
   1. Coin library, version 4.0.0. You can download the library from [coin](https://github.com/magic-lantern-studio/coin). 
   2. SoWin library, version 1.5.0. You can download the library from [SoWin](https://github.com/magic-lantern-studio/sowin). 
   3. simage library, version 1.8.0. You can download the library from [simage](https://github.com/magic-lantern-studio/simage). 
-  4. FreeImage, version 3.15.0. You can download the library from [FreeImage](http://freeimage.sourceforge.net/). 
+  4. FreeImage, version 3.18.0. You can download the library from [FreeImage](http://freeimage.sourceforge.net/) or build it from the Magic Lantern project, [freeimage](https://github.com/magic-lantern-studio/freeimage). 
   5. Microsoft Visual Studio 2010. Note that project workspaces are available for Microsoft Visual Studio 2005 and Visual Studio 6; however, Wizzer Works will no longer support the VC6 tool chain and support for VS 2005 is limited. 
 
 ##### **Build Instructions**
 
-The Rehearsal Player is built upon Silicon Graphics [Open Inventor](http://en.wikipedia.org/wiki/Open_Inventor) technology. It currently uses [Coin](https://github.com/coin3d/coin) library, an independent implementation of the API. Wizzer Works has made some minor modifications to the Coin implementation to facilitate new UI components, _SoTransformer2Dragger_ and _SoTransformer2Manip_. A patch identifying these modifications for version 4.0.0 of the Coin library will soon be available. For now, the modifications can be tracked here: 
+The Rehearsal Player is built upon Silicon Graphics [Open Inventor](http://en.wikipedia.org/wiki/Open_Inventor) technology. It currently uses the [Coin](https://github.com/coin3d/coin) library, an independent implementation of the API. Wizzer Works has made some minor modifications to the Coin implementation to facilitate new UI components, _SoTransformer2Dragger_ and _SoTransformer2Manip_. A patch identifying these modifications for version 4.0.0 of the Coin library will soon be available. For now, the modifications can be tracked here: 
 
   * [[Coin 3.1.3 Modifications]]
   * [[Building Coin]]
