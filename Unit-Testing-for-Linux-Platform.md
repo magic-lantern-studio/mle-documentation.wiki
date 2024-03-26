@@ -55,7 +55,8 @@ Import the above Eclipse project by selecting **"File->Import..."**. This will b
 
 In the Eclipse *ProjectExplorer*, right-click on the **libmlutil-test** project and select **"Build Project"** from the pop-up menu.
 
-> Note: Before building, you may need to first regenerate the autoconf environment. The easiest way to do this is from the command line. In a terminal, change to the project directory (i.e. *"cd $MLE_HOME/Core/util/linux/test"*) and then run **"make distclean"**).
+> [!NOTE]
+> Before building, you may need to first regenerate the autoconf environment. The easiest way to do this is from the command line. In a terminal, change to the project directory (i.e. *"cd $MLE_HOME/Core/util/linux/test"*) and then run **"make distclean"**).
 
 To install the library, right-click on the **libmlutil-test** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
 
@@ -86,7 +87,8 @@ Import the above Eclipse project by selecting **"File->Import..."**. This will b
 
 In the Eclipse *ProjectExplorer*, right-click on the **libmlmathtest** project and select **"Build Project"** from the pop-up menu.
 
-> Note: Before building, you may need to first regenerate the autoconf environment. The easiest way to do this is from the command line. In a terminal, change to the project directory (i.e. *"cd $MLE_HOME/Core/math/linux/libmlmathtest"*) and then run **"make distclean"**).
+> [!NOTE]
+> Before building, you may need to first regenerate the autoconf environment. The easiest way to do this is from the command line. In a terminal, change to the project directory (i.e. *"cd $MLE_HOME/Core/math/linux/libmlmathtest"*) and then run **"make distclean"**).
 
 To install the library, right-click on the **libmlmathtest** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
 
@@ -150,7 +152,8 @@ Import the above Eclipse project by selecting **"File->Import..."**. This will b
 
 In the Eclipse *ProjectExplorer*, right-click on the **libDWP-test** project and select **"Build Project"** from the pop-up menu.
 
-> Note: Before building, you may need to first regenerate the autoconf environment. The easiest way to do this is from the command line. In a terminal, change to the project directory (i.e. *"cd $MLE_HOME/DigitalWorkprint/test/linux/libDWP-test"*) and then run **"make distclean"**).
+> [!NOTE]
+> Before building, you may need to first regenerate the autoconf environment. The easiest way to do this is from the command line. In a terminal, change to the project directory (i.e. *"cd $MLE_HOME/DigitalWorkprint/test/linux/libDWP-test"*) and then run **"make distclean"**).
 
 To install the library, right-click on the **libDWP-test** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
 
