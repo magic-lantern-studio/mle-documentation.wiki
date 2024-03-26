@@ -1,7 +1,7 @@
 This page descibes how to build the simage library for Coin 3D.
 
 > [!NOTE]
-> Magic Lantern currently uses version 1.8.0 of the simage library. Instructions for building this version may be found at (simage 1.8.0 Build Instructions for Linux)[https://github.com/magic-lantern-studio/simage/wiki/simage-1.8.0-Build-Instructions-for-Linux).
+> Magic Lantern currently uses version 1.8.0 of the simage library. Instructions for building this version may be found at [simage 1.8.0 Build Instructions for Linux](https://github.com/magic-lantern-studio/simage/wiki/simage-1.8.0-Build-Instructions-for-Linux).
 
 ## Table of Contents
 * [simage Build Instructions](#simage-build-instructions)
