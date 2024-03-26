@@ -12,7 +12,7 @@ Welcome to the Magic Lantern Developer Wiki. This tool is used to provide docume
       * [Magic Lantern Java2D Studio IDE Build Environment](#magic-lantern-java2d-studio-ide-build-environment)
       * [Magic Lantern Android Studio IDE Build Environment](#magic-lantern-android-studio-ide-build-environment)
 * [Multiple Build Environments](#multiple-build-environments)
-* [Build Notes](#build-notes)
+* [Windows Build Notes](#windows-build-notes)
 * [Testing Magic Lantern](#testing-magic-lantern)
 
 ## Build Instructions
@@ -181,7 +181,7 @@ function mleqtenv () {
 ````
 * * *
 
-## **Build Notes**
+## **Windows Build Notes**
 
   * [[Microsoft Visual Studio 2005 Notes]]
   * **Turn off the Microsoft UAC**. These build instructions are based on using mapped network drives ("M:") in Microssoft Windows. If you are building on the Vista and Windows 7 platforms, you will probably run into issues with the post-build events that copy the header files and binaries to $MLE_HOME. You will most-likely see errors about an "Invalid drive specification". This is the Windows UAC (User Account Control) getting in the way (for more information, see this [article](http://blogs.msdn.com/b/cjacks/archive/2007/02/19/mapped-network-drives-with-uac-on-windows-vista.aspx)). 
