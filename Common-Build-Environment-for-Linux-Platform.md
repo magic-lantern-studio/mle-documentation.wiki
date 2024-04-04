@@ -7,7 +7,8 @@ This page identifies the common build environment configuration for developing M
 * [Install Google repo](#install-google-repo)
 * [Install Java SDK](#install-java-sdk)
 * [Install Ant](#install-ant)
-* [Install Active TCL](#install-active-tcl)
+* [Install Python](#install-python)
+* [Install Active TCL](#install-active-tcl) [deprecated]
 
 * * *
 
@@ -97,6 +98,14 @@ $ sudo apt-get update
 $ sudo apt-get install ant
 $ sudo apt-get install ant-contrib
 ~~~~~
+
+* * *
+
+## **Install Python**
+
+Python is a requirement for the Magic Lantern mastering tools, replacing the legacy TCL requirement.
+
+See the wiki page [Python Development Environment](https://github.com/magic-lantern-python-studio/mle-documentation/wiki/Python-Development-Environment) for more information on how to install Python 3.
 
 * * *
 
