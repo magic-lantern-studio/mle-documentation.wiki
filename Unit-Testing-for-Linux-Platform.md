@@ -43,6 +43,15 @@ $ sudo make install
 ~~~~
 The library, _libgtest.a_, will be install in _/usr/local/lib_. The header files will be installed into _/usr/local/include/gtest_.
 
+> [!NOTE]
+> If you see the following while running cmake
+>
+> CMake Error at CMakeLists.txt:4 (cmake_minimum_required):
+>  CMake 3.13 or higher is required.  You are running version 3.10.2
+> -- Configuring incomplete, errors occurred!
+>
+> Then use [this article](https://milicendev.netlify.app/article/install-the-latest-cmake-version-in-ubuntu-18-04-bionic/0) to update your version of cmake.
+
 # Executing libmlutil Tests
 
 ## **Build the Core _util_ Unit Test Libraries**
