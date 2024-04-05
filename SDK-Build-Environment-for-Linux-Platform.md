@@ -37,7 +37,8 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
 
 The Linux build of the Magic Lantern SDK has the following dependencies:
 
-  1. Ubuntu 18.04 LTS 64-bit operating system.
+  1. Ubuntu 22.04 LTS 64-bit operating system.
+     * Ubuntu 18.04 LTS 64-bit operating system is no longer supported.
   2. Eclipse IDE for C/C++ Developers (Oxygen Release 4.7.0)
       * Instructions assume that the installation directory is _~/bin/eclipse_.
       * The most recent version can be found at http://www.eclipse.org/downloads/.
@@ -64,7 +65,7 @@ The Linux build of the Magic Lantern SDK has the following dependencies:
 
 These instructions assume the following 
 
-  * You already know how to bring up the Ubuntu 18.04 LTS 64-bit host development platform.
+  * You already know how to bring up the Ubuntu 22.04 LTS 64-bit host development platform.
   * You already know how to install packages in Ubuntu using the _apt-get_ utility.
   * You already know how to use the Eclipse for C/C++ Development IDE.
   * You already know how to use Git.
@@ -195,6 +196,8 @@ In the Eclipse *ProjectExplorer*, right-click on the **libmlutil** project and s
 
 > [!NOTE]
 > Before building, you may need to first regenerate the autoconf environment. The easiest way to do this is from the command line. In a terminal, change to the project directory (i.e. *"cd $MLE_HOME/Core/util/linux/build"*) and then run **"make distclean"**).
+>
+> **"make maintainer-clean"** will clobber just about everything that is auto-generated.
 
 To install the library, right-click on the **libmlutil** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
   
@@ -213,6 +216,9 @@ Use the following instructions to build the libmlutil libraries in batch mode (w
 
 1. cd $MLE_HOME/build/linux
 2. make libmlutil_install
+
+> [!NOTE]
+> Use "make libmlutil_clean" to remove all build artifacts
 
 See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
 
