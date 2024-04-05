@@ -218,7 +218,7 @@ Use the following instructions to build the libmlutil libraries in batch mode (w
 2. make libmlutil_install
 
 > [!NOTE]
-> Use "make libmlutil_clean" to remove all build artifacts
+> Use "make libmlutil_clean" to remove all build artifacts.
 
 See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
 
