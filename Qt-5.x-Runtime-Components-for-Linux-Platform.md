@@ -1,4 +1,4 @@
-This documentation discusses how to build Qt components targeting the Ubuntu 18.04 LTS 64-bit platform. These components are not Rehearsal Player components since they utilize OpenGL directly (not Open Inventor).
+This documentation discusses how to build Qt components targeting the Ubuntu 22.04 LTS 64-bit platform. These components are not Rehearsal Player components since they utilize OpenGL directly (not Open Inventor).
 
 ## Table of Contents
 * [Download Qt](#download-qt)
@@ -21,7 +21,7 @@ This documentation discusses how to build Qt components targeting the Ubuntu 18.
 Download the Qt Online Installer, qt-unified-linux-x64-3.2.3-online.run installation script from [here](https://www.qt.io/download). You will need an account with Qt to obtain the open source.
 
 ## Install Qt
-To install Qt on the Ubuntu 18.04 LTS 64-bit platform, do the following:
+To install Qt on the Ubuntu 22.04 LTS 64-bit platform, do the following:
 
 ### Install Qt Creator and SDKs
 
