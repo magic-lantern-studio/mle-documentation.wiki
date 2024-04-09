@@ -1,7 +1,7 @@
 This documentation discusses how to build Qt components targeting the Ubuntu 22.04 LTS 64-bit platform. These components are not Rehearsal Player components since they utilize OpenGL directly (not Open Inventor).
 
 ## Table of Contents
-* [Download Qt](#download-qt)
+* [Install Qt](#install-qt)
   * [Qt apt Install](#qt-apt-install)
   * [Qt Online Installer](#qt-online-installer)
     * [Install Qt Using Online Installer](#install-qt-using-online-installer)
@@ -19,9 +19,9 @@ This documentation discusses how to build Qt components targeting the Ubuntu 22.
 
 -----
 
-## Download Qt
+# Install Qt
 
-### Qt apt Install
+## Qt apt Install
 
 To download the qt components using **apt**, do the following:
 
@@ -29,15 +29,15 @@ To download the qt components using **apt**, do the following:
 sudo apt install -y qtcreator qtbase5-dev qt5-qmake cmake
 ~~~~~
 
-### Qt Online Installer
+## Qt Online Installer
 
 Download the Qt Online Installer, qt-unified-linux-x64-3.2.3-online.run installation script from [here](https://www.qt.io/download). You will need an account with Qt to obtain the open source.
 
-#### Install Qt Using Online Installer
+### Install Qt Using Online Installer
 
 To install Qt on the Ubuntu 22.04 LTS 64-bit platform, do the following:
 
-##### Install Qt Creator and SDKs
+#### Install Qt Creator and SDKs
 
 Use the following Qt installer to download and install Qt Creator and 5.x versions of the SDK.
 
@@ -55,7 +55,7 @@ $ sudo apt update
 $ sudo apt install libxcb-xinerama0
 ````
 
-##### Set QT_PLUGIN_PATH
+#### Set QT_PLUGIN_PATH
 
 > **_Note:_** You may also need to set the QT_PLUGIN_PATH environment variable if you see the following error while running your application
 
@@ -74,7 +74,7 @@ export QT_PLUGIN_PATH=/home/msm/binQt/5.12.11/gcc_64/plugins
 > **_Note:_** Replace the path with one referencing where you installed Qt.
 
 
-## Add Missing Examples
+# Add Missing Examples
 
 The QtCreator installation does not install example code and documentation. So, do the following:
 
@@ -82,7 +82,7 @@ The QtCreator installation does not install example code and documentation. So, 
 sudo apt-get install qtbase5-examples qtbase5-doc-html qt5-doc qt5-doc-html
 ~~~~~
 
-## Uninstall Qt
+# Uninstall Qt
 
 To uninstall Qt, do the following
 
@@ -92,18 +92,18 @@ To uninstall Qt, do the following
 
 -----
 
-## Build Generic Linux Modules
+# Build Generic Linux Modules
 Use the instructions found at [[SDK Build Environment for Linux Platform]]  to generate the runtime libraries and mastering tools for the Linux platform.
 
 You do not need to build the Rehearsal Player components (Actors/Roles/Mediarefs/Sets/Stages) found on that page since those instructions target the Coin 3D Inventor platform. The Qt Runtime Target uses OpenGL without the Coin 3D Scene Graph.
 
 -----
 
-## Build Qt Target Parts
+# Build Qt Target Parts
 
 The Qt runtime libraries may be built by using either the QtCreator IDE or in batch mode.
 
-### Qt Creator Build Instructions
+## Qt Creator Build Instructions
 Load the following projects into Qt Creator:
 
 Library | Location | Description
@@ -128,7 +128,7 @@ $(MLE_HOME)/Parts/sets/**qt/build**/build-mleqtset-Desktop_Qt_5_12_6_GCC_64bit-R
 $(MLE_HOME)/Parts/roles/**qt/build**/build-mleqtrole-Desktop_Qt_5_12_6_GCC_64bit-Debug | qtrole Debug build
 $(MLE_HOME)/Parts/roles/**qt/build**/build-mleqtrole-Desktop_Qt_5_12_6_GCC_64bit-Release | qtrole Release build
 
-### Batch Build Instructions for Qt
+## Batch Build Instructions for Qt
 The batch Makefile depends that the libraries have been configured with the above kit and Debug/Release paths.
 
 Use the following instructions to build all the Qt libraries in batch mode (without Qt Creator):
@@ -138,7 +138,7 @@ Use the following instructions to build all the Qt libraries in batch mode (with
 
 The libraries will be installed in $MLE_ROOT. By default, this should */opt/MagicLantern/lib*.
 
-### Build qtstage library in Batch Mode
+## Build qtstage library in Batch Mode
 To build the libqtstage library in batch mode, do the following:
 
 1. cd $MLE_HOME/build/linux
@@ -148,7 +148,7 @@ The build artifacts will be located in **$(MLE_HOME)/Parts/stages/qt/build/build
 
 The library will be installed to *$MLE_ROOT/lib/libqtstage.so*.
 
-### Build qtmref library in Batch Mode
+## Build qtmref library in Batch Mode
 To build the Qt Media Reference library, libgtmref, do the following:
 
 1.  cd $MLE_HOME/build/linux
@@ -158,7 +158,7 @@ The build artifacts will be located in **$(MLE_HOME)/Parts/mediaref/qt/build/bui
 
 The library will be installed to *$MLE_ROOT/lib/libqtmref.so*.
 
-### Build qtset library in Batch Mode
+## Build qtset library in Batch Mode
 To build the Qt Set library, libqtset, do the following:
 
 1. cd $MLE_HOME/build/linux
@@ -168,7 +168,7 @@ The build artifacts will be located in **$(MLE_HOME)/Parts/sets/qt/build/build-m
 
 The library will be installed to *$MLE_ROOT/lib/libqtset.so*.
 
-### Build qtrole library in Batch Mode
+## Build qtrole library in Batch Mode
 To buid the libqtrole library in batch mode, do the following:
 
 1. cd $MLE_HOME/build/linux
