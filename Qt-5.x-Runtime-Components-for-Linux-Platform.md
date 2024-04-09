@@ -18,12 +18,24 @@ This documentation discusses how to build Qt components targeting the Ubuntu 22.
 -----
 
 ## Download Qt
+
+### Qt apt install
+
+To download the qt components using **apt**, do the following:
+
+~~~~~
+sudo apt install -y qtcreator qtbase5-dev qt5-qmake cmake
+~~~~~
+
+### Qt Online Installer
+
 Download the Qt Online Installer, qt-unified-linux-x64-3.2.3-online.run installation script from [here](https://www.qt.io/download). You will need an account with Qt to obtain the open source.
 
-## Install Qt
+#### Install Qt Using Online Installer
+
 To install Qt on the Ubuntu 22.04 LTS 64-bit platform, do the following:
 
-### Install Qt Creator and SDKs
+##### Install Qt Creator and SDKs
 
 Use the following Qt installer to download and install Qt Creator and 5.x versions of the SDK.
 
@@ -41,7 +53,7 @@ $ sudo apt update
 $ sudo apt install libxcb-xinerama0
 ````
 
-#### Set QT_PLUGIN_PATH
+##### Set QT_PLUGIN_PATH
 
 > **_Note:_** You may also need to set the QT_PLUGIN_PATH environment variable if you see the following error while running your application
 
@@ -60,7 +72,7 @@ export QT_PLUGIN_PATH=/home/msm/binQt/5.12.11/gcc_64/plugins
 > **_Note:_** Replace the path with one referencing where you installed Qt.
 
 
-### Add Missing Examples
+## Add Missing Examples
 
 The QtCreator installation does not install example code and documentation. So, do the following:
 
@@ -68,7 +80,7 @@ The QtCreator installation does not install example code and documentation. So, 
 sudo apt-get install qtbase5-examples qtbase5-doc-html qt5-doc qt5-doc-html
 ~~~~~
 
-### Uninstall Qt
+## Uninstall Qt
 
 To uninstall Qt, do the following
 
