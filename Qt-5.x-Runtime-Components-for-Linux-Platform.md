@@ -94,7 +94,7 @@ To uninstall Qt, do the following
 -----
 
 # Build Generic Linux Modules
-Use the instructions found at [[SDK Build Environment for Linux Platform]]  to generate the runtime libraries and mastering tools for the Linux platform.
+Use the instructions found at [[SDK Build Environment for Qt Linux Platform]] to generate the runtime libraries and mastering tools for the Linux platform.
 
 You do not need to build the Rehearsal Player components (Actors/Roles/Mediarefs/Sets/Stages) found on that page since those instructions target the Coin 3D Inventor platform. The Qt Runtime Target uses OpenGL without the Coin 3D Scene Graph.
 
