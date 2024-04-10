@@ -26,7 +26,7 @@ This page discusses how to build the Magic Lantern SDK for Linux and MacOS platf
 
 The Magic Lantern SDK for Qt depends on many of the core components utilized by the Linux Platform. Instructions for building these components may be found on the [SDK Build Environment for Linux Platform](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform) wiki page. However, all of the components built on that page are not necessary for the Qt Platform (since we will be building the parts targeting Qt instead).
 
-When setting up the build environment, follow the instructions for [Coin v4.0.0](https://github.com/magic-lantern-studio/coin/wiki/Coin-4.0.0-Build-Instructions-for-Linux). We will also be using the SoQt v1.6.0 library (instead of SoXt).
+When setting up the build environment, follow the instructions for [Coin v4.0.0](https://github.com/magic-lantern-studio/coin/wiki/Coin-4.0.0-Build-Instructions-for-Linux). We will also be using the [SoQt v1.6.0](https://github.com/magic-lantern-studio/soqt/wiki/SoQt-1.6.0-Build-Environment-for-Linux) library (instead of SoXt).
 
 Build the following core components:
   * [Build the Core util Library for Tools](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#build-the-core-util-library-for-tools)
