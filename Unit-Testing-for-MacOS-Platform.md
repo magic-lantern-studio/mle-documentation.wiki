@@ -20,7 +20,7 @@ brew install googletest
 The library, _libgtest.a_, will be install in _/opt/homebrew/Cellar/googletest/1.14.0/lib_. The header files will be installed into _/opt/homebrew/Cellar/googletest/1.14.0/include/gtest_.
 
 > [!NOTE]
-> The above directory location may vary from 1.14.0, depending on which version of test will be installed by Homebrew.
+> The above directory location may vary from _1.14.0_, depending on which version of googletest will be installed by Homebrew.
 
 # Executing libmlutil Tests
 
