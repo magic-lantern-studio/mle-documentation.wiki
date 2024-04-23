@@ -87,7 +87,7 @@ Set the variable **MLE_WORKPRINTS** to the root directory where Magic Lantern Di
 
 The Magic Lantern Studio assumes that the Digital Workprints will be located under the _$MLE_WORKPRINTS/workprints_ directory. 
 
-### **_TCL_HOME_ Environment Variable**
+### **_TCL_HOME_ Environment Variable** [Deprecated]
 
 Set the **TCL_HOME** variable to the installation directory for _ActiveTcl_. For these instructions, use _~/bin/ActiveTcl-8.6_. 
 
