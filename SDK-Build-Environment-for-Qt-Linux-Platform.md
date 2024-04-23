@@ -69,7 +69,7 @@ The Qt Rehearsal target is used to build the Runtime Engine utilized by a Rehear
 
 In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Core/mlert/qt/libmlert_rehearsal_" and select the **libmlert_rehearsal.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
 
-The **libmlert.so** dynamic shared object will be built in the "_$MLE_HOME/Core/mlert/qt/build-libmlert_rehearsal-Desktop_Qt_5_15_0_GCC_64bit-Debug_" directory.
+The **libmlert.so** dynamic shared object will be built in the "_$MLE_HOME/Core/mlert/qt/build-libmlert_rehearsal-Desktop-Debug_" directory.
 
 #### Command-line Build Instructions
 
@@ -92,7 +92,7 @@ The Qt Runtime target is used to build the Runtime Engine for mastered titles th
 
 In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Core/mlert/qt/libmlert_runtime_" and select the **libmlert_runtime.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
 
-The **libmlert.so** dynamic shared object will be built in the "_$MLE_HOME/Core/mlert/qt/build-libmlert_runtime-Desktop_Qt_5_15_0_GCC_64bit-Debug_" directory.
+The **libmlert.so** dynamic shared object will be built in the "_$MLE_HOME/Core/mlert/qt/build-libmlert_runtime-Desktop-Debug_" directory.
 
 #### Command-line Build Instructions
 
@@ -115,7 +115,7 @@ The Qt Inventor target is used to build the Runtime Engine that is used for Open
 
 In the Qt Creator tool, select "**File->Open File or Project...**" to bring up a open file dialog. Browse to "_$MLE_HOME/Core/mlert/qt/libmlert_inventor_" and select the **libmlert_inventor.pro** project. Build the project by selecting the build icon in the lower-left-hand corner of Qt Creator.
 
-The **libmlert.so** dynamic shared object will be built in the "_$MLE_HOME/Core/mlert/qt/build-libmlert_inventor-Desktop_Qt_5_15_0_GCC_64bit-Debug_" directory.
+The **libmlert.so** dynamic shared object will be built in the "_$MLE_HOME/Core/mlert/qt/build-libmlert_inventor-Desktop-Debug_" directory.
 
 #### Command-line Build Instructions
 
