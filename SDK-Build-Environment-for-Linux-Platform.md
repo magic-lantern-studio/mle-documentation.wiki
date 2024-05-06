@@ -139,7 +139,13 @@ Coin and SoXt are requirements for building and running the Rehearsal Player on 
 
 ### **Install FreeImage**
 
-To install FreeImage, follow the instructions on the [FreeImage Build Instructions for Linux](https://github.com/magic-lantern-studio/freeimage/wiki/FreeImage-Build-Instructions-for-Linux) wiki page.
+To install FreeImage, you can do the following:
+
+~~~~~
+sudo apt install libfreeimage-dev
+~~~~~
+
+If you want to build this library from source instead, then follow the instructions on the [FreeImage Build Instructions for Linux](https://github.com/magic-lantern-studio/freeimage/wiki/FreeImage-Build-Instructions-for-Linux) wiki page.
 
 Note that on Linux, the FREEIMAGEDIR environment variable is not currently being used by the Magic Lantern build system.
 
