@@ -122,14 +122,14 @@ Also, update the Debug and Release "Build directory" for each respective project
 
 Build Directory | Description 
 ---------- | ----------
-$(MLE_HOME)/Parts/stages/**qt/build**/build-mleqtstage-Desktop_Qt_5_12_6_GCC_64bit-Debug | qtstage Debug build 
-$(MLE_HOME)/Parts/stages/**qt/build**/build-mleqtstage-Desktop_Qt_5_12_6_GCC_64bit-Release | qtstage Release build
-$(MLE_HOME)/Parts/mediaref/**qt/build**/build-mleqtmref-Desktop_Qt_5_12_6_GCC_64bit-Debug | qtmref Debug build
-$(MLE_HOME)/Parts/mediaref/**qt/build**/build-mleqtmref-Desktop_Qt_5_12_6_GCC_64bit-Release | qtmref Release build
-$(MLE_HOME)/Parts/sets/**qt/build**/build-mleqtset-Desktop_Qt_5_12_6_GCC_64bit-Debug | qtset Debug build
-$(MLE_HOME)/Parts/sets/**qt/build**/build-mleqtset-Desktop_Qt_5_12_6_GCC_64bit-Release | qtset Release build
-$(MLE_HOME)/Parts/roles/**qt/build**/build-mleqtrole-Desktop_Qt_5_12_6_GCC_64bit-Debug | qtrole Debug build
-$(MLE_HOME)/Parts/roles/**qt/build**/build-mleqtrole-Desktop_Qt_5_12_6_GCC_64bit-Release | qtrole Release build
+$(MLE_HOME)/Parts/stages/build-mleqtstage-Desktop-Debug | qtstage Debug build 
+$(MLE_HOME)/Parts/stages/build-mleqtstage-Desktop-Release | qtstage Release build
+$(MLE_HOME)/Parts/mediaref/build-mleqtmref-Desktop-Debug | qtmref Debug build
+$(MLE_HOME)/Parts/mediaref/build-mleqtmref-Desktop-Release | qtmref Release build
+$(MLE_HOME)/Parts/sets/build-mleqtset-Desktop-Debug | qtset Debug build
+$(MLE_HOME)/Parts/sets/build-mleqtset-Desktop-Release | qtset Release build
+$(MLE_HOME)/Parts/roles/build-mleqtrole-Desktop-Debug | qtrole Debug build
+$(MLE_HOME)/Parts/roles/build-mleqtrole-Desktop-Release | qtrole Release build
 
 ## Batch Build Instructions for Qt
 The batch Makefile depends that the libraries have been configured with the above kit and Debug/Release paths.
