@@ -166,7 +166,16 @@ To build the Qt Media Reference library, libgtmref, do the following:
 
 The build artifacts will be located in **$(MLE_HOME)/Parts/mediaref/build-mleqtmref-Desktop-Debug**.
 
-The library will be installed to *$MLE_ROOT/lib/libqtmref.so*.
+The library will be installed to *$MLE_ROOT/lib/qtlibqtmref.so*.
+
+#### qtmref Unit Test
+
+A unit test is provided as part of the qtmref project. Additional parameters, the name of a image file, needs to be provided in order to run the test. In QtCreator's "**Run Settings**" panel ("**Projects**"->"**Build & Run**"->"**Desktop**"->"**Run**" selection) set the "**Working directory:**" to _**$MLE_HOME/Parts/mediaref/qt/test**_. Also set the "**Command line arguments:**" to _**wwlogo.png**_.
+
+![qtmref Unit Test Run Settings Configuration](https://github.com/magic-lantern-studio/mle-documentation/blob/master/images/QtParts/qtmref_unittest_run_settings_20240705.png)
+
+After setting the input argument in the "Projects" run configuration, use the "Run" button to execute the **unittest** program. You will see a QtStage window with a Qt Mle2dSet. Nothing is rendered yet.
+
 
 ### Build qtset library in Batch Mode
 
@@ -177,7 +186,7 @@ To build the Qt Set library, libqtset, do the following:
 
 The build artifacts will be located in **$(MLE_HOME)/Parts/sets/build-mleqtset-Desktop-Debug**.
 
-The library will be installed to *$MLE_ROOT/lib/libqtset.so*.
+The library will be installed to *$MLE_ROOT/lib/qt/libqtset.so*.
 
 #### qtset Unit Test
 
@@ -192,12 +201,12 @@ To buid the libqtrole library in batch mode, do the following:
 
 The build artifacts will be located in **$(MLE_HOME)/Parts/roles/build-mleqtrole-Desktop-Debug**.
 
-The library will be installed to *$MLE_ROOT/lib/libqtrole.so*.
+The library will be installed to *$MLE_ROOT/lib/qt/libqtrole.so*.
 
 #### qtrole Unit Test
 
 A unit test is provided as part of the qtrole project. Additional parameters, the name of a image file, needs to be provided in order to run the test. In QtCreator's "**Run Settings**" panel ("**Projects**"->"**Build & Run**"->"**Desktop**"->"**Run**" selection) set the "**Working directory:**" to _**$MLE_HOME/Parts/roles/qt/test**_. Also set the "**Command line arguments:**" to _**wwlogo.png**_.
 
-TBD - Insert image here
+![qtrole Unit Test Run Settings Configuration](https://github.com/magic-lantern-studio/mle-documentation/blob/master/images/QtParts/qtrole_unittest_run_settings_20240705.png)
 
 After setting the input argument in the "Projects" run configuration, use the "Run" button to execute the **unittest** program. You will see a QtStage window with a Qt Mle2dSet. Nothing is rendered yet.
