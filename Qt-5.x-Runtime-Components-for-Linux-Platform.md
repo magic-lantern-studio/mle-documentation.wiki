@@ -181,7 +181,7 @@ The library will be installed to *$MLE_ROOT/lib/libqtset.so*.
 
 #### qtset Unit Test
 
-A unit test is provided as part of the pqtset roject. Use the "Run" button to execute the **unittest** program. You will see a QtStage window with a Qt Mle2dSet. Nothing is rendered using this set.
+A unit test is provided as part of the qtset project. Use the "Run" button to execute the **unittest** program. You will see a QtStage window with a Qt Mle2dSet. Nothing is rendered using this set.
 
 ### Build qtrole library in Batch Mode
 
@@ -193,3 +193,11 @@ To buid the libqtrole library in batch mode, do the following:
 The build artifacts will be located in **$(MLE_HOME)/Parts/roles/build-mleqtrole-Desktop-Debug**.
 
 The library will be installed to *$MLE_ROOT/lib/libqtrole.so*.
+
+#### qtrole Unit Test
+
+A unit test is provided as part of the qtrole project. Additional parameters, the name of a image file, needs to be provided in order to run the test. In QtCreator's "**Run Settings**" panel ("**Projects**"->"**Build & Run**"->"**Desktop**"->"**Run**" selection) set the "**Working directory:**" to _**$MLE_HOME/Parts/roles/qt/test**_. Also set the "**Command line arguments:**" to _**wwlogo.png**_.
+
+TBD - Insert image here
+
+After setting the input argument in the "Projects" run configuration, use the "Run" button to execute the **unittest** program. You will see a QtStage window with a Qt Mle2dSet. Nothing is rendered yet.
