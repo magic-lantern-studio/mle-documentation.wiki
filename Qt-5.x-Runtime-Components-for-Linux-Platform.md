@@ -137,7 +137,7 @@ The batch Makefile depends that the libraries have been configured with the abov
 Use the following instructions to build all the Qt libraries in batch mode (without Qt Creator):
 
 1. cd $MLE_HOME/build/linux
-2. make qt_install
+2. make -f Makefile.qt qt_install
 
 The libraries will be installed in $MLE_ROOT. By default, this should */opt/MagicLantern/lib*.
 
@@ -145,9 +145,9 @@ The libraries will be installed in $MLE_ROOT. By default, this should */opt/Magi
 To build the libqtstage library in batch mode, do the following:
 
 1. cd $MLE_HOME/build/linux
-2. make qtstage_install
+2. make -f Makefile.qt qtstage_install
 
-The build artifacts will be located in **$(MLE_HOME)/Parts/stages/qt/build/build-mleqtstage-Desktop_Qt_5_12_6_GCC_64bit-Debug**.
+The build artifacts will be located in **$(MLE_HOME)/Parts/stages/build-mleqtstage-Desktop-Debug**.
 
 The library will be installed to *$MLE_ROOT/lib/libqtstage.so*.
 
@@ -155,9 +155,9 @@ The library will be installed to *$MLE_ROOT/lib/libqtstage.so*.
 To build the Qt Media Reference library, libgtmref, do the following:
 
 1.  cd $MLE_HOME/build/linux
-2.  make qtmref_install
+2.  make -f Makefile.qt qtmref_install
 
-The build artifacts will be located in **$(MLE_HOME)/Parts/mediaref/qt/build/build-mleqtmref-Desktop_Qt_5_12_6_GCC_64bit-Debug**.
+The build artifacts will be located in **$(MLE_HOME)/Parts/mediaref/build-mleqtmref-Desktop-Debug**.
 
 The library will be installed to *$MLE_ROOT/lib/libqtmref.so*.
 
@@ -165,9 +165,9 @@ The library will be installed to *$MLE_ROOT/lib/libqtmref.so*.
 To build the Qt Set library, libqtset, do the following:
 
 1. cd $MLE_HOME/build/linux
-2. make qtset_install
+2. make -f Makefile.qt qtset_install
 
-The build artifacts will be located in **$(MLE_HOME)/Parts/sets/qt/build/build-mleqtset-Desktop_Qt_5_12_6_GCC_64bit-Debug**.
+The build artifacts will be located in **$(MLE_HOME)/Parts/sets/build-mleqtset-Desktop-Debug**.
 
 The library will be installed to *$MLE_ROOT/lib/libqtset.so*.
 
@@ -175,8 +175,8 @@ The library will be installed to *$MLE_ROOT/lib/libqtset.so*.
 To buid the libqtrole library in batch mode, do the following:
 
 1. cd $MLE_HOME/build/linux
-2. make qtrole_install
+2. make -f Makefile.qt qtrole_install
 
-The build artifacts will be located in **$(MLE_HOME)/Parts/roles/qt/build/build-mleqtrole-Desktop_Qt_5_12_6_GCC_64bit-Debug**.
+The build artifacts will be located in **$(MLE_HOME)/Parts/roles/build-mleqtrole-Desktop-Debug**.
 
 The library will be installed to *$MLE_ROOT/lib/libqtrole.so*.
