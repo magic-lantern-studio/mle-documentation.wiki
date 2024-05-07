@@ -2,7 +2,7 @@ This documentation discusses how to build Qt components targeting the Ubuntu 22.
 
 ## Table of Contents
 * [Install Qt](#install-qt)
-  * [Qt apt Install](#qt-apt-install)
+  * [Qt apt Installation](#qt-apt-installation)
   * [Qt Online Installer](#qt-online-installer)
     * [Install Qt Using Online Installer](#install-qt-using-online-installer)
       * [Install Qt Creator and SDKs](#install-qt-creator-and-sdks)
@@ -22,7 +22,9 @@ This documentation discusses how to build Qt components targeting the Ubuntu 22.
 
 # Install Qt
 
-## Qt apt Install
+To install Qt, you can either use the "apt" command, or you can use the Qt Online Installer.
+
+## Qt apt Installation
 
 To download the qt components using **apt**, do the following:
 
