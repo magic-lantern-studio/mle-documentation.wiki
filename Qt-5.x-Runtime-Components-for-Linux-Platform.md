@@ -181,7 +181,7 @@ The library will be installed to *$MLE_ROOT/lib/libqtset.so*.
 
 #### qtset Unit Test
 
-A unit test is provided as part of the pqtset roject. Use the "Run" button to execute the **unittest** program. You will see a QtStage window with the QtSet.
+A unit test is provided as part of the pqtset roject. Use the "Run" button to execute the **unittest** program. You will see a QtStage window with a Qt Mle2dSet. Nothing is rendered using this set.
 
 ### Build qtrole library in Batch Mode
 
