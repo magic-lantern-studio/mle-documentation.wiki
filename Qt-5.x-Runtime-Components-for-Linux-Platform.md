@@ -132,6 +132,7 @@ $(MLE_HOME)/Parts/roles/build-mleqtrole-Desktop-Debug | qtrole Debug build
 $(MLE_HOME)/Parts/roles/build-mleqtrole-Desktop-Release | qtrole Release build
 
 ## Batch Build Instructions for Qt
+
 The batch Makefile depends that the libraries have been configured with the above kit and Debug/Release paths.
 
 Use the following instructions to build all the Qt libraries in batch mode (without Qt Creator):
@@ -141,7 +142,8 @@ Use the following instructions to build all the Qt libraries in batch mode (with
 
 The libraries will be installed in $MLE_ROOT. By default, this should */opt/MagicLantern/lib*.
 
-## Build qtstage library in Batch Mode
+### Build qtstage library in Batch Mode
+
 To build the libqtstage library in batch mode, do the following:
 
 1. cd $MLE_HOME/build/linux
@@ -151,7 +153,12 @@ The build artifacts will be located in **$(MLE_HOME)/Parts/stages/build-mleqtsta
 
 The library will be installed to *$MLE_ROOT/lib/libqtstage.so*.
 
-## Build qtmref library in Batch Mode
+#### qtstage Unit Test
+
+A unit test is provided as part of the project. Use the "Run" button to execute the **unittest** program. You should see an empty QtStage window.
+
+### Build qtmref library in Batch Mode
+
 To build the Qt Media Reference library, libgtmref, do the following:
 
 1.  cd $MLE_HOME/build/linux
@@ -161,7 +168,8 @@ The build artifacts will be located in **$(MLE_HOME)/Parts/mediaref/build-mleqtm
 
 The library will be installed to *$MLE_ROOT/lib/libqtmref.so*.
 
-## Build qtset library in Batch Mode
+### Build qtset library in Batch Mode
+
 To build the Qt Set library, libqtset, do the following:
 
 1. cd $MLE_HOME/build/linux
@@ -171,7 +179,12 @@ The build artifacts will be located in **$(MLE_HOME)/Parts/sets/build-mleqtset-D
 
 The library will be installed to *$MLE_ROOT/lib/libqtset.so*.
 
-## Build qtrole library in Batch Mode
+#### qtset Unit Test
+
+A unit test is provided as part of the pqtset roject. Use the "Run" button to execute the **unittest** program. You will see a QtStage window with the QtSet.
+
+### Build qtrole library in Batch Mode
+
 To buid the libqtrole library in batch mode, do the following:
 
 1. cd $MLE_HOME/build/linux
