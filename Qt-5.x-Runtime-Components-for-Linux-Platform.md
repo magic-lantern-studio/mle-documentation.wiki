@@ -151,7 +151,7 @@ To build the libqtstage library in batch mode, do the following:
 
 The build artifacts will be located in **$(MLE_HOME)/Parts/stages/build-mleqtstage-Desktop-Debug**.
 
-The library will be installed to *$MLE_ROOT/lib/libqtstage.so*.
+The library will be installed to *$MLE_ROOT/lib/qt/libqtstage.so*.
 
 #### qtstage Unit Test
 
@@ -166,7 +166,7 @@ To build the Qt Media Reference library, libgtmref, do the following:
 
 The build artifacts will be located in **$(MLE_HOME)/Parts/mediaref/build-mleqtmref-Desktop-Debug**.
 
-The library will be installed to *$MLE_ROOT/lib/qtlibqtmref.so*.
+The library will be installed to *$MLE_ROOT/lib/qt/libqtmref.so*.
 
 #### qtmref Unit Test
 
