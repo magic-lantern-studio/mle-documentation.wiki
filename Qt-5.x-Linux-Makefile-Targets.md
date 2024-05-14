@@ -242,7 +242,7 @@ Target | Components | Location | Description
 **dumpgroup_clean** |   |   | Clean up all the dumpgroup build artifacts
 **dumpgroup_install** |   |   | Install the dumpgroup application for the 64-bit platform
   | dumpgroup | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
-* dumpgroup_uninstall** |   |   | Uninstall the dumpgroup application for the 64-bit platform
+**dumpgroup_uninstall** |   |   | Uninstall the dumpgroup application for the 64-bit platform
 
 ## dumpscene Application
 
@@ -255,7 +255,7 @@ Target | Components | Location | Description
 **dumpscene_clean** |   |   | Clean up all the dumpscene build artifacts
 **dumpscene_install** |   |   | Install the dumpscene application for the 64-bit platform
   | dumpscene | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
-* dumpscene_uninstall** |   |   | Uninstall the dumpscene application for the 64-bit platform
+**dumpscene_uninstall** |   |   | Uninstall the dumpscene application for the 64-bit platform
 
 ## dumpmedia Application
 
@@ -268,7 +268,7 @@ Target | Components | Location | Description
 **dumpmedia_clean** |   |   | Clean up all the dumpmedia build artifacts
 **dumpmedia_install** |   |   | Install the dumpmedia application for the 64-bit platform
   | dumpmedia | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
-* dumpmedia_uninstall** |   |   | Uninstall the dumpmedia application for the 64-bit platform
+**dumpmedia_uninstall** |   |   | Uninstall the dumpmedia application for the 64-bit platform
 
 ## dumpdpp Application
 
@@ -281,7 +281,7 @@ Target | Components | Location | Description
 **dumpdpp_clean** |   |   | Clean up all the dumpdpp build artifacts
 **dumpdpp_install** |   |   | Install the dumpdpp application for the 64-bit platform
   | dumpdpp | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
-* dumpdpp_uninstall** |   |   | Uninstall the dumpdpp application for the 64-bit platform
+**dumpdpp_uninstall** |   |   | Uninstall the dumpdpp application for the 64-bit platform
 
 ## libmlert Library
 
