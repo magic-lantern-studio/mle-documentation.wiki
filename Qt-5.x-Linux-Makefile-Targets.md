@@ -34,6 +34,7 @@ where \<target\> is a build target listed below.
 * [libplayprint Library](#libplayprint-library)
 * [libmlert Library](#libmlert-library)
 * [property Headers](#property-headers)
+* [ivstage Libraries](#ivstage-libraries)
 
 # Available Build Targets
 
@@ -322,3 +323,27 @@ Target | Components | Location | Description
 **mleprops_clean** |   |   | Clean up all the property component build artifacts
 **mleprops_install** |   | $MLE_ROOT/include/mle | Install all the property components for the 64-bit platform
 **mleprops_uninstall** |   |   | Uninstall all the property components for the 64-bit platform
+
+## ivstage Libraries
+
+This target is used to install the Magic Lantern Inventor Stage libraries.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**ivstage_rehearsal** |   |   | Build all the ivstage Rehearsal components for the 64-bit platform
+**ivstage_rehearsal_clean** |   |   | Clean up all the ivstage Rehearsal component build artifacts
+**ivstage_rehearsal_install** |   | $MLE_ROOT/lib/mle/qt/rehearsal | Install all the ivstage Rehearsal components for the 64-bit platform
+  | libMleIvStage.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
+**ivstage_rehearsal_uninstall** |   |   | Uninstall all the ivstage Rehearsal components for the 64-bit platform
+
+**ivstage_inventor** |   |   | Build all the ivstage Inventor components for the 64-bit platform
+**ivstage_inventor_clean** |   |   | Clean up all the ivstage Inventor component build artifacts
+**ivstage_inventor_install** |   | $MLE_ROOT/lib/mle/qt/inventor | Install all the ivstage Inventor components for the 64-bit platform
+  | libMleIvStage.so | "$MLE_ROOT/lib/mle/qt/inventor" | Magic Lantern 64-bit Studio DSO library(Debug)
+**ivstage_inventor_uninstall** |   |   | Uninstall all the ivstage Inventor components for the 64-bit platform
+
+**ivstage_runtime** |   |   | Build all the ivstage Runtime components for the 64-bit platform
+**ivstage_runtime_clean** |   |   | Clean up all the ivstage Runtime component build artifacts
+**ivstage_runtime_install** |   | $MLE_ROOT/lib/mle/qt/runtime | Install all the ivstage Runtime components for the 64-bit platform
+  | libMleIvStage.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
+**ivstage_runtime_uninstall** |   |   | Uninstall all the ivstage Runtime components for the 64-bit platform
