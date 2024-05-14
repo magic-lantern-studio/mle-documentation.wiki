@@ -27,6 +27,7 @@ where \<target\> is a build target listed below.
 * [genppscript Application](#genppscript-application)
 * [gendpp Application](#gendpp-application)
 * [genmakefile Application](#genmakefile-application)
+* [libplayprint Library](#libplayprint-library)
 * [libmlert Library](#libmlert-library)
 * [property Headers](#property-headers)
 
