@@ -27,6 +27,10 @@ where \<target\> is a build target listed below.
 * [genppscript Application](#genppscript-application)
 * [gendpp Application](#gendpp-application)
 * [genmakefile Application](#genmakefile-application)
+* [dumpgroup Application](#dumpgroup-application)
+* [dumpscene Application](#dumpscene-application)
+* [dumpmedia Application](#dumpmedia-application)
+* [dumpdpp Application](#dumpdpp-application)
 * [libplayprint Library](#libplayprint-library)
 * [libmlert Library](#libmlert-library)
 * [property Headers](#property-headers)
@@ -226,6 +230,58 @@ Target | Components | Location | Description
 **genmakefile_install** |   |   | Install the genmakefile application for the 64-bit platform
   | genmakefile | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
 **genmakefile_uninstall** |   |   | Uninstall the genmakefile application for the 64-bit platform
+
+## dumpgroup Application
+
+This application is used to dump the contents of a Magic Lantern Digital Playprint Group Chunk file.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**dumpgroup_stage** |   |   | Generate Makefiles for dumpgroup application
+**dumpgroup** |   |   | Build the dumpgroup application for the 64-bit platform
+**dumpgroup_clean** |   |   | Clean up all the dumpgroup build artifacts
+**dumpgroup_install** |   |   | Install the dumpgroup application for the 64-bit platform
+  | dumpgroup | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
+* dumpgroup_uninstall** |   |   | Uninstall the dumpgroup application for the 64-bit platform
+
+## dumpscene Application
+
+This application is used to dump the contents of a Magic Lantern Digital Playprint Scene Chunk file.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**dumpscene_stage** |   |   | Generate Makefiles for dumpscene application
+**dumpscene** |   |   | Build the dumpscene application for the 64-bit platform
+**dumpscene_clean** |   |   | Clean up all the dumpscene build artifacts
+**dumpscene_install** |   |   | Install the dumpscene application for the 64-bit platform
+  | dumpscene | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
+* dumpscene_uninstall** |   |   | Uninstall the dumpscene application for the 64-bit platform
+
+## dumpmedia Application
+
+This application is used to dump the contents of a Magic Lantern Digital Playprint Mediaref Chunk file.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**dumpmedia_stage** |   |   | Generate Makefiles for dumpmedia application
+**dumpmedia** |   |   | Build the dumpmedia application for the 64-bit platform
+**dumpmedia_clean** |   |   | Clean up all the dumpmedia build artifacts
+**dumpmedia_install** |   |   | Install the dumpmedia application for the 64-bit platform
+  | dumpmedia | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
+* dumpmedia_uninstall** |   |   | Uninstall the dumpmedia application for the 64-bit platform
+
+## dumpdpp Application
+
+This application is used to dump the contents of a Magic Lantern Digital Playprint.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**dumpdpp_stage** |   |   | Generate Makefiles for dumpdpp application
+**dumpdpp** |   |   | Build the dumpdpp application for the 64-bit platform
+**dumpdpp_clean** |   |   | Clean up all the dumpdpp build artifacts
+**dumpdpp_install** |   |   | Install the dumpdpp application for the 64-bit platform
+  | dumpdpp | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
+* dumpdpp_uninstall** |   |   | Uninstall the dumpdpp application for the 64-bit platform
 
 ## libmlert Library
 
