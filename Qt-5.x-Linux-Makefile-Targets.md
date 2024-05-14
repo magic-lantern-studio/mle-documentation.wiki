@@ -44,7 +44,6 @@ Target | Components | Location | Description
 **master_clean** |   |   | Clean up all the mastering component build artifacts
 **master_install** |   |   | Install all the mastering components for the 64-bit platform
   | libDPPGen.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio DSO library(Debug)
-  | libDPPGen.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio static library (Debug)
   | gentables | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
   | gengroup | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
   | genscene | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
@@ -52,4 +51,21 @@ Target | Components | Location | Description
   | genppscript | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
   | gendpp | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
   | genmakefile | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
+  | dumpgroup | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
+  | dumpscene | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
+  | dumpmedia | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
+  | dumpdpp | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
 **master_uninstall** |   |   | Uninstall all the mastering components for the 64-bit platform
+
+## libmlutil Library
+
+This library provides common utility functionality employed by Magic Lantern libraries and applications.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**libmlutil_stage** |   |   | Generate Makefiles for libmlutil
+**libmlutil** |   |   | Build all the util components for the 64-bit platform
+**libmlutil_clean** |   |   | Clean up all the util component build artifacts
+**libmlutil_install** |   |   | Install all the util components for the 64-bit platform
+  | libmlutil.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio DSO library(Debug)
+**libmlutil_uninstall** |   |   | Uninstall all the util components for the 64-bit platform
