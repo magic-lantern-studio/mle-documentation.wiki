@@ -142,13 +142,11 @@ function mlestudioenv () {
     export MLE_HOME=/media/workarea/msm/Projects/WizzerWorks/MagicLanternStudioHome
     export MLE_ROOT=/opt/MagicLantern
     export MLE_WORKPRINTS=$MLE_ROOT/include/workprints
-    export TCL_HOME=NA
     unset QT_CC
 
     echo "    MLE_HOME = $MLE_HOME"
     echo "    MLE_ROOT = $MLE_ROOT"
     echo "    MLE_WORKPRINTS = $MLE_WORKPRINTS"
-    echo "    TCL_HOME = $TCL_HOME"
 
     cd $MLE_HOME
 }
@@ -164,16 +162,14 @@ function mleqtenv () {
     echo "    Use Qt Studio and qmake build environment."
     echo ""
 
-    export MLE_HOME=/media/workarea/msm/Projects/WizzerWorks/MagicLanternPythonHome
+    export MLE_HOME=/media/workarea/msm/Projects/WizzerWorks/MagicLanternQtHome
     export MLE_ROOT=/opt/MagicLantern
     export MLE_WORKPRINTS=$MLE_ROOT/include/workprints
-    export TCL_HOME=NA
     export QT_CC=Qt_5_12_11_GCC
 
     echo "    MLE_HOME = $MLE_HOME"
     echo "    MLE_ROOT = $MLE_ROOT"
     echo "    MLE_WORKPRINTS = $MLE_WORKPRINTS"
-    echo "    TCL_HOME = $TCL_HOME"
     echo "    QT_CC = $QT_CC"
 
     cd $MLE_HOME
