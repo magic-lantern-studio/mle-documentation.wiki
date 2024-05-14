@@ -345,3 +345,28 @@ Target | Components | Location | Description
 **ivstage_runtime_install** |   | $MLE_ROOT/lib/mle/qt/runtime | Install all the ivstage Runtime components for the 64-bit platform
   | libMleIvStage.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
 **ivstage_runtime_uninstall** |   |   | Uninstall all the ivstage Runtime components for the 64-bit platform
+
+## ivset Libraries
+
+This target is used to install the Magic Lantern Inventor Set libraries.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**ivset_rehearsal** |   |   | Build all the ivset Rehearsal components for the 64-bit platform
+**ivset_rehearsal_clean** |   |   | Clean up all the ivset Rehearsal component build artifacts
+**ivset_rehearsal_install** |   | $MLE_ROOT/lib/mle/qt/rehearsal | Install all the ivset Rehearsal components for the 64-bit platform
+  | libMle2dSet.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle3dSet.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
+**ivset_rehearsal_uninstall** |   |   | Uninstall all the ivset Rehearsal components for the 64-bit platform
+**ivset_inventor** |   |   | Build all the ivset Inventor components for the 64-bit platform
+**ivset_inventor_clean** |   |   | Clean up all the ivset Inventor component build artifacts
+**ivset_inventor_install** |   | $MLE_ROOT/lib/mle/qt/inventor | Install all the ivset Inventor components for the 64-bit platform
+  | libMle2dSet.so | "$MLE_ROOT/lib/mle/qt/inventor" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle3dSet.so | "$MLE_ROOT/lib/mle/qt/inventor" | Magic Lantern 64-bit Studio DSO library(Debug)
+**ivset_inventor_uninstall** |   |   | Uninstall all the ivset Inventor components for the 64-bit platform
+**ivset_runtime** |   |   | Build all the ivset Runtime components for the 64-bit platform
+**ivset_runtime_clean** |   |   | Clean up all the ivset Runtime component build artifacts
+**ivset_runtime_install** |   | $MLE_ROOT/lib/mle/qt/runtime | Install all the ivset Runtime components for the 64-bit platform
+  | libMle2dSet.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle3dSet.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
+**ivset_runtime_uninstall** |   |   | Uninstall all the ivset Runtime components for the 64-bit platform
