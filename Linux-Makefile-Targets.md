@@ -244,7 +244,7 @@ Target | Components | Location | Description
 **libmlert_inventor_stage** |   |   | Generate Makefiles for libmlert libraries used for Inventor targets.
 **libmlert_inventor** |   |   | Build all the libmlert Inventor components for the 64-bit platform
 **libmlert_inventor_clean** |   |   | Clean up all the libmlert Inventor component build artifacts
-**libmlert_rehearsal_install** |   |   | Install all the libmlert Inventor components for the 64-bit platform
+**libmlert_inventor_install** |   |   | Install all the libmlert Inventor components for the 64-bit platform
   | libmlert.so | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern 64-bit Studio DSO library (Debug)
   | libmlert.a | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern 64-bit Studio static library (Debug)
 **libmlert_inventor_uninstall** |   |   | Uninstall all the libmlert Inventor components for the 64-bit platform
