@@ -35,6 +35,7 @@ where \<target\> is a build target listed below.
 * [libmlert Library](#libmlert-library)
 * [property Headers](#property-headers)
 * [ivstage Libraries](#ivstage-libraries)
+* [ivset Libraries](#ivset-libraries)
 
 # Available Build Targets
 
