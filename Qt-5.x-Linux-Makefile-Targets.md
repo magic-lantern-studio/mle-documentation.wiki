@@ -335,13 +335,11 @@ Target | Components | Location | Description
 **ivstage_rehearsal_install** |   | $MLE_ROOT/lib/mle/qt/rehearsal | Install all the ivstage Rehearsal components for the 64-bit platform
   | libMleIvStage.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
 **ivstage_rehearsal_uninstall** |   |   | Uninstall all the ivstage Rehearsal components for the 64-bit platform
-
 **ivstage_inventor** |   |   | Build all the ivstage Inventor components for the 64-bit platform
 **ivstage_inventor_clean** |   |   | Clean up all the ivstage Inventor component build artifacts
 **ivstage_inventor_install** |   | $MLE_ROOT/lib/mle/qt/inventor | Install all the ivstage Inventor components for the 64-bit platform
   | libMleIvStage.so | "$MLE_ROOT/lib/mle/qt/inventor" | Magic Lantern 64-bit Studio DSO library(Debug)
 **ivstage_inventor_uninstall** |   |   | Uninstall all the ivstage Inventor components for the 64-bit platform
-
 **ivstage_runtime** |   |   | Build all the ivstage Runtime components for the 64-bit platform
 **ivstage_runtime_clean** |   |   | Clean up all the ivstage Runtime component build artifacts
 **ivstage_runtime_install** |   | $MLE_ROOT/lib/mle/qt/runtime | Install all the ivstage Runtime components for the 64-bit platform
