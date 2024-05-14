@@ -226,6 +226,19 @@ Target | Components | Location | Description
   | genmakefile | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
 **genmakefile_uninstall** |   |   | Uninstall the genmakefile application for the 64-bit platform
 
+## libplayprint Library
+
+This library provides functionality for processing a Digital Playprint employed by Magic Lantern libraries and applications.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**libplayprint_stage** |   |   | Generate Makefiles for libplayprint
+**libplayprint** |   |   | Build all the libplayprint components for the 64-bit platform
+**libplayprint_clean** |   |   | Clean up all the libplayprint component build artifacts
+**libplayprint_install** |   |   | Install all the lbplayprint components for the 64-bit platform
+  | libplayprint.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio DSO library(Debug)
+**libplayprint_uninstall** |   |   | Uninstall all the libplayprint components for the 64-bit platform
+
 ## libmlert Library
 
 This library provides the runtime engine for the Magic Lantern titles and tools.
@@ -261,7 +274,7 @@ This target is used to install the Magic Lantern property header files.
 
 Target | Components | Location | Description
 -- | -- | -- | --
-**props** |   |   | Build all the property components for the 64-bit platform
-**props_clean** |   |   | Clean up all the property component build artifacts
-**props_install** |   | $MLE_ROOT/include/mle | Install all the property components for the 64-bit platform
-**props_uninstall** |   |   | Uninstall all the property components for the 64-bit platform
+**mleprops** |   |   | Build all the property components for the 64-bit platform
+**mleprops_clean** |   |   | Clean up all the property component build artifacts
+**mleprops_install** |   | $MLE_ROOT/include/mle | Install all the property components for the 64-bit platform
+**mleprops_uninstall** |   |   | Uninstall all the property components for the 64-bit platform
