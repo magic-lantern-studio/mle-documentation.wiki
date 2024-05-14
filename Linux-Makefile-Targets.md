@@ -1,5 +1,13 @@
 This page describes the Makefile targets for building the Magic Lantern components on Linux. The Makefile is located in _$MLE_HOME/build/linux_.
 
+To use this Makefile, change your directory to _$MLE_HOME/build/linux_ and do
+
+`````
+make -f Makefile <target>
+`````
+
+where \<target\> is a build target listed below.
+
 > :information_source: **Note**:
 > These targets are being used on the Ubuntu 22.04 LTS 64-bit platform.
 
