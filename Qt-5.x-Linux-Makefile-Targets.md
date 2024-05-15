@@ -347,7 +347,7 @@ Target | Components | Location | Description
 **ivstage_runtime** |   |   | Build all the ivstage Runtime components for the 64-bit platform
 **ivstage_runtime_clean** |   |   | Clean up all the ivstage Runtime component build artifacts
 **ivstage_runtime_install** |   | $MLE_ROOT/lib/mle/qt/runtime | Install all the ivstage Runtime components for the 64-bit platform
-  | libMleIvStage.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMleIvStage.so | "$MLE_ROOT/lib/mle/qt/runtime" | Magic Lantern 64-bit Studio DSO library(Debug)
 **ivstage_runtime_uninstall** |   |   | Uninstall all the ivstage Runtime components for the 64-bit platform
 
 ## ivset Libraries
@@ -371,8 +371,8 @@ Target | Components | Location | Description
 **ivset_runtime** |   |   | Build all the ivset Runtime components for the 64-bit platform
 **ivset_runtime_clean** |   |   | Clean up all the ivset Runtime component build artifacts
 **ivset_runtime_install** |   | $MLE_ROOT/lib/mle/qt/runtime | Install all the ivset Runtime components for the 64-bit platform
-  | libMle2dSet.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
-  | libMle3dSet.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle2dSet.so | "$MLE_ROOT/lib/mle/qt/runtime" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle3dSet.so | "$MLE_ROOT/lib/mle/qt/runtime" | Magic Lantern 64-bit Studio DSO library(Debug)
 **ivset_runtime_uninstall** |   |   | Uninstall all the ivset Runtime components for the 64-bit platform
 
 ## ivmref Libraries
@@ -405,3 +405,34 @@ Target | Components | Location | Description
   | libMle2dModelMediaRef.so| "$MLE_ROOT/lib/mle/qt/runtime" | Magic Lantern 64-bit Studio DSO library(Debug)
   | libMle3dTextureMapMediaRef.so | "$MLE_ROOT/lib/mle/qt/runtime" | Magic Lantern 64-bit Studio DSO library(Debug)
 **ivmref_runtime_uninstall** |   |   | Uninstall all the ivmref Runtime components for the 64-bit platform
+
+## ivrole Libraries
+
+This target is used to install the Magic Lantern Inventor Role libraries.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**ivrole_rehearsal** |   |   | Build all the ivrole Rehearsal components for the 64-bit platform
+**ivrole_rehearsal_clean** |   |   | Clean up all the ivrole Rehearsal component build artifacts
+**ivrole_rehearsal_install** |   | $MLE_ROOT/lib/mle/qt/rehearsal | Install all the ivrole Rehearsal components for the 64-bit platform
+  | libivroles.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle2dImgRole.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle2dRole.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle3dRole.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
+**ivrole_rehearsal_uninstall** |   |   | Uninstall all the ivrole Rehearsal components for the 64-bit platform
+**ivrole_inventor** |   |   | Build all the ivrole Inventor components for the 64-bit platform
+**ivrole_inventor_clean** |   |   | Clean up all the ivrole Inventor component build artifacts
+**ivrole_inventor_install** |   | $MLE_ROOT/lib/mle/qt/inventor | Install all the ivrole Inventor components for the 64-bit platform
+  | libivroles.so | "$MLE_ROOT/lib/mle/qt/inventor" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle2dImgRole.so | "$MLE_ROOT/lib/mle/qt/inventor" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle2dRole.so | "$MLE_ROOT/lib/mle/qt/inventor" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle3dRole.so | "$MLE_ROOT/lib/mle/qt/inventor" | Magic Lantern 64-bit Studio DSO library(Debug)
+**ivrole_inventor_uninstall** |   |   | Uninstall all the ivrole Inventor components for the 64-bit platform
+**ivrole_runtime** |   |   | Build all the ivrole Runtime components for the 64-bit platform
+**ivrole_runtime_clean** |   |   | Clean up all the ivrole Runtime component build artifacts
+**ivrole_runtime_install** |   | $MLE_ROOT/lib/mle/qt/runtime | Install all the ivset Runtime components for the 64-bit platform
+  | libivroles.so | "$MLE_ROOT/lib/mle/qt/runtime" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle2dImgRole.so | "$MLE_ROOT/lib/mle/qt/runtime" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle2dRole.so | "$MLE_ROOT/lib/mle/qt/runtime" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle3dRole.so | "$MLE_ROOT/lib/mle/qt/runtime" | Magic Lantern 64-bit Studio DSO library(Debug)
+**ivrole_runtime_uninstall** |   |   | Uninstall all the ivrole Runtime components for the 64-bit platform
