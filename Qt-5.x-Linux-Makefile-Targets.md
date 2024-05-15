@@ -41,7 +41,7 @@ where \<target\> is a build target listed below.
 * [ivrole Libraries](#ivrole-libraries)
 * [ivactor Libraries](#ivactor-libraries)
 * [libmleatk Library](#libmleatk-library)
-* [Qt Rehearsal Player Application](#qt_player-application)
+* [Qt Rehearsal Player Application](#qt-player-application)
 
 # Available Build Targets
 
