@@ -32,4 +32,3 @@ To run from a command shell:
 3. run _"..\build\msvc8\Release\mtea.exe mtea.dpp"_
 4. you should see a rotating teapot with a mandrill texture map. 
 
-* * *
