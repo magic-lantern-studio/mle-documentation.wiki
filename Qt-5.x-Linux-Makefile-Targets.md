@@ -520,5 +520,5 @@ Target | Components | Location | Description
 **qt_player** |   |   | Build the Qt Rehearsal Player application for the 64-bit platform
 **qt_player_clean** |   |   | Clean up all the Qt Rehearsal Player build artifacts
 **qt_player_install** |   |   | Install the Qt Rehearsal Player application for the 64-bit platform
-  | player | "$MLE_ROOT/bin" | Magic Lantern 64-bit Rehearsal Player (Debug)
+  | mleplayer | "$MLE_ROOT/bin" | Magic Lantern 64-bit Rehearsal Player (Debug)
 **qt_player_uninstall** |   |   | Uninstall the Qt Rehearsal Player application for the 64-bit platform
