@@ -4,15 +4,17 @@ The Moving Teapot Title is a smoke test for Magic Lantern. This page discusses h
 
 These instructions are used to build the Moving Teapot demo for the BRender target platform. 
 
-  1. See the _"$MLE_HOME\Titles\mtea\src\Readme.txt"_ for information on how to use the mastering tools for creating the Digital Playprint. Essentially, you want to: 
-    1. cd _$MLE_HOME\Titles\mtea\src_
-    2. gengroup -l -d win32 win32:brender mtea.dwp actorid.h groupid.h 
-    3. genscene -l -d win32 win32:brender mtea.dwp sceneid.h 
-    4. genmedia -l -d win32 win32:brender mtea.dwp mtea.BOM 
-    5. gentables -d win32 win32:brender mtea.dwp 
-    6. genppscript -d win32 win32:brender mtea.dwp mtea.dpp mtea.tcl mlchunk 
-    7. gendpp -l -s win32 -d win32 win32:brender mtea.dwp win32\\\mtea.tcl 
-  2. Use _$MLE_HOME\Titles\mtea\build\msvc8\mtea.sln_ to build the Moving Teapot demo. 
+See the _"$MLE_HOME\Titles\mtea\src\Readme.txt"_ for information on how to use the mastering tools for creating the Digital Playprint. Essentially, you want to:
+
+1. cd _$MLE_HOME\Titles\mtea\src_
+2. gengroup -l -d win32 win32:brender mtea.dwp actorid.h groupid.h 
+3. genscene -l -d win32 win32:brender mtea.dwp sceneid.h 
+4. genmedia -l -d win32 win32:brender mtea.dwp mtea.BOM 
+5. gentables -d win32 win32:brender mtea.dwp 
+6. genppscript -d win32 win32:brender mtea.dwp mtea.dpp mtea.tcl mlchunk 
+7. gendpp -l -s win32 -d win32 win32:brender mtea.dwp win32\\\mtea.tcl 
+
+Use _$MLE_HOME\Titles\mtea\build\msvc8\mtea.sln_ to build the Moving Teapot demo. 
 
 ## Execute the Moving Teapot Demo
 
