@@ -18,15 +18,18 @@ Use _$MLE_HOME\Titles\mtea\build\msvc8\mtea.sln_ to build the Moving Teapot demo
 
 ## Execute the Moving Teapot Demo
 
-  1. To run from within Visual Studio: 
-    1. copy _$MLE_HOME\Titles\mtea\src\win32\mtea.dpp_ up one directory to _$MLE_HOME\Titles\mtea\src\mtea.dpp_, 
-    2. add _$BRENDER_PATH\\..\bin_ to the Visual Studio Executable Directory, 
-    3. select the **Execute Program** button from the Visual Studio Toolbar. 
-    4. you should see a rotating teapot with a mandrill texture map. 
-  2. To run from a command shell: 
-    1. copy _$MLE_HOME\Titles\mtea\src\win32\mtea.dpp_ up one directory to _$MLE_HOME\Titles\mtea\src\mtea.dpp_, 
-    2. cd _$MLE_HOME\Titles\mtea\src_
-    3. run _"..\build\msvc8\Release\mtea.exe mtea.dpp"_
-    4. you should see a rotating teapot with a mandrill texture map. 
+To run from within Visual Studio: 
+
+1. copy _$MLE_HOME\Titles\mtea\src\win32\mtea.dpp_ up one directory to _$MLE_HOME\Titles\mtea\src\mtea.dpp_, 
+2. add _$BRENDER_PATH\\..\bin_ to the Visual Studio Executable Directory, 
+3. select the **Execute Program** button from the Visual Studio Toolbar. 
+4. you should see a rotating teapot with a mandrill texture map. 
+
+To run from a command shell: 
+
+1. copy _$MLE_HOME\Titles\mtea\src\win32\mtea.dpp_ up one directory to _$MLE_HOME\Titles\mtea\src\mtea.dpp_, 
+2. cd _$MLE_HOME\Titles\mtea\src_
+3. run _"..\build\msvc8\Release\mtea.exe mtea.dpp"_
+4. you should see a rotating teapot with a mandrill texture map. 
 
 * * *
