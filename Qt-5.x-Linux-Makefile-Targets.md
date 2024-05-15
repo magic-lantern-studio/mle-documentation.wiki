@@ -36,6 +36,9 @@ where \<target\> is a build target listed below.
 * [property Headers](#property-headers)
 * [ivstage Libraries](#ivstage-libraries)
 * [ivset Libraries](#ivset-libraries)
+* [imref Libraries](#ivmref-libraries)
+* [ivrole Libraries](#ivrole-libraries)
+* [ivactor Libraries](#ivactor-libraries)
 
 # Available Build Targets
 
@@ -384,7 +387,7 @@ Target | Components | Location | Description
   | libMle2dImageMediaRef.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
   | libMle3dColorMapMediaRef.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
   | libMle2dModelMediaRef.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
-  | libMle3dTextureMapMapMediaRef.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle3dTextureMapMediaRef.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
 **ivmref_rehearsal_uninstall** |   |   | Uninstall all the ivmref Rehearsal components for the 64-bit platform
 **ivmref_inventor** |   |   | Build all the ivset Inventor components for the 64-bit platform
 **ivmref_inventor_clean** |   |   | Clean up all the ivmref Inventor component build artifacts
@@ -400,5 +403,5 @@ Target | Components | Location | Description
   | libMle2dImageMediaRef.so| "$MLE_ROOT/lib/mle/qt/runtime" | Magic Lantern 64-bit Studio DSO library(Debug)
   | libMle3dColorMapMediaRef.so | "$MLE_ROOT/lib/mle/qt/runtime" | Magic Lantern 64-bit Studio DSO library(Debug)
   | libMle2dModelMediaRef.so| "$MLE_ROOT/lib/mle/qt/runtime" | Magic Lantern 64-bit Studio DSO library(Debug)
-  | libMle3dTextureMapMapMediaRef.so | "$MLE_ROOT/lib/mle/qt/runtime" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle3dTextureMapMediaRef.so | "$MLE_ROOT/lib/mle/qt/runtime" | Magic Lantern 64-bit Studio DSO library(Debug)
 **ivmref_runtime_uninstall** |   |   | Uninstall all the ivmref Runtime components for the 64-bit platform
