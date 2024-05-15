@@ -33,6 +33,7 @@ where \<target\> is a build target listed below.
 * [dumpdpp Application](#dumpdpp-application)
 * [libplayprint Library](#libplayprint-library)
 * [libmlert Library](#libmlert-library)
+* [libmlloaders Library](#libmlloaders-library)
 * [property Headers](#property-headers)
 * [ivstage Libraries](#ivstage-libraries)
 * [ivset Libraries](#ivset-libraries)
@@ -316,6 +317,35 @@ Target | Components | Location | Description
 **libmlert_clean** |   |   | Clean up all the libmlert component build artifacts
 **libmlert_install** |   |   | Install all the libmlert target components for the 64-bit platform
 **libmlert_uninstall** |   |   | Uninstall all the libmlert target components for the 64-bit platform
+
+## libmlloaders Library
+
+This library provides the Digital Workprint and Playprint loaders for Magic Lantern.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**libmlloaders_rehearsal_stage** |   |   | Generate Makefiles for libmlloaders libraries used for Rehearsal targets.
+**libmlloaders_rehearsal** |   |   | Build all the libmlloaders Rehearsal components for the 64-bit platform
+**libmlloaders_rehearsal_clean** |   |   | Clean up all the libmlloaders Rehearsal component build artifacts
+**libmlloaders_rehearsal_install** |   |   | Install all the libmlloaders Rehearsal components for the 64-bit platform
+  | libmlloaders.so | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
+**libmlloaders_rehearsal_uninstall** |   |   | Uninstall all the libmlloaders Rehearsal components for the 64-bit platform
+**libmlloaders_runtime_stage** |   |   | Generate Makefiles for libmlloaders libraries used for Runtime targets.
+**libmlloaders_runtime** |   |   | Build all the libmlloaders Runtime components for the 64-bit platform
+**libmlloaders_runtime_clean** |   |   | Clean up all the libmlloaders Runtime component build artifacts
+**libmlloaders_runtime_install** |   |   | Install all the libmlloaders Runtime components for the 64-bit platform
+  | libmlloaders.so | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern 64-bit Studio DSO library (Debug)
+**libmlloaders_runtime_uninstall** |   |   | Uninstall all the libmlloaders Runtime components for the 64-bit platform
+**libmlloaders_inventor_stage** |   |   | Generate Makefiles for libmlloaders libraries used for Inventor targets.
+**libmlloaders_inventor** |   |   | Build all the libmlloaders Inventor components for the 64-bit platform
+**libmlloaders_inventor_clean** |   |   | Clean up all the libmlloaders Inventor component build artifacts
+**libmlloaders_inventor_install** |   |   | Install all the libmlloaders Inventor components for the 64-bit platform
+  | libmlloaders.so | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern 64-bit Studio DSO library (Debug)
+**libmlloaders_inventor_uninstall** |   |   | Uninstall all the libmlloaders Inventor components for the 64-bit platform
+**libmlloaders** |   |   | Build all libmlloaders target components for the 64-bit platform
+**libmlloaders_clean** |   |   | Clean up all the libmlloaders component build artifacts
+**libmlloaders_install** |   |   | Install all the libmlloaders target components for the 64-bit platform
+**libmlloaders_uninstall** |   |   | Uninstall all the libmlloaders target components for the 64-bit platform
 
 ## property Headers
 
