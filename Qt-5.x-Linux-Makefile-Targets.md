@@ -40,8 +40,8 @@ where \<target\> is a build target listed below.
 * [imref Libraries](#ivmref-libraries)
 * [ivrole Libraries](#ivrole-libraries)
 * [ivactor Libraries](#ivactor-libraries)
-* [libmleatk Library](#libmleatk-libraries)
-* [qt_player Application](#qt_player-application)
+* [libmleatk Library](#libmleatk-library)
+* [Qt Rehearsal Player Application](#qt_player-application)
 
 # Available Build Targets
 
@@ -509,3 +509,16 @@ Target | Components | Location | Description
 **libmleatk_rehearsal_install** |   |   | Install all the libmleatk components for the 64-bit platform
   | libmleatk.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
 **libmleatk_rehearsal_uninstall** |   |   | Uninstall all the libmleatk components for the 64-bit platform
+
+## Qt Player Application
+
+This application is the Rehearsal Player for Magic Lantern.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**qt_player_stage** |   |   | Generate Makefiles for Qt Rehearsal Player application
+**qt_player** |   |   | Build the Qt Rehearsal Player application for the 64-bit platform
+**qt_player_clean** |   |   | Clean up all the Qt Rehearsal Player build artifacts
+**qt_player_install** |   |   | Install the Qt Rehearsal Player application for the 64-bit platform
+  | player | "$MLE_ROOT/bin" | Magic Lantern 64-bit Rehearsal Player (Debug)
+**qt_player_uninstall** |   |   | Uninstall the Qt Rehearsal Player application for the 64-bit platform
