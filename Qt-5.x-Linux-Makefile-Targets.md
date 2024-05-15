@@ -40,6 +40,8 @@ where \<target\> is a build target listed below.
 * [imref Libraries](#ivmref-libraries)
 * [ivrole Libraries](#ivrole-libraries)
 * [ivactor Libraries](#ivactor-libraries)
+* [libmleatk Library](#libmleatk-libraries)
+* [qt_player Application](#qt_player-application)
 
 # Available Build Targets
 
@@ -494,3 +496,16 @@ Target | Components | Location | Description
   | libMle3dCameraActor.so | "$MLE_ROOT/lib/mle/qt/runtime" | Magic Lantern 64-bit Studio DSO library(Debug)
   | libMleEscapeActor.so | "$MLE_ROOT/lib/mle/qt/runtime" | Magic Lantern 64-bit Studio DSO library(Debug)
 **ivactor_runtime_uninstall** |   |   | Uninstall all the ivactor Runtime components for the 64-bit platform
+
+## libmleatk Library
+
+This library provides functionality for the Magic Lantern Authoring Toolkit, a Rehearsal Player component.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**libmleatk_rehearsal_stage** |   |   | Generate Makefiles for libmleatk
+**libmleatk_rehearsal** |   |   | Build all the util components for the 64-bit platform
+**libmleatk_rehearsal_clean** |   |   | Clean up all the libmleatk component build artifacts
+**libmleatk_rehearsal_install** |   |   | Install all the libmleatk components for the 64-bit platform
+  | libmleatk.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
+**libmleatk_rehearsal_uninstall** |   |   | Uninstall all the libmleatk components for the 64-bit platform
