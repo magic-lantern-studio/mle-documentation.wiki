@@ -371,3 +371,34 @@ Target | Components | Location | Description
   | libMle2dSet.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
   | libMle3dSet.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
 **ivset_runtime_uninstall** |   |   | Uninstall all the ivset Runtime components for the 64-bit platform
+
+## ivmref Libraries
+
+This target is used to install the Magic Lantern Inventor MediaRef libraries.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**ivmref_rehearsal** |   |   | Build all the ivmref Rehearsal components for the 64-bit platform
+**ivmref_rehearsal_clean** |   |   | Clean up all the ivmref Rehearsal component build artifacts
+**ivmref_rehearsal_install** |   | $MLE_ROOT/lib/mle/qt/rehearsal | Install all the ivmref Rehearsal components for the 64-bit platform
+  | libMle2dImageMediaRef.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle3dColorMapMediaRef.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle2dModelMediaRef.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle3dTextureMapMapMediaRef.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
+**ivmref_rehearsal_uninstall** |   |   | Uninstall all the ivmref Rehearsal components for the 64-bit platform
+**ivmref_inventor** |   |   | Build all the ivset Inventor components for the 64-bit platform
+**ivmref_inventor_clean** |   |   | Clean up all the ivmref Inventor component build artifacts
+**ivmref_inventor_install** |   | $MLE_ROOT/lib/mle/qt/inventor | Install all the ivmref Inventor components for the 64-bit platform
+  | libMle2dImageMediaRef.so | "$MLE_ROOT/lib/mle/qt/inventor" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle3dColorMapMediaRef.so| "$MLE_ROOT/lib/mle/qt/inventor" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle2dModelMediaRef.so | "$MLE_ROOT/lib/mle/qt/inventor" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle3dTextureMapMediaRef.so| "$MLE_ROOT/lib/mle/qt/inventor" | Magic Lantern 64-bit Studio DSO library(Debug)
+**ivmref_inventor_uninstall** |   |   | Uninstall all the ivmref Inventor components for the 64-bit platform
+**ivmref_runtime** |   |   | Build all the ivmref Runtime components for the 64-bit platform
+**ivmref_runtime_clean** |   |   | Clean up all the ivmref Runtime component build artifacts
+**ivmref_runtime_install** |   | $MLE_ROOT/lib/mle/qt/runtime | Install all the ivmref Runtime components for the 64-bit platform
+  | libMle2dImageMediaRef.so| "$MLE_ROOT/lib/mle/qt/runtime" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle3dColorMapMediaRef.so | "$MLE_ROOT/lib/mle/qt/runtime" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle2dModelMediaRef.so| "$MLE_ROOT/lib/mle/qt/runtime" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle3dTextureMapMapMediaRef.so | "$MLE_ROOT/lib/mle/qt/runtime" | Magic Lantern 64-bit Studio DSO library(Debug)
+**ivmref_runtime_uninstall** |   |   | Uninstall all the ivmref Runtime components for the 64-bit platform
