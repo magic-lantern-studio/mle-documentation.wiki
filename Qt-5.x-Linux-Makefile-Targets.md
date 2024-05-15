@@ -436,3 +436,31 @@ Target | Components | Location | Description
   | libMle2dRole.so | "$MLE_ROOT/lib/mle/qt/runtime" | Magic Lantern 64-bit Studio DSO library(Debug)
   | libMle3dRole.so | "$MLE_ROOT/lib/mle/qt/runtime" | Magic Lantern 64-bit Studio DSO library(Debug)
 **ivrole_runtime_uninstall** |   |   | Uninstall all the ivrole Runtime components for the 64-bit platform
+
+## ivactor Libraries
+
+This target is used to install the Magic Lantern Inventor Actor libraries.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**ivactor_rehearsal** |   |   | Build all the ivactor Rehearsal components for the 64-bit platform
+**ivactor_rehearsal_clean** |   |   | Clean up all the ivactor Rehearsal component build artifacts
+**ivactor_rehearsal_install** |   | $MLE_ROOT/lib/mle/qt/rehearsal | Install all the ivactor Rehearsal components for the 64-bit platform
+  | libMle2dImageActor.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle3dCameraActor.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMleEscapeActpr.so | "$MLE_ROOT/lib/mle/qt/rehearsal" | Magic Lantern 64-bit Studio DSO library(Debug)
+**ivactor_rehearsal_uninstall** |   |   | Uninstall all the ivactor Rehearsal components for the 64-bit platform
+**ivactor_inventor** |   |   | Build all the ivactor Inventor components for the 64-bit platform
+**ivactor_inventor_clean** |   |   | Clean up all the ivactor Inventor component build artifacts
+**ivactor_inventor_install** |   | $MLE_ROOT/lib/mle/qt/inventor | Install all the ivactor Inventor components for the 64-bit platform
+  | libMle2dImageActor.so | "$MLE_ROOT/lib/mle/qt/inventor" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle3dCameraActor.so | "$MLE_ROOT/lib/mle/qt/inventor" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMleEscapeActor.so | "$MLE_ROOT/lib/mle/qt/inventor" | Magic Lantern 64-bit Studio DSO library(Debug)
+**ivactor_inventor_uninstall** |   |   | Uninstall all the ivactor Inventor components for the 64-bit platform
+**ivactor_runtime** |   |   | Build all the ivactor Runtime components for the 64-bit platform
+**ivactor_runtime_clean** |   |   | Clean up all the ivactor Runtime component build artifacts
+**ivmref_runtime_install** |   | $MLE_ROOT/lib/mle/qt/runtime | Install all the ivactor Runtime components for the 64-bit platform
+  | libMle2dImageActor.so | "$MLE_ROOT/lib/mle/qt/runtime" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMle3dCameraActor.so | "$MLE_ROOT/lib/mle/qt/runtime" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libMleEscapeActor.so | "$MLE_ROOT/lib/mle/qt/runtime" | Magic Lantern 64-bit Studio DSO library(Debug)
+**ivactor_runtime_uninstall** |   |   | Uninstall all the ivactor Runtime components for the 64-bit platform
