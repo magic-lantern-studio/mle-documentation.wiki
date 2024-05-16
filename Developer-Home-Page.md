@@ -206,7 +206,7 @@ The following titles may be used to test the Magic Lantern Java2D Target:
 
 The following titles may be used to test the Magic Lantern BRender Target: 
 
-  * [[Moving Teapot Demo for BRender]]
+  * [Moving Teapot Title for BRender](https://github.com/magic-lantern-studio/mle-titles/wiki/Moving-Teapot-Title-for-BRender-Platform)
 
 ### Testing the Rehearsal Player
 
