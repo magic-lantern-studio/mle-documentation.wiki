@@ -212,5 +212,5 @@ The following titles may be used to test the Magic Lantern BRender Target:
 
 The following titles may be used to test the Magic Lantern Rehearsal Player: 
 
-  * [[Null Title for Rehearsal Player]]
+  * [Null Title for Rehearsal Player](https://github.com/magic-lantern-studio/mle-titles/wiki/Null-Title-for-Rehearsal-Player)
   * [Moving Teapot Title for Rehearsal Player](https://github.com/magic-lantern-studio/mle-titles/wiki/Moving-Teapot-Title-for-Rehearsal-Player)
