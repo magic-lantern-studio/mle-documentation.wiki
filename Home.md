@@ -12,6 +12,10 @@ Information on how to use the Magic Lantern tools and components may be found on
 
 Information on how to build the Magic Lantern tools and components may be found at [Developer Home Page](https://github.com/magic-lantern-studio/mle-documentation/wiki/Developer-Home-Page)
 
+## Titles
+
+The [Titles](https://github.com/magic-lantern-studio/mle-titles/wiki) wiki documentation provides information on how to create titles using the Magic Lantern SDK and tools.
+
 ## Github Gists
 
 Magic Lantern gists (user and developer words of wisdom), can be found on the Github [WizzerWorks Gists](https://gist.github.com/WizzerWorks) web page.
