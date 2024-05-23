@@ -21,7 +21,6 @@ By default, **repo** will be installed in _/opt/homebrew/bin/repo_
 TBD
 
 # Environment Variables
-Environment Variables
 
 ## MLE_HOME Environment Variable
 
@@ -36,3 +35,7 @@ Set the variable MLE_ROOT to reference the root directory where the Magic Lanter
 Set the variable MLE_WORKPRINTS to the root directory where Magic Lantern Digital Workprints can be located. This document assumes that it is set to $HOME/Projects/MagicLanternStudio.
 
 The Magic Lantern Studio assumes that the Digital Workprints will be located under the $MLE_WORKPRINTS/workprints directory.
+
+# Details
+
+To build the Magic Lantern components using the Qt CtCreator C/C++ toolchain, use the following instructions.
