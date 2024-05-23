@@ -39,3 +39,20 @@ The Magic Lantern Studio assumes that the Digital Workprints will be located und
 # Details
 
 To build the Magic Lantern components using the Qt CtCreator C/C++ toolchain, use the following instructions.
+
+# Retrieve the Source
+
+Using the Google 'repo' command, retrieve the Magic Lantern source:
+
+`````
+$ mkdir Github-MagicLantern
+$ cd Github-MagicLantern
+$ repo init -u git@github.com:magic-lantern-studio/mle-manifests
+$ repo sync
+`````
+
+After the source code has been retrieved, it is necessary to stage the $MLE_HOME directory. To do this, links will be created from the MLE_HOME directory to the downloaded source located in Github-MagicLantern. Run the following script in the Github-MagicLantern directory:
+
+`````
+$ ./mle-core-env/bin/scripts/stagemle.sh
+`````
