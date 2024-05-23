@@ -40,7 +40,7 @@ The Magic Lantern Studio assumes that the Digital Workprints will be located und
 
 To build the Magic Lantern components using the Qt CtCreator C/C++ toolchain, use the following instructions.
 
-# Retrieve the Source
+## Retrieve the Source
 
 Using the Google 'repo' command, retrieve the Magic Lantern source:
 
