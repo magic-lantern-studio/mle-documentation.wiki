@@ -55,7 +55,7 @@ Install _ninja_ via _brew_:
 brew install ninja
 `````
 
-Install Qt 5.15.13
+## Install Qt 5.15.13
 
 Install Qt via brew, too. According to its [formulae](https://formulae.brew.sh/formula/qt@5), the subsequent macOS versions are supported:
 * Sonoma
