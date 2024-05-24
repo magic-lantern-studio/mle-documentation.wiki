@@ -27,3 +27,55 @@ We’ll install several applications via _brew_ later, so we must first install 
 `````
 
 The script explains what it will do and then pauses before it does it. Read about other [installation options](https://docs.brew.sh/Installation).
+
+## Install Official Qt
+
+Use the official Qt installation because it has a handy Qt Maintainance Tool and can install/update/remove some Qt applications or libraries. In the future, you would like to install newer Qt versions or any other software via it. Also, it can install QtCreator — the IDE we will use for Qt development.
+
+Download the [official unified online installer](https://download.qt.io/official_releases/online_installers/qt-unified-mac-x64-online.dmg).
+
+Run it, provide your Qt credentials, and ensure the installer that you are not using Qt commercially.
+Select the components you’d like to install. The most important is Qt Creator 11.0.3. You may uncheck the rest; it's up to you: maybe you’d like to try Qt 6, so leave Qt 6.6.0 checked.
+
+## Install CMake
+
+Install _cmake_ via _brew_:
+
+`````
+brew install cmake
+`````
+
+## Instal Ninja
+
+Install _ninja_ via _brew_:
+
+`````
+brew install ninja
+`````
+
+Install Qt 5.15.13
+
+Install Qt via brew, too. According to its [formulae](https://formulae.brew.sh/formula/qt@5), the subsequent macOS versions are supported:
+* Sonoma
+* Ventura
+* Monterey
+
+Thanks to brew developers and supporters, they have already agreed to the Qt open-source license for us.
+
+`````
+`brew install qt@5`
+`````
+
+# Configure Qt Creator
+
+All required software components should now beinstalled. It's time to collect everything into the build Kit.
+
+1. Run QtCreator (typically, it is in your home folder -> Qt -> Qt Creator).
+2. Open Settings via Command +,
+3. Select the “CMake” tab. Manually add a new item with the name “CMake via brew” and following path _/opt/homebrew/bin/cmake_.
+Select the “Kits” tab.
+4. Open “Qt Versions”. Click the button “Link with Qt…”. Your Qt installation path should be: _$HOMEBREW_PREFIX/opt/qt@5_
+5. Hit “Apply” before jumping to the next page.
+6. Open the “Kits” tab.
+7.Manually add new kit. You may name it initially, like Qt 5.15.13
+8. For your newly created kit, you need to select C/C++ Compiler Apple Clang (arm64); Qt version — one that you’ve set previously; and CMake tool from the brew: “Cmake via brew”; CMake generator: “Ninja”.
