@@ -4,7 +4,17 @@ This page discusses how to build the Magic Lantern SDK for MacOS platforms using
 
 The MacOS build of the Magic Lantern SDK has the following dependencies:
 
+* Apple Xcode
+* Homebrew
+* Cmake
+* Ninja
+* Qt Creator
+* Qt 5.15.x Development Kit
 * Google **repo** command
+
+## Install Apple MacOS Tools
+
+Use [this page](https://github.com/magic-lantern-studio/mle-documentation/wiki/Qt5.x-Build-Environment-on-MacOS-Apple-Silicon) to install the Qt5.x Build Environment.
 
 ## Install repo
 
