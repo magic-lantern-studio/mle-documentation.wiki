@@ -44,22 +44,22 @@ The Linux build of the Magic Lantern SDK has the following dependencies:
       * The most recent version can be found at http://www.eclipse.org/downloads/.
   3. GNU g++ toolchain (_sudo apt-get install g++_).
   4. Java Ant toolchin
-  5. Version 8.6.4.1 of **ActiveTcl** from _ActiveState_ is installed. This build environment has been tested with binary build 299124. 
-      * Instructions assume that the installation directory is _~/bin/ActiveTcl-8.6_. 
-      * Tcl is required by the mastering process to create a Digital Playprint. 
-      * The most recent version can be found at http://www.activestate.com/activetcl/downloads
-  6. Version 4.0.0 of **Coin 3D** is built and installed. 
+  5. Version 4.0.0 of **Coin 3D** is built and installed. 
       * Instructions assume that the installation directory is _~/bin/Coin3D_. 
       * Coin3D is an implementation of the SGI Inventor framework. It is required by the Magic Lantern Rehearsal Player. 
       * The most recent version can be found at https://github.com/magic-lantern-studio/coin.
       * To build the source, use the instructions on [[Building Coin]]. 
-  7. Version 1.4.0 of **SoXt** is built and installed. 
+  6. Version 1.4.0 of **SoXt** is built and installed. 
       * Instructions assume that the installation directory is _~/bin/Coin3D_. 
       * The most recent version can be found at https://github.com/magic-lantern-studio/soxt.
       * To build the source, use the instructions on [SoXt 1.4.0 Build environment](https://github.com/magic-lantern-studio/soxt/wiki/SoXt-1.4.0-Build-Environment). 
-  8. Version 3.18.0 of **FreeImage**
+  7. Version 3.18.0 of **FreeImage**
       * Instructions assume that the installation directory is _~/bin/FreeImage_. 
       * The most recent version can be found at https://github.com/magic-lantern-studio/freeimage.
+
+> [!Note]
+>
+> Dependency on version 8.6.4.1 of **ActiveTcl** from _ActiveState_ has been deprecated. Python is now required for mastering Digital Workprints.
 
 ## Assumptions
 
