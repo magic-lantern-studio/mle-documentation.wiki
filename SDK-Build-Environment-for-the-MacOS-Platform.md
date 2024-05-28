@@ -28,7 +28,13 @@ By default, **repo** will be installed in _/opt/homebrew/bin/repo_
 
 # Assumptions
 
-TBD
+These instructions assume the following 
+
+  * You already know how to use the MacOS platform.
+  * You already know how to install packages in MacOS using **Homebrew**.
+  * You already know how to use the Apple Xcode IDE.
+  * You already know how to use Git.
+  * The Magic Lantern software has been downloaded into the _"~/Projects/MagicLantern"_ directory and the **MLE_HOME** environment variable is set to _"~/Projects/MagicLantern"_.
 
 # Environment Variables
 
