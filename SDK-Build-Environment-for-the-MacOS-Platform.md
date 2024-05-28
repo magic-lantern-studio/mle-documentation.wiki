@@ -32,7 +32,8 @@ These instructions assume the following
 
   * You already know how to use the MacOS platform.
   * You already know how to install packages in MacOS using **Homebrew**.
-  * You already know how to use the Apple Xcode IDE.
+  * You already know how to use the Apple Xcode IDE and command-line tools.
+  * You already know how to us the Qt Creator IDE.
   * You already know how to use Git.
   * The Magic Lantern software has been downloaded into the _"~/Projects/MagicLantern"_ directory and the **MLE_HOME** environment variable is set to _"~/Projects/MagicLantern"_.
 
