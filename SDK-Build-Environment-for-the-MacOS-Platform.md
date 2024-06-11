@@ -9,12 +9,6 @@ This page discusses how to build the Magic Lantern SDK for MacOS platforms using
 * [Environment Variables](#environment-variables)
 * [Details](#details)
   * Setup Build Environment
-    * [Common Build Environment](#common-build-environment)
-    * [Install Eclipse IDE for C/C++ Developers](#install-eclipse-ide-for-cc-developers)
-    * [Install Coin 3D](#install-coin-3d)
-    * [Install FreeImage](#install-freeimage)
-    * [Install log4cxx](#install-log4cxx)
-    * [Add SSH key to Github Account](#add-ssh-key-to-github-account)
     * [Retrieve the Source](#retrieve-the-source)
   * Build SDK Source Code
     * [Build the Core util Library for Tools](#build-the-core-util-library-for-tools)
