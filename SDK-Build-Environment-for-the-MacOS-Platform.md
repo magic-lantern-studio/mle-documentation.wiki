@@ -106,3 +106,21 @@ Library | Directory Location | Component
 _**libmlutil.dylib**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) 
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
+
+### **Build the Core _math_ Libraries**
+
+These instructions build the Core math libraries for the Magic Lantern Studio tools and SDK.
+
+  * Xcode Project: _"$MLE_HOME/Core/math/mac/mlmath.xcodeproj"_
+
+Import the above Xcode project by selecting **"File->Open..."**. This will bring up a *Open* dialog where you can navigate to the above **mlmath.xcodeproj** file. After selecting this project file, choose the **Open** button.
+
+In the *Xcode* drop-down menu, select **"Product->Build"** to build the _libmlmath.dylib_ dynamic library. If successful, the library and public header files will be installed in $MLE_ROOT.
+
+The library components that are built include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**libmlmath.dylib**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) 
+
+where MLE_ROOT is currently _/opt/MagicLantern_.
