@@ -64,8 +64,6 @@ The Magic Lantern Studio assumes that the Digital Workprints will be located und
 
 # Details
 
-To build the Magic Lantern components using the Qt CtCreator C/C++ toolchain, use the following instructions.
-
 ## Retrieve the Source
 
 Using the Google 'repo' command, retrieve the Magic Lantern source:
@@ -83,7 +81,20 @@ After the source code has been retrieved, it is necessary to stage the $MLE_HOME
 $ ./mle-core-env/bin/scripts/stagemle.sh
 `````
 
+## Qt Creator Projects
+
+To build the Magic Lantern components using the Qt CtCreator C/C++ toolchain, use the following instructions.
+
 ## Xcode Projects
 
 The following Xcode projects are available for building the Magic Lantern SDK.
 
+### **Build the Core _util_ Library for Tools**
+
+These instructions build the Core util libraries for the Magic Lantern Studio tools using the Apple Xcode IDE.
+
+  * Xcode Project: _"$MLE_HOME/Core/util/mac/build/mlutil/mlutil.xcodeproj"_
+
+Import the above Xcode project by selecting **"File->Open..."**. This will bring up a *Open* dialog where you can navigate to the above **mlutil.xcodeproj** file. After selecting this project file, choose the **Open** button.
+
+In the *Xcode* drop-down menu, select *Product->Build* to build the _libmlutil.dylib_ dynamic library.
