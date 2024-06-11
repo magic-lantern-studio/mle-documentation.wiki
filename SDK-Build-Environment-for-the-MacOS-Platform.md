@@ -103,6 +103,8 @@ $ ./mle-core-env/bin/scripts/stagemle.sh
 
 To build the Magic Lantern components using the Qt CtCreator C/C++ toolchain, use the following instructions.
 
+TBD
+
 ## Xcode Projects
 
 The following Xcode projects are available for building the Magic Lantern SDK.
