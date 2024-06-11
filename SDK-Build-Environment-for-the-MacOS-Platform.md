@@ -10,7 +10,8 @@ This page discusses how to build the Magic Lantern SDK for MacOS platforms using
 * [Details](#details)
   * Setup Build Environment
     * [Retrieve the Source](#retrieve-the-source)
-  * Build SDK Source Code
+  * [Qt Creator Projects](#qt-creator-projects)
+  * [Xcode Projects](#xcode-projects)
     * [Build the Core util Library for Tools](#build-the-core-util-library-for-tools)
     * [Build the Core math Libraries](#build-the-core-math-libraries)
     * [Build the Digital Workprint Libraries](#build-the-digital-workprint-libraries)
