@@ -3,6 +3,29 @@ This page discusses how to build the Magic Lantern SDK for MacOS platforms using
 1. Qt Creator Project
 2. Apple Xcode Project
 
+## Table of Contents
+* [Dependencies](#dependencies)
+* [Assumptions](#assumptions)
+* [Environment Variables](#environment-variables)
+* [Details](#details)
+  * Setup Build Environment
+    * [Common Build Environment](#common-build-environment)
+    * [Install Eclipse IDE for C/C++ Developers](#install-eclipse-ide-for-cc-developers)
+    * [Install Coin 3D](#install-coin-3d)
+    * [Install FreeImage](#install-freeimage)
+    * [Install log4cxx](#install-log4cxx)
+    * [Add SSH key to Github Account](#add-ssh-key-to-github-account)
+    * [Retrieve the Source](#retrieve-the-source)
+  * Build SDK Source Code
+    * [Build the Core util Library for Tools](#build-the-core-util-library-for-tools)
+    * [Build the Core math Libraries](#build-the-core-math-libraries)
+    * [Build the Digital Workprint Libraries](#build-the-digital-workprint-libraries)
+    * [Build the Digital Playprint Libraries](#build-the-digital-playprint-libraries)
+    * [Build the Digital Playprint Runtime Library for Tools](#build-the-digital-playprint-runtime-library-for-tools)
+    * [Build the Mastering Library and Tools](#build-the-mastering-library-and-tools)
+    * [Build the Magic Lantern Runtime Engine Libraries](#build-the-magic-lantern-runtime-engine-libraries)
+    * [Build the Magic Lantern Loader Libraries](#build-the-magic-lantern-loader-libraries)
+
 # Dependencies
 
 The MacOS build of the Magic Lantern SDK has the following dependencies:
