@@ -1,4 +1,7 @@
-This page discusses how to build the Magic Lantern SDK for MacOS platforms using the C++ implementation.
+This page discusses how to build the Magic Lantern SDK for MacOS platforms using the C++ implementation. Two build environments are being supported:
+
+1. Qt Creator Project
+2. Apple Xcode Project
 
 # Dependencies
 
@@ -8,11 +11,17 @@ The MacOS build of the Magic Lantern SDK has the following dependencies:
 * Homebrew - [Installation](https://github.com/magic-lantern-studio/mle-documentation/wiki/Qt5.x-Build-Environment-on-MacOS-Apple-Silicon#install-homebrew)
 * Cmake - [Installation](https://github.com/magic-lantern-studio/mle-documentation/wiki/Qt5.x-Build-Environment-on-MacOS-Apple-Silicon#install-cmake)
 * Ninja - [Installation](https://github.com/magic-lantern-studio/mle-documentation/wiki/Qt5.x-Build-Environment-on-MacOS-Apple-Silicon#install-ninja)
-* Qt Creator
-* Qt 5.15.x Development Kit
 * Google **repo** command
 
-## Install Apple MacOS Tools
+## Qt Build Dependencies
+
+In addition to the above dependencies, the following tools and SDK are required if you choose to build using the Qt platform.
+
+* Qt Creator
+* Qt 5.15.x Development Kit
+
+
+## Install Qt Tools
 
 Use [this page](https://github.com/magic-lantern-studio/mle-documentation/wiki/Qt5.x-Build-Environment-on-MacOS-Apple-Silicon) to install the Qt5.x Build Environment.
 
@@ -73,3 +82,8 @@ After the source code has been retrieved, it is necessary to stage the $MLE_HOME
 `````
 $ ./mle-core-env/bin/scripts/stagemle.sh
 `````
+
+## Xcode Projects
+
+The following Xcode projects are available for building the Magic Lantern SDK.
+
