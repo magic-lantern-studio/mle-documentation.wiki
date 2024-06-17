@@ -189,7 +189,7 @@ The *.jar* files can be constructed by using the Eclipwe Jar descriptors provide
 Component | Jar Descriptor | Location 
 --------- | ----------- | --------
 **com.wizzer.mle.runtime** | mlert.jardesc | _M:/projects/MagicLantern/lib/runtime/mlert.jar_
-**com.wizzer.mle.math** | mlmath.jardesc | _M:/projects/MagicLantern/lib/runtime/mlert.jar_
+**com.wizzer.mle.math** | mlmath.jardesc | _M:/projects/MagicLantern/lib/runtime/mlmath.jar_
 **com.wizzer.mle.parts** | parts.jardesc | _M:/projects/MagicLantern/lib/runtime/parts.jar_
 **com.wizzer.mle.parts.actors** | actors.jardesc | _M:/projects/MagicLantern/lib/runtime/actors.jar_
 **com.wizzer.mle.parts.props** | props.desc | _M:/projects/MagicLantern/lib/runtime/props.jar_
@@ -205,7 +205,7 @@ The *.jar* files can be constructed by using the Eclipse Jar descriptors provide
 Component | Jar Descriptor | Location 
 --------- | ----------- | --------
 **com.wizzer.mle.runtime** | mlert-linux.jardesc | _$HOME/projects/MagicLantern/lib/java/mlert.jar_
-**com.wizzer.mle.math** | mlmath-linux.jardesc | _$HOME/projects/MagicLantern/lib/java/mlert.jar_
+**com.wizzer.mle.math** | mlmath-linux.jardesc | _$HOME/projects/MagicLantern/lib/java/mlath.jar_
 **com.wizzer.mle.parts** | parts-linux.jardesc | _$HOME/projects/MagicLantern/lib/java/parts.jar_
 **com.wizzer.mle.parts.actors** | actorst-linux.jardesc | _$HOME/projects/MagicLantern/lib/java/actors.jar_
 **com.wizzer.mle.parts.props** | props-linux.desc | _$HOME/projects/MagicLantern/lib/java/props.jar_
