@@ -1,6 +1,7 @@
 This page discusses how to build the Magic Lantern SDK for Microsoft 32-bit and 64-bit platforms using Visual Studio. Instructions for building the Magic Lantern SDK for Microsoft platforms using MSBuild can be found at [[SDK Build Environment using Microsoft MSBuild]].
 
-> ℹ️ **Note**: The current project directories are usually located under a _win32_ directory, even though the Visual Studio solutions and projects are configured for both 32-bit and 64-bit architectures.
+>[!Note]
+> The current project directories are usually located under a _win32_ directory, even though the Visual Studio solutions and projects are configured for both 32-bit and 64-bit architectures.
 
 ## Table of Contents
 * [Dependencies](#dependencies)
