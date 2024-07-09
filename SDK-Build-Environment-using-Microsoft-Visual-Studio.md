@@ -203,8 +203,6 @@ _**utild.lib**_ | _"$MLE_HOME\lib64\tools"_ | Magic Lantern Studio (Debug)
 ### **Build the Core _math_ Libraries**
 
 These instructions build the Core math libraries for the Magic Lantern Studio tools and the Magic Lantern Rehearsal Player. 
-> [!Note]
-> The _BRender_ platform has been deprecated.
 
   * Visual Studio 2017 Solution: _"$MLE_HOME\Core\math\win32\build\msvc15\mlmath.sln"_
   * Visual Studio 2010 Solution: _"$MLE_HOME\Core\math\win32\build\msvc10\mlmath.sln"_ (**Obsolete**)
@@ -214,7 +212,7 @@ These instructions build the Core math libraries for the Magic Lantern Studio to
 The library components that are built for the Magic Lantern SDK (BRender Target Platform) include 
 
 > [!Note]
-> The _BRender_ platform has been deprecated.
+> The _BRender_ platform has been deprecated. However, the stdcall calling convention may still be built.
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
