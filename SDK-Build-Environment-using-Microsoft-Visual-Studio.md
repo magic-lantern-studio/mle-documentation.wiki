@@ -72,7 +72,8 @@ Set the variable **MLE_HOME** to reference the home of the Magic Lantern source.
 
 Set the variable **MLE_ROOT** to reference the root directory where the Magic Lantern components will be installed. This document assumes that it is set to _"M:/projects/MagicLantern"_. 
 
-> ℹ️ **Note**: this variable uses the UNIX-style path delimiter ('/'). 
+>[!Note]
+> This variable uses the UNIX-style path delimiter ('/'). 
 
 ### **_MLE_WORKPRINTS_ Environment Variable**
 
@@ -80,7 +81,8 @@ Set the variable **MLE_WORKPRINTS** to the root directory where Magic Lantern Di
 
 The Magic Lantern Studio assumes that the Digital Workprints will be located under the _$MLE_WORKPRINTS/workprints_ directory. 
 
-> ℹ️ **Note**: this variable uses a canonical path style for the drive (i.e. //M/). 
+>[!Note]
+> This variable uses a canonical path style for the drive (i.e. //M/). 
 
 ### **_MLEDEV_CORE_ Environment Variable**
 
@@ -108,7 +110,8 @@ Set the **FREEIMAGEDIR** variable to the installation directory for _FreeImage_.
 
 ### **_BRENDER_PATH_ Environment Variable**
 
-> ℹ️ **Note**: The _BRender_ platform has been deprecated.
+>[!Note]
+> The _BRender_ platform has been deprecated.
 
 Set the **BRENDER_PATH** variable to the installation directory for _BRender_. For these instructions, use _M:\BRENDER\V1_2_1\DAT_. 
 
