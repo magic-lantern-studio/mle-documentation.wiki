@@ -56,7 +56,7 @@ These instructions assume the following
 
   * The dependencies above are installed under a Windows drive labeled _"M"_ (e.g. M:). You can use the Microsoft Command, **subst**, to point "M:" to a file directory that will be the root of the Magic Lantern build environment. For example, _"subst M: F:/"_ will cause M: to reference the F drive. Or, _"subst M: C:\Users\msm"_ will cause M: to reference the "Users\msm" directory on the C drive.
 
-> [!Note] Use "subst M: /D to unmap the drive.
+> Use "subst M: /D to unmap the drive.
 
   * The Magic Lantern software has been downloaded into the _"M:\projects\MagicLantern"_ directory and the **MLE_HOME** environment variable is set to _"M:\projects\MagicLantern"_. 
   * You already know how to use Microsoft Visual Studio 2017 (Microsoft Visual Studio C++ v6.0, 2005 and 2010 are not longer supported). 
