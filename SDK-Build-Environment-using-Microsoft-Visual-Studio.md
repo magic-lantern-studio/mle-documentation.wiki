@@ -32,7 +32,7 @@ This page discusses how to build the Magic Lantern SDK for Microsoft 32-bit and 
 
 This section identifies dependencies for building the Magic Lantern SDK. 
 
-1. Version 3.7.7 of **Python** is installed.
+1. Version 3.10.14 of **Python** is installed.
    * Instructions assume that the installation directory is the default location chosen by the installer. The **PYTHON_HOME** environment variable will need to be set to indicate this location. 
    * Python is required by the mastering process to create a Digital Playprint. 
    * Instructions can be found at https://github.com/magic-lantern-python-studio/mle-documentation/wiki/Python-Development-Environment . 
