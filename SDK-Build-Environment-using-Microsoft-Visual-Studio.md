@@ -428,6 +428,11 @@ OR
 
 This distributes the props header files to _"$MLE_HOME\include\mle"_ and the props workprint files to _"$MLE_HOME\include\workprints"_. 
 
+> [!Note]
+> To use msbuild, you will need to open a terminal which initializes the Visual Studio environment. For example, there should be a menu item
+> for Visual Studio 2017 entitled "x64 Native Tools Command Prompt for VS 2017" that will open a terminal for the x64 build environment using
+> the tools provided by VS 2017.
+
 * * *
 
 ### **Rehearsal Player Dependency Workaround**
