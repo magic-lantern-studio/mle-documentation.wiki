@@ -469,13 +469,19 @@ OR
   3. msbuild build.msvc15.proj /t:_processRoles64 
   4. msbuild build.msvc15.proj /t:BuildRehearsalSets64 
 
+> [!Note]
+> To use msbuild or lib.exe, you will need to open a terminal which initializes the Visual Studio environment. For example, there should be a menu item
+> for Visual Studio 2017 entitled "x64 Native Tools Command Prompt for VS 2017" that will open a terminal for the x64 build environment using
+> the tools provided by VS 2017.
+
 * * *
 
 ### **Build the Magic Lantern SDK Roles**
 
 These instructions build the Magic Lantern Roles for the Inventor (Rehearsal) platforms. 
 
-> ℹ️ **Note**: The BRender platform has been deprecated.
+>[!Note]
+> The BRender platform has been deprecated.
 
   * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\roles\inventor\build\msvc15\inventor.sln"_
   * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\roles\win32\build\msvc15\MleRoles.sln"_
@@ -493,7 +499,8 @@ These instructions build the Magic Lantern Roles for the Inventor (Rehearsal) pl
   
 The library components that are built for the BRender platform include 
 
-> ℹ️ **Note**: The _BRender_ platform has been deprecated.
+>[!Note]
+> The _BRender_ platform has been deprecated.
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
