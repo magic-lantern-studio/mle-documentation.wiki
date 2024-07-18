@@ -533,7 +533,8 @@ _**Mle3dRoled.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | Role for 3-dimensional re
 
 These instructions build the Magic Lantern Sets for the Inventor (Rehearsal) platform. 
 
-> ℹ️ **Note**: The _BRender_ platform has been deprecated.
+>[!Note]
+> The _BRender_ platform has been deprecated.
 
   * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\sets\win32\build\msvc15\MleSets.sln"_
   * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\sets\brender\build\msvc15\MleSets.sln"_ (**Deprecated**)
@@ -547,7 +548,8 @@ These instructions build the Magic Lantern Sets for the Inventor (Rehearsal) pla
   
 The library components that are built for the BRender platform include 
 
-> ℹ️ **Note**: The _BRender__ platform has been deprecated.
+>[!Note]
+> The _BRender_ platform has been deprecated.
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
@@ -574,7 +576,8 @@ _**Mle3dSetd.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | Set for 3-dimensional rend
 
 These instructions build the Magic Lantern Behavior Packages for the BRender platform. 
 
-> ℹ️ **Note**: The _BRender_ platform has been deprecated.
+>[!Note]
+> The _BRender_ platform has been deprecated.
 
   * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\packages\win32\build\msvc15\MlePackages.sln"_
   * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\packages\win32\build\msvc10\MlePackages.sln"_ (**Obsolete**)
@@ -597,7 +600,8 @@ _**fpkgsd.lib**_ | _"$MLE_HOME\lib64\runtime\cdecl"_ | Magic Lantern Studio SDK 
 
 These instructions build the Magic Lantern Actors for the Inventor platform. 
 
-> ℹ️ **Note**: The _BRender_ platform has been deprecated.
+>[!Note]
+> The _BRender_ platform has been deprecated.
 
   * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\actors\rehearsal\build\msvc15\MleActors.sln"_
   * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\actors\brender\build\msvc15\MleActors.sln"_ (**Deprecated**)
@@ -651,7 +655,10 @@ These instructions build the Magic Lantern Media References for the Inventor (Re
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\mediaref\rehearsal\build\msvc6\MleMediaRefs.dsw"_ (**Obsolete**) 
 
   
-The library components that are built for the BRender platform include 
+The library components that are built for the BRender platform include
+
+>[!Note]
+> The _BRender_ platform has been deprecated.
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
@@ -696,7 +703,10 @@ These instructions build the Magic Lantern Stages for the Inventor platform.
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\stages\rehearsal\build\msvc6\MleStages.dsw"_ (**Obsoslete**) 
 
   
-The library components that are built for the BRender platform include 
+The library components that are built for the BRender platform include
+
+>[!Note]
+> The _BRender_ platform has been deprecated.
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
