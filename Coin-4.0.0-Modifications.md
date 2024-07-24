@@ -5,6 +5,7 @@ This discussion outlines the modifications made to the Github Coin3D libraries. 
 * [SoGui Modifications](#sogui-modifications)
 * [SoXt Modifications](#soxt-modifications)
 * [SoWin Modifications](#sowin-modifications)
+* [SoQt Modifications](#soqt-modifications)
 
 # **Coin Modifications**
 
@@ -64,3 +65,16 @@ These modifications are now available in the *magiclantern* branch in the **soxt
   6. Implemented **[[SoWin::doIdleTasks()]]** in **SoWin.cpp**. 
 
 There modifications are now available in the *magiclantern* branch in the **sowin** Github project. Refer to https://github.com/magic-lantern-studio/sowin/tree/magiclantern for the source code.
+
+# **SoQt Modifications**
+
+The following modifications were made to the soxt library:
+
+  1. Moved setSeekMode(SbBool enable) method in SoXtViewer.h from 'protected' to 'public'. This was done by modifying the template SoGuiViewer.h.in in the sogui submodule since SoXtViewer.h is generated via SoGuiViewer.h.in.
+  2. Moved isSeekMode() method in SoXtViewer.h from 'protected' to 'public'. This was done by modifying the template SoGuiViewer.h.in in the sogui submodule since SoXtViewer.h is generated via SoGuiViewer.h.in.
+  3. Moved setSeekMode(SbBool enable) method in SoXtExaminerViewer.h from 'protected' to 'public'. This was done by modifying the template SoGuiExaminerViewer.h.in in the sogui submodule since SoXtExaminerViewer.h is generated via SoGuiExaminerViewer.h.in.
+  4. Moved setSeekMode(SbBool enable) method in SoXtFlyViewer.h from 'protected' to 'public'. This was done by modifying the template SoGuiFlyViewer.h.in in the sogui submodule since SoXtFlyViewer.h is generated via SoGuiFlyViewer.h.in.
+  5. Moved setSeekMode(SbBool enable) method in SoXtPlaneViewer.h from 'protected' to 'public'. This was done by modifying the template SoGuiPlaneViewer.h.in in the sogui submodule since SoXtPlaneViewer.h is generated via SoGuiPlaneViewer.h.in.
+  6. Moved setSeekMode(SbBool enable) method in SoXtWalkViewer.h from 'protected' to 'public'. This was done by modifying the template SoGuiWalkViewer.h.in in the sogui submodule since SoXtWalkViewer.h is generated via SoGuiWalkViewer.h.in.
+
+These modifications are now available in the *magiclantern* branch in the **soqt** Github project. Refer to https://github.com/magic-lantern-studio/soqt/tree/magiclantern for the source code.
