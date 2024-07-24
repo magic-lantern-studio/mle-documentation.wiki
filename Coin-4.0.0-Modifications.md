@@ -31,6 +31,13 @@ These modifications are now available in the *magiclantern* branch in the **coin
 
 # **SoGui Modifications**
 
+The SoGui submodule is used by multiple Coin GUI toolkits.
+* SoXt
+* SoWin
+* SoQt
+* SoGtk
+* Quarter
+
 The following modifications were made to the **sogui** submodule:
 
   1. Moved _setSeekMode(SbBool enable)_ method in **SoGuiViewer.h.in** from 'protected' to 'public'. This template is used by the SoXt, SoWin, SoQt and SoGtk libraries. 
