@@ -1,3 +1,5 @@
+Magic Lantern extension for [Coin](https://github.com/magic-lantern-studio/mle-documentation/wiki/Coin-4.0.0-Modifications#coin-modifications).
+
 ~~~~~
 
     #Inventor V2.1 ascii
