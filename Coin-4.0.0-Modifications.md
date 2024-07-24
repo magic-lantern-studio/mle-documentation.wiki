@@ -32,11 +32,10 @@ These modifications are now available in the *magiclantern* branch in the **coin
 # **SoGui Modifications**
 
 The SoGui submodule is used by multiple Coin GUI toolkits.
-* SoXt
-* SoWin
-* SoQt
-* SoGtk
-* Quarter
+* SoXt - Linux Xt GUI toolkit
+* SoWin - Windows GUI toolkit
+* SoQt - Qt GUI toolkit for Linux, Windows and Macintosh platforms
+* SoWx - Linux WxWidgets GUI toolkit
 
 The following modifications were made to the **sogui** submodule:
 
