@@ -28,3 +28,7 @@ To accelerate the bootstrap of qmake with MSVC, it may be useful to pass
 "-make-tool jom" on the configure command line. If you do not use jom,
 adding "/MP" to the CL environment variable is a good idea.
 ~~~~~
+
+# Qt 5.15 Documentation
+
+Online documentation for Qt 5.15 on Windows can be found at [Qt Windows](https://doc.qt.io/qt-5/windows.html).
