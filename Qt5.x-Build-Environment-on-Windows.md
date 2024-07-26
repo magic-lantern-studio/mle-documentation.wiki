@@ -22,7 +22,7 @@ The build dependencies are discussed on [Windows Requirements](https://doc.qt.io
 In your working directory, unzip the _qt-everywhere-opensource-src-5.15.14.zip_ package. Note that this is an extremely large package, so you will need a considerable amount of disk space to build this source. The source will be in unzipped into the **qt-everywhere-src-5.15.14** directory.
 
 >[!Note]
-> Use "C:\Qt" as the working directory. Then move or rename the **qt-everywhere-src-5.15.14** directory to **Qt-5.15.14**. Just make sure the working directory doesn't contain any spaces.
+> Use **C:\Qt** as the working directory. Then move or rename the **qt-everywhere-src-5.15.14** directory to **Qt-5.15.14**. Just make sure the working directory doesn't contain any spaces. So the downloaded, unzipped source should now be located in **C:\Qt\Qt-5.15.14**.
 
 ## Quick Build Overview
 
