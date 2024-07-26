@@ -13,7 +13,18 @@ Also download and install the QtCreator IDE tool which can be obtained from this
 
 Instructions for building the Qt 5.15 open source can be found on [Windows Building](https://doc.qt.io/qt-5/windows-building.html) wiki.
 
+## Build Dependencies
+
+The build dependencies are discussed on [Windows Requirements](https://doc.qt.io/qt-5/windows-requirements.html) wiki.
+
+## Stage Source
+
 In your working directory, unzip the _qt-everywhere-opensource-src-5.15.14.zip_ package. Note that this is an extremely large package, so you will need a considerable amount of disk space to build this source. The source will be in unzipped into the **qt-everywhere-src-5.15.14** directory.
+
+>[!Note]
+> Use "C:\Qt" as the working directory. Then move or rename the **qt-everywhere-src-5.15.14** directory to "Qt-5.15.14". Just make sure the working directory doesn't contain any spaces.
+
+## Quick Build Overview
 
 From the **README** file:
 
