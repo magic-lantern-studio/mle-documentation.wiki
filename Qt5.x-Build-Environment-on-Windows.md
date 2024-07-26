@@ -10,21 +10,21 @@ Also download and install the QtCreator IDE tool which can be obtained from this
 
 In your working directory, unzip the _qt-everywhere-opensource-src-5.15.14.zip_ package. Note that this is an extremely large package, so you will need a considerable amount of disk space to build this source. The source will be in unzipped into the **qt-everywhere-src-5.15.14** directory.
 
-From the README file:
+From the **README **file:
 ~~~~~
-     Open a command prompt.
-     Ensure that the following tools can be found in the path:
-     * Supported compiler (Visual Studio 2012 or later,
-        MinGW-builds gcc 4.9 or later)
-     * Perl version 5.12 or later   [http://www.activestate.com/activeperl/]
-     * Python version 2.7 or later  [http://www.activestate.com/activepython/]
-     * Ruby version 1.9.3 or later  [http://rubyinstaller.org/]
+Open a command prompt.
+Ensure that the following tools can be found in the path:
+* Supported compiler (Visual Studio 2012 or later,
+   MinGW-builds gcc 4.9 or later)
+* Perl version 5.12 or later   [http://www.activestate.com/activeperl/]
+* Python version 2.7 or later  [http://www.activestate.com/activepython/]
+* Ruby version 1.9.3 or later  [http://rubyinstaller.org/]
 
-     cd <path>\<source_package>
-     configure -prefix %CD%\qtbase <license> -nomake tests
-     nmake // jom // mingw32-make
+cd <path>\<source_package>
+configure -prefix %CD%\qtbase <license> -nomake tests
+nmake // jom // mingw32-make
 
-     To accelerate the bootstrap of qmake with MSVC, it may be useful to pass
-     "-make-tool jom" on the configure command line. If you do not use jom,
-     adding "/MP" to the CL environment variable is a good idea.
+To accelerate the bootstrap of qmake with MSVC, it may be useful to pass
+"-make-tool jom" on the configure command line. If you do not use jom,
+adding "/MP" to the CL environment variable is a good idea.
 ~~~~~
