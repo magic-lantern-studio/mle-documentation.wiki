@@ -46,7 +46,7 @@ To accelerate the bootstrap of qmake with MSVC, it may be useful to pass
 adding "/MP" to the CL environment variable is a good idea.
 ~~~~~
 
-Use the provided [qt5vars.cmd](files/qt5vars.cmd) Windows command script to set up the variables for building Qt using Microsoft Visual Studio 2017 Community edition. This script assumes that the source has been staged in **C:\Qt\Qt-5.15.14** directory.
+Use the provided [qt5vars.cmd](files/qt5vars.cmd) Windows command script to set up the variables for building Qt using Microsoft Visual Studio 2017 Community edition. This script assumes that the source has been staged in **C:\Qt\Qt-5.15.14** directory and is targeting the x64 architecture.
 
 # Qt 5.15 Documentation
 
