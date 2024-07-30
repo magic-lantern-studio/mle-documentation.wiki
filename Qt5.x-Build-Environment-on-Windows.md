@@ -48,6 +48,23 @@ adding "/MP" to the CL environment variable is a good idea.
 
 Use the provided [qt5vars.cmd](files/qt5vars.cmd) Windows command script to set up the variables for building Qt using Microsoft Visual Studio 2017 Community edition. This script assumes that the source has been staged in **C:\Qt\Qt-5.15.14** directory and is targeting the x64 architecture.
 
+### Configure the Build
+
+Establish the build configuration:
+
+~~~~~
+cd C:\Qt\Qt-5.15.14
+configure -nomake examples -nomake tests -opensource -prefix %CD%\qtbase
+~~~~~
+
+### Build the Source
+
+Now build the source:
+
+~~~~~
+nmake
+~~~~~
+
 # Qt 5.15 Documentation
 
 Online documentation for Qt 5.15 on Windows can be found at [Qt Windows](https://doc.qt.io/qt-5/windows.html).
