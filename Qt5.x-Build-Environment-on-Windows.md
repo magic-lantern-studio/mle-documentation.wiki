@@ -3,6 +3,13 @@ To get Qt 5.15.x working on your Windows 10 platform and, in addition, set up al
 > [!Note]
 > Unfortunately the current Qt installer no longer supports Qt5, so we have to build it from scratch.
 
+## Table of Contents
+* [Download Qt 5.15 Source](#download-qt-5.15-source)
+* [Build Qt 5.15](#build-qt-5.15)
+  * [Build Dependencies](#build-dependencies)
+  * [Stage Source](#stage-source)
+  * [Quick Build Overview](#quick-build-overview)
+
 # Download Qt 5.15 Source
 
 Download the _qt-everywhere-opensource-src-5.15.14.zip_ package from [Qt Downloads](https://download.qt.io/official_releases/qt/5.15/5.15.14/single/) for version 5.15.14.
