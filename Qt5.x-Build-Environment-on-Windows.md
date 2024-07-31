@@ -11,7 +11,7 @@ To get Qt 5.15.x working on your Windows 10 platform and, in addition, set up al
   * [Quick Build Overview](#quick-build-overview)
     * [Configure the Build](#configure-the-build)
     * [Build the Source](#build-the-source)
-* [Qt 5.15 Documentation](qt-515-documentation)
+* [Qt 5.15 Documentation](#qt-515-documentation)
 
 # Download Qt 5.15 Source
 
