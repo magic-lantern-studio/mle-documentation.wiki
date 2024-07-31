@@ -65,6 +65,12 @@ Now build the source:
 nmake
 ~~~~~
 
+>[!Note]
+> You may run into build issues with the qtconnectivity module. You can skip this module by re-configuring the build with "-skip qtconnectivity".
+> For example: configure -nomake examples -nomake tests -skip qtconnectivity -opensource -prefix %CD%\qtbase
+>
+> You can use this approach to skip building any of the Qt modules.
+
 # Qt 5.15 Documentation
 
 Online documentation for Qt 5.15 on Windows can be found at [Qt Windows](https://doc.qt.io/qt-5/windows.html).
