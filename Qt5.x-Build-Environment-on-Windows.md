@@ -66,8 +66,8 @@ nmake
 ~~~~~
 
 >[!Note]
-> You may run into build issues with the qtconnectivity module. You can skip this module by re-configuring the build with "-skip qtconnectivity".
-> For example: configure -nomake examples -nomake tests -skip qtconnectivity -opensource -prefix %CD%\qtbase
+> You may run into build issues with the _qtconnectivity_ module. You can skip this module by re-configuring the build with "**-skip qtconnectivity**".
+> For example: _configure -nomake examples -nomake tests -skip qtconnectivity -opensource -prefix %CD%\qtbase_
 >
 > You can use this approach to skip building any of the Qt modules.
 
