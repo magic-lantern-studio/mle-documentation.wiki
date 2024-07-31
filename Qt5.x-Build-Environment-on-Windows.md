@@ -71,6 +71,8 @@ nmake
 >
 > You can use this approach to skip building any of the Qt modules.
 
+The artifacts for the build will be found in _C:\Qt\Qt-5.15.14\qtbase_ **lib**, **bin** and **include** directories.
+
 # Qt 5.15 Documentation
 
 Online documentation for Qt 5.15 on Windows can be found at [Qt Windows](https://doc.qt.io/qt-5/windows.html).
