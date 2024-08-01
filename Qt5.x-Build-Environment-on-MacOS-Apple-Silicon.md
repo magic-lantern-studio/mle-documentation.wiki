@@ -70,14 +70,14 @@ Thanks to brew developers and supporters, they have already agreed to the Qt ope
 
 # Configure Qt Creator
 
-All required software components should now beinstalled. It's time to collect everything into the build Kit.
+All required software components should now be installed. It's time to collect everything into the build Kit.
 
 1. Run QtCreator (typically, it is in your home folder -> Qt -> Qt Creator).
 2. Open Settings via Command +,
 3. Select the “CMake” tab. Manually add a new item with the name “CMake via brew” and following path _/opt/homebrew/bin/cmake_.
-Select the “Kits” tab.
-4. Open “Qt Versions”. Click the button “Link with Qt…”. Your Qt installation path should be: _$HOMEBREW_PREFIX/opt/qt@5_
-5. Hit “Apply” before jumping to the next page.
-6. Open the “Kits” tab.
-7.Manually add new kit. You may name it initially, like Qt 5.15.13
-8. For your newly created kit, you need to select C/C++ Compiler Apple Clang (arm64); Qt version — one that you’ve set previously; and CMake tool from the brew: “Cmake via brew”; CMake generator: “Ninja”.
+4. Select the “Kits” tab.
+5. Open “Qt Versions”. Click the button “Link with Qt…”. Your Qt installation path should be: _$HOMEBREW_PREFIX/opt/qt@5_
+6. Hit “Apply” before jumping to the next page.
+7. Open the “Kits” tab.
+8. Manually add new kit. You may name it initially, like Qt 5.15.13
+9. For your newly created kit, you need to select C/C++ Compiler Apple Clang (arm64); Qt version — one that you’ve set previously; and CMake tool from the brew: “Cmake via brew”; CMake generator: “Ninja”.
