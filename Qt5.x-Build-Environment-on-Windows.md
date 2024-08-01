@@ -83,6 +83,20 @@ nmake
 
 The artifacts for the build will be found in _C:\Qt\Qt-5.15.14\qtbase_ **lib**, **bin** and **include** directories.
 
+# Configure Qt Creator
+
+All required software components should now be installed. It's time to collect everything into the build Kit.
+
+1. Run QtCreator (typically, it is in C:\Qt\qtcreator-14.0.0).
+2. Open Preferences.
+3. Select the “CMake” tab. Manually add a new entry in "Tools".
+4. Select the “Kits” tab.
+5. Open “Qt Versions”. Click the button “Link with Qt…”. Your Qt installation path should be: _C:\Qt_
+6. Hit “Apply” before jumping to the next page.
+7. Open the “Kits” tab.
+8. Manually add new kit. You may name it initially, like Qt 5.15.14 (C:\Qt\Qt-5.15.14\qtbase\bin\qmake.exe)
+9. For your newly created kit, you need to select C/C++ Compiler Apple Clang (arm64); Qt version — one that you’ve set previously; and CMake tool from the brew: “Cmake via brew”; CMake generator: “Ninja”.
+
 # Qt 5.15 Documentation
 
 Online documentation for Qt 5.15 on Windows can be found at [Qt Windows](https://doc.qt.io/qt-5/windows.html).
