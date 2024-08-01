@@ -96,7 +96,6 @@ All required software components should now be installed. It's time to collect e
 6. Hit “Apply” before jumping to the next page.
 7. Open the “Kits” tab.
 8. Manually add new Qt5x kit. You may name it initially, like Qt 5.15.14 (_C:\Qt\Qt-5.15.14\qtbase\bin\qmake.exe_).
-9. For your newly created kit, you need to select C/C++ Compiler Apple Clang (arm64); Qt version — one that you’ve set previously; and CMake tool from the brew: “Cmake via brew”; CMake generator: “Ninja”.
 
 # Qt 5.15 Documentation
 
