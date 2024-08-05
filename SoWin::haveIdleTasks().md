@@ -14,7 +14,7 @@ Also added the following to **SoGui.h.in** for shared, common source in [sogui](
 
 #ifdef __COIN_SOWIN__
 public:
-  static int haveIdelTasks(void);
+  static int haveIdleTasks(void);
   static void doIdleTasks(void);
 #endif // __COIN_SOWIN__
 
