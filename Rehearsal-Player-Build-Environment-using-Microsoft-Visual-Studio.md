@@ -26,19 +26,19 @@ This page discusses how to build the Magic Lantern Rehearsal Player for Microsof
 
 This section identifies dependencies for building the Magic Lantern Rehearsal Player. 
 
-  1. **Microsoft Visual Studio 2010** is installed with _Service Pack 1_ applied. 
-  2. Version 3.1.3 of **Coin 3D** is built and installed. The patches from Wizzer Works must be applied. 
+  1. **Microsoft Visual Studio 2017** is installed. 
+  2. Version 4.0.0 of **Coin 3D** is built and installed. The patches from Wizzer Works must be applied. 
     * Instructions assume that the installation directory is _M:\Coin3D_. 
     * Coin3D is an implementation of the SGI Inventor framework. It is required by the Magic Lantern Rehearsal Player. Note that the Rehearsal Player will be bound to the GNU General Public License if built with Coin3D. Alternative options are currently being investigated. 
-    * The most recent version can be found at http://www.coin3d.org/lib/downloads. 
-    * To build the source, use _Coin-3.1.3\build\msvc8\coin3.sln_. 
-  3. Version 1.5.0 of **SoWin** is built and installed. The patches from Wizzer Works must be applied. 
+    * The most recent version can be found at [Coin 4.0.0 Build Instructions for Windows](https://github.com/magic-lantern-studio/coin/wiki/Coin-4.0.0-Build-Instructions-for-Windows). 
+    * To build the source, use cmake. 
+  3. Version 1.6.0 of **SoWin** is built and installed. The patches from Wizzer Works must be applied. 
     * Instructions assume that the installation directory is _M:\Coin3D_. 
-    * The most recent version can be found at http://www.coin3d.org/lib/downloads. 
-    * To build the source, use _SoWin-1.5.0\build\msvc8\sowin1.dsw_. 
+    * The most recent version can be found at [SoWin 1.6.1 Build Environment](https://github.com/magic-lantern-studio/sowin/wiki/SoWin-1.6.1-Build-Environment). 
+    * To build the source, use cmake. 
   4. Version 1.7.0 of **simage** is built and installed. 
     * Instructions assume that the installation directory is _M:\Coin3D_. 
-    * The most recent version can be found at http://www.coin3d.org/lib/downloads. 
+    * The most recent version can be found at [simage 1.8.x Build Instructions for Wndows](https://github.com/magic-lantern-studio/simage/wiki/simage-1.8.x-Build-Instructions-for-Windows). 
     * To build the source, use _simage-1.7.0\build\msvc8\simage1.sln'._
   5. Version 3.15.0 of **FreeImage**
     * Instructions assume that the installation directory is _M:\FreeImage_. 
@@ -98,7 +98,7 @@ Make sure the following paths are part of the **PATH** environment variable.
 
 ## Details
 
-To build the Magic Lantern components using Microsoft Visual Studio 2010, use the following instructions. 
+To build the Magic Lantern components using Microsoft Visual Studio 2017, use the following instructions. 
 
 * * *
 
