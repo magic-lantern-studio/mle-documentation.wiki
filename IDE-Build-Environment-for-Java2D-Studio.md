@@ -42,7 +42,7 @@ This section identifies dependencies for building the Magic Lantern IDE.
 ## Windows Host Development Dependencies
 If Microsoft Windows is being used to develop the Magic Lantern Java2D Studio toolchain, then the following dependencies are requried:
 
-1. **Microsoft Visual Studio 2010** is installed with *Service Pack 1* applied. Note that **Microsoft Visual Studio C++ v6.0** and **Microsoft Visual Studio C++ 2005** are no longer being supported.
+1. **Microsoft Visual Studio 2017** is installed. Note that **Microsoft Visual Studio C++ v6.0**, **Microsoft Visual Studio C++ 2005** and **Microsoft Visual Studio 2010** are no longer being supported.
 
 ## Linux Host Development Dependencies
 If Ubuntu Linux is being used to develop the Magic Lantern Java2D Studio toolchain, then the following dependencies are required:
