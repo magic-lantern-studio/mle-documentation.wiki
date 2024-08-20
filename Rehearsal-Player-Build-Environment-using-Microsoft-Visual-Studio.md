@@ -28,11 +28,12 @@ This section identifies dependencies for building the Magic Lantern Rehearsal Pl
 
   1. **Microsoft Visual Studio 2017** is installed. 
   2. Version 4.0.0 of **Coin 3D** is built and installed. The patches from Wizzer Works must be applied.
- 
-    * Instructions assume that the installation directory is _M:\Coin3D_. 
-    * Coin3D is an implementation of the SGI Inventor framework. It is required by the Magic Lantern Rehearsal Player. Note that the Rehearsal Player will be bound to the GNU General Public License if built with Coin3D. Alternative options are currently being investigated. 
-    * The most recent version can be found at [Coin 4.0.0 Build Instructions for Windows](https://github.com/magic-lantern-studio/coin/wiki/Coin-4.0.0-Build-Instructions-for-Windows). 
-    * To build the source, use cmake. 
+
+* Instructions assume that the installation directory is _M:\Coin3D_.
+* Coin3D is an implementation of the SGI Inventor framework. It is required by the Magic Lantern Rehearsal Player. Note that the Rehearsal Player will be bound to the GNU General Public License if built with Coin3D. Alternative options are currently being investigated.
+* The most recent version can be found at [Coin 4.0.0 Build Instructions for Windows](https://github.com/magic-lantern-studio/coin/wiki/Coin-4.0.0-Build-Instructions-for-Windows).
+* To build the source, use cmake. 
+
   3. Version 1.6.0 of **SoWin** is built and installed. The patches from Wizzer Works must be applied. 
     * Instructions assume that the installation directory is _M:\Coin3D_. 
     * The most recent version can be found at [SoWin 1.6.1 Build Environment](https://github.com/magic-lantern-studio/sowin/wiki/SoWin-1.6.1-Build-Environment). 
