@@ -132,7 +132,8 @@ These libraries are required by the Digital Workprint Reader below.
 
 The following Visual Studio solution will build the Core util libraries for the Magic Lantern Studio tools. 
   
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Core\util\win32\build\msvc10\mleutil.sln"_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Core\util\win32\build\msvc15\mleutil.sln"_
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Core\util\win32\build\msvc10\mleutil.sln"_ (**Deprecated**)
   * Visual Studio 2005 Solution: _"$MLE_HOME\Core\util\win32\build\msvc8\mleutil.sln"_ (**Deprecated**)
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\Core\util\win32\build\msvc6\MleUtil.dsw"_ (**Obsolete**) 
 
@@ -157,7 +158,8 @@ These libraries are required by the Digital Workprint Reader below.
 
 The following Visual Studio solution will build the Core math libraries for the Magic Lantern Studio tools. 
 
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Core\math\win32\build\msvc10\mlmath.sln"_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Core\math\win32\build\msvc15\mlmath.sln"_
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Core\math\win32\build\msvc10\mlmath.sln"_ (**Deprecated**)
   * Visual Studio 2005 Solution: _"$MLE_HOME\Core\math\win32\build\msvc8\mlmath.sln"_ (**Deprecated**)
   * Visual Studio v6.0 Workspace: _"$MLE_HOME\Core\math\win32\build\msvc6\mlmath.dsw"_ (**Obsolete**) 
 
@@ -184,7 +186,8 @@ This section describes how to build the native, DWP Reader component used by the
 
 The following Visual Studio solution will build the DWP Reader.
 
-  * Visual Studio 2010 Solution: "_$MLE_HOME\Studio\plugins\com.wizzer.mle.studio.dwp\src\win32\build\msvc10\JavaDWP.sln_"
+  * Visual Studio 2017 Solution: "_$MLE_HOME\Studio\plugins\com.wizzer.mle.studio.dwp\src\win32\build\msvc15\JavaDWP.sln_"
+  * Visual Studio 2010 Solution: "_$MLE_HOME\Studio\plugins\com.wizzer.mle.studio.dwp\src\win32\build\msvc10\JavaDWP.sln_" (**Deprecated**)
   * Visual Studio 2005 Solution: "_$MLE_HOME\Studio\plugins\com.wizzer.mle.studio.dwp\src\win32\build\msvc8\JavaDWP.sln_" (**Deprecated**) 
   * Visual Studio v6.0 Workspace: "_$MLE_HOME\Studio\plugins\com.wizzer.mle.studio.dwp\src\win32\build\msvc6\JavaDWP.dsw_" (**Obsolete**) 
 
