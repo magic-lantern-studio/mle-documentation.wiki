@@ -106,9 +106,10 @@ To build the Magic Lantern components using Microsoft Visual Studio 2017, use th
 
 These instructions build the Core util libraries for the Magic Lantern Studio tools. 
 
-  * Visual Studio 2010 Solution&nbsp;: _"$MLE_HOME\Core\util\win32\build\msvc10\mleutil.sln"_
-  * Visual Studio 2005 Solution&nbsp;: _"$MLE_HOME\Core\util\win32\build\msvc8\mleutil.sln"_ (**DEPRECATED**)
-  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Core\util\win32\build\msvc6\MleUtil.dsw"_ (**OBSOLETE**) 
+  * Visual Studio 2017 Solution&nbsp;: _"$MLE_HOME\Core\util\win32\build\msvc15\mleutil.sln"_
+  * Visual Studio 2010 Solution&nbsp;: _"$MLE_HOME\Core\util\win32\build\msvc10\mleutil.sln"_ (**Deprecated**)
+  * Visual Studio 2005 Solution&nbsp;: _"$MLE_HOME\Core\util\win32\build\msvc8\mleutil.sln"_ (**Deprecated**)
+  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Core\util\win32\build\msvc6\MleUtil.dsw"_ (**Obsolete**) 
 
   
 The library components that are built include 
@@ -124,9 +125,10 @@ _**utild.lib**_ | _"$MLE_HOME\lib\tools"_ | Magic Lantern Studio (Debug)
 
 These instructions build the Core math libraries for the Magic Lantern Lantern Rehearsal Player. 
 
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Core\math\win32\build\msvc10\mlmath.sln"_
-  * Visual Studio 2005 Solution: _"$MLE_HOME\Core\math\win32\build\msvc8\mlmath.sln"_ (**DEPRECATED**)
-  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Core\math\win32\build\msvc6\mlmath.dsw"_ (**OBSOLETE**) 
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Core\math\win32\build\msvc15\mlmath.sln"_
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Core\math\win32\build\msvc10\mlmath.sln"_ (**Deprecated**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\Core\math\win32\build\msvc8\mlmath.sln"_ (**Deprecated**)
+  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Core\math\win32\build\msvc6\mlmath.dsw"_ (**Obsolete**) 
 
   
 The library components that are built for the Magic Lantern Rehearsal Player include 
@@ -144,9 +146,10 @@ _**mlmathd.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Studio (Floating
 
 These instructions build the Digital Workprint libraries for the Magic Lantern Rehearsal Player. 
 
-  * Visual Studio 2010 Solution: _"$MLE_HOME\DigitalWorkprint\lib\win32\build\msvc10\DWPAccess.sln"_
-  * Visual Studio 2005 Solution: _"$MLE_HOME\DigitalWorkprint\lib\win32\build\msvc8\DWPAccess.sln"_ (**DEPRECATED**)
-  * Visual Studio v6.0 Workspace: _"$MLE_HOME\DigitalWorkprint\lib\win32\build\msvc6\DWPAccess.dsw"_ (**OBSOLETE**) 
+  * Visual Studio 2017 Solution: _"$MLE_HOME\DigitalWorkprint\lib\win32\build\msvc15\DWPAccess.sln"_
+  * Visual Studio 2010 Solution: _"$MLE_HOME\DigitalWorkprint\lib\win32\build\msvc10\DWPAccess.sln"_ (**Deprecated**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\DigitalWorkprint\lib\win32\build\msvc8\DWPAccess.sln"_ (**Deprecated**)
+  * Visual Studio v6.0 Workspace: _"$MLE_HOME\DigitalWorkprint\lib\win32\build\msvc6\DWPAccess.dsw"_ (**Obsolete**) 
 
   
 The library components that are built for the Magic Lantern Rehearsal Player include 
@@ -165,9 +168,10 @@ _**DWPd.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | DWP SDK library, Magic Lantern St
 
 These instructions build the Magic Lantern SDK Runtime Engine libraries for the Rehearsal Player. 
 
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Core\mlert\win32\build\msvc10\MleRT.sln"_
-  * Visual Studio 2005 Solution: _"$MLE_HOME\Core\mlert\win32\build\msvc8\MleRT.sln"_ (**DEPRECATED**)
-  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Core\mlert\win32\build\msvc6\MleRT.dsw"_ (**OBSOLETE**) 
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Core\mlert\win32\build\msvc15\MleRT.sln"_
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Core\mlert\win32\build\msvc10\MleRT.sln"_ (**Deprecated**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\Core\mlert\win32\build\msvc8\MleRT.sln"_ (**Deprecated**)
+  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Core\mlert\win32\build\msvc6\MleRT.dsw"_ (**Obsolete**) 
 
   
 The library components that are built for the Rehearsal Player include 
@@ -185,9 +189,10 @@ _**mlertd.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Magic Lantern Runtime Engine (D
 
 These instructions build the Magic Lantern Studio Authoring Toolkit for the Inventor platform. 
 
-  * Visual Studio 2010 Solution: _"$MLE_HOME\ATK\win32\build\msvc10\ATK.sln"_
-  * Visual Studio 2005 Solution: _"$MLE_HOME\ATK\win32\build\msvc8\ATK.sln"_ (**DEPRECATED**)
-  * Visual Studio v6.0 Workspace: _"$MLE_HOME\ATK\win32\build\msvc6\ATK.dsw"_ (**OBSOLETE**) 
+  * Visual Studio 2017 Solution: _"$MLE_HOME\ATK\win32\build\msvc15\ATK.sln"_
+  * Visual Studio 2010 Solution: _"$MLE_HOME\ATK\win32\build\msvc10\ATK.sln"_ (**Deprecated**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\ATK\win32\build\msvc8\ATK.sln"_ (**Deprecated**)
+  * Visual Studio v6.0 Workspace: _"$MLE_HOME\ATK\win32\build\msvc6\ATK.dsw"_ (**Obsolete**) 
 
   
 The library components that are built include 
@@ -258,12 +263,14 @@ OR
 
 These instructions build the Magic Lantern Roles for the Inventor (Rehearsal) platform. 
 
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\roles\inventor\build\msvc10\inventor.sln"_
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\roles\win32\build\msvc10\MleRoles.sln"_
-  * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\roles\inventor\build\msvc8\inventor.sln"_ (**DEPRECATED**)
-  * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\roles\win32\build\msvc8\MleRoles.sln"_ (**DEPRECATED**)
-  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\roles\inventor\build\msvc6\inventor.dsw"_ (**OBSOLETE**) 
-  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\roles\win32\build\msvc6\MleRoles.dsw"_ (**OBSOLETE**) 
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\roles\inventor\build\msvc15\inventor.sln"_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\roles\win32\build\msvc15\MleRoles.sln"_
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\roles\inventor\build\msvc10\inventor.sln"_ (**Deprecated**)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\roles\win32\build\msvc10\MleRoles.sln"_ (**Deprecated**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\roles\inventor\build\msvc8\inventor.sln"_ (**Deprecated**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\roles\win32\build\msvc8\MleRoles.sln"_ (**Deprecated**)
+  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\roles\inventor\build\msvc6\inventor.dsw"_ (**Obsolete**) 
+  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\roles\win32\build\msvc6\MleRoles.dsw"_ (**Obsolete**) 
 
   
 The roles that are built for the Magic Lantern Rehearsal Player include 
@@ -291,9 +298,10 @@ _**Mle3dRoled.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Role for 3-dimensional rend
 
 These instructions build the Magic Lantern Sets for the Inventor (Rehearsal) platform. 
 
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\sets\win32\build\msvc10\MleSets.sln"_
-  * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\sets\win32\build\msvc8\MleSets.sln"_ (**DEPRECATED**)
-  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\sets\win32\build\msvc6\MleSets.dsw"_ (**OBSOLETE**) 
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\sets\win32\build\msvc15\MleSets.sln"_
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\sets\win32\build\msvc10\MleSets.sln"_ (**Deprecated**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\sets\win32\build\msvc8\MleSets.sln"_ (**Deprecated**)
+  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\sets\win32\build\msvc6\MleSets.dsw"_ (**Obsolete**) 
 
   
 The sets that are built for the Magic Lantern Rehearsal Player include 
@@ -317,9 +325,10 @@ _**Mle3dSetd.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Set for 3-dimensional render
 
 These instructions build the Magic Lantern Behavior Packages for the Rehearsal Player platform. 
 
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\packages\win32\build\msvc10\MlePackages.sln"_
-  * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\packages\win32\build\msvc8\MlePackages.sln"_ (**DEPRECATED**)
-  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\packages\win32\build\msvc6\MlePackages.dsw"_ (**OBSOLETE**) 
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\packages\win32\build\msvc15\MlePackages.sln"_
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\packages\win32\build\msvc10\MlePackages.sln"_ (**Deprecated**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\packages\win32\build\msvc8\MlePackages.sln"_ (**Deprecated**)
+  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\packages\win32\build\msvc6\MlePackages.dsw"_ (**Obsolete**) 
 
   
 The library components that are built include 
@@ -337,9 +346,10 @@ _**fpkgsd.lib**_ | _"$MLE_HOME\lib\runtime\cdecl"_ | Magic Lantern Studio SDK (F
 
 These instructions build the Magic Lantern Actors for the Inventor (Rehearsal) platform. 
 
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\actors\rehearsal\build\msvc10\MleActors.sln"_
-  * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\actors\rehearsal\build\msvc8\MleActors.sln"_ (**DEPRECATED**)
-  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\actors\rehearsal\build\msvc6\MleActors.dsw"_ (**OBSOLETE**) 
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\actors\rehearsal\build\msvc15\MleActors.sln"_
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\actors\rehearsal\build\msvc10\MleActors.sln"_ (**Deprecated**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\actors\rehearsal\build\msvc8\MleActors.sln"_ (**Deprecated**)
+  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\actors\rehearsal\build\msvc6\MleActors.dsw"_ (**Obsolete**) 
 
   
 The actors that are built for the Magic Lantern Rehearsal Player include 
@@ -365,9 +375,10 @@ _**Mle2dImageActord.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Image Actor (Debug DL
 
 These instructions build the Magic Lantern Media References for the Inventor (Rehearsal) platform. 
 
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\mediaref\rehearsal\build\msvc10\MleMediaRefs.sln"_
-  * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\mediaref\rehearsal\build\msvc8\MleMediaRefs.sln"_ (**DEPRECATED**)
-  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\mediaref\rehearsal\build\msvc6\MleMediaRefs.dsw"_ (**OBSOLETE**) 
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\mediaref\rehearsal\build\msvc15\MleMediaRefs.sln"_
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\mediaref\rehearsal\build\msvc10\MleMediaRefs.sln"_ (**Deprecated**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\mediaref\rehearsal\build\msvc8\MleMediaRefs.sln"_ (**Deprecated**)
+  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\mediaref\rehearsal\build\msvc6\MleMediaRefs.dsw"_ (**Obsolete**) 
 
   
 The media references that are built for the Magic Lantern Rehearsal Player include 
@@ -398,9 +409,10 @@ _**Mle3dTextureMapMediaRefd.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | 3D Texture Ma
 
 These instructions build the Magic Lantern Stages for the Inventor (Rehearsal) platforms. 
 
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\stages\rehearsal\build\msvc10\MleStages.sln"_
-  * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\stages\rehearsal\build\msvc8\MleStages.sln"_ (**DEPRECATED**)
-  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\stages\rehearsal\build\msvc6\MleStages.dsw"_ (**OBSOLETE**)
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\stages\rehearsal\build\msvc15\MleStages.sln"_
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\stages\rehearsal\build\msvc10\MleStages.sln"_ (**Deprecated**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\stages\rehearsal\build\msvc8\MleStages.sln"_ (**Deprecated**)
+  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\stages\rehearsal\build\msvc6\MleStages.dsw"_ (**Obsolete**)
 
   
 The stages that are built for the Magic Lantern Rehearsal Player include 
@@ -418,9 +430,10 @@ _**MleIvStaged.lib**_ | _"$MLE_HOME\lib\rehearsal"_ | Inventor Stage (Debug DLL 
 
 These instructions are used to build the Magic Lantern Rehearsal Player. 
 
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Players\rehearsal\build\msvc10\MlePlayers.sln_
-  * Visual Studio 2005 Solution: _"$MLE_HOME\Players\rehearsal\build\msvc8\MlePlayers.sln_ (**DEPRECATED**)
-  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Players\rehearsal\build\msvc6\MlePlayers.dsw_ (**OBSOLETE**) 
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Players\rehearsal\build\msvc15\MlePlayers.sln_
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Players\rehearsal\build\msvc10\MlePlayers.sln_ (**Deprecated**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\Players\rehearsal\build\msvc8\MlePlayers.sln_ (**Deprecated**)
+  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Players\rehearsal\build\msvc6\MlePlayers.dsw_ (**Obsolete**) 
 
   
 The executable components that are built for the Magic Lantern SDK include 
@@ -438,8 +451,9 @@ Note: Make sure that _$MLE_HOME\bin\rehearsal_ is in your environment **PATH**.
 
 These instructions are used to build the Rehearsal Player as an ActiveX control. 
 
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Players\win32\src\msvc10\RehearsalPlayer.sln_
-  * Visual Studio 2005 Solution: _"$MLE_HOME\Players\win32\src\msvc8\RehearsalPlayer.sln_ (**DEPRECATED**)
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Players\win32\src\msvc15\RehearsalPlayer.sln_
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Players\win32\src\msvc10\RehearsalPlayer.sln_ (**Deprecated**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\Players\win32\src\msvc8\RehearsalPlayer.sln_ (**Deprecated**)
 
 When the ActiveX control is successfully built, the component will be registered with the Windows Registry. 
 
