@@ -61,7 +61,7 @@ The Rehearsal Player has the following dependencies:
   2. SoWin library, version 1.5.0. You can download the library from [SoWin](https://github.com/magic-lantern-studio/sowin). 
   3. simage library, version 1.8.0. You can download the library from [simage](https://github.com/magic-lantern-studio/simage). 
   4. FreeImage, version 3.18.0. You can download the library from [FreeImage](http://freeimage.sourceforge.net/) or build it from the Magic Lantern project, [freeimage](https://github.com/magic-lantern-studio/freeimage). 
-  5. Microsoft Visual Studio 2010. Note that project workspaces are available for Microsoft Visual Studio 2005 and Visual Studio 6; however, Wizzer Works will no longer support the VC6 tool chain and support for VS 2005 is limited. 
+  5. Microsoft Visual Studio 2017. Note that project workspaces are available for Microsoft Visual Studio 2010, Microsoft Visual Studio 2005 and Visual Studio 6; however, Wizzer Works will no longer support the VC6 tool chain and support for VS 2010 and VS 2005 is deprecated.
 
 ##### **Build Instructions**
 
@@ -125,8 +125,7 @@ TBD
 
 It is possible to use multiple build environments in parallel (i.e. Linux autoconf build env and Linux Qt Studio build env). To do this, setup separate MLE_HOME directories and switch between them using a shell function.
 
-> :information_source: **Note**
->
+>[!Note]
 > These environment variables need to also be configured in the respective IDEs (e.g. Eclipse, Qt Studio)
 
 ### Linux autoconf Environment
