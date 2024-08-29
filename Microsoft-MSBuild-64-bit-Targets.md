@@ -26,7 +26,7 @@ This page describes how to use the Microsoft build tool, **msbuild**.
 Use the following command to build Magic Lantern components:
 
 ~~~
-msbuild build.msvc15.proj /t:<target>
+msbuild build.msvc15.proj /p:Action={Clean|Build|Rebuild} /t:<target>
 ~~~
 
 where *\<target\>* is one of the supported targets listed below. For example
@@ -34,6 +34,9 @@ where *\<target\>* is one of the supported targets listed below. For example
 ~~~
 msbuild build.msvc15.proj /t:BuildSDK64
 ~~~
+
+>[!Note]
+> You can also specify the build configuration with /p:Configuration="Release;Debug" option.
 
 # Available Build Targets
 
