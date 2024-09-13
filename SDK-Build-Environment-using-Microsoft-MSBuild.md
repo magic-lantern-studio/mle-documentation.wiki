@@ -54,11 +54,12 @@ Note that this variable uses the UNIX-style path delimiter ('/').
 
 ### **_MLE_WORKPRINTS_ Environment Variable**
 
-Set the variable **MLE_WORKPRINTS** to the root directory where Magic Lantern Digital Workprints can be located. This document assumes that it is set to _//M/projects/MagicLantern_. 
+Set the variable **MLE_WORKPRINTS** to the root directory where Magic Lantern Digital Workprints can be located. This document assumes that it is set to _//M/projects/MagicLantern/include_. 
 
 The Magic Lantern Studio assumes that the Digital Workprints will be located under the _$MLE_WORKPRINTS/workprints_ directory. 
 
-Note that this variable uses a canonical path style for the drive (i.e. //M/). 
+>[!Note]
+> This variable uses a canonical path style for the drive (i.e. //M/). 
 
 ### **_MLEDEV_CORE_ Environment Variable**
 
@@ -73,7 +74,7 @@ Set the **MLEDEV_DWP** variable to the development directory where the Digital W
 Set the **MLEDEV_DPP** variable to the development directory where the Digital Playprint library source is. This value will most likely be _$MLE_HOME\DigitalPlayprint_. 
 
 ### PYTHON_HOME Environment Variable
-Set the PYTHON_HOME variable to the installation directory for Python. For these instructions, use M:\Python
+Set the **PYTHON_HOME** variable to the installation directory for Python. For these instructions, use _M:\Python_.
 
 ### **_COINDIR_ Environment Variable**
 
