@@ -37,7 +37,7 @@ These instructions assume the following
 
   * The dependencies above are installed under a Windows drive labeled _"M"_ (e.g. M:). You can use the Microsoft Command, **subst**, to point "M:" to a file directory that will be the root of the Magic Lantern build environment. For example, _"subst M: F:/"_ will cause M: to reference the F drive. Or, _"subst M: C:\Users\msm"_ will cause M: to reference the "Users\msm" directory on the C drive.
   * The Magic Lantern software has been downloaded into the _"M:\projects\MagicLantern"_ directory and the **MLE_HOME** environment variable is set to _"M:\projects\MagicLantern"_. 
-  * You already know how to use Microsoft Visual Studio 2010 (Microsoft Visual Studio C++ v6.0 and 2005 are not longer supported).
+  * You already know how to use Microsoft Visual Studio 2017 (Microsoft Visual Studio C++ v6.0, 2005 and 2010 are no longer supported).
   * You already know how to use _git_ for downloading and managing the source code repositories. 
 
 ## Environment Variables
@@ -72,9 +72,8 @@ Set the **MLEDEV_DWP** variable to the development directory where the Digital W
 
 Set the **MLEDEV_DPP** variable to the development directory where the Digital Playprint library source is. This value will most likely be _$MLE_HOME\DigitalPlayprint_. 
 
-### **_TCL_HOME_ Environment Variable**
-
-Set the **TCL_HOME** variable to the installation directory for _ActiveTcl_. For these instructions, use _M:\Tcl_. 
+### PYTHON_HOME Environment Variable
+Set the PYTHON_HOME variable to the installation directory for Python. For these instructions, use M:\Python
 
 ### **_COINDIR_ Environment Variable**
 
@@ -97,8 +96,7 @@ Make sure the following paths are part of the **PATH** environment variable.
   * _M:\projects\MagicLantern\bin_
   * _M:\projects\MagicLantern\bin\rehearsal_
   * _M:\Coin3d\bin_
-  * _M:\Perl\bin_
-  * _M:\Tcl\bin_
+  * _M:\Python\bin_
 
 ## Details
 
