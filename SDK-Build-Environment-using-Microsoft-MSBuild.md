@@ -20,7 +20,7 @@ This section identifies dependencies for building the Magic Lantern SDK.
     * Instructions assume that the installation directory is _M:\Tcl_. 
     * Tcl is required by the mastering process to create a Digital Playprint. 
     * The most recent version can be found at http://www.activestate.com/activetcl/downloads . 
-  3. **Microsoft Visual Studio 2010** is installed with _Service Pack 1_ applied. Note that **Microsoft Visual Studio C++ v6.0** and **Microsoft Visual Studio C++ 2005** are no longer being supported. 
+  3. **Microsoft Visual Studio 2017** is installed. Note that **Microsoft Visual Studio C++ v6.0**, **Microsoft Visual Studio C++ 2005** and **Microsoft Visual Studio C++ 2010** are no longer being supported. 
   4. Version 2.4.4 of **Coin 3D** is built and installed. 
     * Instructions assume that the installation directory is _M:\Coin3D_. 
     * Coin3D is an implementation of the SGI Inventor framework. It is required by the Magic Lantern Rehearsal Player. Note that the Rehearsal Player will be bound to the GNU General Public License if built with Coin3D. Alternative options are currently being investigated. 
@@ -147,8 +147,8 @@ To build the SDK for a 32-bit platform, do the following:
 
 1. Run the Visual Studio Command Prompt (x86 Native Tools Command Prompt for VS 2017) tool.
 2. In the command window, cd *%MLE_HOME%\build\win32* directory.
-3. Run "***msbuild build.msvc10.proj /t:BuildSDK32***"
-4. Run "***msbuild build.msvc10.proj /t:BuildRehearsal32***"
+3. Run "***msbuild build.msvc15.proj /t:BuildSDK32***"
+4. Run "***msbuild build.msvc15.proj /t:BuildRehearsal32***"
 
 See [[Microsoft MSBuild 32-bit Targets]] for more information concerning available build targets.
 
@@ -157,7 +157,7 @@ To build the SDK for a 64-bit platform, do the following:
 
 1. Run the Visual Studio Command Prompt (x64 Native Tools Command Prompt for VS 2017) tool.
 2. In the command window, cd *%MLE_HOME%\build\win32* directory.
-3. Run "***msbuild build.msvc10.proj /t:BuildSDK64***"
-4. Run "***msbuild build.msvc10.proj /t:BuildRehearsal64***"
+3. Run "***msbuild build.msvc15.proj /t:BuildSDK64***"
+4. Run "***msbuild build.msvc15.proj /t:BuildRehearsal64***"
 
 See [[Microsoft MSBuild 64-bit Targets]] for more information concerning available build targets.
