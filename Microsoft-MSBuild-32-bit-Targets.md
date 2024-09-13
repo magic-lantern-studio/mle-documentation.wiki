@@ -1,4 +1,4 @@
-This page describes how to use the Microsoft build tool, msbuild. Use the following:
+This page describes how to use the Microsoft build tool, _**msbuild**_. Use the following:
 
 ~~~
 msbuild build.msvc10.proj /t:<target>
