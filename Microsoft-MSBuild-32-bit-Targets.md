@@ -1,13 +1,13 @@
 This page describes how to use the Microsoft build tool, _**msbuild**_. Use the following:
 
 ~~~
-msbuild build.msvc10.proj /t:<target>
+msbuild build.msvc15.proj /t:<target>
 ~~~
 
 where \<target\> is one of the supported targets listed below. For example
 
 ~~~
-msbuild build.msvc10.proj /t:BuildSDK32
+msbuild build.msvc15.proj /t:BuildSDK32
 ~~~
 
 ## Available Targets
