@@ -15,6 +15,7 @@ where \<target\> is a build target listed below.
 
 * [Build Environment](#build-environment)
 * [Available Build Targets](#available-build-targets)
+    * [SDK Components](#sdk-components)
     * [Studio Components](#studio-components)
     * [Mastering Components](#mastering-components)
     * [Rehearsal Components](#rehearsal-components)
