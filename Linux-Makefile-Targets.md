@@ -34,6 +34,7 @@ where \<target\> is a build target listed below.
   * [libmlloader Library](#libmlloader-library)
 * Build Studio Source Code
   * [property Headers](#property-headers)
+  * [Role Libraries](#role-libraries)
 
 # Build Environment
 
