@@ -15,7 +15,11 @@ where \<target\> is a build target listed below.
 
 * [Build Environment](#build-environment)
 * [Available Build Targets](#available-build-targets)
+    * [Studio Components](#studio-components)
     * [Mastering Components](#mastering-components)
+    * [Rehearsal Components](#rehearsal-components)
+    * [Runtime Components](#runtime-components)
+    * [Inventor Components](#inventor-components)
 * Build SDK Source Code
   * [libmlutil Library](#libmlutil-library)
   * [libmlmath Library](#libmlmath-library)
