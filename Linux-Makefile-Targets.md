@@ -8,7 +8,7 @@ make -f Makefile <target>
 
 where \<target\> is a build target listed below.
 
-> :information_source: **Note**:
+>[!Note]
 > These targets are being used on the Ubuntu 22.04 LTS 64-bit platform.
 
 # Table of Contents
