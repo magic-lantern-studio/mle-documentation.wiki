@@ -31,6 +31,7 @@ where \<target\> is a build target listed below.
   * [gendpp Application](#gendpp-application)
   * [genmakefile Application](#genmakefile-application)
   * [libmlert Library](#libmlert-library)
+  * [libmlloader Library](#libmlloader-library)
   * [property Headers](#property-headers)
 
 # Build Environment
@@ -242,7 +243,7 @@ This library provides the runtime engine for the Magic Lantern titles and tools.
 
 Target | Components | Location | Description
 -- | -- | -- | --
-**libmlert_rehearsal_stage** |   |   | Generate Makefiles for libmlert libraries used for Rehearsal targets.
+**libmlert_rehearsal_stage** |   |   | Generate Makefiles for libmlert libraries used for Rehearsal targets
 **libmlert_rehearsal** |   |   | Build all the libmlert Rehearsal components for the 64-bit platform
 **libmlert_rehearsal_clean** |   |   | Clean up all the libmlert Rehearsal component build artifacts
 **libmlert_rehearsal_install** |   |   | Install all the libmlert Rehearsal components for the 64-bit platform
@@ -267,6 +268,26 @@ Target | Components | Location | Description
 **libmlert_clean** |   |   | Clean up all the libmlert component build artifacts
 **libmlert_install** |   |   | Install all the libmlert target components for the 64-bit platform
 **libmlert_uninstall** |   |   | Uninstall all the libmlert target components for the 64-bit platform
+
+## libmloaders Library
+
+This target is used to install the Magic Lantern loader libraries.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**libmlloaders_rehearsal_stage** |   |   | Generate Makefiles for libmlloaders libraries used for Rehearsal target
+**libmlloaders_rehearsal** |   |   | Build the libmlloader Rehearsal library for the 64-bit platform
+**libmlloaders_rehearsal_clean** |   |   | Clean up all the libmlloader component build artifacts for Rehearsal target
+**libmlloaders_rehearsal_clobber** |   |   | Clean up all the libmlloader component build artifacts for Rehearsal target including the auto-generated Makefiles
+**libmlloaders_rehearsal_install** |   |  | Install the libmlloader Rehearsal libraries for the 64-bit platform
+  | libmlloader.so | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | libmlloader.a | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio static library (Debug)
+**libmlloaders_rehearsal_uninstall** |   |   | Uninstall all the libmlloader Rehearsal components for the 64-bit platform
+**libmlloaders** |   |   | Build all the libmlloader components for the 64-bit platform
+**libmlloaders_clean** |   |   | Clean up all the libmlloader component build artifacts
+**libmlloaders_clobber** |   |   | Clean up all the libmlloader component build artifacts and remove auto-generated Makefiles
+**libmlloaders_install** |   |   | Install all the loaders for the 64-bit platform
+**libmlloaders_uninstall** |   |   | Uninstall all the loader components for the 64-bit platform
 
 ## property Headers
 
