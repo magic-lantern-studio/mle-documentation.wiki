@@ -48,6 +48,33 @@ Please see [SDK Build Environment for Linux Platform](https://github.com/magic-l
 
 This section documents the Magic Lantern build targets for the Linux platform.
 
+## SDK Components
+
+This target is used to build all of the Magic Lantern SDK components and applications.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**sdk** |   |   | Build all the SDK components for the 64-bit platform
+**sdk_clean** |   |   | Clean up all the SDK component build artifacts
+**sdk_clobber** |   |   | Clean up all the SDK component build artifacts and remove auto-generated Makefiles
+**sdk_install** |   |   | Install all the SDK components for the 64-bit platform
+**sdk_uninstall** |   |   | Uninstall all the SDK components for the 64-bit platform
+**sdk_rehearsal** |   |   | Build all the SDK Rehearsal components for the 64-bit platform
+**sdk_rehearsal_clean** |   |   | Clean up all the SDK Rehearsal component build artifacts
+**sdk_rehearsal_clobber** |   |   | Clean up all the SDK Rehearsal component build artifacts and remove auto-generated Makefiles
+**sdk_rehearsal_install** |   |   | Install all the SDK Rehearsal components for the 64-bit platform
+**sdk_rehearsal_uninstall** |   |   | Uninstall all the SDK Rehearsal components for the 64-bit platform
+**sdk_runtime** |   |   | Build all the SDK Runtime components for the 64-bit platform
+**sdk_runtime_clean** |   |   | Clean up all the SDK Runtime component build artifacts
+**sdk_runtime_clobber** |   |   | Clean up all the SDK Runtime component build artifacts and remove auto-generated Makefiles
+**sdk_runtime_install** |   |   | Install all the SDK Runtime components for the 64-bit platform
+**sdk_runtime_uninstall** |   |   | Uninstall all the SDK Runtime components for the 64-bit platform
+**sdk_inventor** |   |   | Build all the SDK Inventor components for the 64-bit platform
+**sdk_inventor_clean** |   |   | Clean up all the SDK Inventor component build artifacts
+**sdk_inventor_clobber** |   |   | Clean up all the SDK Inventor component build artifacts and remove auto-generated Makefiles
+**sdk_inventor_install** |   |   | Install all the SDK Inventor components for the 64-bit platform
+**sdk_inventor_uninstall** |   |   | Uninstall all the SDK Inventor components for the 64-bit platform
+
 ## Studio Components
 
 This target is used to build all of the Magic Lantern Studio components and applications.
