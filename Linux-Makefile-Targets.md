@@ -13,22 +13,29 @@ where \<target\> is a build target listed below.
 
 # Table of Contents
 
-* [Mastering Components](#mastering-components)
-* [libmlutil Library](#libmlutil-library)
-* [libmlmath Library](#libmlmath-library)
-* [libmlDWP Library](#libdwp-library)
-* [libmlDPP Library](#libdpp-library)
-* [libplayprint Library](#libplayprint-library)
-* [libDPPGen Library](#libdppgen-library)
-* [gentables Application](#gentables-application)
-* [gengroup Application](#gengroup-application)
-* [genscene Application](#genscene-application)
-* [genmedia Application](#genmedia-application)
-* [genppscript Application](#genppscript-application)
-* [gendpp Application](#gendpp-application)
-* [genmakefile Application](#genmakefile-application)
-* [libmlert Library](#libmlert-library)
-* [property Headers](#property-headers)
+* [Build Environment](#build-environment)
+* [Available Build Targets[(#available-build-targets)
+* Build SDK Source Code
+  * [libmlutil Library](#libmlutil-library)
+  * [libmlmath Library](#libmlmath-library)
+  * [libmlDWP Library](#libdwp-library)
+  * [libmlDPP Library](#libdpp-library)
+  * [Mastering Components](#mastering-components)
+  * [libplayprint Library](#libplayprint-library)
+  * [libDPPGen Library](#libdppgen-library)
+  * [gentables Application](#gentables-application)
+  * [gengroup Application](#gengroup-application)
+  * [genscene Application](#genscene-application)
+  * [genmedia Application](#genmedia-application)
+  * [genppscript Application](#genppscript-application)
+  * [gendpp Application](#gendpp-application)
+  * [genmakefile Application](#genmakefile-application)
+  * [libmlert Library](#libmlert-library)
+  * [property Headers](#property-headers)
+
+# Build Environment
+
+Please see [SDK Build Environment for Linux Platform](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform) for instructions on how to setup the Linux Build Environment used by the Makefile.
 
 # Available Build Targets
 
