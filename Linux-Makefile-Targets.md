@@ -44,6 +44,18 @@ Please see [SDK Build Environment for Linux Platform](https://github.com/magic-l
 
 This section documents the Magic Lantern build targets for the Linux platform.
 
+## Studio Components
+
+This target is used to build all of the Magic Lantern Studio components and applications.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**studio** |   |   | Build all the Studio components for the 64-bit platform
+**studio_clean** |   |   | Clean up all the Studio component build artifacts
+**studio_clobber** |   |   | Clean up all the Studio component build artifacts and remove auto-generated Makefiles
+**studio_install** |   |   | Install all the Studio components for the 64-bit platform
+**studio_uninstall** |   |   | Uninstall all the Studio components for the 64-bit platform
+
 ## Mastering Components
 
 This target is used to build all of the Magic Lantern mastering components and applications.
@@ -64,6 +76,42 @@ Target | Components | Location | Description
   | gendpp | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
   | genmakefile | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
 **master_uninstall** |   |   | Uninstall all the mastering components for the 64-bit platform
+
+## Rehearsal Components
+
+This target is used to build all of the Magic Lantern Rehearsal components and applications.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**rehearsal** |   |   | Build all the Rehearsal components for the 64-bit platform
+**rehearsal_clean** |   |   | Clean up all the Rehearsal component build artifacts
+**rehearsal_clobber** |   |   | Clean up all the Rehearsal component build artifacts and remove auto-generated Makefiles
+**rehearsal_install** |   |   | Install all the Rehearsal components for the 64-bit platform
+**rehearsal_uninstall** |   |   | Uninstall all the Rehearsal components for the 64-bit platform
+
+## Runtime Components
+
+This target is used to build all of the Magic Lantern Runtime components and applications.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**runtime** |   |   | Build all the Runtime components for the 64-bit platform
+**runtime_clean** |   |   | Clean up all the Runtime component build artifacts
+**runtime_clobber** |   |   | Clean up all the Runtime component build artifacts and remove auto-generated Makefiles
+**runtime_install** |   |   | Install all the Runtime components for the 64-bit platform
+**runtime_uninstall** |   |   | Uninstall all the Runtime components for the 64-bit platform
+
+## Inventor Components
+
+This target is used to build all of the Magic Lantern Inventor components and applications.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**inventor** |   |   | Build all the Inventor components for the 64-bit platform
+**inventor_clean** |   |   | Clean up all the Inventor component build artifacts
+**inventor_clobber** |   |   | Clean up all the Inventor component build artifacts and remove auto-generated Makefiles
+**inventor_install** |   |   | Install all the Inventor components for the 64-bit platform
+**inventor_uninstall** |   |   | Uninstall all the Inventor components for the 64-bit platform
 
 ## libmlutil Library
 
