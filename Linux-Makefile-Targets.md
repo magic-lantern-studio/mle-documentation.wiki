@@ -51,6 +51,7 @@ Target | Components | Location | Description
 **libmlutil_stage** |   |   | Generate Makefiles for libmlutil
 **libmlutil** |   |   | Build all the util components for the 64-bit platform
 **libmlutil_clean** |   |   | Clean up all the util component build artifacts
+**libmlutil_clobber** |   |   | Clean up all the util component build artifacts and remove auto-generated Makefiles
 **libmlutil_install** |   |   | Install all the util components for the 64-bit platform
   | libmlutil.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio DSO library(Debug)
   | libmlutil.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio static library (Debug)
@@ -65,6 +66,7 @@ Target | Components | Location | Description
 **libmlmath_stage** |   |   | Generate Makefiles for libmlmath
 **libmlmath** |   |   | Build all the math components for the 64-bit platform
 **libmlmlmath_clean** |   |   | Clean up all the util component build artifacts
+**libmlmlmath_clobber** |   |   | Clean up all the util component build artifacts and remove auto-generated Makefiles
 **libmlmath_install** |   |   | Install all the util components for the 64-bit platform
   | libmlmath.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio DSO library (Debug)
   | libmlmath.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio static library (Debug)
@@ -79,6 +81,7 @@ Target | Components | Location | Description
 **libDWP_stage** |   |   | Generate Makefiles for libDWP
 **libDWP** |   |   | Build all the Digital Workprint components for the 64-bit platform
 **libDWP_clean** |   |   | Clean up all the Digital Workprint component build artifacts
+**libDWP_clobber** |   |   | Clean up all the Digital Workprint component build artifacts and remove auto-generated Makefiles
 **libDWP_install** |   |   | Install all the Digital Workprint components for the 64-bit platform
   | libDWP.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio DSO library (Debug)
   | libDWP.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio static library (Debug)
@@ -93,6 +96,7 @@ Target | Components | Location | Description
 **libDPP_stage** |   |   | Generate Makefiles for libDPP
 **libDPP** |   |   | Build all the Digital Playprint components for the 64-bit platform
 **libDPP_clean** |   |   | Clean up all the Digital Playprint component build artifacts
+**libDPP_clobber** |   |   | Clean up all the Digital Playprint component build artifacts and remove auto-generated Makefiles
 **libDPP_install** |   |   | Install all the Digital Playprint components for the 64-bit platform
   | libDPP.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio DSO library (Debug)
   | libDPP.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio static library (Debug)
@@ -107,6 +111,7 @@ Target | Components | Location | Description
 **libplayprint_stage** |   |   | Generate Makefiles for libplayprint
 **libplayprint** |   |   | Build all the Digital Playprint runtime components for the 64-bit platform
 **libplayprint_clean** |   |   | Clean up all the Digital Playprint runtime component build artifacts
+**libplayprint_clobber** |   |   | Clean up all the Digital Playprint runtime component build artifacts and remove auto-generated Makefiles
 **libplayprint_install** |   |   | Install all the Digital Playprint runtime components for the 64-bit platform
   | libplayprint.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio runtime engine and mastering DSO library (Debug)
   | libplayprint.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio runtime engine and mastering static library (Debug)
@@ -120,6 +125,7 @@ Target | Components | Location | Description
 -- | -- | -- | --
 **master** |   |   | Build all the mastering components for the 64-bit platform
 **master_clean** |   |   | Clean up all the mastering component build artifacts
+**master_clobber** |   |   | Clean up all the mastering component build artifacts and remove auto-generated Makefiles
 **master_install** |   |   | Install all the mastering components for the 64-bit platform
   | libDPPGen.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio DSO library(Debug)
   | libDPPGen.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio static library (Debug)
@@ -141,6 +147,7 @@ Target | Components | Location | Description
 **libDPPGen_stage** |   |   | Generate Makefiles for libDPPGen
 **libDPPGen** |   |   | Build all the Digital Playprint components for the 64-bit platform
 **libDPPGen_clean** |   |   | Clean up all the Digital Playprint component build artifacts
+**libDPPGen_clobber** |   |   | Clean up all the Digital Playprint component build artifacts and remove auto-generated Makefiles
 **libDPPGen_install** |   |   | Install all the Digital Playprint components for the 64-bit platform
   | libDPPGen.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio mastering DSO library (Debug)
   | libDPPGen.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio mastering static library (Debug)
@@ -155,6 +162,7 @@ Target | Components | Location | Description
 **gentables_stage** |   |   | Generate Makefiles for gentables application
 **gentables** |   |   | Build the gentables application for the 64-bit platform
 **gentables_clean** |   |   | Clean up all the gentables build artifacts
+**gentables_clobber** |   |   | Clean up all the gentables build artifacts and remove auto-generated Makefiles
 **gentables_install** |   |   | Install the gentables application for the 64-bit platform
   | gentables | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
 **gentables_uninstall** |   |   | Uninstall the gentables application for the 64-bit platform
@@ -168,6 +176,7 @@ Target | Components | Location | Description
 **gengroup_stage** |   |   | Generate Makefiles for gengroup application
 **gengroup** |   |   | Build the gengroup application for the 64-bit platform
 **gengroup_clean** |   |   | Clean up all the gengroup build artifacts
+**gengroup_clobber** |   |   | Clean up all the gengroup build artifacts and remove auto-generated Makefiles
 **gengroup_install** |   |   | Install the gengroup application for the 64-bit platform
   | gengroup | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
 **gengroup_uninstall** |   |   | Uninstall the gengroup application for the 64-bit platform
@@ -181,6 +190,7 @@ Target | Components | Location | Description
 **genscene_stage** |   |   | Generate Makefiles for genscene application
 **genscene** |   |   | Build the genscene application for the 64-bit platform
 **genscene_clean** |   |   | Clean up all the genscene build artifacts
+**genscene_clobber** |   |   | Clean up all the genscene build artifacts and remove auto-generated Makefiles
 **genscene_install** |   |   | Install the genscene application for the 64-bit platform
   | genscene | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
 **genscene_uninstall** |   |   | Uninstall the genscene application for the 64-bit platform
@@ -194,6 +204,7 @@ Target | Components | Location | Description
 **genmedia_stage** |   |   | Generate Makefiles for genmedia application
 **genmedia** |   |   | Build the genmedia application for the 64-bit platform
 **genmedia_clean** |   |   | Clean up all the genmedia build artifacts
+**genmedia_clobber** |   |   | Clean up all the genmedia build artifacts and remove auto-generated Makefiles
 **genmedia_install** |   |   | Install the genmedia application for the 64-bit platform
   | genmedia | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
 **genmedia_uninstall** |   |   | Uninstall the genmedia application for the 64-bit platform
@@ -207,6 +218,7 @@ Target | Components | Location | Description
 **genppscript_stage** |   |   | Generate Makefiles for genppscript application
 **genppscript** |   |   | Build the genppscript application for the 64-bit platform
 **genppscript_clean** |   |   | Clean up all the genppscript build artifacts
+**genppscript_clobber** |   |   | Clean up all the genppscript build artifacts and remove auto-generated Makefiles
 **genppscript_install** |   |   | Install the genppscript application for the 64-bit platform
   | genppscript | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
 **genppscript_uninstall** |   |   | Uninstall the genppscript application for the 64-bit platform
@@ -220,6 +232,7 @@ Target | Components | Location | Description
 **gendpp_stage** |   |   | Generate Makefiles for gendpp application
 **gendpp** |   |   | Build the gendpp application for the 64-bit platform
 **gendpp_clean** |   |   | Clean up all the gendpp build artifacts
+**gendpp_clobber** |   |   | Clean up all the gendpp build artifacts and remove auto-generated Makefiles
 **gendpp_install** |   |   | Install the gendpp application for the 64-bit platform
   | gendpp | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
 **gendpp_uninstall** |   |   | Uninstall the gendpp application for the 64-bit platform
@@ -233,6 +246,7 @@ Target | Components | Location | Description
 **genmakefile_stage** |   |   | Generate Makefiles for genmakefile application
 **genmakefile** |   |   | Build the genmakefile application for the 64-bit platform
 **genmakefile_clean** |   |   | Clean up all the genmakefile build artifacts
+**genmakefile_clobber** |   |   | Clean up all the genmakefile build artifacts and remove auto-generated Makefiles
 **genmakefile_install** |   |   | Install the genmakefile application for the 64-bit platform
   | genmakefile | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
 **genmakefile_uninstall** |   |   | Uninstall the genmakefile application for the 64-bit platform
@@ -246,6 +260,7 @@ Target | Components | Location | Description
 **libmlert_rehearsal_stage** |   |   | Generate Makefiles for libmlert libraries used for Rehearsal targets
 **libmlert_rehearsal** |   |   | Build all the libmlert Rehearsal components for the 64-bit platform
 **libmlert_rehearsal_clean** |   |   | Clean up all the libmlert Rehearsal component build artifacts
+**libmlert_rehearsal_clobber** |   |   | Clean up all the libmlert Rehearsal component build artifacts and remove auto-generated Makefiles
 **libmlert_rehearsal_install** |   |   | Install all the libmlert Rehearsal components for the 64-bit platform
   | libmlert.so | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
   | libmlert.a | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio static library (Debug)
@@ -253,6 +268,7 @@ Target | Components | Location | Description
 **libmlert_runtime_stage** |   |   | Generate Makefiles for libmlert libraries used for Runtime targets.
 **libmlert_runtime** |   |   | Build all the libmlert Runtime components for the 64-bit platform
 **libmlert_runtime_clean** |   |   | Clean up all the libmlert Runtime component build artifacts
+**libmlert_runtime_clobber** |   |   | Clean up all the libmlert Runtime component build artifacts and remove auto-generated Makefiles
 **libmlert_runtime_install** |   |   | Install all the libmlert Runtime components for the 64-bit platform
   | libmlert.so | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern 64-bit Studio DSO library (Debug)
   | libmlert.a | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern 64-bit Studio static library (Debug)
@@ -260,12 +276,14 @@ Target | Components | Location | Description
 **libmlert_inventor_stage** |   |   | Generate Makefiles for libmlert libraries used for Inventor targets.
 **libmlert_inventor** |   |   | Build all the libmlert Inventor components for the 64-bit platform
 **libmlert_inventor_clean** |   |   | Clean up all the libmlert Inventor component build artifacts
+**libmlert_inventor_clobber** |   |   | Clean up all the libmlert Inventor component build artifacts and remove auto-generated Makefiles
 **libmlert_inventor_install** |   |   | Install all the libmlert Inventor components for the 64-bit platform
   | libmlert.so | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern 64-bit Studio DSO library (Debug)
   | libmlert.a | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern 64-bit Studio static library (Debug)
 **libmlert_inventor_uninstall** |   |   | Uninstall all the libmlert Inventor components for the 64-bit platform
 **libmlert** |   |   | Build all libmlert target components for the 64-bit platform
 **libmlert_clean** |   |   | Clean up all the libmlert component build artifacts
+**libmlert_clobber** |   |   | Clean up all the libmlert component build artifacts and remove auto-generated Makefiles
 **libmlert_install** |   |   | Install all the libmlert target components for the 64-bit platform
 **libmlert_uninstall** |   |   | Uninstall all the libmlert target components for the 64-bit platform
 
@@ -283,6 +301,22 @@ Target | Components | Location | Description
   | libmlloader.so | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
   | libmlloader.a | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio static library (Debug)
 **libmlloaders_rehearsal_uninstall** |   |   | Uninstall all the libmlloader Rehearsal components for the 64-bit platform
+**libmlloaders_runtime_stage** |   |   | Generate Makefiles for libmlloaders libraries used for Runtime target
+**libmlloaders_runtime** |   |   | Build the libmlloader Runtime library for the 64-bit platform
+**libmlloaders_runtime_clean** |   |   | Clean up all the libmlloader component build artifacts for Runtime target
+**libmlloaders_runtime_clobber** |   |   | Clean up all the libmlloader component build artifacts for Runtime target including the auto-generated Makefiles
+**libmlloaders_runtime_install** |   |  | Install the libmlloader Runtime libraries for the 64-bit platform
+  | libmlloader.so | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | libmlloader.a | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern 64-bit Studio static library (Debug)
+**libmlloaders_runtime_uninstall** |   |   | Uninstall all the libmlloader Runtime components for the 64-bit platform
+**libmlloaders_inventor_stage** |   |   | Generate Makefiles for libmlloaders libraries used for Inventor target
+**libmlloaders_inventor** |   |   | Build the libmlloader Inventor library for the 64-bit platform
+**libmlloaders_inventor_clean** |   |   | Clean up all the libmlloader component build artifacts for Inventor target
+**libmlloaders_inventor_clobber** |   |   | Clean up all the libmlloader component build artifacts for Inventor target including the auto-generated Makefiles
+**libmlloaders_inventor_install** |   |  | Install the libmlloader Inventor libraries for the 64-bit platform
+  | libmlloader.so | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | libmlloader.a | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio static library (Debug)
+**libmlloaders_inventor_uninstall** |   |   | Uninstall all the libmlloader Inventor components for the 64-bit platform
 **libmlloaders** |   |   | Build all the libmlloader components for the 64-bit platform
 **libmlloaders_clean** |   |   | Clean up all the libmlloader component build artifacts
 **libmlloaders_clobber** |   |   | Clean up all the libmlloader component build artifacts and remove auto-generated Makefiles
