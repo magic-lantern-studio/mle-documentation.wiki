@@ -41,26 +41,6 @@ Please see [SDK Build Environment for Linux Platform](https://github.com/magic-l
 
 The following build targets are available:
 
-## Mastering Components
-
-This target is used to build all of the Magic Lantern mastering components and applications.
-
-Target | Components | Location | Description
--- | -- | -- | --
-**master** |   |   | Build all the mastering components for the 64-bit platform
-**master_clean** |   |   | Clean up all the mastering component build artifacts
-**master_install** |   |   | Install all the mastering components for the 64-bit platform
-  | libDPPGen.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio DSO library(Debug)
-  | libDPPGen.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio static library (Debug)
-  | gentables | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
-  | gengroup | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
-  | genscene | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
-  | genmedia | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
-  | genppscript | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
-  | gendpp | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
-  | genmakefile | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
-**master_uninstall** |   |   | Uninstall all the mastering components for the 64-bit platform
-
 ## libmlutil Library
 
 This library provides common utility functionality employed by Magic Lantern libraries and applications.
