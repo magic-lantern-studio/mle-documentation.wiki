@@ -314,8 +314,8 @@ Target | Components | Location | Description
 **libmlloaders_inventor_clean** |   |   | Clean up all the libmlloader component build artifacts for Inventor target
 **libmlloaders_inventor_clobber** |   |   | Clean up all the libmlloader component build artifacts for Inventor target including the auto-generated Makefiles
 **libmlloaders_inventor_install** |   |  | Install the libmlloader Inventor libraries for the 64-bit platform
-  | libmlloader.so | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
-  | libmlloader.a | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio static library (Debug)
+  | libmlloader.so | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | libmlloader.a | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern 64-bit Studio static library (Debug)
 **libmlloaders_inventor_uninstall** |   |   | Uninstall all the libmlloader Inventor components for the 64-bit platform
 **libmlloaders** |   |   | Build all the libmlloader components for the 64-bit platform
 **libmlloaders_clean** |   |   | Clean up all the libmlloader component build artifacts
