@@ -346,24 +346,36 @@ Target | Components | Location | Description
 **roles_rehearsal_clean** |   |   | Clean up all the Role component build artifacts for Rehearsal target
 **roles_rehearsal_clobber** |   |   | Clean up all the Role component build artifacts for Rehearsal target including the auto-generated Makefiles
 **roles_rehearsal_install** |   |  | Install the Role Rehearsal libraries for the 64-bit platform
-  | libmlloader.so | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
-  | libmlloader.a | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio static library (Debug)
+  | libivroles.so | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | libivroles.a | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio static library (Debug)
+  | MleIv2dRole.so | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | MleIv2dRole.a | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio static library (Debug)
+  | MleIv3dRole.so | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | MleIv3dRole.a | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio static library (Debug)
 **roles_rehearsal_uninstall** |   |   | Uninstall all the Role Rehearsal components for the 64-bit platform
 **roles_runtime_stage** |   |   | Generate Makefiles for Role libraries used for Runtime target
 **roles_runtime** |   |   | Build the Role Runtime library for the 64-bit platform
 **roles_runtime_clean** |   |   | Clean up all the Role component build artifacts for Runtime target
 **roles_runtime_clobber** |   |   | Clean up all the Role component build artifacts for Runtime target including the auto-generated Makefiles
 **roles_runtime_install** |   |  | Install the Role Runtime libraries for the 64-bit platform
-  | libmlloader.so | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern 64-bit Studio DSO library (Debug)
-  | libmlloader.a | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern 64-bit Studio static library (Debug)
+  | libivroles.so | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | libivroles.a | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern 64-bit Studio static library (Debug)
+  | MleIv2dRole.so | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | MleIv2dRole.a | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern 64-bit Studio static library (Debug)
+  | MleIv3dRole.so | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | MleIv3dRole.a | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern 64-bit Studio static library (Debug)
 **roles_runtime_uninstall** |   |   | Uninstall all the Role Runtime components for the 64-bit platform
 **roles_inventor_stage** |   |   | Generate Makefiles for Role libraries used for Inventor target
 **roles_inventor** |   |   | Build the Role Inventor libraries for the 64-bit platform
 **roles_inventor_clean** |   |   | Clean up all the Role component build artifacts for Inventor target
 **roles_inventor_clobber** |   |   | Clean up all the Role component build artifacts for Inventor target including the auto-generated Makefiles
 **roles_inventor_install** |   |  | Install the Role Inventor libraries for the 64-bit platform
-  | libmlloader.so | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern 64-bit Studio DSO library (Debug)
-  | libmlloader.a | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern 64-bit Studio static library (Debug)
+  | libivroles.so | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | libivroles.a | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern 64-bit Studio static library (Debug)
+  | MleIv2dRole.so | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | MleIv2dRole.a | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern 64-bit Studio static library (Debug)
+  | MleIv3dRole.so | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | MleIv3dRole.a | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern 64-bit Studio static library (Debug)
 **roles_inventor_uninstall** |   |   | Uninstall all the Role Inventor components for the 64-bit platform
 **roles** |   |   | Build all the Role components for the 64-bit platform
 **roles_clean** |   |   | Clean up all the Role component build artifacts
