@@ -269,7 +269,7 @@ Target | Components | Location | Description
 **libmlert_install** |   |   | Install all the libmlert target components for the 64-bit platform
 **libmlert_uninstall** |   |   | Uninstall all the libmlert target components for the 64-bit platform
 
-## libmloaders Library
+## libmloader Library
 
 This target is used to install the Magic Lantern loader libraries.
 
