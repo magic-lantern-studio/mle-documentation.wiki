@@ -15,13 +15,13 @@ where \<target\> is a build target listed below.
 
 * [Build Environment](#build-environment)
 * [Available Build Targets](#available-build-targets)
+    * [Mastering Components](#mastering-components)
 * Build SDK Source Code
   * [libmlutil Library](#libmlutil-library)
   * [libmlmath Library](#libmlmath-library)
   * [libmlDWP Library](#libdwp-library)
   * [libmlDPP Library](#libdpp-library)
   * [libplayprint Library](#libplayprint-library)
-  * [Mastering Components](#mastering-components)
   * [libDPPGen Library](#libdppgen-library)
   * [gentables Application](#gentables-application)
   * [gengroup Application](#gengroup-application)
@@ -42,7 +42,28 @@ Please see [SDK Build Environment for Linux Platform](https://github.com/magic-l
 
 # Available Build Targets
 
-The following build targets are available:
+This section documents the Magic Lantern build targets for the Linux platform.
+
+## Mastering Components
+
+This target is used to build all of the Magic Lantern mastering components and applications.
+
+Target | Components | Location | Description
+-- | -- | -- | --
+**master** |   |   | Build all the mastering components for the 64-bit platform
+**master_clean** |   |   | Clean up all the mastering component build artifacts
+**master_clobber** |   |   | Clean up all the mastering component build artifacts and remove auto-generated Makefiles
+**master_install** |   |   | Install all the mastering components for the 64-bit platform
+  | libDPPGen.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio DSO library(Debug)
+  | libDPPGen.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio static library (Debug)
+  | gentables | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
+  | gengroup | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
+  | genscene | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
+  | genmedia | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
+  | genppscript | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
+  | gendpp | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
+  | genmakefile | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
+**master_uninstall** |   |   | Uninstall all the mastering components for the 64-bit platform
 
 ## libmlutil Library
 
@@ -118,27 +139,6 @@ Target | Components | Location | Description
   | libplayprint.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio runtime engine and mastering DSO library (Debug)
   | libplayprint.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio runtime engine and mastering static library (Debug)
 **libplayprint_uninstall** |   |   | Uninstall all the Digital Playprint runtime components for the 64-bit platform
-
-## Mastering Components
-
-This target is used to build all of the Magic Lantern mastering components and applications.
-
-Target | Components | Location | Description
--- | -- | -- | --
-**master** |   |   | Build all the mastering components for the 64-bit platform
-**master_clean** |   |   | Clean up all the mastering component build artifacts
-**master_clobber** |   |   | Clean up all the mastering component build artifacts and remove auto-generated Makefiles
-**master_install** |   |   | Install all the mastering components for the 64-bit platform
-  | libDPPGen.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio DSO library(Debug)
-  | libDPPGen.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio static library (Debug)
-  | gentables | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
-  | gengroup | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
-  | genscene | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
-  | genmedia | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
-  | genppscript | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
-  | gendpp | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
-  | genmakefile | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering application (Debug)
-**master_uninstall** |   |   | Uninstall all the mastering components for the 64-bit platform
 
 ## libDPPGen Library
 
