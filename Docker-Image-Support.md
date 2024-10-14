@@ -42,6 +42,12 @@ This will run a _bash_ shell in the new Magic Lantern SDK container.
 
 # Run Magic Lantern null Title
 
+First run the following command to allow X11 forwarding for your user:
+
+~~~~~
+$ xhost +local:
+~~~~~
+
 In order to execute the **null** title from within the docker container, the X11 DISPLAY variable must be set and the X11 UNIX socket must be available via a docker volume.
 
 ~~~~~
@@ -51,6 +57,12 @@ $ root@da5629e37fd2: player workprints/null.dwp
 ~~~~~
 
 # Run Magic Lantern mtea Title
+
+First run the following command to allow X11 forwarding for your user:
+
+~~~~~
+$ xhost +local:
+~~~~~
 
 In order to execute the **mtea** title from within the docker container, the X11 DISPLAY variable must be set and the X11 UNIX socket must be available via a docker volume.
 
