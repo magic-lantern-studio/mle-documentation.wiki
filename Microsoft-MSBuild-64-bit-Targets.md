@@ -48,9 +48,10 @@ These targets are used to build the SDK, Studio and Rehearsal Player components.
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
+_**Build64**_ | | | **Build all the Magic Lantern components for the 64-bit platform**
 _**BuildSDK64**_ | | | **Build all the SDK components for the 64-bit platform**
-_**BuildStudio64**_ | | | **Build all the Studio components for the 64-bit platform**
 _**BuildRehearsal64**_ | | | **Build all the Rehearsal Player components for the 64-bit platform**
+_**BuildStudio64**_ | | | **Build all the Studio components for the 64-bit platform**
 
 ## util Libraries
 
