@@ -554,16 +554,21 @@ See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documen
 
 ### **Build the Magic Lantern SDK Properties Distribution**
 
-These instructions discuss how to build the Properties and Digital Workprints for Magic Lantern SDK. 
+These instructions discuss how to build the Properties and Digital Workprints for Magic Lantern SDK. The Eclipse project is
 
-  1. Open a shell that is compatible with the Wizzer Works development environment (e.g. Bash). 
-  2. cd _$MLE_HOME/Parts/props/linux_
-  3. make install 
+  * Eclipse Makefile: _"$MLE_HOME/Parts/props/linux/.project"_
 
-This distributes the props header files to _"$MLE_ROOT/include/mle"_ and the props workprint files to _"$MLE_ROOT/include/workprints"_. 
+#### **Build the props Project**
 
-> Note: the current Makefiles are based on the Wizzer Works ISM (Independent Software Module) scripts and require them to be installed in the _$MLE_ROOT/include/make_ directory. To install the ISM scripts, simply copy _$MLE_HOME/include/make_ directory to _$MLE_ROOT/include/make_ (sudo cp -R $MLE_HOME/include/make $MLE_ROOT/include/make).
-> 
+Import the above Eclipse _props_ project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
+
+In the Eclipse *ProjectExplorer*, right-click on the **props** project and select **"Build Project"** from the pop-up menu.
+
+This distributes the props header files to _"$MLE_ROOT/include/mle"_ and the props workprint files to _"$MLE_ROOT/include/workprints"_.
+There are no props related libraries.
+
+> Note: the Wizzer Works ISM (Independent Software Module) scripts are no longer used to install the property artifacts.
+
 #### Batch Build Instructions for _properties_
 
 Use the following instructions to build the properties libraries in batch mode (without Eclipse):
