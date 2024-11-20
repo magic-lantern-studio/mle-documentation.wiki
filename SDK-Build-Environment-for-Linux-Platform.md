@@ -579,9 +579,9 @@ See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documen
 
 These instructions build the Magic Lantern Roles for the Inventor platform. There are three targets for the Inventor components:
 
-  * Eclipse Makefile: _"$MLE_HOME/Parts/roles/inventor/build/linux/ivrole-rehearsal.project"_
-  * Eclipse Makefile: _"$MLE_HOME/Parts/roles/inventor/build/linux/ivrole-inventor.project"_
-  * Eclipse Makefile: _"$MLE_HOME/Parts/roles/inventor/build/linux/ivrole-runtime.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Parts/roles/inventor/build/linux/ivrole-rehearsal/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Parts/roles/inventor/build/linux/ivrole-inventor/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Parts/roles/inventor/build/linux/ivrole-runtime/.project"_
 
 #### **Build the ivrole-rehearsal Project**
 
@@ -655,9 +655,9 @@ See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documen
 
 These instructions build the Magic Lantern Sets for the Inventor platform. There are three targets for the Inventor targer:
 
-  * Eclipse Makefile: _"$MLE_HOME/Parts/sets/inventor/build/ivset-rehearsal.project"_
-  * Eclipse Makefile: _"$MLE_HOME/Parts/sets/inventor/build/ivset-inventor.project"_
-  * Eclipse Makefile: _"$MLE_HOME/Parts/sets/inventor/build/ivset-runtime.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Parts/sets/inventor/build/ivset-rehearsal/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Parts/sets/inventor/build/ivset-inventor/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Parts/sets/inventor/build/ivset-runtime/.project"_
 
 #### **Build the ivset-rehearsal Project**
 
