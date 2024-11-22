@@ -17,6 +17,7 @@ This page discusses how to build the Magic Lantern SDK for Microsoft 32-bit and 
   * [Build the Digital Playprint Runtime Library for Tools](#build-the-digital-playprint-runtime-library-for-tools)
   * [Build the Mastering Library and Tools](#build-the-mastering-library-and-tools)
   * [Build the Magic Lantern Runtime Engine Libraries](#build-the-magic-lantern-runtime-engine-libraries)
+  * [Build the Magic Lantern Loader Libraries](#build-the-magic-lantern-loader-libraries)
   * [Build the Magic Lantern Authoring Toolkit](#build-the-magic-lantern-authoring-toolkit)
   * [Build the Magic Lantern SDK Properties Distribution](#build-the-magic-lantern-sdk-properties-distribution)
   * [Rehearsal Player Dependency Workaround](#rehearsal-player-dependency-workaround)
@@ -392,6 +393,12 @@ _**mlert.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | Magic Lantern Runtime Engine (
 _**mlert.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | Magic Lantern Runtime Engine (Release DLL Symbols) 
 _**mlertd.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | Magic Lantern Runtime Engine (Debug DLL)
 _**mlertd.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | Magic Lantern Runtime Engine (Debug DLL Symbols)
+
+* * *
+
+### **Build the Magic Lantern Loader Libraries**
+
+On the Windows platform, the loader libraries are built into the Runtime Engine library, _mlert.lib_.
 
 * * *
 
