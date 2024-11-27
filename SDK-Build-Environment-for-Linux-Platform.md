@@ -21,7 +21,6 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
     * [Build the Digital Playprint Runtime Library for Tools](#build-the-digital-playprint-runtime-library-for-tools)
     * [Build the Mastering Library and Tools](#build-the-mastering-library-and-tools)
     * [Build the Magic Lantern Runtime Engine Libraries](#build-the-magic-lantern-runtime-engine-libraries)
-    * [Build the Magic Lantern Loader Libraries](#build-the-magic-lantern-loader-libraries)
   * Build Studio Source Code
     * [Build the Magic Lantern SDK Properties Distribution](#build-the-magic-lantern-sdk-properties-distribution)
     * [Build the Magic Lantern SDK Roles](#build-the-magic-lantern-sdk-roles)
@@ -30,6 +29,7 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
     * [Build the Magic Lantern SDK Stages](#build-the-magic-lantern-sdk-stages)
     * [Build the Magic Lantern SDK Actors](#build-the-magic-lantern-sdk-actors)
     * [Build the Magic Lantern Authoring Toolkit](#build-the-magic-lantern-authoring-toolkit)
+    * [Build the Magic Lantern Loader Libraries](#build-the-magic-lantern-loader-libraries)
 * [Unit Testing](#unit-testing)
 * [Rehearsal Player](#rehearsal-player)
 
@@ -961,6 +961,72 @@ Use the following instructions to build the ATK libraries in batch mode (without
 
 1. cd $MLE_HOME/build/linux
 2. make libmleatk_install
+
+See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
+
+* * *
+
+### Build the Magic Lantern Loader Libraries
+
+These instructions build the Magic Lantern SDK loader libraries for the Rehearsal, Runtime and Inventor platforms using the Eclipse IDE. 
+
+  * Eclipse Makefile: _"$MLE_HOME/Loaders/rehearsal/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Loaders/runtime/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Loaders/inventor/.project"_
+ 
+Import the above Eclipse projects by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libmlloaders* projects.
+
+#### Build the libmlloaders_rehearsal Project
+
+Build for the Rehearsal targets. The Rehearsal Player is an Inventor target utilizing the Coin3D implementation for Inventor. In the Eclipse *ProjectExplorer*, right-click on the **libmlloaders-rehearsal** project and select **"Build Project"** from the pop-up menu.
+
+To install the library, right-click on the **libmlloaders-rehearsal** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+
+The library components that are built include
+
+| Library | Directory Location | Component |
+| ------- | ------------------ | --------- |
+| libmlloaders.a | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern Studio Loaders (Debug) |
+| libmlloaders.so | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern Studio Loaders (Debug) |
+
+where **MLE_ROOT** is currently _/opt/MagicLantern_.
+
+#### Build the libmlloaders-runtime Project
+
+Build for the Runtime targets. In the Eclipse *ProjectExplorer*, right-click on the **libmlloaders-runtime** project and select **"Build Project"** from the pop-up menu.
+
+To install the library, right-click on the **libmlloaders-runtime** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+
+The library components that are built include
+
+| Library | Directory Location | Component |
+| ------- | ------------------ | --------- |
+| libmlloaders.a | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern Studio Loaders (Debug) |
+| libmlloaders.so | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern Studio Loaders (Debug) |
+
+where **MLE_ROOT** is currently _/opt/MagicLantern_.
+
+#### Build the libmlloaders-inventor Project
+
+Build for the Runtime targets. In the Eclipse *ProjectExplorer*, right-click on the **libmlloaders-inventor** project and select **"Build Project"** from the pop-up menu.
+
+To install the library, right-click on the **libmlloaders-inventor** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+
+The library components that are built include
+
+| Library | Directory Location | Component |
+| ------- | ------------------ | --------- |
+| libmlloaders.a | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern Studio Loaders (Debug) |
+| libmlloaders.so | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern Studio Loaders (Debug) |
+
+where **MLE_ROOT** is currently _/opt/MagicLantern_.
+
+#### Batch Build Instructions for _Loaders_
+
+Use the following instructions to build the loader libraries in batch mode (without Eclipse):
+
+1. cd $MLE_HOME/build/linux
+2. make libmlloaders_install
 
 See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
 
