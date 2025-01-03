@@ -406,11 +406,7 @@ On the Windows platform, the loader libraries are built into the Runtime Engine 
 
 These instructions discuss how to build the Properties and Digital Workprints for Magic Lantern SDK. 
 
-  1. Open a shell that is compatible with the Wizzer Works development environment (e.g. Cygwin bash). 
-  2. cd _$MLE_HOME\Parts\props\win32_
-  3. make install 
-
-OR 
+Preferred way to install Magic Lantern properties:
 
   1. cd _$MLE_HOME\build\win32_
   2. msbuild build.msvc15.proj /t:BuildProperties64 
@@ -421,6 +417,12 @@ This distributes the props header files to _"$MLE_HOME\include\mle"_ and the pro
 > To use msbuild, you will need to open a terminal which initializes the Visual Studio environment. For example, there should be a menu item
 > for Visual Studio 2017 entitled "x64 Native Tools Command Prompt for VS 2017" that will open a terminal for the x64 build environment using
 > the tools provided by VS 2017.
+
+OR (Legacy Mechanism - Deprecated)
+
+  1. Open a shell that is compatible with the Wizzer Works development environment (e.g. Cygwin bash). 
+  2. cd _$MLE_HOME\Parts\props\win32_
+  3. make install 
 
 * * *
 
