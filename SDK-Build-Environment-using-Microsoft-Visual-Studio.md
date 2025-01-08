@@ -20,11 +20,11 @@ This page discusses how to build the Magic Lantern SDK for Microsoft 32-bit and 
   * [Build the Magic Lantern Loader Libraries](#build-the-magic-lantern-loader-libraries)
   * [Build the Magic Lantern SDK Properties Distribution](#build-the-magic-lantern-sdk-properties-distribution)
   * [Rehearsal Player Dependency Workaround](#rehearsal-player-dependency-workaround)
+  * [Build the Magic Lantern SDK Mediarefs](#build-the-magic-lantern-sdk-mediarefs)
   * [Build the Magic Lantern SDK Roles](#build-the-magic-lantern-sdk-roles)
   * [Build the Magic Lantern SDK Sets](#build-the-magic-lantern-sdk-sets)
   * [Build the Magic Lantern SDK Behavior Packages](#build-the-magic-lantern-sdk-behavior-packages)
   * [Build the Magic Lantern SDK Actors](#build-the-magic-lantern-sdk-actors)
-  * [Build the Magic Lantern SDK Mediarefs](#build-the-magic-lantern-sdk-mediarefs)
   * [Build the Magic Lantern SDK Stages](#build-the-magic-lantern-sdk-stages)
   * [Build the Magic Lantern Authoring Toolkit](#build-the-magic-lantern-authoring-toolkit)
   * [Build the Magic Lantern Rehearsal Player](#build-the-magic-lantern-rehearsal-player)
@@ -467,6 +467,54 @@ OR
 
 * * *
 
+### **Build the Magic Lantern SDK MediaRefs**
+
+These instructions build the Magic Lantern Media References for the Inventor (Rehearsal) platform. 
+
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\mediaref\rehearsal\build\msvc15\MleMediaRefs.sln"_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\mediaref\brender\build\msvc15\MleMediaRefs.sln"_ (**Deprecated**)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\mediaref\brender\build\msvc10\MleMediaRefs.sln"_ (**Obsolete**)
+  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\mediaref\rehearsal\build\msvc10\MleMediaRefs.sln"_ (**Obsolete**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\mediaref\brender\build\msvc8\MleMediaRefs.sln"_ (**Obsolete**)
+  * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\mediaref\rehearsal\build\msvc8\MleMediaRefs.sln"_ (**Obsolete**)
+  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\mediaref\brender\build\msvc6\MleMediaRefs.dsw"_ (**Obsolete**) 
+  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\mediaref\rehearsal\build\msvc6\MleMediaRefs.dsw"_ (**Obsolete**) 
+
+  
+The library components that are built for the BRender platform include
+
+>[!Note]
+> The _BRender_ platform has been deprecated.
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**brmrefs.lib**_ | _"$MLE_HOME\lib64\brender"_ | Magic Lantern Studio SDK (BRender Release - **Deprecated**) 
+_**brmrefsd.lib**_ | _"$MLE_HOME\lib64\brender"_ | Magic Lantern Studio SDK (BRender Debug - **Deprecated**) 
+
+  
+The media references that are built for the Magic Lantern Rehearsal Player include 
+
+Library | Directory Location | Component 
+------- | ------------------ | ---------
+_**Mle2dImageMediaRef.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | 2D Image MediaRef (Release DLL)
+_**Mle2dImageMediaRef.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | 2D Image MediaRef (Release DLL Symbols)
+_**Mle2dImageMediaRefd.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | 2D Image MediaRef (Debug DLL)
+_**Mle2dImageMediaRefd.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | 2D Image MediaRef (Debug DLL Symbols)
+_**Mle3dColorMapMediaRef.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | 3D Color Map MediaRef (Release DLL)
+_**Mle3dColorMapMediaRef.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | 3D Color Map MediaRef (Release DLL Symbols)
+_**Mle3dColorMapMediaRefd.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | 3D Color Map MediaRef (Debug DLL)
+_**Mle3dColorMapMediaRefd.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | 3D Color Map MediaRef (Debug DLL Symbols)
+_**Mle3dModelMediaRef.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | 3D Model MediaRef (Release DLL)
+_**Mle3dModelMediaRef.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | 3D Model MediaRef (Release DLL Symbols)
+_**Mle3dModelMediaRefd.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | 3D Model MediaRef (Debug DLL)
+_**Mle3dModelMediaRefd.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | 3D Model MediaRef (Debug DLL Symbols)
+_**Mle3dTextureMapMediaRef.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | 3D Texture Map MediaRef (Release DLL)
+_**Mle3dTextureMapMediaRef.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | 3D Texture Map MediaRef (Release DLL Symbols)
+_**Mle3dTextureMapMediaRefd.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | 3D Texture Map MediaRef (Debug DLL)
+_**Mle3dTextureMapMediaRefd.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | 3D Texture Map MediaRef (Debug DLL Symbols)
+
+* * *
+
 ### **Build the Magic Lantern SDK Roles**
 
 These instructions build the Magic Lantern Roles for the Inventor (Rehearsal) platforms. 
@@ -629,54 +677,6 @@ _**Mle2dImageActor.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | Image Actor (Release
 _**Mle2dImageActor.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | Image Actor (Release DLL Symbols)
 _**Mle2dImageActord.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | Image Actor (Debug DLL)
 _**Mle2dImageActord.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | Image Actor (Debug DLL Symbols)
-
-* * *
-
-### **Build the Magic Lantern SDK MediaRefs**
-
-These instructions build the Magic Lantern Media References for the Inventor (Rehearsal) platform. 
-
-  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\mediaref\rehearsal\build\msvc15\MleMediaRefs.sln"_
-  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\mediaref\brender\build\msvc15\MleMediaRefs.sln"_ (**Deprecated**)
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\mediaref\brender\build\msvc10\MleMediaRefs.sln"_ (**Obsolete**)
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\mediaref\rehearsal\build\msvc10\MleMediaRefs.sln"_ (**Obsolete**)
-  * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\mediaref\brender\build\msvc8\MleMediaRefs.sln"_ (**Obsolete**)
-  * Visual Studio 2005 Solution: _"$MLE_HOME\Parts\mediaref\rehearsal\build\msvc8\MleMediaRefs.sln"_ (**Obsolete**)
-  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\mediaref\brender\build\msvc6\MleMediaRefs.dsw"_ (**Obsolete**) 
-  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Parts\mediaref\rehearsal\build\msvc6\MleMediaRefs.dsw"_ (**Obsolete**) 
-
-  
-The library components that are built for the BRender platform include
-
->[!Note]
-> The _BRender_ platform has been deprecated.
-
-Library | Directory Location | Component 
-------- | ------------------ | ---------
-_**brmrefs.lib**_ | _"$MLE_HOME\lib64\brender"_ | Magic Lantern Studio SDK (BRender Release - **Deprecated**) 
-_**brmrefsd.lib**_ | _"$MLE_HOME\lib64\brender"_ | Magic Lantern Studio SDK (BRender Debug - **Deprecated**) 
-
-  
-The media references that are built for the Magic Lantern Rehearsal Player include 
-
-Library | Directory Location | Component 
-------- | ------------------ | ---------
-_**Mle2dImageMediaRef.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | 2D Image MediaRef (Release DLL)
-_**Mle2dImageMediaRef.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | 2D Image MediaRef (Release DLL Symbols)
-_**Mle2dImageMediaRefd.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | 2D Image MediaRef (Debug DLL)
-_**Mle2dImageMediaRefd.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | 2D Image MediaRef (Debug DLL Symbols)
-_**Mle3dColorMapMediaRef.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | 3D Color Map MediaRef (Release DLL)
-_**Mle3dColorMapMediaRef.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | 3D Color Map MediaRef (Release DLL Symbols)
-_**Mle3dColorMapMediaRefd.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | 3D Color Map MediaRef (Debug DLL)
-_**Mle3dColorMapMediaRefd.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | 3D Color Map MediaRef (Debug DLL Symbols)
-_**Mle3dModelMediaRef.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | 3D Model MediaRef (Release DLL)
-_**Mle3dModelMediaRef.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | 3D Model MediaRef (Release DLL Symbols)
-_**Mle3dModelMediaRefd.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | 3D Model MediaRef (Debug DLL)
-_**Mle3dModelMediaRefd.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | 3D Model MediaRef (Debug DLL Symbols)
-_**Mle3dTextureMapMediaRef.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | 3D Texture Map MediaRef (Release DLL)
-_**Mle3dTextureMapMediaRef.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | 3D Texture Map MediaRef (Release DLL Symbols)
-_**Mle3dTextureMapMediaRefd.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | 3D Texture Map MediaRef (Debug DLL)
-_**Mle3dTextureMapMediaRefd.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | 3D Texture Map MediaRef (Debug DLL Symbols)
 
 * * *
 
