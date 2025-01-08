@@ -522,7 +522,7 @@ These instructions build the Magic Lantern Roles for the Inventor (Rehearsal) pl
 >[!Note]
 > The BRender platform has been deprecated.
 
-  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\roles\inventor\build\msvc15\inventor.sln"_
+  * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\roles\inventor\build\msvc15\MleRoles.sln"_
   * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\roles\win32\build\msvc15\MleRoles.sln"_
   * Visual Studio 2017 Solution: _"$MLE_HOME\Parts\roles\brender\build\msvc15\brender.sln"_ (**Deprecated**)
   * Visual Studio 2010 Solution: _"$MLE_HOME\Parts\roles\brender\build\msvc10\brender.sln"_ (**Obsolete**)
