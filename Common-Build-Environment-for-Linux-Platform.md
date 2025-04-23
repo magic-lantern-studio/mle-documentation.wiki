@@ -62,14 +62,14 @@ $ chmod a+x $HOME/bin/repo
 
 The Java Development Kit is required to run the Eclipse IDE. These instructions may be used to install the JDK on an Ubuntu 22.04 LTS platform.
 
-Install JDK 24
+## Install JDK 24
 
 Instructions for downloading and installing the current JDK (24) can be found on the [java.org web site](https://www.java.com/en/download/help/linux_x64_install.html#download).
 
 > [!NOTE]
 > We are currently running with jdk-24_linux-x64_bin.tar.gz for 64-bit platform.
 
-### JDK 8u22 (Deprecated)
+#### JDK 8u22 (Deprecated)
 
 Download JDK 8u221 from Oracle:
 
