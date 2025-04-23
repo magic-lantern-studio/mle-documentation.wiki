@@ -82,8 +82,8 @@ Execute the following commands to reference the new JDK environment:
 ~~~~~
 $ sudo mkdir /opt/java
 $ sudo tar zxvf jdk-24_linux-x64_bin.tar.gz -C /opt/java
-$ sudo update-alternatives --install /usr/bin/java java /opt/java/jdk24.0.1/bin/java 0
-$ sudo update-alternatives --install /usr/bin/javac javac /opt/java/jdk24.0.1/bin/javac 0
+$ sudo update-alternatives --install /usr/bin/java java /opt/java/jdk-24.0.1/bin/java 0
+$ sudo update-alternatives --install /usr/bin/javac javac /opt/java/jdk-24.0.1/bin/javac 0
 $ sudo update-alternatives --config javac
 $ sudo update-alternatives --config java
 ~~~~~
