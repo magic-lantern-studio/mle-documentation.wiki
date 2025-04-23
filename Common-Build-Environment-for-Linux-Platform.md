@@ -60,22 +60,30 @@ $ chmod a+x $HOME/bin/repo
 
 ## **Install Java SDK**
 
-The Java Development Kit is required to run the Eclipse IDE. These instructions may be used to install the JDK on an Ubuntu 18.04 LTS platform.
+The Java Development Kit is required to run the Eclipse IDE. These instructions may be used to install the JDK on an Ubuntu 22.04 LTS platform.
+
+Install JDK 24
+
+Instructions for downloading and installing the current JDK (24) can be found on the [java.org web site](https://www.java.com/en/download/help/linux_x64_install.html#download).
+
+> [!NOTE]
+> We are currently running with jdk-24_linux-x64_bin.tar.gz for 64-bit platform.
+
+### JDK 8u22 (Deprecated)
 
 Download JDK 8u221 from Oracle:
 
 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
-> [!NOTE]
-> We are currently running with jdk-8u221-linux-i586.tar.gz (jdk-8u221-linux-x64.tar.gz for 64-bit platform).
+### Quick Installation
 
 Execute the following commands to reference the new JDK environment:
 
 ~~~~~
 $ sudo mkdir /opt/java
-$ sudo tar zxvf jdk-8u221-linux-i586.tar.gz -C /opt/java
-$ sudo update-alternatives --install /usr/bin/java java /opt/java/jdk1.8.0_221/bin/java 0
-$ sudo update-alternatives --install /usr/bin/javac javac /opt/java/jdk1.8.0_221/bin/javac 0
+$ sudo tar zxvf jdk-24_linux-x64_bin.tar.gz -C /opt/java
+$ sudo update-alternatives --install /usr/bin/java java /opt/java/jdk24.0.1/bin/java 0
+$ sudo update-alternatives --install /usr/bin/javac javac /opt/java/jdk24.0.1/bin/javac 0
 $ sudo update-alternatives --config javac
 $ sudo update-alternatives --config java
 ~~~~~
