@@ -8,7 +8,6 @@ This page identifies the common build environment configuration for developing M
 * [Install Java SDK](#install-java-sdk)
 * [Install Ant](#install-ant)
 * [Install Python](#install-python)
-* [Install Active TCL](#install-active-tcl) [deprecated]
 
 * * *
 
@@ -117,7 +116,7 @@ See the wiki page [Python Development Environment](https://github.com/magic-lant
 
 * * *
 
-## **Install Active TCL**
+## **Install Active TCL** [Deprecated]
 
 > [!NOTE]
 > The Tcl requirement is being deprecated. Instead, the mastering toolchain will be using Python in the future.
