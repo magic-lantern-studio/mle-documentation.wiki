@@ -35,10 +35,10 @@ You should see the new image listed with the \<tag\> that was specified in the b
 To run the docker image built above, do the following:
 
 ~~~~~
-$ docker run -t -i wizzerworks:v0.0.1 bash
+$ docker run --rm -t -i wizzerworks:v0.0.1 bash
 ~~~~~
 
-This will run a _bash_ shell in the new Magic Lantern SDK container.
+This will run a _bash_ shell in the new Magic Lantern SDK container. When you exit the bash shell, the container will stop and be removed from the list of available containers.
 
 # Run Magic Lantern null Title
 
@@ -55,7 +55,7 @@ This is not persistent, so it must be run on the Host machine if the device is r
 In order to execute the **null** title from within the docker container, the X11 DISPLAY variable must be set and the X11 UNIX socket must be available via a docker volume.
 
 ~~~~~
-$ docker run -t -i -e DISPLAY=${DISPLAY} -v /tmp/.X11-unix:/tmp/.X11-unix wizzerworks:v0.0.1 bash
+$ docker run --rm -t -i -e DISPLAY=${DISPLAY} -v /tmp/.X11-unix:/tmp/.X11-unix wizzerworks:v0.0.1 bash
 $ root@da5629e37fd2: cd $MLE_HOME/Titles/null/rehearsal
 $ root@da5629e37fd2: player workprints/null.dwp
 ~~~~~
@@ -75,7 +75,7 @@ This is not persistent, so it must be run on the Host machine if the host is reb
 In order to execute the **mtea** title from within the docker container, the X11 DISPLAY variable must be set and the X11 UNIX socket must be available via a docker volume.
 
 ~~~~~
-$ docker run -t -i -e DISPLAY=${DISPLAY} -v /tmp/.X11-unix:/tmp/.X11-unix wizzerworks:v0.0.1 bash
+$ docker run --rm -t -i -e DISPLAY=${DISPLAY} -v /tmp/.X11-unix:/tmp/.X11-unix wizzerworks:v0.0.1 bash
 $ root@da5629e37fd2: cd $MLE_HOME/Titles/mtea/src
 $ root@da5629e37fd2: player mtea.dwp
 ~~~~~
