@@ -42,6 +42,8 @@ This will run a _bash_ shell in the new Magic Lantern SDK container.
 
 # Run Magic Lantern null Title
 
+The Magic Lantern null title may be executed from the Docker container.
+
 First run the following command to allow X11 forwarding for your user:
 
 ~~~~~
@@ -59,6 +61,8 @@ $ root@da5629e37fd2: player workprints/null.dwp
 ~~~~~
 
 # Run Magic Lantern mtea Title
+
+The Magic Lantern Moving Teapot (mtea) can be executed from the Docker container.
 
 First run the following command to allow X11 forwarding for your user:
 
