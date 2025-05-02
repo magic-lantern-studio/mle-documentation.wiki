@@ -66,7 +66,7 @@ First run the following command to allow X11 forwarding for your user:
 $ xhost +local:
 ~~~~~
 
-This is not persistent, so it must be run on the Host machine if the device is rebooted.
+This is not persistent, so it must be run on the Host machine if the host is rebooted.
 
 In order to execute the **mtea** title from within the docker container, the X11 DISPLAY variable must be set and the X11 UNIX socket must be available via a docker volume.
 
