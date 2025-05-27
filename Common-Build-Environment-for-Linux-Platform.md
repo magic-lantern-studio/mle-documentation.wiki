@@ -90,7 +90,7 @@ $ sudo update-alternatives --config java
 Update the environment by appending the following to "~/.bashrc":
 
 ~~~~~
-export JAVA_HOME=/opt/java/jdk1.8.0_221
+export JAVA_HOME=/opt/java/jdk-24.0.1
 export PATH=$JAVA_HOME/bin:$PATH
 ~~~~~
 
