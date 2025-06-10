@@ -36,7 +36,7 @@ This section identifies dependencies for building the Magic Lantern SDK.
 1. Version 3.10.11 of **Python** is installed.
    * Instructions assume that the installation directory is the default location chosen by the installer. The **PYTHON_HOME** environment variable will need to be set to indicate this location. 
    * Python is required by the mastering process to create a Digital Playprint. 
-   * Instructions can be found at https://github.com/magic-lantern-python-studio/mle-documentation/wiki/Python-Development-Environment . 
+   * Instructions can be found at [Python-Development-Environment](https://github.com/magic-lantern-python-studio/mle-documentation/wiki/Python-Development-Environment#windows-platform) for Windows platform. 
 2. **Microsoft Visual Studio 2017** is installed with _Service Pack 1_ applied. Note that **Microsoft Visual Studio C++ v6.0**, **Microsoft Visual Studio C++ 2005**, and **Microsoft Visual Studio C++ 2010** are no longer being supported. 
 3. Version 4.0.0 of **Coin** is built and installed. 
    * Instructions assume that the installation directory is _M:\Coin3D_. The **COINDIR** environment variable will need to be set to indicate this location.
