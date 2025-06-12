@@ -51,7 +51,8 @@ This section identifies dependencies for building the Magic Lantern SDK.
    * Instructions to build the source can be found at https://github.com/magic-lantern-studio/mle-documentation/wiki/SoWin-Build-Instructions-for-Windows. 
 5. Version 3.18.0 of **FreeImage**
    * Instructions assume that the installation directory is _M:\FreeImage_. The **FREEIMAGEDIR** environment variable will need to be set to indicate this location.
-   * The most recent version can be found at https://github.com/magic-lantern-studio/freeimage. Build FreeImage using the Magic Lantern instructions documented on [FreeImage Build Instructions](https://github.com/magic-lantern-studio/freeimage/wiki/FreeImage-Build-Instructions-for-Windows).
+   * The most recent version can be found at https://github.com/magic-lantern-studio/freeimage.
+   * Magic Lantern build instructions are documented on [FreeImage Build Instructions](https://github.com/magic-lantern-studio/freeimage/wiki/FreeImage-Build-Instructions-for-Windows).
 
 ## Assumptions
 
@@ -73,14 +74,14 @@ Set the variable **MLE_HOME** to reference the home of the Magic Lantern source.
 
 ### **_MLE_ROOT_ Environment Variable**
 
-Set the variable **MLE_ROOT** to reference the root directory where the Magic Lantern components will be installed. This document assumes that it is set to _"M:/projects/MagicLantern"_. 
+Set the variable **MLE_ROOT** to reference the root directory where the Magic Lantern components will be installed. This document assumes that it is set to _"M:/Projects/MagicLantern"_. 
 
 >[!Note]
 > This variable uses the UNIX-style path delimiter ('/'). 
 
 ### **_MLE_WORKPRINTS_ Environment Variable**
 
-Set the variable **MLE_WORKPRINTS** to the root directory where Magic Lantern Digital Workprints can be located. This document assumes that it is set to _//M/projects/MagicLantern_. 
+Set the variable **MLE_WORKPRINTS** to the root directory where Magic Lantern Digital Workprints can be located. This document assumes that it is set to _//M/Projects/MagicLantern_. 
 
 The Magic Lantern Studio assumes that the Digital Workprints will be located under the _$MLE_WORKPRINTS/workprints_ directory. 
 
@@ -124,16 +125,16 @@ Note that the BRender target is **Obsolete** and only available on a 32-bit plat
 
 Make sure the following paths are part of the **PATH** environment variable. 
 
-  * _M:\projects\MagicLantern\bin_
-  * _M:\projects\MagicLantern\bin\rehearsal_
+  * _M:\Projects\MagicLantern\bin_
+  * _M:\Projects\MagicLantern\bin\rehearsal_
   * _M:\Coin3d\bin_
   * _M:\Python\bin_
 
 ## Details
 
-To build the Magic Lantern components using Microsoft Visual Studio 2017, use the following instructions. Note that the Microsoft Visual Studio C++ v6.0, 2005 and 2010 instructions may no longer work, but are provided here for historical perspective.
+To build the Magic Lantern components using Microsoft Visual Studio 2022, use the following instructions. Note that the Microsoft Visual Studio C++ v6.0, 2005, 2010 and 2017 instructions may no longer work, but are provided here for historical perspective.
 
-Note that the build artifacts for the 32-bit platform are installed in the "bin" and "lib" directories under $MLE_HOME. 64-bit builds are staged in the "bin64" and "lib64" directories under $MLE_HOME. The tables below only specify the 64-bit build results.
+Note that the build artifacts for the 32-bit platform are installed in the "bin" and "lib" directories under $MLE_HOME. 64-bit builds are staged in the "bin64" and "lib64" directories under $MLE_ROOT. The tables below only specify the 64-bit build results.
 
 * * *
 
