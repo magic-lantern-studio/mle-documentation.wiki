@@ -2,6 +2,8 @@ This page discusses how to build the Magic Lantern SDK for Microsoft 32-bit and 
 
 >[!Note]
 > The current project directories are usually located under a _win32_ directory, even though the Visual Studio solutions and projects are configured for both 32-bit and 64-bit architectures.
+>
+> This project configuration will soon change since Magic Lantern will no be supporting 32-bit components in the near future.
 
 ## Table of Contents
 * [Dependencies](#dependencies)
@@ -37,7 +39,7 @@ This section identifies dependencies for building the Magic Lantern SDK.
    * Instructions assume that the installation directory is the default location chosen by the installer. The **PYTHON_HOME** environment variable will need to be set to indicate this location. 
    * Python is required by the mastering process to create a Digital Playprint. 
    * Instructions can be found at [Python-Development-Environment](https://github.com/magic-lantern-python-studio/mle-documentation/wiki/Python-Development-Environment#windows-platform) for Windows platform. 
-2. **Microsoft Visual Studio 2017** is installed with _Service Pack 1_ applied. Note that **Microsoft Visual Studio C++ v6.0**, **Microsoft Visual Studio C++ 2005**, and **Microsoft Visual Studio C++ 2010** are no longer being supported. 
+2. **Microsoft Visual Studio 2022** is installed with _Service Pack 1_ applied. Note that **Microsoft Visual Studio C++ v6.0**, **Microsoft Visual Studio C++ 2005**, **Microsoft Visual Studio C++ 2010**, and **Microsoft Visual Studio 2017** are no longer being supported. 
 3. Version 4.0.0 of **Coin** is built and installed. 
    * Instructions assume that the installation directory is _M:\Coin3D_. The **COINDIR** environment variable will need to be set to indicate this location.
    * Coin is an implementation of the SGI Inventor framework. It is required by the Magic Lantern Rehearsal Player. 
@@ -49,7 +51,7 @@ This section identifies dependencies for building the Magic Lantern SDK.
    * Instructions to build the source can be found at https://github.com/magic-lantern-studio/mle-documentation/wiki/SoWin-Build-Instructions-for-Windows. 
 5. Version 3.18.0 of **FreeImage**
    * Instructions assume that the installation directory is _M:\FreeImage_. The **FREEIMAGEDIR** environment variable will need to be set to indicate this location.
-   * The most recent version can be found at http://freeimage.sourceforge.net/download.html . 
+   * The most recent version can be found at https://github.com/magic-lantern-studio/freeimage. Build FreeImage using the Magic Lantern instructions documented on [FreeImage Build Instructions](https://github.com/magic-lantern-studio/freeimage/wiki/FreeImage-Build-Instructions-for-Windows).
 
 ## Assumptions
 
