@@ -149,18 +149,18 @@ The source for the Magic Lantern projects is hosted at Github on the [magic-lant
 The best way to utilize git on Windows platforms is to install the "Git for Windows" [toolchain](https://git-scm.com/download/win). Then use the Github instructions at _[Generating a new SSH key and adding it to the ssh-agent](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)_ to manage your SSH key.
 
 The Magic Lantern Studio git repositories are comprised of:
-* [mle-core-env](https://github.com/magic-lantern-studio/mle-core-env)
-* [mle-core-util](https://github.com/magic-lantern-studio/mle-core-util)
-* [mle-core-math](https://github.com/magic-lantern-studio/mle-core-math)
-* [mle-core-dwp](https://github.com/magic-lantern-studio/mle-core-dwp)
-* [mle-core-dpp](https://github.com/magic-lantern-studio/mle-core-dpp)
-* [mle-core-mlert](https://github.com/magic-lantern-studio/mle-core-mlert)
-* [mle-parts](https://github.com/magic-lantern-studio/mle-parts)
-* [mle-atk](https://github.com/magic-lantern-studio/mle-atk)
-* [mle-players](https://github.com/magic-lantern-studio/mle-players)
-* [mle-studio](https://github.com/magic-lantern-studio/mle-studio)
-* [mle-titles](https://github.com/magic-lantern-studio/mle-titles)
-* [mle-documentation](https://github.com/magic-lantern-studio/mle-documentation)
+* [mle-core-env](https://github.com/magic-lantern-studio/mle-core-env) - Core environment utilities
+* [mle-core-util](https://github.com/magic-lantern-studio/mle-core-util) - Core utility library
+* [mle-core-math](https://github.com/magic-lantern-studio/mle-core-math) - Core math library
+* [mle-core-dwp](https://github.com/magic-lantern-studio/mle-core-dwp) - Core Digital Workprint library and tools
+* [mle-core-dpp](https://github.com/magic-lantern-studio/mle-core-dpp) - Core Digital Playprint library and tools
+* [mle-core-mlert](https://github.com/magic-lantern-studio/mle-core-mlert) - Core Magic Lantern Runtime library
+* [mle-parts](https://github.com/magic-lantern-studio/mle-parts) - Magic Lantern parts (Actor/Role/MediaRef/Set/Stage)
+* [mle-atk](https://github.com/magic-lantern-studio/mle-atk) - Authoring tool kit
+* [mle-players](https://github.com/magic-lantern-studio/mle-players) - Magic Lantern players (Rehearsal Player)
+* [mle-studio](https://github.com/magic-lantern-studio/mle-studio) - Studio components for IDEs (Eclipse)
+* [mle-titles](https://github.com/magic-lantern-studio/mle-titles) - Example Magic Lantern titles and applications
+* [mle-documentation](https://github.com/magic-lantern-studio/mle-documentation) - Doumentation
 
 To download the source, do the following
 ~~~~~
@@ -188,6 +188,9 @@ The $MLE_HOME directory needs to be staged to the source code downloaded to _Git
 cd Github-MagicLanternStudio
 .\mle-core-env\bin\scripts\stagemle.bat
 ~~~~~
+
+>[!Note]
+> You will have to run stagemle.bat as Administrator in order to create the relevant links (i.e. mklink)
 
 ### **Build the Core _util_ Library for Tools**
 
