@@ -192,14 +192,14 @@ cd Github-MagicLanternStudio
 >[!Note]
 > You will have to run stagemle.bat as Administrator in order to create the relevant links (i.e. mklink)
 
-### **Build the Core _mlutil_ Library for Tools**
+### **Build the Core utility Library for Tools**
 
 Please see [Windows Build Instructions](https://github.com/magic-lantern-studio/mle-core-util/wiki/Windows-Build-Instructions)
 for details on how to build the **mlutil.lib** library.
 
 * * *
 
-### **Build the Core _mlmath_ Libraries**
+### **Build the Core _math_ Libraries**
 
 These instructions build the Core math libraries for the Magic Lantern Studio tools and the Magic Lantern Rehearsal Player. 
 
