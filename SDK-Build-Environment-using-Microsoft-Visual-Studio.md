@@ -63,14 +63,14 @@ These instructions assume the following
 >[!Note]
 > Use "subst M: /D to unmap the drive.
 
-  * The Magic Lantern software has been downloaded into the _"M:\projects\MagicLantern"_ directory and the **MLE_HOME** environment variable is set to _"M:\projects\MagicLantern"_. 
-  * You already know how to use Microsoft Visual Studio 2017 (Microsoft Visual Studio C++ v6.0, 2005 and 2010 are not longer supported). 
+  * The Magic Lantern software has been downloaded into the _"M:\Projects\MagicLantern"_ directory and the **MLE_HOME** environment variable is set to _"M:\Projects\MagicLantern"_. 
+  * You already know how to use Microsoft Visual Studio 2022 (Microsoft Visual Studio C++ v6.0, 2005, 2010 and 2017 are not longer supported). 
 
 ## Environment Variables
 
 ### **_MLE_HOME_ Environment Variable**
 
-Set the variable **MLE_HOME** to reference the home of the Magic Lantern source. This document assumes that it is set to _"M:\projects\MagicLantern"_. 
+Set the variable **MLE_HOME** to reference the home of the Magic Lantern source. This document assumes that it is set to _"M:\Projects\MagicLantern"_. 
 
 ### **_MLE_ROOT_ Environment Variable**
 
