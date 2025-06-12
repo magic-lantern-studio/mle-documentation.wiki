@@ -138,7 +138,7 @@ Make sure the following paths are part of the **PATH** environment variable.
 
 To build the Magic Lantern components using Microsoft Visual Studio 2022, use the following instructions. Note that the Microsoft Visual Studio C++ v6.0, 2005, 2010 and 2017 instructions may no longer work, but are provided here for historical perspective.
 
-Note that the build artifacts for the 32-bit platform are installed in the "bin" and "lib" directories under $MLE_HOME. 64-bit builds are staged in the "bin64" and "lib64" directories under $MLE_ROOT. The tables below only specify the 64-bit build results.
+Note that the build artifacts for the 32-bit platform are installed in the "bin" and "lib" directories under $MLE_ROOT. 64-bit builds are staged in the "bin64" and "lib64" directories under $MLE_ROOT. The tables below only specify the 64-bit build results.
 
 * * *
 
