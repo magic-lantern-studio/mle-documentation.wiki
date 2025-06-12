@@ -12,7 +12,7 @@ This page discusses how to build the Magic Lantern SDK for Microsoft 32-bit and 
 * [Details](#details)
   * [Download Source](#download-source)
     * [Stage the Build Environment](#stage-the-build-environment)
-  * [Build the Core util Library for Tools](#build-the-core-util-library-for-tools)
+  * [Build the Core utility Library for Tools](#build-the-core-utility-library-for-tools)
   * [Build the Core math Libraries](#build-the-core-math-libraries)
   * [Build the Digital Workprint Libraries](#build-the-digital-workprint-libraries)
   * [Build the Digital Playprint Libraries](#build-the-digital-playprint-libraries)
