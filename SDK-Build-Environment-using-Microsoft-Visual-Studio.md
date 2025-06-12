@@ -192,26 +192,14 @@ cd Github-MagicLanternStudio
 >[!Note]
 > You will have to run stagemle.bat as Administrator in order to create the relevant links (i.e. mklink)
 
-### **Build the Core _util_ Library for Tools**
+### **Build the Core _mlutil_ Library for Tools**
 
-These instructions build the Core util libraries for the Magic Lantern Studio tools. 
-
-  * Visual Studio 2017 Solution&nbsp;: _"$MLE_HOME\Core\util\win32\build\msvc15\mleutil.sln"_
-  * Visual Studio 2010 Solution&nbsp;: _"$MLE_HOME\Core\util\win32\build\msvc10\mleutil.sln"_ (**Obsolete**)
-  * Visual Studio 2005 Solution&nbsp;: _"$MLE_HOME\Core\util\win32\build\msvc8\mleutil.sln"_ (**Obsolete**)
-  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Core\util\win32\build\msvc6\MleUtil.dsw"_ (**Obsolete**) 
-
-  
-The library components that are built include 
-
-Library | Directory Location | Component 
-------- | ------------------ | ---------
-_**util.lib**_ | _"$MLE_HOME\lib64\tools"_ | Magic Lantern Studio (Release) 
-_**utild.lib**_ | _"$MLE_HOME\lib64\tools"_ | Magic Lantern Studio (Debug) 
+Please see [Windows Build Instructions](https://github.com/magic-lantern-studio/mle-core-util/wiki/Windows-Build-Instructions)
+for details on how to build the **mlutil.lib** library.
 
 * * *
 
-### **Build the Core _math_ Libraries**
+### **Build the Core _mlmath_ Libraries**
 
 These instructions build the Core math libraries for the Magic Lantern Studio tools and the Magic Lantern Rehearsal Player. 
 
