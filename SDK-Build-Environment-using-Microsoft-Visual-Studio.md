@@ -212,50 +212,19 @@ Please see [Windows Build Instructions](https://github.com/magic-lantern-studio/
 
 ### **Build the Digital Playprint Libraries**
 
-Please see [Windows Build Instructions](https://github.com/magic-lantern-studio/mle-core-dpp/wiki/Windows-Build-Instructions#digital-playprint-libraries-for-mastering) for details on how to build the Digital Playprint libraries.
+Please see [Windows Build Instructions DWP Mastering](https://github.com/magic-lantern-studio/mle-core-dpp/wiki/Windows-Build-Instructions#digital-playprint-libraries-for-mastering) for details on how to build the Digital Playprint libraries.
 
 * * *
 
 ### **Build the Digital Playprint Runtime Library for Tools**
 
-Please see [Windows Build Instructions](https://github.com/magic-lantern-studio/mle-core-dpp/wiki/Windows-Build-Instructions#digital-playprint-runtime-library-for-mastering-tools) for details on how to build the Digital Playprint runtim component employed by the Magic Lantern Studio mastering tools. 
+Please see [Windows Build Instructions for Runtime Library](https://github.com/magic-lantern-studio/mle-core-dpp/wiki/Windows-Build-Instructions#digital-playprint-runtime-library-for-mastering-tools) for details on how to build the Digital Playprint runtime component employed by the Magic Lantern Studio mastering tools. 
 
 * * *
 
 ### **Build the Mastering Library and Tools**
 
-These instructions explain how to build the Digital Playprint library employed by the Magic Lantern Studio mastering tools. It also explains how to build the mastering tools. 
-
-  * Visual Studio 2017 Solution: _$MLE_HOME\DigitalPlayprint\master\win32\build\msvc15\DPPMaster.sln_
-  * Visual Studio 2010 Solution: _$MLE_HOME\DigitalPlayprint\master\win32\build\msvc10\DPPMaster.sln_ (**Obsolete**)
-  * Visual Studio 2005 Solution: _$MLE_HOME\DigitalPlayprint\master\win32\build\msvc8\DPPMaster.sln_ (**Obsolete**)
-  * Visual Studio v6.0 Workspace: _$MLE_HOME\DigitalPlayprint\master\win32\build\msvc6\DPPMaster.dsw_ (**Obsolete**) 
-
-  
-The library components that are built include 
-
-Library | Directory Location | Component 
-------- | ------------------ | ---------
-_**DPPGen.lib**_ | _"$MLE_HOME\lib64\tools"_ | Magic Lantern Studio Mastering Library (Release) 
-_**DPPGend.lib**_ | _"$MLE_HOME\lib64\tools"_ | Magic Lantern Studio Mastering Library (Debug) 
-
-  
-The executable tools that are built include 
-
-Exectuable | Directory Location | Component
----------- | ------------------ | ---------
-_**gentables.exe**_ | _"$MLE_HOME\bin64"_ | Generates the tables (source code) for the title (Release) 
-_**gengroup.exe**_ | _"$MLE_HOME\bin64"_ | Generates the Group chunks for the DPP (Release) 
-_**genscene.exe**_ | _"$MLE_HOME\bin64"_ | Generates the Scene chunks for the DPP (Release) 
-_**genmedia.exe**_ | _"$MLE_HOME\bin64"_ | Generates the MediaRef chunks for the DPP (Release) 
-_**gendppscript.exe**_ | _"$MLE_HOME\bin64"_ | Generates a TCL script for laying out the DPP (Release) 
-_**gendpp.exe**_ | _"$MLE_HOME\bin64"_ | Generates a DPP using the TCL script (Release) 
-_**genmakefile.exe**_ | _"$MLE_HOME\bin64"_ | Generates a Makefile for the title (Release)
-_**dumpgroup.exe**_ | _"$MLE_HOME\bin64"_ | Dump the contents of a Group chunk (Release) 
-_**dumpmedia.exe**_ | _"$MLE_HOME\bin64"_ | Dump the contents of a MediaRef chunk (Release) 
-_**dumpscene.exe**_ | _"$MLE_HOME\bin64"_ | Dump the contenst of a Scene chunk (Release) 
-_**dumpdpp.exe**_ | _"$MLE_HOME\bin64"_ | Dump the contents of a Digital Playprint (Release)
-
+Please see [Windows Build Instructions for Mastering Tools](https://github.com/magic-lantern-studio/mle-core-dpp/wiki/Windows-Build-Instructions#mastering-library-and-tools) for building the Digital Playprint mastering library and tools.
 
 * * *
 
