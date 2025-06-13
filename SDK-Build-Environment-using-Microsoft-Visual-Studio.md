@@ -218,23 +218,7 @@ Please see [Windows Build Instructions](https://github.com/magic-lantern-studio/
 
 ### **Build the Digital Playprint Runtime Library for Tools**
 
-These instructions explain how to build the Digital Playprint runtime component employed by the Magic Lantern Studio mastering tools. 
-
-  * Visual Studio 2017 Solution: _"$MLE_HOME\DigitalPlayprint\runtime\win32\build\msv15\DPPRuntime.sln"_
-  * Visual Studio 2010 Solution: _"$MLE_HOME\DigitalPlayprint\runtime\win32\build\msv10\DPPRuntime.sln"_ (**Obsolete**)
-  * Visual Studio 2005 Solution: _"$MLE_HOME\DigitalPlayprint\runtime\win32\build\msv8\DPPRuntime.sln"_ (**Obsolete**)
-  * Visual Studio v6.0 Workspace: _"$MLE_HOME\DigitalPlayprint\runtime\win32\build\msv6\DPPRuntime.dsw"_ (**Obsolete**) 
-
-The library components that are built (using **playprint** and **runtime** projects) include 
-
-Library | Directory Location | Component 
-------- | ------------------ | ---------
-_**playprint.lib**_ | _"$MLE_HOME\lib64\tools"_  | Magic Lantern Studio (Release) 
-_**playprint.lib**_ | _"$MLE_HOME\lib64\runtime\stdcall"_ | Magic Lantern SDK (BRender Release - **Deprecated**)
-_**playprint.lib**_ | _"$MLE_HOME\lib64\runtime\cdecl"_ | Magic Lantern SDK (Other Release) 
-_**playprintd.lib**_ |_"$MLE_HOME\lib64\tools"_  | Magic Lantern Studio (Debug) 
-_**playprintd.lib**_ | _"$MLE_HOME\lib64\runtime\stdcall"_ | Magic Lantern SDK (BRender Debug - **Deprecated**) 
-_**playprintd.lib**_ | _"$MLE_HOME\lib64\runtime\cdecl"_ |Magic Lantern SDK (Other Debug) 
+Please see [Windows Build Instructions](https://github.com/magic-lantern-studio/mle-core-dpp/wiki/Windows-Build-Instructions#digital-playprint-runtime-library-for-mastering-tools) for details on how to build the Digital Playprint runtim component employed by the Magic Lantern Studio mastering tools. 
 
 * * *
 
