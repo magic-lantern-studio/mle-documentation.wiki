@@ -230,30 +230,7 @@ Please see [Windows Build Instructions for Mastering Tools](https://github.com/m
 
 ### **Build the Magic Lantern Runtime Engine Libraries**
 
-These instructions build the Magic Lantern SDK Runtime Engine libraries for the Win32 platform. 
-
-  * Visual Studio 2017 Solution: _"$MLE_HOME\Core\mlert\win32\build\msvc15\MleRT.sln"_
-  * Visual Studio 2010 Solution: _"$MLE_HOME\Core\mlert\win32\build\msvc10\MleRT.sln"_ (**Obsolete**)
-  * Visual Studio 2005 Solution: _"$MLE_HOME\Core\mlert\win32\build\msvc8\MleRT.sln"_ (**Obsolete**)
-  * Visual Studio v6.0 Workspace: _"$MLE_HOME\Core\mlert\win32\build\msvc6\MleRT.dsw"_ (**Obsolete**) 
-
-The library components that are built include 
-
-Library | Directory Location | Component 
-------- | ------------------ | ---------
-_**mlert.lib**_ | _"$MLE_HOME\lib64\runtime\stdcall"_ | Magic Lantern Runtime Engine (Release) 
-_**mlert.lib**_ | _"$MLE_HOME\lib64\runtime\cdecl"_ | Magic Lantern Runtime Engine (Release) 
-_**mlertd.lib**_ | _"$MLE_HOME\lib64\runtime\stdcall"_ | Magic Lantern Runtime Engine (Debug)
-_**mlertd.lib**_ | _"$MLE_HOME\lib64\runtime\cdecl"_ | Magic Lantern Runtime Engine (Debug)
-  
-The library components that are built for the Rehearsal Player include 
-
-Library | Directory Location | Component 
-------- | ------------------ | ---------
-_**mlert.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | Magic Lantern Runtime Engine (Release DLL) 
-_**mlert.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | Magic Lantern Runtime Engine (Release DLL Symbols) 
-_**mlertd.dll**_ | _"$MLE_HOME\bin64\rehearsal"_ | Magic Lantern Runtime Engine (Debug DLL)
-_**mlertd.lib**_ | _"$MLE_HOME\lib64\rehearsal"_ | Magic Lantern Runtime Engine (Debug DLL Symbols)
+Please see [Windows Build Instructions for Runtime Engine](https://github.com/magic-lantern-studio/mle-core-mlert/wiki/Windows-Build-Instructions#visual-studio-build-instructions) for building the runtime engine library.
 
 * * *
 
