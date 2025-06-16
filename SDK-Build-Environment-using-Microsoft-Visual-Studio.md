@@ -247,20 +247,14 @@ These instructions discuss how to build the Properties and Digital Workprints fo
 Preferred way to install Magic Lantern properties:
 
   1. cd _$MLE_HOME\build\win32_
-  2. msbuild build.msvc15.proj /t:BuildProperties64 
+  2. msbuild build.msvc17.proj /t:BuildProperties64 
 
-This distributes the props header files to _"$MLE_HOME\include\mle"_ and the props workprint files to _"$MLE_HOME\include\workprints"_. 
+This distributes the props header files to _"$MLE_ROOT\include\mle"_ and the props workprint files to _"$MLE_ROOT\include\workprints"_. 
 
 > [!Note]
 > To use msbuild, you will need to open a terminal which initializes the Visual Studio environment. For example, there should be a menu item
-> for Visual Studio 2017 entitled "x64 Native Tools Command Prompt for VS 2017" that will open a terminal for the x64 build environment using
+> for Visual Studio 2022 entitled "x64 Native Tools Command Prompt for VS 2022" that will open a terminal for the x64 build environment using
 > the tools provided by VS 2017.
-
-OR (Legacy Mechanism - Deprecated)
-
-  1. Open a shell that is compatible with the Wizzer Works development environment (e.g. Cygwin bash). 
-  2. cd _$MLE_HOME\Parts\props\win32_
-  3. make install 
 
 * * *
 
