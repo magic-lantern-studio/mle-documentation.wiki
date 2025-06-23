@@ -190,7 +190,30 @@ cd Github-MagicLanternStudio
 ~~~~~
 
 >[!Note]
-> You will have to run stagemle.bat as Administrator in order to create the relevant links (i.e. mklink)
+> The $MLE_HOME directory should exist prior to calling this script.
+>
+> Also you will have to run _stagemle.bat_ as **Administrator **in order to create the relevant links (i.e. mklink)
+
+Upon success, the $MLE_HOME directory should resemble the following
+
+`````
+$ ll MagicLanternStudio/
+total 0
+lrwxrwxrwx 1 msm 197121 55 Jun 23 14:41 ATK -> /c/Users/marks/Projects/Github-MagicLantern/mle-atk/ATK/
+drwxr-xr-x 1 msm 197121  0 Jun 23 14:41 Core/
+lrwxrwxrwx 1 msm 197121 73 Jun 23 14:41 DigitalPlayprint -> /c/Users/marks/Projects/Github-MagicLantern/mle-core-dpp/DigitalPlayprint/
+lrwxrwxrwx 1 msm 197121 73 Jun 23 14:41 DigitalWorkprint -> /c/Users/marks/Projects/Github-MagicLantern/mle-core-dwp/DigitalWorkprint/
+lrwxrwxrwx 1 msm 197121 59 Jun 23 14:41 Parts -> /c/Users/marks/Projects/Github-MagicLantern/mle-parts/Parts/
+lrwxrwxrwx 1 msm 197121 63 Jun 23 14:41 Players -> /c/Users/marks/Projects/Github-MagicLantern/mle-players/Players/
+lrwxrwxrwx 1 msm 197121 61 Jun 23 14:41 Studio -> /c/Users/marks/Projects/Github-MagicLantern/mle-studio/Studio/
+lrwxrwxrwx 1 msm 197121 61 Jun 23 14:41 Titles -> /c/Users/marks/Projects/Github-MagicLantern/mle-titles/Titles/
+lrwxrwxrwx 1 msm 197121 60 Jun 23 14:41 bin -> /c/Users/marks/Projects/Github-MagicLantern/mle-core-env/bin/
+lrwxrwxrwx 1 msm 197121 62 Jun 23 14:41 build -> /c/Users/marks/Projects/Github-MagicLantern/mle-core-env/build/
+lrwxrwxrwx 1 msm 197121 60 Jun 23 14:41 doc -> /c/Users/marks/Projects/Github-MagicLantern/mle-core-env/doc/
+lrwxrwxrwx 1 msm 197121 64 Jun 23 14:41 include -> /c/Users/marks/Projects/Github-MagicLantern/mle-core-env/include/
+lrwxrwxrwx 1 msm 197121 60 Jun 23 14:41 lib -> /c/Users/marks/Projects/Github-MagicLantern/mle-core-env/lib/
+lrwxrwxrwx 1 msm 197121 62 Jun 23 14:41 tools -> /c/Users/marks/Projects/Github-MagicLantern/mle-core-env/tools/
+`````
 
 ### **Build the Core utility Library for Tools**
 
