@@ -192,7 +192,7 @@ cd Github-MagicLanternStudio
 >[!Note]
 > The $MLE_HOME directory should exist prior to calling this script.
 >
-> Also you will have to run _stagemle.bat_ as **Administrator **in order to create the relevant links (i.e. mklink)
+> Also you will have to run _stagemle.bat_ as **Administrator** in order to create the relevant links (i.e. mklink)
 
 Upon success, the $MLE_HOME directory should resemble the following
 
