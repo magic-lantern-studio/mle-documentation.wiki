@@ -197,7 +197,7 @@ cd Github-MagicLanternStudio
 Upon success, the $MLE_HOME directory should resemble the following
 
 `````
-$ ll MagicLanternStudio/
+$ ll MagicLantern/
 total 0
 lrwxrwxrwx 1 msm 197121 55 Jun 23 14:41 ATK -> /c/Users/marks/Projects/Github-MagicLantern/mle-atk/ATK/
 drwxr-xr-x 1 msm 197121  0 Jun 23 14:41 Core/
