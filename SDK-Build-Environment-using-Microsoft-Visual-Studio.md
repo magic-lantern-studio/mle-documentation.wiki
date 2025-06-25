@@ -354,7 +354,7 @@ Please see [Windows Build Instructions for SDK Actors](https://github.com/magic-
 
 ### **Build the Magic Lantern Authoring Toolkit**
 
-Please see [Windows Build Instructions for SDK Authoring Toolkit](https://github.com/magic-lantern-studio/mle-parts/wiki/Windows-Build-Instructions#build-the-magic-lantern-authoring-toolkit) on how to build the Magic Lantern ATK.
+Please see [Windows Build Instructions for SDK Authoring Toolkit](https://github.com/magic-lantern-studio/mle-atk/wiki/Windows-Build-Instructions#build-the-magic-lantern-authoring-toolkit) on how to build the Magic Lantern ATK.
 
 * * *
 
