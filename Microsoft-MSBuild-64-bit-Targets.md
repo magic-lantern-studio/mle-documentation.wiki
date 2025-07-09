@@ -58,12 +58,12 @@ _**BuildStudio64**_ | | | **Build all the Studio components for the 64-bit platf
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
 | _**BuildUtil64**_ | | | **Build all the util components for the 64-bit platform** |
-| | _mlutil.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Magic Lantern 64-bit Utility Library (Release) |
-| | _mlutild.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Magic Lantern 64-bit Utility Library (Debug) |
-| | _mlutil.lib_ | _"$MLE_ROOT\lib64\tools"_ | Magic Lantern 64-bit Utility Library (Release) |
-| | _mlutild.lib_ | _"$MLE_ROOT\lib64\tools"_ | Magic Lantern 64-bit Utility Library (Debug) |
-| | _mlutil.lib_ | _"$MLE_ROOT\lib64\runtime\cdecl"_ | Magic Lantern 64-bit Utility Library (Release) |
-| | _mlutild.lib_ | _"$MLE_ROOT\lib64\runtime\cdecl"_ | Magic Lantern 64-bit Utility Library (Debug) |
+| | _mlutil.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Magic Lantern 64-bit Utility Library for rehearsal target (Release) |
+| | _mlutild.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Magic Lantern 64-bit Utility Library for rehearsal target (Debug) |
+| | _mlutil.lib_ | _"$MLE_ROOT\lib64\tools"_ | Magic Lantern 64-bit Utility Library for tools target (Release) |
+| | _mlutild.lib_ | _"$MLE_ROOT\lib64\tools"_ | Magic Lantern 64-bit Utility Library for tools target (Debug) |
+| | _mlutil.lib_ | _"$MLE_ROOT\lib64\runtime\cdecl"_ | Magic Lantern 64-bit Utility Library for runtime target (Release) |
+| | _mlutild.lib_ | _"$MLE_ROOT\lib64\runtime\cdecl"_ | Magic Lantern 64-bit Utility Library for runtime target (Debug) |
 
 ## math Libraries
 
