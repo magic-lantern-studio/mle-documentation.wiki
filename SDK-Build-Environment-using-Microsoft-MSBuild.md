@@ -70,15 +70,15 @@ The Magic Lantern Studio assumes that the Digital Workprints will be located und
 >[!Note]
 > This variable uses a canonical path style for the drive (i.e. //M/). 
 
-### **_MLEDEV_CORE_ Environment Variable**
+### **_MLEDEV_CORE_ Environment Variable (Optional)**
 
 Set the **MLEDEV_CORE** variable to the development directory where the Core library source is. This value will most likely be _$MLE_HOME\Core_. 
 
-### **_MLEDEV_DWP_ Environment Variable**
+### **_MLEDEV_DWP_ Environment Variable (Optional)**
 
 Set the **MLEDEV_DWP** variable to the development directory where the Digital Workprint library source is. This value will most likely be _$MLE_HOME\DigitalWorkprint_. 
 
-### **_MLEDEV_DPP_ Environment Variable**
+### **_MLEDEV_DPP_ Environment Variable (Optional)**
 
 Set the **MLEDEV_DPP** variable to the development directory where the Digital Playprint library source is. This value will most likely be _$MLE_HOME\DigitalPlayprint_. 
 
@@ -93,11 +93,12 @@ Set the **COINDIR** variable to the installation directory for _Coin3D_. For the
 
 Set the **FREEIMAGEDIR** variable to the installation directory for _FreeImage_. For these instructions, use _M:\FreeImage\Dist_. 
 
-### **_BRENDER_PATH_ Environment Variable**
+### **_BRENDER_PATH_ Environment Variable (Ignore)**
 
 Set the **BRENDER_PATH** variable to the installation directory for _BRender_. For these instructions, use _M:\BRENDER\V1_2_1\DAT_. 
 
-Note that the BRender target is **Obsolete** and only availabe on a 32-bit platform.
+>[!Note]
+> The _BRender_ target is **Obsolete** and only available on a 32-bit platform.
 
 ### **_PATH_ Environment Variable**
 
