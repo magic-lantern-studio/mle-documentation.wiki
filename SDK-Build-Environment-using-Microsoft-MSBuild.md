@@ -58,7 +58,8 @@ Set the variable **MLE_HOME** to reference the home of the Magic Lantern source.
 
 Set the variable **MLE_ROOT** to reference the root directory where the Magic Lantern components will be installed. This document assumes that it is set to _"M:/projects/MagicLantern"_. 
 
-Note that this variable uses the UNIX-style path delimiter ('/'). 
+>[! Note]
+> This variable uses the UNIX-style path delimiter ('/'). 
 
 ### **_MLE_WORKPRINTS_ Environment Variable**
 
