@@ -161,7 +161,7 @@ $ git clone git@github.com:magic-lantern-studio/mle-documentation.git
 
 To build the SDK for a 64-bit platform, do the following:
 
-1. Run the Visual Studio Command Prompt (x64 Native Tools Command Prompt for VS 2017) tool.
+1. Run the Visual Studio Command Prompt (x64 Native Tools Command Prompt for VS 2022) tool.
 2. In the command window, cd *%MLE_HOME%\build\win32* directory.
 3. Run "***msbuild build.msvc17.proj /t:BuildSDK64***"
 4. Run "***msbuild build.msvc17.proj /t:BuildRehearsal64***"
@@ -172,7 +172,7 @@ See [[Microsoft MSBuild 64-bit Targets]] for more information concerning availab
 
 To build the SDK for a 32-bit platform, do the following:
 
-1. Run the Visual Studio Command Prompt (x86 Native Tools Command Prompt for VS 2017) tool.
+1. Run the Visual Studio Command Prompt (x86 Native Tools Command Prompt for VS 2022) tool.
 2. In the command window, cd *%MLE_HOME%\build\win32* directory.
 3. Run "***msbuild build.msvc17.proj /t:BuildSDK32***"
 4. Run "***msbuild build.msvc17.proj /t:BuildRehearsal32***"
