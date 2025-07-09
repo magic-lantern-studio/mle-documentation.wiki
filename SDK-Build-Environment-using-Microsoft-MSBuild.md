@@ -6,8 +6,8 @@ This page discusses how to build the Magic Lantern SDK for Microsoft Win32 platf
 * [Enivronment Variables](#environment-variables)
 * [Details](#details)
   * [Download Source](#download-source)
-  * [32-bit Platform Target](#32-bit-platform-target)
   * [64-bit Platform Target](#64-bit-platform-target)
+  * [32-bit Platform Target (Deprecated)](#32-bit-platform-target-deprecated)
 
 ## Dependencies
 
@@ -111,7 +111,16 @@ Make sure the following paths are part of the **PATH** environment variable.
 
 ## Details
 
+To build the Magic Lantern components using Microsoft Visual Studio 2022 MSBuild, use the following instructions. Note that the Microsoft Visual Studio C++ v6.0, 2005, 2010 and 2017 instructions may no longer work, but are provided here for historical perspective.
+
+64-bit builds are staged in the "bin64" and "lib64" directories under $MLE_ROOT. The tables below only specify the 64-bit build results.
+
+>[!Note]
+> The build artifacts for the 32-bit platform would be installed in the "bin" and "lib" directories under $MLE_ROOT.
+> However, targets for the 32-bit platform have been removed from _build.msvc17.proj_.
+
 ### Download Source
+
 The source for the Magic Lantern projects is hosted at Github on the [magic-lantern-studio Organization](https://github.com/orgs/magic-lantern-studio/dashboard). The repositories are set up to use SSH.
 
 The best way to utilize git on Windows platforms is to install the "Git for Windows" [toolchain](https://git-scm.com/download/win). Then use the Github instructions at _[Generating a new SSH key and adding it to the ssh-agent](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)_ to manage your SSH key.
@@ -148,22 +157,24 @@ $ git clone git@github.com:magic-lantern-studio/mle-titles.git
 $ git clone git@github.com:magic-lantern-studio/mle-documentation.git
 ~~~~~
 
-### 32-bit Platform Target
-To build the SDK for a 32-bit platform, do the following:
-
-1. Run the Visual Studio Command Prompt (x86 Native Tools Command Prompt for VS 2017) tool.
-2. In the command window, cd *%MLE_HOME%\build\win32* directory.
-3. Run "***msbuild build.msvc15.proj /t:BuildSDK32***"
-4. Run "***msbuild build.msvc15.proj /t:BuildRehearsal32***"
-
-See [[Microsoft MSBuild 32-bit Targets]] for more information concerning available build targets.
-
 ### 64-bit Platform Target
+
 To build the SDK for a 64-bit platform, do the following:
 
 1. Run the Visual Studio Command Prompt (x64 Native Tools Command Prompt for VS 2017) tool.
 2. In the command window, cd *%MLE_HOME%\build\win32* directory.
-3. Run "***msbuild build.msvc15.proj /t:BuildSDK64***"
-4. Run "***msbuild build.msvc15.proj /t:BuildRehearsal64***"
+3. Run "***msbuild build.msvc17.proj /t:BuildSDK64***"
+4. Run "***msbuild build.msvc17.proj /t:BuildRehearsal64***"
 
 See [[Microsoft MSBuild 64-bit Targets]] for more information concerning available build targets.
+
+### 32-bit Platform Target (Deprecated)
+
+To build the SDK for a 32-bit platform, do the following:
+
+1. Run the Visual Studio Command Prompt (x86 Native Tools Command Prompt for VS 2017) tool.
+2. In the command window, cd *%MLE_HOME%\build\win32* directory.
+3. Run "***msbuild build.msvc17.proj /t:BuildSDK32***"
+4. Run "***msbuild build.msvc17.proj /t:BuildRehearsal32***"
+
+See [[Microsoft MSBuild 32-bit Targets]] for more information concerning available build targets.
