@@ -160,7 +160,7 @@ The Magic Lantern Studio git repositories are comprised of:
 * [mle-players](https://github.com/magic-lantern-studio/mle-players) - Magic Lantern players (Rehearsal Player)
 * [mle-studio](https://github.com/magic-lantern-studio/mle-studio) - Studio components for IDEs (Eclipse)
 * [mle-titles](https://github.com/magic-lantern-studio/mle-titles) - Example Magic Lantern titles and applications
-* [mle-documentation](https://github.com/magic-lantern-studio/mle-documentation) - Doumentation
+* [mle-documentation](https://github.com/magic-lantern-studio/mle-documentation) - Documentation
 
 To download the source, do the following
 ~~~~~
