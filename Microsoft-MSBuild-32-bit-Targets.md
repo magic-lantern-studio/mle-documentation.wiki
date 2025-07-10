@@ -1,4 +1,10 @@
-This page describes how to use the Microsoft build tool, _**msbuild**_. Use the following:
+This page describes how to use the Microsoft build tool, _**msbuild**_.
+
+>[!Warning]
+> The Visual Studio 2022 build (**build.msvc17.proj**) does not support the 32-bit platform; the build targets have been removed.
+> Also, Magic Lantern Microsoft projects and solutions for Visual Studio 2022 have not been maintained for the Win32 platform.
+
+Use the following:
 
 ~~~
 msbuild build.msvc15.proj /t:<target>
