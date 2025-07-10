@@ -2,6 +2,7 @@ This page describes how to use the Microsoft build tool, **msbuild**.
 
 # Table of Contents
 
+* [Dependencies](#dependencies)
 * [Build Instructions](#build-instructions)
 * [Available Build Targets](#available-build-targets)
   * [Top Level Targets](#top-level-targets)
@@ -20,6 +21,10 @@ This page describes how to use the Microsoft build tool, **msbuild**.
   * [Actor Libraries](#actor-libraries)
   * [Stage Libraries](#stage-libraries)
   * [Player Applications](#player-applications)
+
+# Dependencies
+
+See [SDK Build Environment using Microsoft MSBuild](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-using-Microsoft-MSBuild) for information on setting up the build environment.
 
 # Build Instructions
 
