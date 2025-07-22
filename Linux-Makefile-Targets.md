@@ -344,24 +344,24 @@ Target | Components | Location | Description
 **libmlert_rehearsal_clean** |   |   | Clean up all the libmlert Rehearsal component build artifacts
 **libmlert_rehearsal_clobber** |   |   | Clean up all the libmlert Rehearsal component build artifacts and remove auto-generated Makefiles
 **libmlert_rehearsal_install** |   |   | Install all the libmlert Rehearsal components for the 64-bit platform
-  | libmlert.so | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
-  | libmlert.a | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio static library (Debug)
+  | libmlert.so | "$MLE_ROOT/lib/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | libmlert.a | "$MLE_ROOT/lib/rehearsal" | Magic Lantern 64-bit Studio static library (Debug)
 **libmlert_rehearsal_uninstall** |   |   | Uninstall all the libmlert Rehearsal components for the 64-bit platform
 **libmlert_runtime_stage** |   |   | Generate Makefiles for libmlert libraries used for Runtime targets.
 **libmlert_runtime** |   |   | Build all the libmlert Runtime components for the 64-bit platform
 **libmlert_runtime_clean** |   |   | Clean up all the libmlert Runtime component build artifacts
 **libmlert_runtime_clobber** |   |   | Clean up all the libmlert Runtime component build artifacts and remove auto-generated Makefiles
 **libmlert_runtime_install** |   |   | Install all the libmlert Runtime components for the 64-bit platform
-  | libmlert.so | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern 64-bit Studio DSO library (Debug)
-  | libmlert.a | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern 64-bit Studio static library (Debug)
+  | libmlert.so | "$MLE_ROOT/lib/runtime" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | libmlert.a | "$MLE_ROOT/lib/runtime" | Magic Lantern 64-bit Studio static library (Debug)
 **libmlert_runtime_uninstall** |   |   | Uninstall all the libmlert Runtime components for the 64-bit platform
 **libmlert_inventor_stage** |   |   | Generate Makefiles for libmlert libraries used for Inventor targets.
 **libmlert_inventor** |   |   | Build all the libmlert Inventor components for the 64-bit platform
 **libmlert_inventor_clean** |   |   | Clean up all the libmlert Inventor component build artifacts
 **libmlert_inventor_clobber** |   |   | Clean up all the libmlert Inventor component build artifacts and remove auto-generated Makefiles
 **libmlert_inventor_install** |   |   | Install all the libmlert Inventor components for the 64-bit platform
-  | libmlert.so | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern 64-bit Studio DSO library (Debug)
-  | libmlert.a | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern 64-bit Studio static library (Debug)
+  | libmlert.so | "$MLE_ROOT/lib/inventor" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | libmlert.a | "$MLE_ROOT/lib/inventor" | Magic Lantern 64-bit Studio static library (Debug)
 **libmlert_inventor_uninstall** |   |   | Uninstall all the libmlert Inventor components for the 64-bit platform
 **libmlert** |   |   | Build all libmlert target components for the 64-bit platform
 **libmlert_clean** |   |   | Clean up all the libmlert component build artifacts
@@ -380,24 +380,24 @@ Target | Components | Location | Description
 **libmlloaders_rehearsal_clean** |   |   | Clean up all the libmlloader component build artifacts for Rehearsal target
 **libmlloaders_rehearsal_clobber** |   |   | Clean up all the libmlloader component build artifacts for Rehearsal target including the auto-generated Makefiles
 **libmlloaders_rehearsal_install** |   |  | Install the libmlloader Rehearsal libraries for the 64-bit platform
-  | libmlloader.so | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
-  | libmlloader.a | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio static library (Debug)
+  | libmlloader.so | "$MLE_ROOT/lib/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | libmlloader.a | "$MLE_ROOT/lib/rehearsal" | Magic Lantern 64-bit Studio static library (Debug)
 **libmlloaders_rehearsal_uninstall** |   |   | Uninstall all the libmlloader Rehearsal components for the 64-bit platform
 **libmlloaders_runtime_stage** |   |   | Generate Makefiles for libmlloaders libraries used for Runtime target
 **libmlloaders_runtime** |   |   | Build the libmlloader Runtime library for the 64-bit platform
 **libmlloaders_runtime_clean** |   |   | Clean up all the libmlloader component build artifacts for Runtime target
 **libmlloaders_runtime_clobber** |   |   | Clean up all the libmlloader component build artifacts for Runtime target including the auto-generated Makefiles
 **libmlloaders_runtime_install** |   |  | Install the libmlloader Runtime libraries for the 64-bit platform
-  | libmlloader.so | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern 64-bit Studio DSO library (Debug)
-  | libmlloader.a | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern 64-bit Studio static library (Debug)
+  | libmlloader.so | "$MLE_ROOT/lib/runtime" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | libmlloader.a | "$MLE_ROOT/lib/runtime" | Magic Lantern 64-bit Studio static library (Debug)
 **libmlloaders_runtime_uninstall** |   |   | Uninstall all the libmlloader Runtime components for the 64-bit platform
 **libmlloaders_inventor_stage** |   |   | Generate Makefiles for libmlloaders libraries used for Inventor target
 **libmlloaders_inventor** |   |   | Build the libmlloader Inventor library for the 64-bit platform
 **libmlloaders_inventor_clean** |   |   | Clean up all the libmlloader component build artifacts for Inventor target
 **libmlloaders_inventor_clobber** |   |   | Clean up all the libmlloader component build artifacts for Inventor target including the auto-generated Makefiles
 **libmlloaders_inventor_install** |   |  | Install the libmlloader Inventor libraries for the 64-bit platform
-  | libmlloader.so | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern 64-bit Studio DSO library (Debug)
-  | libmlloader.a | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern 64-bit Studio static library (Debug)
+  | libmlloader.so | "$MLE_ROOT/lib/inventor" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | libmlloader.a | "$MLE_ROOT/lib/inventor" | Magic Lantern 64-bit Studio static library (Debug)
 **libmlloaders_inventor_uninstall** |   |   | Uninstall all the libmlloader Inventor components for the 64-bit platform
 **libmlloaders** |   |   | Build all the libmlloader components for the 64-bit platform
 **libmlloaders_clean** |   |   | Clean up all the libmlloader component build artifacts
@@ -427,36 +427,36 @@ Target | Components | Location | Description
 **roles_rehearsal_clean** |   |   | Clean up all the Role component build artifacts for Rehearsal target
 **roles_rehearsal_clobber** |   |   | Clean up all the Role component build artifacts for Rehearsal target including the auto-generated Makefiles
 **roles_rehearsal_install** |   |  | Install the Role Rehearsal libraries for the 64-bit platform
-  | libivroles.so | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
-  | libivroles.a | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio static library (Debug)
-  | MleIv2dRole.so | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
-  | MleIv2dRole.a | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio static library (Debug)
-  | MleIv3dRole.so | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
-  | MleIv3dRole.a | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern 64-bit Studio static library (Debug)
+  | libivroles.so | "$MLE_ROOT/lib/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | libivroles.a | "$MLE_ROOT/lib/rehearsal" | Magic Lantern 64-bit Studio static library (Debug)
+  | MleIv2dRole.so | "$MLE_ROOT/lib/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | MleIv2dRole.a | "$MLE_ROOT/lib/rehearsal" | Magic Lantern 64-bit Studio static library (Debug)
+  | MleIv3dRole.so | "$MLE_ROOT/lib/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | MleIv3dRole.a | "$MLE_ROOT/lib/rehearsal" | Magic Lantern 64-bit Studio static library (Debug)
 **roles_rehearsal_uninstall** |   |   | Uninstall all the Role Rehearsal components for the 64-bit platform
 **roles_runtime_stage** |   |   | Generate Makefiles for Role libraries used for Runtime target
 **roles_runtime** |   |   | Build the Role Runtime library for the 64-bit platform
 **roles_runtime_clean** |   |   | Clean up all the Role component build artifacts for Runtime target
 **roles_runtime_clobber** |   |   | Clean up all the Role component build artifacts for Runtime target including the auto-generated Makefiles
 **roles_runtime_install** |   |  | Install the Role Runtime libraries for the 64-bit platform
-  | libivroles.so | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern 64-bit Studio DSO library (Debug)
-  | libivroles.a | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern 64-bit Studio static library (Debug)
-  | MleIv2dRole.so | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern 64-bit Studio DSO library (Debug)
-  | MleIv2dRole.a | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern 64-bit Studio static library (Debug)
-  | MleIv3dRole.so | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern 64-bit Studio DSO library (Debug)
-  | MleIv3dRole.a | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern 64-bit Studio static library (Debug)
+  | libivroles.so | "$MLE_ROOT/lib/runtime" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | libivroles.a | "$MLE_ROOT/lib/runtime" | Magic Lantern 64-bit Studio static library (Debug)
+  | MleIv2dRole.so | "$MLE_ROOT/lib/runtime" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | MleIv2dRole.a | "$MLE_ROOT/lib/runtime" | Magic Lantern 64-bit Studio static library (Debug)
+  | MleIv3dRole.so | "$MLE_ROOT/lib/runtime" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | MleIv3dRole.a | "$MLE_ROOT/lib/runtime" | Magic Lantern 64-bit Studio static library (Debug)
 **roles_runtime_uninstall** |   |   | Uninstall all the Role Runtime components for the 64-bit platform
 **roles_inventor_stage** |   |   | Generate Makefiles for Role libraries used for Inventor target
 **roles_inventor** |   |   | Build the Role Inventor libraries for the 64-bit platform
 **roles_inventor_clean** |   |   | Clean up all the Role component build artifacts for Inventor target
 **roles_inventor_clobber** |   |   | Clean up all the Role component build artifacts for Inventor target including the auto-generated Makefiles
 **roles_inventor_install** |   |  | Install the Role Inventor libraries for the 64-bit platform
-  | libivroles.so | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern 64-bit Studio DSO library (Debug)
-  | libivroles.a | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern 64-bit Studio static library (Debug)
-  | MleIv2dRole.so | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern 64-bit Studio DSO library (Debug)
-  | MleIv2dRole.a | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern 64-bit Studio static library (Debug)
-  | MleIv3dRole.so | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern 64-bit Studio DSO library (Debug)
-  | MleIv3dRole.a | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern 64-bit Studio static library (Debug)
+  | libivroles.so | "$MLE_ROOT/lib/inventor" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | libivroles.a | "$MLE_ROOT/lib/inventor" | Magic Lantern 64-bit Studio static library (Debug)
+  | MleIv2dRole.so | "$MLE_ROOT/lib/inventor" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | MleIv2dRole.a | "$MLE_ROOT/lib/inventor" | Magic Lantern 64-bit Studio static library (Debug)
+  | MleIv3dRole.so | "$MLE_ROOT/lib/inventor" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | MleIv3dRole.a | "$MLE_ROOT/lib/inventor" | Magic Lantern 64-bit Studio static library (Debug)
 **roles_inventor_uninstall** |   |   | Uninstall all the Role Inventor components for the 64-bit platform
 **roles** |   |   | Build all the Role components for the 64-bit platform
 **roles_clean** |   |   | Clean up all the Role component build artifacts
