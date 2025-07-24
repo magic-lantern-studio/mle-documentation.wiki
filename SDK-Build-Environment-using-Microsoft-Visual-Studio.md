@@ -395,19 +395,4 @@ This section discusses how to generate a Microsoft MSI package for each of the M
 
 ### **Generate mlutil MSI Packages**
 
-A _Setup_ project is provided for generating MSI packages. It is located in _$MLE_HOME\Core\util\win32\build\msvc17\mlutil_package_
-and should be part of the mlutil Visual Studio _Solution_.
-
-Right-click on the **mlutil_package** project in the Solution. Select "Build" from the pop-up menu to generate the MSI package.
-The _**mlutil_package.msi**_ file will be created in _$MLE_HOME\Core\util\win32\build\msvc17\mlutil_package\Release_.
-
-#### **Command Line Installation of mlutil Package**
-
-To install the _mlutil.lib_ library, use a **cmd.exe** shell and execute the following:
-
-~~~~~
-cd $MLE_HOME\Core\util\win32\build\msvc17\mlutil_package\Release
-msiexec /a "mlutil_package.msi" /qb TARGETDIR="C:\Users\marks\tmp"
-~~~~~
-
-This will install the mlutil library and header files in the TARGETDIR.
+Instructions for building the MSI packages can be found on the [Windows Installer Packages](https://github.com/magic-lantern-studio/mle-core-util/wiki/Windows-Installer-Packages) wiki page.
