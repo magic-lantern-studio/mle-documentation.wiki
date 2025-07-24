@@ -30,6 +30,9 @@ This page discusses how to build the Magic Lantern SDK for Microsoft 32-bit and 
   * [Build the Magic Lantern Authoring Toolkit](#build-the-magic-lantern-authoring-toolkit)
   * [Build the Magic Lantern SDK Stages](#build-the-magic-lantern-sdk-stages)
   * [Build the Magic Lantern Rehearsal Player](#build-the-magic-lantern-rehearsal-player)
+* [Packaging](#packaging)
+  * [Generate mlutil MSI Packages](#generate-mlutil-msi-packages)
+    * [Command Line Installation of mlutil Package](#command-line-installation-of-mlutil-package)
 
 ## Dependencies
 
@@ -385,3 +388,24 @@ _**player.exe**_ | _"$MLE_ROOT\bin64\rehearsal"_ | Magic Lantern Rehearsal Playe
 Note: Make sure that _$MLE_ROOT\bin64\rehearsal_ is in your environment **PATH**. 
 
 * * *
+
+## Packaging
+
+This section discusses how to generate a Microsoft MSI package for each of the Magic Lantern modules.
+
+### **Generate mlutil MSI Packages**
+
+A _Setup_ project is provided for generating MSI packages. It is located in _$MLE_HOME\Core\util\win32\build\msvc17\mlutil_package_
+and should be part of the mlutil Visual Studio _Solution_.
+
+Right-click on the **mlutil_package** project in the Solution. Select "Build" to generate the MSI package.
+The mlutil_package.msi file will be created in _$MLE_HOME\Core\util\win32\build\msvc17\mlutil_package\Release_.
+
+#### **Command Line Installation of mlutil Package**
+
+To install the _mlutil.lib_ library, use a cmd.exe shell and execute the following:
+
+~~~~~
+cd $MLE_HOME\Core\util\win32\build\msvc17\mlutil_package\Release
+msiexec /a "mlutil_package.msi" /qb TARGETDIR="C:\Users\marks\tmp"
+~~~~~
