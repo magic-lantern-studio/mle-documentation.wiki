@@ -395,3 +395,8 @@ This section discusses how to generate a Microsoft MSI package for each of the M
 ### **Generate mlutil MSI Packages**
 
 Instructions for building the MSI packages can be found on the [Windows Installer Packages](https://github.com/magic-lantern-studio/mle-core-util/wiki/Windows-Installer-Packages) wiki page.
+
+### **Generate mlmath MSI Packages**
+
+Instructions for building the MSI packages can be found on the [Windows Installer Packages](https://github.com/magic-lantern-studio/mle-core-math/wiki/Windows-Installer-Packages) wiki page.
+
