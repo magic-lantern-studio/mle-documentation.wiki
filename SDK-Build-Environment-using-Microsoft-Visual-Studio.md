@@ -32,6 +32,7 @@ This page discusses how to build the Magic Lantern SDK for Microsoft 32-bit and 
   * [Build the Magic Lantern Rehearsal Player](#build-the-magic-lantern-rehearsal-player)
 * [Packaging](#packaging)
   * [Generate mlutil MSI Packages](#generate-mlutil-msi-packages)
+  * [Generate mlmath MSI Packages](#generate-mlmath-msi-packages)
 
 ## Dependencies
 
