@@ -31,8 +31,8 @@ This page discusses how to build the Magic Lantern SDK for Microsoft 32-bit and 
   * [Build the Magic Lantern SDK Stages](#build-the-magic-lantern-sdk-stages)
   * [Build the Magic Lantern Rehearsal Player](#build-the-magic-lantern-rehearsal-player)
 * [Packaging](#packaging)
-  * [Generate mlutil MSI Packages](#generate-mlutil-msi-packages)
-  * [Generate mlmath MSI Packages](#generate-mlmath-msi-packages)
+  * [Generate Core utility MSI Packages](#generate-core-utility-msi-packages)
+  * [Generate Core math MSI Packages](#generate-core-math-msi-packages)
   * [Generate dwp MSI Packages](#generate-dwp-msi-packages)
   * [Generate dpp MSI Packages](#generate-dpp-msi-packages)
   * [Generate mlert MSI Packages](#generate-dpp-msi-packages)
@@ -398,13 +398,13 @@ This section discusses how to generate a Microsoft MSI package for each of the M
 
 ***
 
-### **Generate mlutil MSI Packages**
+### **Generate Core utility MSI Packages**
 
 Instructions for building the mlutil MSI packages can be found on the [Windows Installer Packages](https://github.com/magic-lantern-studio/mle-core-util/wiki/Windows-Installer-Packages) wiki page.
 
 ***
 
-### **Generate mlmath MSI Packages**
+### **Generate Core math MSI Packages**
 
 Instructions for building the mlmath MSI packages can be found on the [Windows Installer Packages](https://github.com/magic-lantern-studio/mle-core-math/wiki/Windows-Installer-Packages) wiki page.
 
