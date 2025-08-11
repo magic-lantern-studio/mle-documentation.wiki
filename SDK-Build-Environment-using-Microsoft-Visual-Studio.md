@@ -36,7 +36,8 @@ This page discusses how to build the Magic Lantern SDK for Microsoft 32-bit and 
   * [Generate Digital Workprint MSI Packages](#generate-digital-workprint-msi-packages)
   * [Generate Digital Playprint MSI Packages](#generate-digital-playprint-msi-packages)
   * [Generate Magic Lantern Runtime Engine MSI Packages](#generate-magic-lantern-runtime-engine-msi-packages)
-  * [Generate Magic Parts MSI Packages](#generate-magic-lantern-parts-msi-packages)
+  * [Generate Magic Lantern Parts MSI Packages](#generate-magic-lantern-parts-msi-packages)
+  * [Generate Magic Lantern Authoring Toolkit MSI Packages](#generate-magic-lantern-autoring-toolkit-msi-packages)
 
 ## Dependencies
 
@@ -432,3 +433,9 @@ Instructions for building the mlert MSI packages can be found on the [Windows In
 ### **Generate Magic Lantern Parts MSI Packages**
 
 Instructions for building the parts MSI packages can be found on the [Windows Installer Packages](https://github.com/magic-lantern-studio/mle-parts/wiki/Windows-Installer-Packages) wiki page.
+
+***
+
+### **Generate Magic Lantern Authoring Toolkit MSI Packages**
+
+Instructions for building the parts MSI packages can be found on the [Windows Installer Packages](https://github.com/magic-lantern-studio/mle-atk/wiki/Windows-Installer-Packages) wiki page.
