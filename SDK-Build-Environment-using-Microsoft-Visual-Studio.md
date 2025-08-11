@@ -393,14 +393,27 @@ Note: Make sure that _$MLE_ROOT\bin64\rehearsal_ is in your environment **PATH**
 
 This section discusses how to generate a Microsoft MSI package for each of the Magic Lantern modules.
 
+***
+
 ### **Generate mlutil MSI Packages**
 
 Instructions for building the mlutil MSI packages can be found on the [Windows Installer Packages](https://github.com/magic-lantern-studio/mle-core-util/wiki/Windows-Installer-Packages) wiki page.
+
+***
 
 ### **Generate mlmath MSI Packages**
 
 Instructions for building the mlmath MSI packages can be found on the [Windows Installer Packages](https://github.com/magic-lantern-studio/mle-core-math/wiki/Windows-Installer-Packages) wiki page.
 
+***
+
 ### **Generate dwp MSI Packages**
 
 Instructions for building the dwp MSI packages can be found on the [Windows Installer Packages](https://github.com/magic-lantern-studio/mle-core-dwp/wiki/Windows-Installer-Packages) wiki page.
+
+***
+
+### **Generate dpp MSI Packages**
+
+Instructions for building the dpp MSI packages can be found on the [Windows Installer Packages](https://github.com/magic-lantern-studio/mle-core-dpp/wiki/Windows-Installer-Packages) wiki page.
+
