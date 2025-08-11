@@ -422,6 +422,6 @@ Instructions for building the dpp MSI packages can be found on the [Windows Inst
 
 ***
 
-### "Generate mlert MSI Packages**
+### **Generate mlert MSI Packages**
 
 Instructions for building the mlert MSI packages can be found on the [Windows Installer Packages](https://github.com/magic-lantern-studio/mle-core-mlert/wiki/Windows-Installer-Packages) wiki page.
