@@ -33,9 +33,9 @@ This page discusses how to build the Magic Lantern SDK for Microsoft 32-bit and 
 * [Packaging](#packaging)
   * [Generate Core utility MSI Packages](#generate-core-utility-msi-packages)
   * [Generate Core math MSI Packages](#generate-core-math-msi-packages)
-  * [Generate dwp MSI Packages](#generate-dwp-msi-packages)
-  * [Generate dpp MSI Packages](#generate-dpp-msi-packages)
-  * [Generate mlert MSI Packages](#generate-dpp-msi-packages)
+  * [Generate Digital Workprint MSI Packages](#generate-digital-workprint-msi-packages)
+  * [Generate Digital Playprint MSI Packages](#generate-digital-playprint-msi-packages)
+  * [Generate Magic Lantern Runtime Engine MSI Packages](#generate-magic-lantern-runtime-engine-msi-packages)
 
 ## Dependencies
 
@@ -410,18 +410,18 @@ Instructions for building the mlmath MSI packages can be found on the [Windows I
 
 ***
 
-### **Generate dwp MSI Packages**
+### **Generate Digital Workprint MSI Packages**
 
 Instructions for building the dwp MSI packages can be found on the [Windows Installer Packages](https://github.com/magic-lantern-studio/mle-core-dwp/wiki/Windows-Installer-Packages) wiki page.
 
 ***
 
-### **Generate dpp MSI Packages**
+### **Generate Digital Playprint MSI Packages**
 
 Instructions for building the dpp MSI packages can be found on the [Windows Installer Packages](https://github.com/magic-lantern-studio/mle-core-dpp/wiki/Windows-Installer-Packages) wiki page.
 
 ***
 
-### **Generate mlert MSI Packages**
+### **Generate Magic Lantern Runtime Engine MSI Packages**
 
 Instructions for building the mlert MSI packages can be found on the [Windows Installer Packages](https://github.com/magic-lantern-studio/mle-core-mlert/wiki/Windows-Installer-Packages) wiki page.
