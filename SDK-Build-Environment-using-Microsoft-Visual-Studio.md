@@ -419,3 +419,8 @@ Instructions for building the dwp MSI packages can be found on the [Windows Inst
 
 Instructions for building the dpp MSI packages can be found on the [Windows Installer Packages](https://github.com/magic-lantern-studio/mle-core-dpp/wiki/Windows-Installer-Packages) wiki page.
 
+***
+
+### "Generate mlert MSI Packages**
+
+Instructions for building the mlert MSI packages can be found on the [Windows Installer Packages](https://github.com/magic-lantern-studio/mle-core-mlert/wiki/Windows-Installer-Packages) wiki page.
