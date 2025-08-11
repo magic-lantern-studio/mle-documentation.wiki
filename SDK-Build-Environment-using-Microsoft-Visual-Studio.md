@@ -37,7 +37,7 @@ This page discusses how to build the Magic Lantern SDK for Microsoft 32-bit and 
   * [Generate Digital Playprint MSI Packages](#generate-digital-playprint-msi-packages)
   * [Generate Magic Lantern Runtime Engine MSI Packages](#generate-magic-lantern-runtime-engine-msi-packages)
   * [Generate Magic Lantern Parts MSI Packages](#generate-magic-lantern-parts-msi-packages)
-  * [Generate Magic Lantern Authoring Toolkit MSI Packages](#generate-magic-lantern-autoring-toolkit-msi-packages)
+  * [Generate Magic Lantern Authoring Toolkit MSI Packages](#generate-magic-lantern-authoring-toolkit-msi-packages)
 
 ## Dependencies
 
