@@ -60,7 +60,7 @@ _**BuildStudio64**_ | | | **Build all the Studio components for the 64-bit platf
 
 ## util Libraries
 
-These targets will build the corresponding components and MSI packages.
+These targets will build the corresponding mlutil components and MSI packages.
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
@@ -81,21 +81,30 @@ msbuild build.msvc17.proj /p:Action=Build /t:BuildUtil64
 
 ## math Libraries
 
+These targets will build the corresponding mlmath components and MSI packages.
+
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
 | _**BuildMath64**_ | | | **Build all the math components for the 64-bit platform** |
-| | _mlmath.lib_ | _"$MLE_ROOT\lib64\runtime\stdcall"_ | Magic Lantern 64-bit Math Library for runtime target (BRender Floating-point Release) |
-| | _mlmathd.lib_ | _"$MLE_ROOT\lib64\runtime\stdcall"_ | Magic Lantern 64-bit Math Library for runtime target (BRender Floating-point Debug) |
-| | _mlfmath.lib_ | _"$MLE_ROOT\lib64\runtime\stdcall"_ | Magic Lantern 64-bit Math Library for runtime target (BRender Fixed-point Release) |
-| | _mlfmathd.lib_ | _"$MLE_ROOT\lib64\runtime\stdcall"_ | Magic Lantern 64-bit Math Library for runtime target (BRender Fixed-point Debug) |
-| | _mlmath.lib_ | _"$MLE_ROOT\lib64\runtime\cdecl"_ | Magic Lantern 64-bit Math Library for runtime target (Floating-point Release) |
-| | _mlmathd.lib_ | _"$MLE_ROOT\lib64\runtime\cdecl"_ | Magic Lantern 64-bit Math Library for runtime target (Floating-point Debug) |
-| | _mlmath.lib_ | _"$MLE_ROOT\lib64\tools"_ | Magic Lantern 64-bit Math Library for tools target (Floating-point Release) |
-| | _mlmathd.lib_ | _"$MLE_ROOT\lib64\tools"_ | Magic Lantern 64-bit Math Library for tools target (Floating-point Debug) |
-| | _mlmath.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | Magic Lantern 64-bit Math Library for rehearsal target (Floating-point Release DLL) |
-| | _mlmath.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Magic Lantern 64-bit Math Library for rehearsal target (Floating-point Release DLL Symbols) |
-| | _mlmathd.dl_ | _"$MLE_ROOT\bin64\rehearsal"_ | Magic Lantern 64-bit Math Library for rehearsal target (Floating-point Debug DLL) |
-| | _mlmathd.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Magic Lantern 64-bit Math Library for rehearsal target (Floating-point Debug DLL Symbols) |
+| | _mlmath.lib_ | _"%MLE_ROOT%\lib64\runtime\stdcall"_ | Magic Lantern 64-bit Math Library for runtime target (BRender Floating-point Release) |
+| | _mlmathd.lib_ | _"%MLE_ROOT%\lib64\runtime\stdcall"_ | Magic Lantern 64-bit Math Library for runtime target (BRender Floating-point Debug) |
+| | _mlfmath.lib_ | _"%MLE_ROOT%\lib64\runtime\stdcall"_ | Magic Lantern 64-bit Math Library for runtime target (BRender Fixed-point Release) |
+| | _mlfmathd.lib_ | _"%MLE_ROOT%\lib64\runtime\stdcall"_ | Magic Lantern 64-bit Math Library for runtime target (BRender Fixed-point Debug) |
+| | _mlmath.lib_ | _"%MLE_ROOT%\lib64\runtime\cdecl"_ | Magic Lantern 64-bit Math Library for runtime target (Floating-point Release) |
+| | _mlmathd.lib_ | _"%MLE_ROOT%\lib64\runtime\cdecl"_ | Magic Lantern 64-bit Math Library for runtime target (Floating-point Debug) |
+| | _mlmath.lib_ | _"%MLE_ROOT%\lib64\tools"_ | Magic Lantern 64-bit Math Library for tools target (Floating-point Release) |
+| | _mlmathd.lib_ | _"%MLE_ROOT%\lib64\tools"_ | Magic Lantern 64-bit Math Library for tools target (Floating-point Debug) |
+| | _mlmath.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | Magic Lantern 64-bit Math Library for rehearsal target (Floating-point Release DLL) |
+| | _mlmath.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | Magic Lantern 64-bit Math Library for rehearsal target (Floating-point Release DLL Symbols) |
+| | _mlmathd.dl_ | _"%MLE_ROOT%\bin64\rehearsal"_ | Magic Lantern 64-bit Math Library for rehearsal target (Floating-point Debug DLL) |
+| | _mlmathd.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | Magic Lantern 64-bit Math Library for rehearsal target (Floating-point Debug DLL Symbols) |
+
+* Debug **mlmath_wix_package.msi** - _"%MLE_HOME%\Core\math\win32\build\msvc17\mlmath_wix_package\bin\x64\Debug\en-US"_
+* Release **mlmath_wix_package.msi** - _"%MLE_HOME%\Core\math\win32\build\msvc17\mlmath_wix_package\bin\x64\Release\en-US"_
+
+~~~~~
+msbuild build.msvc17.proj /p:Action=Build /t:BuildMath64
+~~~~~
 
 ## Digital Workprint (DWP) Libraries
 
