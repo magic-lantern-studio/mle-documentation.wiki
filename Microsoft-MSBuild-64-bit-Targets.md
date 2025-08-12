@@ -75,6 +75,10 @@ These targets will build the corresponding components and MSI packages.
 * Debug **mlutil_wix_package.msi** - _"%MLE_HOME%\Core\util\win32\build\msvc17\mlutil_wix_package\bin\x64\Debug\en-US"_
 * Release **mlutil_wix_package.msi** - _"%MLE_HOME%\Core\util\win32\build\msvc17\mlutil_wix_package\bin\x64\Release\en-US"_
 
+~~~~~
+msbuild build.msvc17.proj /p:Action=Build /t:BuildUtil64
+~~~~~
+
 ## math Libraries
 
 | Target | Components | Location | Description |
