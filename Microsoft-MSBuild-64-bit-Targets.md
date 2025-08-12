@@ -111,19 +111,28 @@ msbuild build.msvc17.proj /p:Action=Build /t:BuildMath64
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
 | _**BuildDwp64**_ | | | **Build all the Digital Workprint components for the 64-bit platform** |
-| | _DWPBase.lib_ | _"$MLE_ROOT\lib64\tools"_ | DWP Base library, Magic Lantern 64-bit Studio (Release) |
-| | _DWPBased.lib_ | _"$MLE_ROOT\lib64\tools"_ | DWP Base library, Magic Lantern 64-bit Studio (Debug) |
-| | _DWPType.lib_ | _"$MLE_ROOT\lib64\tools"_ | DWP Type library, Magic Lantern 64-bit Studio (Release) |
-| | _DWPTyped.lib_ | _"$MLE_ROOT\lib64\tools"_ | DWP Type library, Magic Lantern 64-bit Studio (Debug) |
-| | _DWPModel.lib_ | _"$MLE_ROOT\lib64\tools"_ | DWP Model library, Magic Lantern 64-bit Studio (Release) |
-| | _DWPModeld.lib_ | _"$MLE_ROOT\lib64\tools"_ | DWP Model library, Magic Lantern 64-bit Studio (Debug) |
-| | _DWP.lib_ | _"$MLE_ROOT\lib64\tools"_ | DWP SDK library, Magic Lantern 64-bit Studio (Release) |
-| | _DWPd.lib_ | _"$MLE_ROOT\lib64\tools"_ |DWP SDK library, Magic Lantern 64-bit Studio (Debug) |
-| | _DWP.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | DWP SDK library, Magic Lantern 64-bit Studio (Release DLL) |
-| | _DWP.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | DWP SDK library, Magic Lantern 64-bit Studio (Release DLL Symbols) |
-| | _DWPd.dll_ | _"$MLE_ROOT\bin64\rehearsal_ | DWP SDK library, Magic Lantern 64-bit Studio (Debug DLL) |
-| | _DWPd.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | DWP SDK library, Magic Lantern 64-bit Studio (Debug DLL Symbols) |
-| | _DWPChecker.exe_ | _"$MLE_ROOT\bin64"_ | DWP Validation tool, Magic Lantern 64-bit Studio (Release) |
+| | _DWPBase.lib_ | _"%MLE_ROOT%\lib64\tools"_ | DWP Base library, Magic Lantern 64-bit Studio (Release) |
+| | _DWPBased.lib_ | _"%MLE_ROOT%\lib64\tools"_ | DWP Base library, Magic Lantern 64-bit Studio (Debug) |
+| | _DWPType.lib_ | _"%MLE_ROOT%\lib64\tools"_ | DWP Type library, Magic Lantern 64-bit Studio (Release) |
+| | _DWPTyped.lib_ | _"%MLE_ROOT%\lib64\tools"_ | DWP Type library, Magic Lantern 64-bit Studio (Debug) |
+| | _DWPModel.lib_ | _"%MLE_ROOT%\lib64\tools"_ | DWP Model library, Magic Lantern 64-bit Studio (Release) |
+| | _DWPModeld.lib_ | _"%MLE_ROOT%\lib64\tools"_ | DWP Model library, Magic Lantern 64-bit Studio (Debug) |
+| | _DWP.lib_ | _"%MLE_ROOT%\lib64\tools"_ | DWP SDK library, Magic Lantern 64-bit Studio (Release) |
+| | _DWPd.lib_ | _"%MLE_ROOT%\lib64\tools"_ |DWP SDK library, Magic Lantern 64-bit Studio (Debug) |
+| | _DWP.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | DWP SDK library, Magic Lantern 64-bit Studio (Release DLL) |
+| | _DWP.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | DWP SDK library, Magic Lantern 64-bit Studio (Release DLL Symbols) |
+| | _DWPd.dll_ | _"%MLE_ROOT%\bin64\rehearsal_ | DWP SDK library, Magic Lantern 64-bit Studio (Debug DLL) |
+| | _DWPd.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | DWP SDK library, Magic Lantern 64-bit Studio (Debug DLL Symbols) |
+| | _DWPChecker.exe_ | _"%MLE_ROOT%\bin64"_ | DWP Validation tool, Magic Lantern 64-bit Studio (Release) |
+
+* Debug **dwp_wix_package.msi** - _"%MLE_HOME%\DigitalWorkprint\lib\win32\build\msvc17\dwp_wix_package\bin\x64\Debug\en-US"_
+* Release **dwp_wix_package.msi** - _"%MLE_HOME%\DigitalWorkprint\lib\win32\build\msvc17\dwp_wix_package\bin\x64\Release\en-US"_
+* Debug **dwp_dso_wix_package.msi** - _"%MLE_HOME%\DigitalWorkprint\lib\win32\build\msvc17\dwp_dso_wix_package\bin\x64\Debug\en-US"_
+* Release **dwp_dso_wix_package.msi** - _"%MLE_HOME%\DigitalWorkprint\lib\win32\build\msvc17\dwp_dso_wix_package\bin\x64\Release\en-US"_
+
+~~~~~
+msbuild build.msvc17.proj /p:Action=Build /t:BuildDwp64
+~~~~~
 
 ## Digital Playprint (DPP) Libraries
 
