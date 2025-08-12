@@ -108,6 +108,8 @@ msbuild build.msvc17.proj /p:Action=Build /t:BuildMath64
 
 ## Digital Workprint (DWP) Libraries
 
+These targets will build the corresponding dwp components and MSI packages.
+
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
 | _**BuildDwp64**_ | | | **Build all the Digital Workprint components for the 64-bit platform** |
@@ -136,17 +138,26 @@ msbuild build.msvc17.proj /p:Action=Build /t:BuildDwp64
 
 ## Digital Playprint (DPP) Libraries
 
+These targets will build the corresponding dpp components and MSI packages.
+
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
 | _**BuildDpp64**_ | | | **Build all the Digital Playprint library components for the 64-bit platform** |
-| | _DPPBase.lib_ | _"$MLE_ROOT\lib64\tools"_ | DPP Base library, Magic Lantern 64-bit Studio (Release) |
-| | _DPPBased.lib_ | _"$MLE_ROOT\lib64\tools"_ | DPP Base library, Magic Lantern 64-bit Studio (Debug) |
-| | _DPPType.lib_ | _"$MLE_ROOT\lib64\tools"_ | DPP Type library, Magic Lantern 64-bit Studio (Release) |
-| | _DPPTyped.lib_ | _"$MLE_ROOT\lib64\tools"_ |DPP Type library, Magic Lantern 64-bit Studio (Debug) |
-| | _DPPModel.lib_ | _"$MLE_ROOT\lib64\tools"_ | DPP Model library, Magic Lantern 64-bit Studio (Release) |
-| | _DPPModeld.lib_ | _"$MLE_ROOT\lib64\tools"_ | DPP Model library, Magic Lantern 64-bit Studio (Debug) |
-| | _DPP.lib_ | _"$MLE_ROOT\lib64\tools"_ | DPP SDK library, Magic Lantern 64-bit Studio (Release) |
-| | _DPPd.lib_ | _"$MLE_ROOT\lib64\tools"_ | DPP SDK library, Magic Lantern 64-bit Studio (Debug) |
+| | _DPPBase.lib_ | _"%MLE_ROOT%\lib64\tools"_ | DPP Base library, Magic Lantern 64-bit Studio (Release) |
+| | _DPPBased.lib_ | _"%MLE_ROOT%\lib64\tools"_ | DPP Base library, Magic Lantern 64-bit Studio (Debug) |
+| | _DPPType.lib_ | _"%MLE_ROOT%\lib64\tools"_ | DPP Type library, Magic Lantern 64-bit Studio (Release) |
+| | _DPPTyped.lib_ | _"%MLE_ROOT%\lib64\tools"_ |DPP Type library, Magic Lantern 64-bit Studio (Debug) |
+| | _DPPModel.lib_ | _"%MLE_ROOT%\lib64\tools"_ | DPP Model library, Magic Lantern 64-bit Studio (Release) |
+| | _DPPModeld.lib_ | _"%MLE_ROOT%\lib64\tools"_ | DPP Model library, Magic Lantern 64-bit Studio (Debug) |
+| | _DPP.lib_ | _"%MLE_ROOT\lib64%\tools"_ | DPP SDK library, Magic Lantern 64-bit Studio (Release) |
+| | _DPPd.lib_ | _"%MLE_ROOT\lib64%\tools"_ | DPP SDK library, Magic Lantern 64-bit Studio (Debug) |
+
+* Debug **dpp_wix_package.msi** - _"%MLE_HOME%\DigitalPlayprint\lib\win32\build\msvc17\dpp_wix_package\bin\x64\Debug\en-US"_
+* Release **dpp_wix_package.msi** - _"%MLE_HOME%\DigitalPlayprint\lib\win32\build\msvc17\dpp_wix_package\bin\x64\Release\en-US"_
+
+~~~~~
+msbuild build.msvc17.proj /p:Action=Build /t:BuildDpp64
+~~~~~
 
 ## playprint Libraries
 
