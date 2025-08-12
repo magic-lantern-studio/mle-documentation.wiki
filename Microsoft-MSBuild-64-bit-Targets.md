@@ -60,15 +60,19 @@ _**BuildStudio64**_ | | | **Build all the Studio components for the 64-bit platf
 
 ## util Libraries
 
+These targets will build the corresponding components and MSI packages.
+
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
 | _**BuildUtil64**_ | | | **Build all the util components for the 64-bit platform** |
-| | _mlutil.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Magic Lantern 64-bit Utility Library for rehearsal target (Release) |
-| | _mlutild.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Magic Lantern 64-bit Utility Library for rehearsal target (Debug) |
-| | _mlutil.lib_ | _"$MLE_ROOT\lib64\tools"_ | Magic Lantern 64-bit Utility Library for tools target (Release) |
-| | _mlutild.lib_ | _"$MLE_ROOT\lib64\tools"_ | Magic Lantern 64-bit Utility Library for tools target (Debug) |
-| | _mlutil.lib_ | _"$MLE_ROOT\lib64\runtime\cdecl"_ | Magic Lantern 64-bit Utility Library for runtime target (Release) |
-| | _mlutild.lib_ | _"$MLE_ROOT\lib64\runtime\cdecl"_ | Magic Lantern 64-bit Utility Library for runtime target (Debug) |
+| | _mlutil.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | Magic Lantern 64-bit Utility Library for rehearsal target (Release) |
+| | _mlutild.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | Magic Lantern 64-bit Utility Library for rehearsal target (Debug) |
+| | _mlutil.lib_ | _"%MLE_ROOT%\lib64\tools"_ | Magic Lantern 64-bit Utility Library for tools target (Release) |
+| | _mlutild.lib_ | _"%MLE_ROOT%\lib64\tools"_ | Magic Lantern 64-bit Utility Library for tools target (Debug) |
+| | _mlutil.lib_ | _"%MLE_ROOT%\lib64\runtime\cdecl"_ | Magic Lantern 64-bit Utility Library for runtime target (Release) |
+| | _mlutild.lib_ | _"%MLE_ROOT%\lib64\runtime\cdecl"_ | Magic Lantern 64-bit Utility Library for runtime target (Debug) |
+| | _mlutil_wix_package.msi_ | _"%MLE_HOME%\Core\util\win32\build\msvc17\mlutil_wix_package\bin\x64\Debug\en-US"_ | Magic Lantern MSI package for Debug build artifacts |
+| | _mlutil_wix_package.msi_ | _"%MLE_HOME%\Core\util\win32\build\msvc17\mlutil_wix_package\bin\x64\Release\en-US"_ | Magic Lantern MSI package for Release build artifacts |
 
 ## math Libraries
 
