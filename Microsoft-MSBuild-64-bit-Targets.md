@@ -182,22 +182,31 @@ msbuild build.msvc17.proj /p:Action=Build /t:BuildDppRuntime64
 
 ## Mastering Applications
 
+These targets will build the corresponding mastering tools components and MSI packages.
+
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
 | _**BuildDppMaster64**_ | | | **Build all the Digital Playprint mastering components for the 64-bit platform** |
-| | _DPPGen.lib_ | _"$MLE_ROOT\lib64\tools"_ | Magic Lantern 64-bit Studio Mastering Library (Release) |
-| | _DPPGend.lib_ | _"$MLE_ROOT\lib64\tools"_ | Magic Lantern 64-bit Studio Mastering Library (Debug) |
-| | _gentables.exe_ | _"$MLE_ROOT\bin64"_ | Generates the tables (source code) for the title (Release) |
-| | _gengroup.exe_ | _"$MLE_ROOT\bin64"_ | Generates the Group chunks for the DPP (Release) |
-| | _genscene.exe_ | _"$MLE_ROOT\bin64"_ | Generates the Scene chunks for the DPP (Release) |
-| | _genmedia.exe_ | _"$MLE_ROOT\bin64"_ | Generates the MediaRef chunks for the DPP (Release) |
-| | _gendppscript.exe_ | _"$MLE_ROOT\bin64"_ | Generates a TCL script for laying out the DPP (Release) |
-| | _gendpp.exe_ | _"$MLE_ROOT\bin64"_ | Generates a DPP using the TCL script (Release) |
-| | _genmakefile.exe_ | _"$MLE_ROOT\bin64"_ | Generates a Makefile for the title (Release) |
-| | _dumpgroup.exe_ | _"$MLE_ROOT\bin64"_ | Dump the contents of a Group chunk (Release) |
-| | _dumpmedia.exe_ | _"$MLE_ROOT\bin64"_ | Dump the contents of a MediaRef chunk (Release) |
-| | _dumpscene.exe_ | _"$MLE_ROOT\bin64"_ | Dump the contenst of a Scene chunk (Release) |
-| | _dumpdpp.exe_ | _"$MLE_ROOT\bin64"_ | Dump the contents of a Digital Playprint (Release) |
+| | _DPPGen.lib_ | _"%MLE_ROOT%\lib64\tools"_ | Magic Lantern 64-bit Studio Mastering Library (Release) |
+| | _DPPGend.lib_ | _"%MLE_ROOT%\lib64\tools"_ | Magic Lantern 64-bit Studio Mastering Library (Debug) |
+| | _gentables.exe_ | _"%MLE_ROOT%\bin64"_ | Generates the tables (source code) for the title (Release) |
+| | _gengroup.exe_ | _"%MLE_ROOT%\bin64"_ | Generates the Group chunks for the DPP (Release) |
+| | _genscene.exe_ | _"%MLE_ROOT%\bin64"_ | Generates the Scene chunks for the DPP (Release) |
+| | _genmedia.exe_ | _"%MLE_ROOT%\bin64"_ | Generates the MediaRef chunks for the DPP (Release) |
+| | _gendppscript.exe_ | _"%MLE_ROOT%\bin64"_ | Generates a TCL script for laying out the DPP (Release) |
+| | _gendpp.exe_ | _"%MLE_ROOT%\bin64"_ | Generates a DPP using the TCL script (Release) |
+| | _genmakefile.exe_ | _"%MLE_ROOT%\bin64"_ | Generates a Makefile for the title (Release) |
+| | _dumpgroup.exe_ | _"%MLE_ROOT%\bin64"_ | Dump the contents of a Group chunk (Release) |
+| | _dumpmedia.exe_ | _"%MLE_ROOT%\bin64"_ | Dump the contents of a MediaRef chunk (Release) |
+| | _dumpscene.exe_ | _"%MLE_ROOT%\bin64"_ | Dump the contenst of a Scene chunk (Release) |
+| | _dumpdpp.exe_ | _"%MLE_ROOT%\bin64"_ | Dump the contents of a Digital Playprint (Release) |
+
+* Debug **master_wix_package.msi** - _"%MLE_HOME%\DigitalPlayprint\master\win32\build\msvc17\master_wix_package\bin\x64\Debug\en-US"_
+* Release **master_wix_package.msi** - _"%MLE_HOME%\DigitalPlayprint\master\win32\build\msvc17\master_wix_package\bin\x64\Release\en-US"_
+
+~~~~~
+msbuild build.msvc17.proj /p:Action=Build /t:BuildDppMaster64
+~~~~~
 
 ## Runtime Engine Libraries
 
