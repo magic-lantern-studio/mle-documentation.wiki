@@ -250,9 +250,15 @@ msbuild build.msvc17.proj /p:Action=Build /t:BuildATK64
 
 ## Property Headers
 
+These targets will build the corresponding property components and MSI packages.
+
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
 | _**BuildProperties64**_ | | | **Build all the props components for the 64-bit platform** |
+
+~~~~~
+msbuild build.msvc17.proj /p:Action=Build /t:BuildProperties64
+~~~~~
 
 ## Set Libraries
 
