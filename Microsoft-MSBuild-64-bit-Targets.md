@@ -161,15 +161,24 @@ msbuild build.msvc17.proj /p:Action=Build /t:BuildDpp64
 
 ## playprint Libraries
 
+These targets will build the corresponding mastering runtime components and MSI packages.
+
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
 | _**BuildDppRuntime64**_ | | | **Build all the Digital Playprint runtime components for the 64-bit platform** |
-| | _playprint.lib_ | _"$MLE_ROOT\lib64\tools"_ | Magic Lantern Studio (Release) |
-| | _playprint.lib_ | _"$MLE_ROOT\lib64\runtime\stdcall"_ | Magic Lantern 64-bit SDK (BRender Release - not used) |
-| | _playprint.lib_ | _"$MLE_ROOT\lib64\runtime\cdecl"_ | Magic Lantern 64-bit SDK (Other Release) |
-| | _playprintd.lib_ |_"$MLE_ROOT\lib64\tools"_ | Magic Lantern 64-bit Studio (Debug) |
-| | _playprintd.lib_ | _"$MLE_ROOT\lib64\runtime\stdcall"_ | Magic Lantern 64-bit SDK (BRender Debug - not used) |
-| | _playprintd.lib_ | _"$MLE_ROOT\lib64\runtime\cdecl"_ |Magic Lantern 64-bit SDK (Other Debug) |
+| | _playprint.lib_ | _"%MLE_ROOT%\lib64\tools"_ | Magic Lantern Studio (Release) |
+| | _playprint.lib_ | _"%MLE_ROOT%\lib64\runtime\stdcall"_ | Magic Lantern 64-bit SDK (BRender Release - not used) |
+| | _playprint.lib_ | _"%MLE_ROOT%\lib64\runtime\cdecl"_ | Magic Lantern 64-bit SDK (Other Release) |
+| | _playprintd.lib_ |_"%MLE_ROOT%\lib64\tools"_ | Magic Lantern 64-bit Studio (Debug) |
+| | _playprintd.lib_ | _"%MLE_ROOT%\lib64\runtime\stdcall"_ | Magic Lantern 64-bit SDK (BRender Debug - not used) |
+| | _playprintd.lib_ | _"%MLE_ROOT%\lib64\runtime\cdecl"_ |Magic Lantern 64-bit SDK (Other Debug) |
+
+* Debug **playprint_wix_package.msi** - _"%MLE_HOME%\DigitalPlayprint\runtime\win32\build\msvc17\playprint_wix_package\bin\x64\Debug\en-US"_
+* Release **playprint_wix_package.msi** - _"%MLE_HOME%\DigitalPlayprint\runtime\win32\build\msvc17\playprint_wix_package\bin\x64\Release\en-US"_
+
+~~~~~
+msbuild build.msvc17.proj /p:Action=Build /t:BuildDppRuntime64
+~~~~~
 
 ## Mastering Applications
 
