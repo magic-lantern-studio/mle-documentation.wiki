@@ -256,6 +256,9 @@ These targets will build the corresponding property components and MSI packages.
 | ---------- | ---------- | ---------- | ---------- |
 | _**BuildProperties64**_ | | | **Build all the props components for the 64-bit platform** |
 
+* Debug **props_wix_package.msi** - _"%MLE_HOME%\Parts\props\win32\build\msvc17\props_wix_package\bin\x64\Debug\en-US"_
+* Release **props_wix_package.msi** - _"%MLE_HOME%\Parts\props\win32\build\msvc17\props_wix_package\bin\x64\Release\en-US"_
+
 ~~~~~
 msbuild build.msvc17.proj /p:Action=Build /t:BuildProperties64
 ~~~~~
@@ -265,56 +268,56 @@ msbuild build.msvc17.proj /p:Action=Build /t:BuildProperties64
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
 | _**BuildRehearsalSets64**_ | | | **Build all the Rehearsal Player set components for the 64-bit platform** |
-| | _Mle2dSet.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | Set for 2-dimensional rendering (Release Dll) |
-| | _Mle2dSet.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Set for 2-dimensional rendering (Release DLL Symbols) |
-| | _Mle2dSetd.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | Set for 2-dimensional rendering (Debug DLL) |
-| | _Mle2dSetd.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Set for 2-dimensional rendering (Debug DLL Symbols) |
-| | _Mle3dSet.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | Set for 3-dimensional rendering (Release DLL) |
-| | _Mle3dSet.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Set for 3-dimensional rendering (Release DLL Symbols) |
-| | _Mle3dSetd.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | Set for 3-dimensional rendering (Debug DLL) |
-| | _Mle3dSetd.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Set for 3-dimensional rendering (Debug DLL Symbols) |
+| | _Mle2dSet.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | Set for 2-dimensional rendering (Release Dll) |
+| | _Mle2dSet.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | Set for 2-dimensional rendering (Release DLL Symbols) |
+| | _Mle2dSetd.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | Set for 2-dimensional rendering (Debug DLL) |
+| | _Mle2dSetd.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | Set for 2-dimensional rendering (Debug DLL Symbols) |
+| | _Mle3dSet.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | Set for 3-dimensional rendering (Release DLL) |
+| | _Mle3dSet.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | Set for 3-dimensional rendering (Release DLL Symbols) |
+| | _Mle3dSetd.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | Set for 3-dimensional rendering (Debug DLL) |
+| | _Mle3dSetd.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | Set for 3-dimensional rendering (Debug DLL Symbols) |
 
 ## Role Libraries
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
 | _**BuildRehearsalRoles64**_ | | | **Build all the Rehearsal Player role components for the 64-bit platform** |
-| | _ivroles.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Magic Lantern Studio SDK (Inventor Release) |
-| | _ivrolesd.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Magic Lantern Studio SDK (Inventor Debug) |
-| | _Mle2dRole.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | Role for 2-dimensional rendering (Release DLL) |
-| | _Mle2dRole.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Role for 2-dimensional rendering (Release DLL Symbols) |
-| | _Mle2dRoled.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | Role for 2-dimensional rendering (Debug DLL) |
-| | _Mle2dRoled.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Role for 2-dimensional rendering (Debug DLL Symbols) |
-| | _Mle2dImageRole.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | Role for 2-dimensional image (Release DLL) |
-| | _Mle2dImageRole.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Role for 2-dimensional image (Release DLL Symbols) |
-| | _Mle2dImageRoled.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | Role for 2-dimensional image (Debug DLL) |
-| | _Mle2dImageRoled.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Role for 2-dimensional image (Debug DLL Symbols) |
-| | _Mle3dRole.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ |Role for 3-dimensional rendering (Release DLL) |
-| | _Mle3dRole.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Role for 3-dimensional rendering (Release DLL Symbols) |
-| | _Mle3dRoled.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | Role for 3-dimensional rendering (Debug DLL) |
-| | _Mle3dRoled.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Role for 3-dimensional rendering (Debug DLL Symbols) |
+| | _ivroles.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | Magic Lantern Studio SDK (Inventor Release) |
+| | _ivrolesd.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | Magic Lantern Studio SDK (Inventor Debug) |
+| | _Mle2dRole.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | Role for 2-dimensional rendering (Release DLL) |
+| | _Mle2dRole.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | Role for 2-dimensional rendering (Release DLL Symbols) |
+| | _Mle2dRoled.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | Role for 2-dimensional rendering (Debug DLL) |
+| | _Mle2dRoled.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | Role for 2-dimensional rendering (Debug DLL Symbols) |
+| | _Mle2dImageRole.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | Role for 2-dimensional image (Release DLL) |
+| | _Mle2dImageRole.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | Role for 2-dimensional image (Release DLL Symbols) |
+| | _Mle2dImageRoled.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | Role for 2-dimensional image (Debug DLL) |
+| | _Mle2dImageRoled.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | Role for 2-dimensional image (Debug DLL Symbols) |
+| | _Mle3dRole.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ |Role for 3-dimensional rendering (Release DLL) |
+| | _Mle3dRole.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | Role for 3-dimensional rendering (Release DLL Symbols) |
+| | _Mle3dRoled.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | Role for 3-dimensional rendering (Debug DLL) |
+| | _Mle3dRoled.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | Role for 3-dimensional rendering (Debug DLL Symbols) |
 
 ## Media Reference Libraries
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
 | _**BuildRehearsalMediaRefs64**_ | | | **Build all the Rehearsal Player mediaref components for the 64-bit platform** |
-| | _Mle2dImageMediaRef.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | 2D Image MediaRef (Release DLL) |
-| | _Mle2dImageMediaRef.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | 2D Image MediaRef (Release DLL Symbols) |
-| | _Mle2dImageMediaRefd.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | 2D Image MediaRef (Debug DLL) |
-| | _Mle2dImageMediaRefd.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | 2D Image MediaRef (Debug DLL Symbols) |
-| | _Mle3dColorMapMediaRef.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | 3D Color Map MediaRef (Release DLL) |
-| | _Mle3dColorMapMediaRef.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | 3D Color Map MediaRef (Release DLL Symbols) |
-| | _Mle3dColorMapMediaRefd.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | 3D Color Map MediaRef (Debug DLL) |
-| | _Mle3dColorMapMediaRefd.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | 3D Color Map MediaRef (Debug DLL Symbols) |
-| | _Mle3dModelMediaRef.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | 3D Model MediaRef (Release DLL) |
-| | _Mle3dModelMediaRef.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | 3D Model MediaRef (Release DLL Symbols) |
-| | _Mle3dModelMediaRefd.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | 3D Model MediaRef (Debug DLL) |
-| | _Mle3dModelMediaRefd.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | 3D Model MediaRef (Debug DLL Symbols) |
-| | _Mle3dTextureMapMediaRef.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | 3D Texture Map MediaRef (Release DLL) |
-| | _Mle3dTextureMapMediaRef.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | 3D Texture Map MediaRef (Release DLL Symbols) |
-| | _Mle3dTextureMapMediaRefd.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | 3D Texture Map MediaRef (Debug DLL) |
-| | _Mle3dTextureMapMediaRefd.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | 3D Texture Map MediaRef (Debug DLL Symbols) |
+| | _Mle2dImageMediaRef.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | 2D Image MediaRef (Release DLL) |
+| | _Mle2dImageMediaRef.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | 2D Image MediaRef (Release DLL Symbols) |
+| | _Mle2dImageMediaRefd.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | 2D Image MediaRef (Debug DLL) |
+| | _Mle2dImageMediaRefd.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | 2D Image MediaRef (Debug DLL Symbols) |
+| | _Mle3dColorMapMediaRef.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | 3D Color Map MediaRef (Release DLL) |
+| | _Mle3dColorMapMediaRef.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | 3D Color Map MediaRef (Release DLL Symbols) |
+| | _Mle3dColorMapMediaRefd.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | 3D Color Map MediaRef (Debug DLL) |
+| | _Mle3dColorMapMediaRefd.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | 3D Color Map MediaRef (Debug DLL Symbols) |
+| | _Mle3dModelMediaRef.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | 3D Model MediaRef (Release DLL) |
+| | _Mle3dModelMediaRef.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | 3D Model MediaRef (Release DLL Symbols) |
+| | _Mle3dModelMediaRefd.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | 3D Model MediaRef (Debug DLL) |
+| | _Mle3dModelMediaRefd.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | 3D Model MediaRef (Debug DLL Symbols) |
+| | _Mle3dTextureMapMediaRef.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | 3D Texture Map MediaRef (Release DLL) |
+| | _Mle3dTextureMapMediaRef.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | 3D Texture Map MediaRef (Release DLL Symbols) |
+| | _Mle3dTextureMapMediaRefd.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | 3D Texture Map MediaRef (Debug DLL) |
+| | _Mle3dTextureMapMediaRefd.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | 3D Texture Map MediaRef (Debug DLL Symbols) |
 
 ## Actor Libraries
 
