@@ -299,6 +299,8 @@ msbuild build.msvc17.proj /p:Action=Build /t:BuildProperties64
 
 ## Media Reference Libraries
 
+These targets will build the corresponding media refernce components and MSI packages.
+
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
 | _**BuildRehearsalMediaRefs64**_ | | | **Build all the Rehearsal Player mediaref components for the 64-bit platform** |
@@ -318,6 +320,13 @@ msbuild build.msvc17.proj /p:Action=Build /t:BuildProperties64
 | | _Mle3dTextureMapMediaRef.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | 3D Texture Map MediaRef (Release DLL Symbols) |
 | | _Mle3dTextureMapMediaRefd.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | 3D Texture Map MediaRef (Debug DLL) |
 | | _Mle3dTextureMapMediaRefd.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | 3D Texture Map MediaRef (Debug DLL Symbols) |
+
+* Debug **mediaref_wix_package.msi** - _"%MLE_HOME%\Parts\mediaref\rehearsal\build\msvc17\mediaref_wix_package\bin\x64\Debug\en-US"_
+* Release **mediaref_wix_package.msi** - _"%MLE_HOME%\Parts\mediaref\rehearsal\build\msvc17\mediaref_wix_package\bin\x64\Release\en-US"_
+
+~~~~~
+msbuild build.msvc17.proj /p:Action=Build /t:BuildRehearsalMediaRefs64
+~~~~~
 
 ## Actor Libraries
 
