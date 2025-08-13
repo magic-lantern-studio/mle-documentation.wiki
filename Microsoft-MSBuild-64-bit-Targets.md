@@ -324,32 +324,32 @@ msbuild build.msvc17.proj /p:Action=Build /t:BuildProperties64
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
 | _**BuildRehearsalActors64**_ | | | **Build all the Rehearsal Player actor components for the 64-bit platform** |
-| | _MleEscapeActor.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | Escape Key Actor (Release DLL) |
-| | _MleEscapeActor.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Escape Key Actor (Release DLL Symbols) |
-| | _MleEscapeActord.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | Escape Key Actor (Debug DLL) |
-| | _MleEscapeActord.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Escape Key Actor (Debug DLL Symbols) |
-| | _Mle3dCameraActor.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | 3D Camera Actor (Release DLL) |
-| | _Mle3dCameraActor.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ |3D Camera Actor (Release DLL Symbols) |
-| | _Mle3dCameraActord.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | 3D Camera Actor (Debug DLL) |
-| | _Mle3dCameraActord.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | 3D Camera Actor (Debug DLL Symbols) |
-| | _Mle2dImageActor.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | Image Actor (Release DLL) |
-| | _Mle2dImageActor.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Image Actor (Release DLL Symbols) |
-| | _Mle2dImageActord.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | Image Actor (Debug DLL) |
-| | _Mle2dImageActord.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Image Actor (Debug DLL Symbols) |
+| | _MleEscapeActor.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | Escape Key Actor (Release DLL) |
+| | _MleEscapeActor.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | Escape Key Actor (Release DLL Symbols) |
+| | _MleEscapeActord.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | Escape Key Actor (Debug DLL) |
+| | _MleEscapeActord.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | Escape Key Actor (Debug DLL Symbols) |
+| | _Mle3dCameraActor.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | 3D Camera Actor (Release DLL) |
+| | _Mle3dCameraActor.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ |3D Camera Actor (Release DLL Symbols) |
+| | _Mle3dCameraActord.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | 3D Camera Actor (Debug DLL) |
+| | _Mle3dCameraActord.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | 3D Camera Actor (Debug DLL Symbols) |
+| | _Mle2dImageActor.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | Image Actor (Release DLL) |
+| | _Mle2dImageActor.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | Image Actor (Release DLL Symbols) |
+| | _Mle2dImageActord.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | Image Actor (Debug DLL) |
+| | _Mle2dImageActord.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | Image Actor (Debug DLL Symbols) |
 
 ## Stage Libraries
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
 | _**BuildRehearsalStage64**_ | | | **Build all the Rehearsal Player stage components for the 64-bit platform** |
-| | _MleIvStage.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | Inventor 64-bit Stage (Release DLL) |
-| | _MleIvStage.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Inventor 64-bit Stage (Release DLL Symbols) |
-| | _MleIvStaged.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | Inventor 64-bit Stage (Debug DLL) |
-| | _MleIvStaged.lib_ | _"$MLE_ROOT\lib64rehearsal"_ | Inventor 64-bit Stage (Debug DLL Symbols) |
+| | _MleIvStage.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | Inventor 64-bit Stage (Release DLL) |
+| | _MleIvStage.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | Inventor 64-bit Stage (Release DLL Symbols) |
+| | _MleIvStaged.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | Inventor 64-bit Stage (Debug DLL) |
+| | _MleIvStaged.lib_ | _"%MLE_ROOT%\lib64rehearsal"_ | Inventor 64-bit Stage (Debug DLL Symbols) |
 
 ## Player Applications
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
 | _**BuildRehearsalPlayer64**_ | | | **Build all the Rehearsal Player for the 64-bit platform** |
-| | _player.exe_ | _"$MLE_ROOT\bin64\rehearsal"_ | Magic Lantern 64-bit Rehearsal Player (Release) |
+| | _player.exe_ | _"%MLE_ROOT%\bin64\rehearsal"_ | Magic Lantern 64-bit Rehearsal Player (Release) |
