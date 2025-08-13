@@ -210,25 +210,43 @@ msbuild build.msvc17.proj /p:Action=Build /t:BuildDppMaster64
 
 ## Runtime Engine Libraries
 
+These targets will build the corresponding runtime engine components and MSI packages.
+
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
 | _**BuildRuntime64**_ | | | **Build all the runtime engine components for the 64-bit platform** |
-| | _mlert.lib_ | _"$MLE_ROOT\lib64\runtime\stdcall"_ | Magic Lantern 64-bit Runtime Engine (BRender Release) |
-| | _mlert.lib_ | _"$MLE_ROOT\lib64\runtime\cdecl"_ | Magic Lantern 64-bit Runtime Engine (Release) |
-| | _mlertd.lib_ | _"$MLE_ROOT\lib64\runtime\stdcall"_ | Magic Lantern 64-bit Runtime Engine (BRender Debug) |
-| | _mlertd.lib_ | _"$MLE_ROOT\lib64\runtime\cdecl"_ | Magic Lantern 64-bit Runtime Engine (Debug) |
-| | _mlert.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | Magic Lantern 64-bitRuntime Engine (Release DLL) |
-| | _mlert.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Magic Lantern 64-bit Runtime Engine (Release DLL Symbols) |
-| | _mlertd.dll_ | _"$MLE_ROOT\bin64\rehearsal"_ | Magic Lantern 64-bit Runtime Engine (Debug DLL) |
-| | _mlertd.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Magic Lantern 64-bit Runtime Engine (Debug DLL Symbols) |
+| | _mlert.lib_ | _"%MLE_ROOT%\lib64\runtime\stdcall"_ | Magic Lantern 64-bit Runtime Engine (BRender Release) |
+| | _mlert.lib_ | _"%MLE_ROOT%\lib64\runtime\cdecl"_ | Magic Lantern 64-bit Runtime Engine (Release) |
+| | _mlertd.lib_ | _"%MLE_ROOT%\lib64\runtime\stdcall"_ | Magic Lantern 64-bit Runtime Engine (BRender Debug) |
+| | _mlertd.lib_ | _"%MLE_ROOT%\lib64\runtime\cdecl"_ | Magic Lantern 64-bit Runtime Engine (Debug) |
+| | _mlert.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | Magic Lantern 64-bitRuntime Engine (Release DLL) |
+| | _mlert.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | Magic Lantern 64-bit Runtime Engine (Release DLL Symbols) |
+| | _mlertd.dll_ | _"%MLE_ROOT%\bin64\rehearsal"_ | Magic Lantern 64-bit Runtime Engine (Debug DLL) |
+| | _mlertd.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | Magic Lantern 64-bit Runtime Engine (Debug DLL Symbols) |
+
+* Debug **mlert_wix_package.msi** - _"%MLE_HOME%\Core\mlert\win32\build\msvc17\mlert_wix_package\bin\x64\Debug\en-US"_
+* Release **mlert_wix_package.msi** - _"%MLE_HOME%\Core\mlert\win32\build\msvc17\mlert_wix_package\bin\x64\Release\en-US"_
+
+~~~~~
+msbuild build.msvc17.proj /p:Action=Build /t:BuildRuntime64
+~~~~~
 
 ## Authoring Toolkit Libraries
+
+These targets will build the corresponding authoring toolkit components and MSI packages.
 
 | Target | Components | Location | Description |
 | ---------- | ---------- | ---------- | ---------- |
 | _**BuildATK64**_ | | | **Build all the authoring toolkit components for the 64-bit platform** |
-| | _mleatk.lib_ | _"$MLE_ROOT\lib64\rehearsal"_ | Magic Lantern 64-bit Studio ATK (Release) |
-| | _mleatkd.lib_ |  _"$MLE_ROOT\lib64\rehearsal"_ | Magic Lantern 64-bit Studio ATK (Debug) |
+| | _mleatk.lib_ | _"%MLE_ROOT%\lib64\rehearsal"_ | Magic Lantern 64-bit Studio ATK (Release) |
+| | _mleatkd.lib_ |  _"%MLE_ROOT%\lib64\rehearsal"_ | Magic Lantern 64-bit Studio ATK (Debug) |
+
+* Debug **mleatk_wix_package.msi** - _"%MLE_HOME%\ATK\win32\build\msvc17\mleatk_wix_package\bin\x64\Debug\en-US"_
+* Release **mleatk_wix_package.msi** - _"%MLE_HOME%\ATK\win32\build\msvc17\mleatk_wix_package\bin\x64\Release\en-US"_
+
+~~~~~
+msbuild build.msvc17.proj /p:Action=Build /t:BuildATK64
+~~~~~
 
 ## Property Headers
 
