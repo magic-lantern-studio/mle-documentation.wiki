@@ -226,7 +226,7 @@ Currently there is a single Makefile target for building the Magic Lantern Runti
 | ---------- | ---------- | ---------- | ---------- |
 | _**libmlert**_ | libmlert.so, libmlert.a | $MLE_HOME/Core/mlert/linux/rehearsal/libmlert/.libs | **Build the libmlert library** |
 | _**libmlert_clean**_ | | | **Clean the libmlert artifacts from the build** |
-| _**libmlert_install**_ | libmlert.so, libmlert.a | $MLE_ROOT/lib/mle/rehearsal | **Install the libmlert library into $MLE_ROOT** |
+| _**libmlert_install**_ | libmlert.so, libmlert.a | $MLE_ROOT/lib/rehearsal | **Install the libmlert library into $MLE_ROOT** |
 | _**libmlert_uninstall**_ | | | **Uninstall the libmlert library from $MLE_ROOT** |
 
 ### runtime Targets
@@ -235,7 +235,7 @@ Currently there is a single Makefile target for building the Magic Lantern Runti
 | ---------- | ---------- | ---------- | ---------- |
 | _**libmlert**_ | libmlert.so, libmlert.a | $MLE_HOME/Core/mlert/linux/runtime/libmlert/.libs | **Build the libmlert library** |
 | _**libmlert_clean**_ | | | **Clean the libmlert artifacts from the build** |
-| _**libmlert_install**_ | libmlert.so, libmlert.a | $MLE_ROOT/lib/mle/runtime | **Install the libmlert library into $MLE_ROOT** |
+| _**libmlert_install**_ | libmlert.so, libmlert.a | $MLE_ROOT/lib/runtime | **Install the libmlert library into $MLE_ROOT** |
 | _**libmlert_uninstall**_ | | | **Uninstall the libmlert library from $MLE_ROOT** |
 
 ### inventor Targets
@@ -244,7 +244,7 @@ Currently there is a single Makefile target for building the Magic Lantern Runti
 | ---------- | ---------- | ---------- | ---------- |
 | _**libmlert**_ | libmlert.so, libmlert.a | $MLE_HOME/Core/mlert/linux/inventor/libmlert/.libs | **Build the libmlert library** |
 | _**libmlert_clean**_ | | | **Clean the libmlert artifacts from the build** |
-| _**libmlert_install**_ | libmlert.so, libmlert.a | $MLE_ROOT/lib/mle/inventor | **Install the libmlert library into $MLE_ROOT** |
+| _**libmlert_install**_ | libmlert.so, libmlert.a | $MLE_ROOT/lib/inventor | **Install the libmlert library into $MLE_ROOT** |
 | _**libmlert_uninstall**_ | | | **Uninstall the libmlert library from $MLE_ROOT** |
 
 ## Targets for the Title components
@@ -264,7 +264,7 @@ Currently there is a single Makefile target for building the Magic Lantern roles
 | _**roles_clean**_ | | | **Clean the libroles artifacts from the build** |
 | _**roles_install**_ | libivroles.so, libivroles.a | $MLE_ROOT/lib | **Install the libivroles library into $MLE_ROOT** |
 | | Mle2dRole.so, Mle2dRole.a | $MLE_ROOT/lib/mle/inventor | **Install the Mle2dRole library into $MLE_ROOT** |
-| | Mle2dImageRole.so, Mle2dImageRole.a | $MLE_ROOT/lib/mle/inventor | **Install the Mle2dImageRole library into $MLE_ROOT** |
+| | Mle2dImageRole.so, Mle2dImageRole.a | $MLE_ROOT/lib/inventor | **Install the Mle2dImageRole library into $MLE_ROOT** |
 | | Mle3dRole.so, Mle3dRole.a | $MLE_ROOT/lib/mle/inventor | **Install the Mle3dRole library into $MLE_ROOT** |
 | _**roles_uninstall**_ | | | **Uninstall the libivroles library from $MLE_ROOT** |
 
@@ -282,9 +282,9 @@ Currently there is a single Makefile target for building the Magic Lantern roles
 | | Mle3dRole.so, Mle3dRole.a | $MLE_HOME/Parts/roles/inventor/build/linux/MleIv3dRole/inventor/.libs | **Build the Mle3dRole library** |
 | _**mediarefs_clean**_ | | | **Clean the libroles artifacts from the build** |
 | _**mediarefs_install**_ | libivroles.so, libivroles.a | $MLE_ROOT/lib | **Install the libivroles library into $MLE_ROOT** |
-| | Mle2dRole.so, Mle2dRole.a | $MLE_ROOT/lib/mle/inventor | **Install the Mle2dRole library into $MLE_ROOT** |
+| | Mle2dRole.so, Mle2dRole.a | $MLE_ROOT/lib/inventor | **Install the Mle2dRole library into $MLE_ROOT** |
 | | Mle2dImageRole.so, Mle2dImageRole.a | $MLE_ROOT/lib/mle/inventor | **Install the Mle2dImageRole library into $MLE_ROOT** |
-| | Mle3dRole.so, Mle3dRole.a | $MLE_ROOT/lib/mle/inventor | **Install the Mle3dRole library into $MLE_ROOT** |
+| | Mle3dRole.so, Mle3dRole.a | $MLE_ROOT/lib/inventor | **Install the Mle3dRole library into $MLE_ROOT** |
 | _**mediarefs_uninstall**_ | | | **Uninstall the libivroles library from $MLE_ROOT** |
 
 ### set Targets
