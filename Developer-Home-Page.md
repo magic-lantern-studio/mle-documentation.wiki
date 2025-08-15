@@ -25,7 +25,7 @@ The Magic Lantern Software Development Kit is comprised of a Runtime Engine and 
 
 An **Actor** is the basic unit of action and presentation within a title. A **Role** is the software module that handles the _actors_ platform-dependent presentation on a _set_. A **Set** is an abstract view of a collection of _actors_ that are presented on a _stage_. A _set_ is used to manage a presentation, such as a 3D scene-graph or 2D windowing environment. The **Stage** is a collection of services on the target platform, such as rendering, input, sound, physical modeling, proximity and collision detection, and event handling. The _stage_, _set_, and _role_ are the platform specific components in a Magic Lantern title. The _actor_ is a platform independent component in a Magic Lantern title. Finally, a **Mediaref** is an object used to reference the representation of media across multiple platforms. It is currently a pointer to an outside media file, such as a graphics image or an audio file. 
 
-The Magic Lantern SDK is currently available as native C++ libraries as well as Java JAR packages. The C++ code base can be built using Microsoft Visual Studio 2010 for Windows 7/8/10 platforms. The GNU g++ and autoconf development environments are used to build the C++ libraries for Linux platforms. The Java JAR packages are currently built using the Eclipse development environment. An Android solution has also been developed and can be built using Android Studio.
+The Magic Lantern SDK is currently available as native C++ libraries as well as Java JAR packages. The C++ code base can be built using Microsoft Visual Studio 2022 for Windows 11 platforms. The GNU g++ and autoconf development environments are used to build the C++ libraries for Linux platforms. The Java JAR packages are currently built using the Eclipse development environment. An Android solution has also been developed and can be built using Android Studio.
 
 The following links can be used to build the supported targets:
 
@@ -61,7 +61,11 @@ The Rehearsal Player has the following dependencies:
   2. SoWin library, version 1.5.0. You can download the library from [SoWin](https://github.com/magic-lantern-studio/sowin). 
   3. simage library, version 1.8.0. You can download the library from [simage](https://github.com/magic-lantern-studio/simage). 
   4. FreeImage, version 3.18.0. You can download the library from [FreeImage](http://freeimage.sourceforge.net/) or build it from the Magic Lantern project, [freeimage](https://github.com/magic-lantern-studio/freeimage). 
-  5. Microsoft Visual Studio 2017. Note that project workspaces are available for Microsoft Visual Studio 2010, Microsoft Visual Studio 2005 and Visual Studio 6; however, Wizzer Works will no longer support the VC6 tool chain and support for VS 2010 and VS 2005 is deprecated.
+  5. Microsoft Visual Studio 2022.
+
+>[!Note]
+> Project workspaces are available for Microsoft Visual Studio 2017, 2010, 2005 and Visual Studio 6; however,
+> Wizzer Works no longer supports these tool chain.
 
 ##### **Build Instructions**
 
