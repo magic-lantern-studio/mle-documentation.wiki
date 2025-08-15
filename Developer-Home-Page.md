@@ -71,7 +71,7 @@ The Rehearsal Player has the following dependencies:
 
 The Rehearsal Player is built upon Silicon Graphics [Open Inventor](http://en.wikipedia.org/wiki/Open_Inventor) technology. It currently uses the [Coin](https://github.com/coin3d/coin) library, an independent implementation of the API. Wizzer Works has made some minor modifications to the Coin implementation to facilitate new UI components, _SoTransformer2Dragger_ and _SoTransformer2Manip_. A patch identifying these modifications for version 4.0.0 of the Coin library will soon be available. For now, the modifications can be tracked here: 
 
-  * [[Coin 3.1.3 Modifications]]
+  * [Coin 4.0.0 Modifications](https://github.com/magic-lantern-studio/coin/wiki/Coin-4.0.0-Modifications)
   * [[Building Coin]]
 
 The Rehearsal Player can be built for the Microsoft Windows 7 platforms using the following environment: 
