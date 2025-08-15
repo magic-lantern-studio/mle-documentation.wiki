@@ -13,7 +13,7 @@ The official source code for Coin 3D resides on Github (https://github.com/coin3
 * [Coin 3D Documentation](#coin-3d-documentation)
 
 # Coin 3D for Linux
-This section describes how to build Coin 3D for the Ubuntu 18.04 LTS. Magic Lantern is currently using Coin 4.0.0.
+This section describes how to build Coin 3D for the Ubuntu 22.04 LTS 64-bit platform. Magic Lantern is currently using Coin 4.0.0.
 
 ## Building from Coin3D Github Project
 
