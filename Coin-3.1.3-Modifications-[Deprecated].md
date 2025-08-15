@@ -1,3 +1,7 @@
+>[!Note]
+> Support for Coin 3.1.3 has been deprecated. Please use Coin 4.x with these modifications
+> [Coin 4.0.0 Modifications](https://github.com/magic-lantern-studio/coin/wiki/Coin-4.0.0-Modifications).
+
 This discussion outlines the modifications made to Kongsberg SIM's Coin library. These modifications were made to version 3.1.3 of the Coin3D library. Some modifications were also made to version 1.5.0 of the SoWin library. 
 
 ### **Coin3D Modifications**
