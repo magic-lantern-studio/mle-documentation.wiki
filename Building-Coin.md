@@ -1,6 +1,7 @@
 The official source code for Coin 3D resides on Github (https://github.com/coin3d/coin). However, Wizzer Works has forked this source to https://github.com/magic-lantern-studio/coin in order to control the integrity of the software that works with Magic Lantern. Modifications to Coin source code are managed in a separate branch called _magiclantern_.
 
-> ℹ️ **Note**: Magic Lantern is now using Coin v4.0.0 and support for version 3.1.3 has been deprecated.
+>[!Note]
+> Magic Lantern is now using Coin v4.0.0 and support for version 3.1.3 has been deprecated.
 
 ## Table of Contents
 * [Coin 3D for Linux](#coin-3d-for-linux)
