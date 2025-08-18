@@ -251,26 +251,11 @@ Currently there is a single Makefile target for building the Magic Lantern Runti
 
 ### role Targets
 
-Please see [Role targets](https://github.com/magic-lantern-studio/mle-parts/wiki/Linux-Build-Targets#role-targets) for Makefile targets.
+Please see [Role Targets](https://github.com/magic-lantern-studio/mle-parts/wiki/Linux-Build-Targets#role-targets) for Makefile build instructions.
 
 ### mediaref Targets
 
-Currently there is a single Makefile target for building the Magic Lantern roles for multiple Magic Lantern mastering targets: _rehearsal_, _inventor_, and _runtime_.
-
-#### inventor Targets
-
-| Target | Components | Location | Description |
-| ---------- | ---------- | ---------- | ---------- |
-| _**mediarefs**_ | Mle2dImageMediaref.so, Mle2dImageMediaref.a | $MLE_HOME/Parts/mediaref/inventor/build/linux/ivmref-inventor/Mle2dImageMediaref/.libs | **Build the Mle2dImageMediaref library** |
-| | Mle3dColorMapMediaref.so, Mle3dColorMapMediaref.a | $MLE_HOME/Parts/mediaref/inventor/build/linux/ivmref-inventor/Mle3dColorMapMediaref/.libs | **Build the Mle3dColorMapMediaref library** |
-| | Mle3dModelMediaref.so, Mle3dModelMediaref.a | $MLE_HOME/Parts/mediaref/inventor/build/linux/ivmref-inventor/Mle3dModelMediaref/.libs | **Build the Mle3dModelMediaref library** |
-| | Mle3dTextureMapMediaref.so, Mle3dTextureMapMediaref.a | $MLE_HOME/Parts/mediaref/inventor/build/linux/ivmref-inventor/Mle3dTextureMapMediaref/.libs | **Build the Mle3dTextureMapMediaref library** |
-| _**mediarefs_clean**_ | | | **Clean the mediaref artifacts from the build** |
-| _**mediarefs_install**_ | Mle2dImageMediaref.so, Mle2dImageMediaref.a | $MLE_ROOT/lib/inventor | **Install the Mle2dImageMediaref library into $MLE_ROOT** |
-| | Mle3dColorMapMediaRef.so, Mle3dColorMapMeiaRef.a | $MLE_ROOT/lib/inventor | **Install the Mle3dColorMapMediaref library into $MLE_ROOT** |
-| | Mle3dModel.so, Mle3dModel.a | $MLE_ROOT/lib/inventor | **Install the Mle3dModel library into $MLE_ROOT** |
-| | Mle3dTextureMapMediaRef.so, Mle3dTextureMapMeiaRef.a | $MLE_ROOT/lib/inventor | **Install the Mle3dTextureMapMediaref library into $MLE_ROOT** |
-| _**mediarefs_uninstall**_ | | | **Uninstall the mediaref libraries from $MLE_ROOT** |
+Please see [Mediaref Targets](https://github.com/magic-lantern-studio/mle-parts/wiki/Linux-Build-Targets#mediaref-targets) for Makefile build instructions.
 
 ### set Targets
 
