@@ -280,13 +280,10 @@ Currently there is a single Makefile target for building the Magic Lantern roles
 | | Mle3dColorMapMediaref.so, Mle3dColorMapMediaref.a | $MLE_HOME/Parts/mediaref/inventor/build/linux/ivmref-inventor/Mle3dColorMapMediaref/.libs | **Build the Mle3dColorMapMediaref library** |
 | | Mle3dModelMediaref.so, Mle3dModelMediaref.a | $MLE_HOME/Parts/mediaref/inventor/build/linux/ivmref-inventor/Mle3dModelMediaref/.libs | **Build the Mle3dModelMediaref library** |
 | | Mle3dTextureMapMediaref.so, Mle3dTextureMapMediaref.a | $MLE_HOME/Parts/mediaref/inventor/build/linux/ivmref-inventor/Mle3dTextureMapMediaref/.libs | **Build the Mle3dTextureMapMediaref library** |
-
 | _**mediarefs_clean**_ | | | **Clean the mediaref artifacts from the build** |
-
 | _**mediarefs_install**_ | Mle2dRole.so, Mle2dRole.a | $MLE_ROOT/lib/inventor | **Install the Mle2dRole library into $MLE_ROOT** |
 | | Mle2dImageRole.so, Mle2dImageRole.a | $MLE_ROOT/lib/inventor | **Install the Mle2dImageRole library into $MLE_ROOT** |
 | | Mle3dRole.so, Mle3dRole.a | $MLE_ROOT/lib/inventor | **Install the Mle3dRole library into $MLE_ROOT** |
-
 | _**mediarefs_uninstall**_ | | | **Uninstall the mediaref libraries from $MLE_ROOT** |
 
 ### set Targets
