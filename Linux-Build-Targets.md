@@ -285,7 +285,6 @@ Currently there is a single Makefile target for building the Magic Lantern roles
 | | Mle3dColorMapMediaRef.so, Mle3dColorMapMeiaRef.a | $MLE_ROOT/lib/inventor | **Install the Mle3dColorMapMediaref library into $MLE_ROOT** |
 | | Mle3dModel.so, Mle3dModel.a | $MLE_ROOT/lib/inventor | **Install the Mle3dModel library into $MLE_ROOT** |
 | | Mle3dTextureMapMediaRef.so, Mle3dTextureMapMeiaRef.a | $MLE_ROOT/lib/inventor | **Install the Mle3dTextureMapMediaref library into $MLE_ROOT** |
-
 | _**mediarefs_uninstall**_ | | | **Uninstall the mediaref libraries from $MLE_ROOT** |
 
 ### set Targets
