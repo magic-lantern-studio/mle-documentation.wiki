@@ -259,6 +259,8 @@ Please see [Mediaref Targets](https://github.com/magic-lantern-studio/mle-parts/
 
 ### set Targets
 
+Please see [Set Targets](https://github.com/magic-lantern-studio/mle-parts/wiki/Linux-Build-Targets#set-rehearsal-targets) for Makefile build instructions.
+
 ### stage Targets
 
 ### actor Targets
