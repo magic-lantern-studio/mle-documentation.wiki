@@ -26,11 +26,11 @@ This page encapsulates the build targets for the Linux platform. The top-level M
       * [runtime Targets](#runtime-targets)
       * [inventor Targets](#inventor-targets)
     * [Targets for the Title components](#targets-for-the-title-components)
-      * [role Targets](#role-targets)
-      * [mediaref Targets](#mediaref-targets)
-      * [set Targets](#set-targets)
-      * [stage Targets](stage-targets)
-      * [actor Targets](#actor-targets)
+      * [Role Targets](#role-targets)
+      * [Mediaref Targets](#mediaref-targets)
+      * [Set Targets](#set-targets)
+      * [Stage Targets](stage-targets)
+      * [Actor Targets](#actor-targets)
 
 -----
 # Make Instructions
@@ -249,20 +249,22 @@ Currently there is a single Makefile target for building the Magic Lantern Runti
 
 ## Targets for the Title components
 
-### role Targets
+### Role Targets
 
 Please see [Role Targets](https://github.com/magic-lantern-studio/mle-parts/wiki/Linux-Build-Targets#role-targets) for Makefile build instructions.
 
-### mediaref Targets
+### Mediaref Targets
 
 Please see [Mediaref Targets](https://github.com/magic-lantern-studio/mle-parts/wiki/Linux-Build-Targets#mediaref-targets) for Makefile build instructions.
 
-### set Targets
+### Set Targets
 
 Please see [Set Targets](https://github.com/magic-lantern-studio/mle-parts/wiki/Linux-Build-Targets#set-rehearsal-targets) for Makefile build instructions.
 
-### stage Targets
+### Stage Targets
 
 Please see [Stage Targets](https://github.com/magic-lantern-studio/mle-parts/wiki/Linux-Build-Targets#stage-targets) for Makefile build instructions.
 
-### actor Targets
+### Actor Targets
+
+Please see [Actor Targets](https://github.com/magic-lantern-studio/mle-parts/wiki/Linux-Build-Targets#actor-targets) for Makefile build instructions.
