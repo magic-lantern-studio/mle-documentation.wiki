@@ -263,4 +263,6 @@ Please see [Set Targets](https://github.com/magic-lantern-studio/mle-parts/wiki/
 
 ### stage Targets
 
+Please see [Stage Targets](https://github.com/magic-lantern-studio/mle-parts/wiki/Linux-Build-Targets#stage-targets) for Makefile build instructions.
+
 ### actor Targets
