@@ -183,7 +183,7 @@ function mleqtenv () {
 ## **Windows Build Notes** [Deprecated]
 
 >[!Note]
-> Visual Studio 2022 is the current, supported platform.
+> Visual Studio 2022 is the current, supported Windows build environment.
 
   * [[Microsoft Visual Studio 2005 Notes]]
   * **Turn off the Microsoft UAC**. These build instructions are based on using mapped network drives ("M:") in Microsoft Windows. If you are building on the Vista and Windows 7 platforms, you will probably run into issues with the post-build events that copy the header files and binaries to $MLE_HOME. You will most-likely see errors about an "Invalid drive specification". This is the Windows UAC (User Account Control) getting in the way (for more information, see this [article](http://blogs.msdn.com/b/cjacks/archive/2007/02/19/mapped-network-drives-with-uac-on-windows-vista.aspx)). 
