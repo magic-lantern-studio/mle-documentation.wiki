@@ -1,4 +1,7 @@
-This page discusses topics related to building Magic Lantern using Microsoft Visual Studio 2005. 
+This page discusses topics related to building Magic Lantern using Microsoft Visual Studio 2005.
+
+>[!Note]
+> This page is no longer informative since the Windows build environment has moved on to Visual Studio 2022.
 
 ### **Fatal error cannot open LIBC**
 
