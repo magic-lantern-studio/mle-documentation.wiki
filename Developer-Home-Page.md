@@ -51,7 +51,7 @@ The Magic Lantern Studio is comprised of the following tools:
 
 #### **Rehearsal Player**
 
-The Magic Lantern Rehearsal Player is a tool used to rehearse a Digital Workprint. The user can exercise a Magic Lantern title using the Rehearsal Player without mastering the title to a specific target. The player currently runs on the Microsoft Windows 7 platforms. 
+The Magic Lantern Rehearsal Player is a tool used to rehearse a Digital Workprint. The user can exercise a Magic Lantern title using the Rehearsal Player without mastering the title to a specific target. The player currently runs on the Microsoft Windows 11 and Ubuntu 22.04 LTS Linux platforms. 
 
 ##### **Dependencies**
 
@@ -121,7 +121,7 @@ Earlier efforts were based on the Eclipse IDE (also called Android Studio). To b
 
 ##### **Magic Lantern DirectX Studio IDE Build Environment**
 
-TBD 
+TBD - A work-in-progress.
 
 * * *
 
@@ -180,10 +180,13 @@ function mleqtenv () {
 ````
 * * *
 
-## **Windows Build Notes**
+## **Windows Build Notes** [Deprecated]
+
+>[!Note]
+> Visual Studio 2022 is the current, supported platform.
 
   * [[Microsoft Visual Studio 2005 Notes]]
-  * **Turn off the Microsoft UAC**. These build instructions are based on using mapped network drives ("M:") in Microssoft Windows. If you are building on the Vista and Windows 7 platforms, you will probably run into issues with the post-build events that copy the header files and binaries to $MLE_HOME. You will most-likely see errors about an "Invalid drive specification". This is the Windows UAC (User Account Control) getting in the way (for more information, see this [article](http://blogs.msdn.com/b/cjacks/archive/2007/02/19/mapped-network-drives-with-uac-on-windows-vista.aspx)). 
+  * **Turn off the Microsoft UAC**. These build instructions are based on using mapped network drives ("M:") in Microsoft Windows. If you are building on the Vista and Windows 7 platforms, you will probably run into issues with the post-build events that copy the header files and binaries to $MLE_HOME. You will most-likely see errors about an "Invalid drive specification". This is the Windows UAC (User Account Control) getting in the way (for more information, see this [article](http://blogs.msdn.com/b/cjacks/archive/2007/02/19/mapped-network-drives-with-uac-on-windows-vista.aspx)). 
   * **Create a MSBuild .proj file**. To create a Microsoft build project (MSBuild) from a Microsoft Solution file (**.sln**), use the following directions. If the solution builds successfully, an addition MSBuild **.proj** file is created (this is the file that MSBuild creates internally to process .sln files). 
     * cd directory location of Solution file 
     * set MSBuildEmitSolution=1 
