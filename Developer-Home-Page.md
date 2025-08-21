@@ -12,7 +12,7 @@ Welcome to the Magic Lantern Developer Wiki. This tool is used to provide docume
       * [Magic Lantern Java2D Studio IDE Build Environment](#magic-lantern-java2d-studio-ide-build-environment)
       * [Magic Lantern Android Studio IDE Build Environment](#magic-lantern-android-studio-ide-build-environment)
 * [Multiple Build Environments](#multiple-build-environments)
-* [Windows Build Notes](#windows-build-notes)
+* [Windows Build Notes](#windows-build-notes-deprecated)
 * [Testing Magic Lantern](#testing-magic-lantern)
 
 ## Build Instructions
