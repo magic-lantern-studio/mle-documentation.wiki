@@ -21,7 +21,6 @@ This page discusses how to build the Magic Lantern SDK for Microsoft 32-bit and 
   * [Build the Magic Lantern Runtime Engine Libraries](#build-the-magic-lantern-runtime-engine-libraries)
   * [Build the Magic Lantern Loader Libraries](#build-the-magic-lantern-loader-libraries)
   * [Build the Magic Lantern SDK Properties Distribution](#build-the-magic-lantern-sdk-properties-distribution)
-  * [Rehearsal Player Dependency Workaround](#rehearsal-player-dependency-workaround)
   * [Build the Magic Lantern SDK Mediarefs](#build-the-magic-lantern-sdk-mediarefs)
   * [Build the Magic Lantern SDK Roles](#build-the-magic-lantern-sdk-roles)
   * [Build the Magic Lantern SDK Sets](#build-the-magic-lantern-sdk-sets)
@@ -287,47 +286,6 @@ This distributes the props header files to _"$MLE_ROOT\include\mle"_ and the pro
 > To use msbuild, you will need to open a terminal which initializes the Visual Studio environment. For example, there should be a menu item
 > for Visual Studio 2022 entitled "x64 Native Tools Command Prompt for VS 2022" that will open a terminal for the x64 build environment using
 > the tools provided by VS 2022.
-
-* * *
-
-### **Rehearsal Player Dependency Workaround**
-
-**NOTE**: There are some dependency issues with building the Roles, Sets and Stages for the Rehearsal Player platform. This affects steps X, XI and XIV below. Essentially, there is a circular dependency chain: 
-
-  * Mle2dRole\[d\].dll "depends on" Mle2dSet\[d\].lib 
-  * Mle2dSet\[d\].dll "depends on" MleIvStage\[d\].lib and Mle2dRole\[d\].lib 
-  * Mle3dSet\[d\].dll "depends on" MleIvStage\[d\].lib 
-  * MleIvStage\[d\].dll "depends on" Mle2dRole\[d\].lib and Mle2dSet\[d\].lib and Mle3dSet\[d\].lib 
-
-To break this dependency chain, we need to generate the .lib files independently of when the .dll files are built. 
-
-**Using MSBuild** (Preferred Method)
-
-  1. cd _$MLE_HOME\build\win32_
-  2. msbuild build.msvc17.proj /t:_processStage64 
-  3. msbuild build.msvc17.proj /t:_processRoles64 
-  4. msbuild build.msvc17.proj /t:BuildRehearsalSets64 
-
-> [!Note]
-> To use msbuild or lib.exe, you will need to open a terminal which initializes the Visual Studio environment. For example, there should be a menu item
-> for Visual Studio 2022 entitled "x64 Native Tools Command Prompt for VS 2017" that will open a terminal for the x64 build environment using
-> the tools provided by VS 2022.
-
-OR
-
-**Manual Steps**
-
-  1. Build the MleIvStage object files first. This will generate the .obj files but fail to create the MleIvStage\[d\].dll and MleIvStage\[d\].lib files. See section [Build the Magic Lantern SDK Stages](#build-the-magic-lantern-sdk-stages) below for the Microsoft workspace location. 
-  2. In a shell window, _cd "$MLE_HOME\Parts\stages\rehearsal\build\msvc17\x64\Debug_. 
-  3. Run **"lib.exe /out:MleIvStaged.lib /def *.obj C:\Coin3D\lib\Coin4d.lib"**. This will generate the MleIvStaged.lib file. Copy the library to _$MLE_ROOT\lib64\rehearsal_. 
-  4. cd _"$MLE_HOME\Parts\stages\rehearsal\build\msvc17\x64\Release_. 
-  5. Run **"lib.exe /out:MleIvStage.lib /def *.obj C:\Coin3D\lib\Coin4.lib"**. This will generate the MleIvStage.lib file. Copy the library to _$MLE_ROOT\lib64\rehearsal_. 
-  6. Build the Mle2dRole object files. This will generate the .obj files but fail to create the Mle2dRole\[d\].dll and Mle2dRole\[d\].lib files. See section [Build the Magic Lantern SDK Roles](#build-the-magic-lantern-sdk-roles) below for the Microsoft workspace location. 
-  7. In a shell window, cd _"$MLE_HOME\Parts\roles\win32\build\msvc17\x64\Mle2dRoleDebug"_. 
-  8. Run **"lib.exe /out:Mle2dRoled.lib /def *.obj C:\Coin3D\lib\Coin4d.lib"**. This will generate the Mle2dRoled.lib file. Copy the library to _$MLE_ROOT\lib64\rehearsal_. 
-  9. cd _"$MLE_HOME\Parts\roles\win32\build\msvc17\x64\Mle2dRoleRelease_. 
-  10. Run **"lib.exe /out:Mle2dRole.lib /def *.obj C:\Coin3D\lib\Coin4.lib"**. This will generate the Mle2dRole.lib file. Copy the library to _$MLE_ROOT\lib64\rehearsal_. 
-  11. Build the Sets. See section [Build the Magic Lantern SDK Sets](#build-the-magic-lantern-sdk-sets) below for the Microsoft workspace location. 
 
 * * *
 
