@@ -36,7 +36,8 @@ Actors are also containers for other actors. At runtime, actors will be organize
 
 ## Actor Components
 
->Note: the current implementation of the actor model does not yet address all of these features. Specifically, support has not yet been developed for scores, scripts, messages and evaluators.
+>[!Note]
+> The current implementation of the actor model does not yet address all of these features. Specifically, support has not yet been developed for scores, scripts, messages and evaluators.
 
 Actors are containers for properties and methods. Properties and methods correspond to C++ and Java class member variables and member functions. Like member variables, properties embody an actor's state. Like member functions, an actor's methods determine ''what an actor does''.
 
@@ -48,7 +49,7 @@ A Magic Lantern Actor is defined by its properties and methods.
 
 #### Properties
 
-Magic Lantern defines a small set of property types that may be single or multi-valued (homogenous arrays):
+Magic Lantern defines a small set of property types that may be single or multi-valued (homogeneous arrays):
 
 * unsigned byte
 * signed 16 bit integer
@@ -62,7 +63,7 @@ Magic Lantern defines a small set of property types that may be single or multi-
 * media reference
 * actor pointer
 
-Arbitrary non-homogenous aggregate property structures (like user-defined C structures) will not be supported. User-defined property types are not support in the first release.
+Arbitrary non-homogeneous aggregate property structures (like user-defined C structures) will not be supported. User-defined property types are not supported in the first release.
 
 To some degree, Magic Lantern properties are modeled after fields in SGI's Open Inventor. Inventor supports a limited number of datatypes for fields (though Inventor allows extension of this list), both single and multi-valued. Inventor fields transcribe their own values in, and represent the state of the node. Unlike Inventor fields, however, properties are not smart objects. They do not, for instance, support notification except at authoring time for debugging purposes.
 
