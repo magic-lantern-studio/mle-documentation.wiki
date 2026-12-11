@@ -365,7 +365,7 @@ $ ctest --test-dir build/test --output-on-failure
 
 A Debug build (`-DCMAKE_BUILD_TYPE=Debug`) is linked with the Debug libraries (with the postfix `d`).
 
-They need _libDPP_, _libplayprint_, _libDPPGen_, _libDWP_, _libmlmath_ and _libmlutil_ in "_$MLE_ROOT/lib_", and the mastering tools (_gengroup_, _genscene_, _genmedia_, _gentables_, _genppscript_, _gendpp_, _genmakefile_ and the _dump_ tools) in "_$MLE_ROOT/bin_", which the tests run. The tests of the Java tools (_genant_) are skipped when those tools are not installed.
+They need _libDPP_, _libplayprint_, _libDPPGen_, _libDWP_, _libmlmath_ and _libmlutil_ in "_$MLE_ROOT/lib_", and the mastering tools (_gengroup_, _genscene_, _genmedia_, _gentables_, _genppscript_, _gendpp_, _genmakefile_, _genant_ and the _dump_ tools) in "_$MLE_ROOT/bin_", which the tests run. Install all of them: the tests of the tools fail when one is missing. Only the tests that need a JDK or Ant (the Java id classes and the Java title) are skipped when those are not installed. See the [Unit Tests](https://github.com/magic-lantern-studio/mle-core-dpp/wiki/Unit-Tests) page of mle-core-dpp.
 
 # Executing ATK Tests
 
