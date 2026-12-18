@@ -963,7 +963,7 @@ See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documen
 
 ## Eclipse Install Targets
 
-CMake already generates an install target from your install() rules, so you only need to tell Eclipse to build it.
+CMake already generates an _install_ target from your install() rules, so you only need to tell Eclipse to build it.
 
 ### Option 1: install on every build
 
@@ -982,7 +982,7 @@ If you'd rather keep building and installing apart, go to **Run > External Tools
 | Location | /usr/bin/cmake (check with which cmake) |
 | Arguments | --install ${project_loc}/build/<configName> |
 
-Replace _<configName>_ with the actual folder name under your project's build/, and build before running it. Release and Debug have separate folders, so make one entry for each.
+Replace _<configName>_ with the actual folder name under your project's _build/_, and build before running it. Release and Debug have separate folders, so make one entry for each.
 
 In both cases the files go to **CMAKE_INSTALL_PREFIX**, so keep **-DCMAKE_INSTALL_PREFIX=/opt/MagicLantern** in the CMake arguments, and make sure your user can write there.
 
