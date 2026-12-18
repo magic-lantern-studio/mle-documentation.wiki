@@ -197,7 +197,7 @@ Import the above Eclipse project by selecting **"File->Import..."**. This will b
 
 In the Eclipse *ProjectExplorer*, right-click on the **libmlutil** project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
 
-To install the library, right-click on the **libmlutil** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+To install the library using Eclipse, you will need to follow the instructions documented below.
   
 The library components that are built include 
 
@@ -218,7 +218,7 @@ Use the following instructions to build the libmlutil libraries in batch mode (w
 2. make -f Makefile.cmake libmlutil_install
 
 > [!NOTE]
-> Use "make libmlutil_uninstall" to remove all build artifacts from $MLE_ROOT.
+> Use "make -f Makefile.cmake libmlutil_uninstall" to remove all build artifacts from $MLE_ROOT.
 
 See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
 
@@ -232,19 +232,18 @@ These instructions build the Core math libraries for the Magic Lantern Studio to
 
 Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libmlmath* project.
 
-In the Eclipse *ProjectExplorer*, right-click on the **libmlmath** project and select **"Build Project"** from the pop-up menu.
+In the Eclipse *ProjectExplorer*, right-click on the **libmlmath** project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
 
-> [!NOTE]
-> Before building, you may need to first regenerate the autoconf environment. The easiest way to do this is from the command line. In a terminal, change to the project directory (i.e. *"cd $MLE_HOME/Core/math/linux/libmlmath"*) and then run **"make distclean"**).
-
-To install the library, right-click on the **libmlmath** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+To install the library using Eclipse, you will need to follow the instructions documented below.
 
 The library components that are built for the Magic Lantern SDK (OpenGL Target Platform) include 
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**libmlmath.a**_ | _"$MLE_ROOT/lib/"_ | Magic Lantern SDK (Debug) 
-_**libmlmath.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) 
+_**libmlmath.a**_ | _"$MLE_ROOT/lib/"_ | Magic Lantern SDK (Release) 
+_**libmlmath.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Release) 
+_**libmlmathd.a**_ | _"$MLE_ROOT/lib/"_ | Magic Lantern SDK (Debug) 
+_**libmlmathd.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) 
   
 where MLE_ROOT is currently _/opt/MagicLantern_.
 
@@ -253,7 +252,7 @@ where MLE_ROOT is currently _/opt/MagicLantern_.
 Use the following instructions to build the libmlmath libraries in batch mode (without Eclipse):
 
 1. cd $MLE_HOME/build/linux
-2. make libmlmath_install
+2. make -f Makefile.cmake libmlmath_install
 
 See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
 
@@ -265,21 +264,20 @@ These instructions build the Digital Workprint libraries for the Magic Lantern S
 
   * Eclipse Project: _"$MLE_HOME/DigitalWorkprint/lib/linux/.project"_
 
-Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libDWP* project.
+Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libdwp* project.
 
-In the Eclipse *ProjectExplorer*, right-click on the **libDWP** project and select **"Build Project"** from the pop-up menu.
+In the Eclipse *ProjectExplorer*, right-click on the **mle-core-dwp** project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
 
-> [!NOTE]
-> Before building, you may need to first regenerate the autoconf environment. The easiest way to do this is from the command line. In a terminal, change to the project directory (i.e. *"cd $MLE_HOME/DigitalWorkprint/lib/linux"*) and then run **"make distclean"**).
-
-To install the library, right-click on the **libDWP** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+To install the library using Eclipse, you will need to follow the instructions documented below.
 
 The library components that are built for the Magic Lantern SDK (OpenGL Target Platform) include 
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**libDWP.a**_ | _"$MLE_ROOT/lib/"_ | Magic Lantern SDK (Debug) 
-_**libDWP.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) 
+_**libdwp.a**_ | _"$MLE_ROOT/lib/"_ | Magic Lantern SDK (Release) 
+_**libdwp.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Release) 
+_**libdwpd.a**_ | _"$MLE_ROOT/lib/"_ | Magic Lantern SDK (Debug) 
+_**libdwpd.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) 
   
 where MLE_ROOT is currently _/opt/MagicLantern_.
 
@@ -296,7 +294,7 @@ where MLE_ROOT is currently _/opt/MagicLantern_.
 Use the following instructions to build the libDWP libraries in batch mode (without Eclipse):
 
 1. cd $MLE_HOME/build/linux
-2. make libDWP_install
+2. make -f Makefile.cmake libDWP_install
 
 See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
 
