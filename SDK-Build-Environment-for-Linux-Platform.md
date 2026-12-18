@@ -343,7 +343,7 @@ These instructions explain how to build the Digital Playprint runtime component 
  
 Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libplayprint* project.
 
-In the Eclipse *ProjectExplorer*, right-click on the **mle-core-dpp Master** project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
+In the Eclipse *ProjectExplorer*, right-click on the **mle-core-dpp Runtime** project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
 
 To install the library using Eclipse, you will need to follow the instructions documented [below](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#eclipse-install-targets).
 
@@ -373,22 +373,11 @@ See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documen
 
 These instructions explain how to build the Digital Playprint library employed by the Magic Lantern Studio mastering tools. It also explains how to build the mastering tools.
 
-  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/master/linux/libDPPGen/.project"_
-  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/master/linux/gentables/.project"_
-  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/master/linux/gengroup/.project"_
-  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/master/linux/genscene/.project"_
-  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/master/linux/genmedia/.project"_
-  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/master/linux/genmakefile/.project"_
-  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/master/linux/genppscript/.project"_
-  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/master/linux/gendpp/.project"_
-  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/master/linux/dumpgroup/.project"_
-  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/master/linux/dumpscene/.project"_
-  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/master/linux/dumpmedia/.project"_
-  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/master/linux/dumpdpp/.project"_
+  * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/master/linux/.project"_
  
 Import the above Eclipse projects by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above Eclipse project.
 
-In the Eclipse *ProjectExplorer*, right-click on the Eclipse project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
+In the Eclipse *ProjectExplorer*, right-click on the **mle-core-dpp Master** project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
 
 To install the library using Eclipse, you will need to follow the instructions documented [below](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#eclipse-install-targets).
 
@@ -405,7 +394,7 @@ where MLE_ROOT is currently _/opt/MagicLantern_.
 
 The executable tools that are built include 
 
-Exectuable | Directory Location | Component
+Executable | Directory Location | Component
 ---------- | ------------------ | ---------
 _**gentables.exe**_ | _"$MLE_ROOT\bin"_ | Generates the tables (source code) for the title (Release) 
 _**gengroup.exe**_ | _"$MLE_ROOT\bin"_ | Generates the Group chunks for the DPP (Release) 
@@ -427,18 +416,7 @@ where MLE_ROOT is currently _/opt/MagicLantern_.
 Use the following instructions to build the mastering libraries and tools in batch mode (without Eclipse):
 
 1. cd $MLE_HOME/build/linux
-2. make libDPPGen_install
-3. make gentables_install
-4. make gengroup_install
-5. make genscene_install
-6. make genmedia_install
-7. make genmakefile_install
-7. make genppscript_install
-8. make gendpp_install
-9. make dumpgroup_install
-10. make dumpscene_install
-11. make dumpmedia_install
-12. make dumpdpp_install
+2. make master_install
 
 See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
 
