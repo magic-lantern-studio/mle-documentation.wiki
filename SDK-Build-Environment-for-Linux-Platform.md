@@ -307,9 +307,9 @@ These instructions build the Digital Playprint libraries for the Magic Lantern S
 
   * Eclipse Project: _"$MLE_HOME/DigitalPlayprint/lib/linux/.project"_
  
-Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libDPP* project.
+Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libdpp* project.
 
-In the Eclipse *ProjectExplorer*, right-click on the **mle-core-dpp** project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
+In the Eclipse *ProjectExplorer*, right-click on the **mle-core-dpp Lib** project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
 
 To install the library using Eclipse, you will need to follow the instructions documented [below](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#eclipse-install-targets).
 
@@ -343,16 +343,18 @@ These instructions explain how to build the Digital Playprint runtime component 
  
 Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libplayprint* project.
 
-In the Eclipse *ProjectExplorer*, right-click on the **libplayprint** project and select **"Build Project"** from the pop-up menu.
+In the Eclipse *ProjectExplorer*, right-click on the **mle-core-dpp Master** project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
 
-To install the library, right-click on the **libplayprint** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+To install the library using Eclipse, you will need to follow the instructions documented [below](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#eclipse-install-targets).
 
 The library components that are built for the Magic Lantern Studio include 
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**libplayprint.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) 
-_**libplayprint.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug)
+_**libplayprint.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Release) 
+_**libplayprint.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Release)
+_**libplayprintd.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) 
+_**libplayprintd.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug)
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
 
@@ -361,7 +363,7 @@ where MLE_ROOT is currently _/opt/MagicLantern_.
 Use the following instructions to build the libplayprint libraries in batch mode (without Eclipse):
 
 1. cd $MLE_HOME/build/linux
-2. make libplayprint_install
+2. make -f Makefile.cmake libplayprint_install
 
 See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
 
@@ -386,15 +388,17 @@ These instructions explain how to build the Digital Playprint library employed b
  
 Import the above Eclipse projects by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above Eclipse project.
 
-In the Eclipse *ProjectExplorer*, right-click on the Eclipse project and select **"Build Project"** from the pop-up menu.
+In the Eclipse *ProjectExplorer*, right-click on the Eclipse project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
 
-To install the library, right-click on the Eclipse project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+To install the library using Eclipse, you will need to follow the instructions documented [below](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#eclipse-install-targets).
 
 The library components that are built include 
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**libDPPGen.a**_ | _"$MLE_ROOT\lib"_ | Magic Lantern Studio Mastering Library (Debug) 
+_**libDPPGen.a**_ | _"$MLE_ROOT\lib"_ | Magic Lantern Studio Mastering Library (Release) 
+_**libDPPGen.so**_ | _"$MLE_ROOT\lib\"_ | Magic Lantern Studio Mastering Library (Release) 
+_**libDPPGend.a**_ | _"$MLE_ROOT\lib"_ | Magic Lantern Studio Mastering Library (Debug) 
 _**libDPPGend.so**_ | _"$MLE_ROOT\lib\"_ | Magic Lantern Studio Mastering Library (Debug) 
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
@@ -403,17 +407,18 @@ The executable tools that are built include
 
 Exectuable | Directory Location | Component
 ---------- | ------------------ | ---------
-_**gentables.exe**_ | _"$MLE_ROOT\bin"_ | Generates the tables (source code) for the title (Debug) 
-_**gengroup.exe**_ | _"$MLE_ROOT\bin"_ | Generates the Group chunks for the DPP (Debug) 
-_**genscene.exe**_ | _"$MLE_ROOT\bin"_ | Generates the Scene chunks for the DPP (Debug) 
-_**genmedia.exe**_ | _"$MLE_ROOT\bin"_ | Generates the MediaRef chunks for the DPP (Debug) 
-_**gendppscript.exe**_ | _"$MLE_ROOT\bin"_ | Generates a TCL script for laying out the DPP (Debug) 
-_**gendpp.exe**_ | _"$MLE_ROOT\bin"_ | Generates a DPP using the TCL script (Debug) 
-_**genmakefile.exe**_ | _"$MLE_ROOT\bin"_ | Generates a Makefile for the title (Debug)
-_**dumpgroup.exe**_ | _"$MLE_ROOT\bin"_ | Dump the contents of a Group chunk (Debug) 
-_**dumpmedia.exe**_ | _"$MLE_ROOT\bin"_ | Dump the contents of a MediaRef chunk (Debug) 
-_**dumpscene.exe**_ | _"$MLE_ROOT\bin"_ | Dump the contents of a Scene chunk (Debug) 
-_**dumpdpp.exe**_ | _"$MLE_ROOT\bin"_ | Dump the contents of a Digital Playprint (Debug) 
+_**gentables.exe**_ | _"$MLE_ROOT\bin"_ | Generates the tables (source code) for the title (Release) 
+_**gengroup.exe**_ | _"$MLE_ROOT\bin"_ | Generates the Group chunks for the DPP (Release) 
+_**genscene.exe**_ | _"$MLE_ROOT\bin"_ | Generates the Scene chunks for the DPP (Release) 
+_**genmedia.exe**_ | _"$MLE_ROOT\bin"_ | Generates the MediaRef chunks for the DPP (Release) 
+_**gendppscript.exe**_ | _"$MLE_ROOT\bin"_ | Generates a Python script for laying out the DPP (Release) 
+_**gendpp.exe**_ | _"$MLE_ROOT\bin"_ | Generates a DPP using the TCL script (Release) 
+_**genmakefile.exe**_ | _"$MLE_ROOT\bin"_ | Generates a Makefile for the title (Release)
+_**genant.exe**_ | _"$MLE_ROOT\bin"_ | Generates a Ant build for the title (Release)
+_**dumpgroup.exe**_ | _"$MLE_ROOT\bin"_ | Dump the contents of a Group chunk (Release) 
+_**dumpmedia.exe**_ | _"$MLE_ROOT\bin"_ | Dump the contents of a MediaRef chunk (Release) 
+_**dumpscene.exe**_ | _"$MLE_ROOT\bin"_ | Dump the contents of a Scene chunk (Release) 
+_**dumpdpp.exe**_ | _"$MLE_ROOT\bin"_ | Dump the contents of a Digital Playprint (Release) 
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
 
