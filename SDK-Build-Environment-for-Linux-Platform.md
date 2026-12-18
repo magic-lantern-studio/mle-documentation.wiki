@@ -195,12 +195,7 @@ These instructions build the Core util libraries for the Magic Lantern Studio to
 
 Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libmlutil* project.
 
-In the Eclipse *ProjectExplorer*, right-click on the **libmlutil** project and select **"Build Project"** from the pop-up menu.
-
-> [!NOTE]
-> Before building, you may need to first regenerate the autoconf environment. The easiest way to do this is from the command line. In a terminal, change to the project directory (i.e. *"cd $MLE_HOME/Core/util/linux/build"*) and then run **"make distclean"**).
->
-> **"make maintainer-clean"** will clobber just about everything that is auto-generated.
+In the Eclipse *ProjectExplorer*, right-click on the **libmlutil** project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
 
 To install the library, right-click on the **libmlutil** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
   
@@ -208,8 +203,10 @@ The library components that are built include
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**libmlutil.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug)
-_**libmlutil.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) 
+_**libmlutil.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Release)
+_**libmlutil.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Release) 
+_**libmlutild.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug)
+_**libmlutild.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) 
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
 
@@ -218,10 +215,10 @@ where MLE_ROOT is currently _/opt/MagicLantern_.
 Use the following instructions to build the libmlutil libraries in batch mode (without Eclipse):
 
 1. cd $MLE_HOME/build/linux
-2. make libmlutil_install
+2. make -f Makefile.cmake libmlutil_install
 
 > [!NOTE]
-> Use "make libmlutil_clean" to remove all build artifacts.
+> Use "make libmlutil_uninstall" to remove all build artifacts from $MLE_ROOT.
 
 See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
 
