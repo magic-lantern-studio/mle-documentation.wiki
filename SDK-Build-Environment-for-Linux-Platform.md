@@ -50,10 +50,10 @@ The Linux build of the Magic Lantern SDK has the following dependencies:
       * Coin3D is an implementation of the SGI Inventor framework. It is required by the Magic Lantern Rehearsal Player. 
       * The most recent version can be found at https://github.com/magic-lantern-studio/coin.
       * To build the source, use the instructions on [[Building Coin]]. 
-  6. Version 1.8.0 of **SoXt** is built and installed. 
+  6. Version 1.4.0 of **SoXt** is built and installed. 
       * Instructions assume that the installation directory is _~/bin/Coin3D_. 
       * The most recent version can be found at https://github.com/magic-lantern-studio/soxt.
-      * To build the source, use the instructions on [SoXt 1.8.0 Build environment](https://github.com/magic-lantern-studio/soxt/wiki/SoXt-1.4.0-Build-Environment). 
+      * To build the source, use the instructions on [SoXt 1.4.0 Build environment](https://github.com/magic-lantern-studio/soxt/wiki/SoXt-1.4.0-Build-Environment). 
   7. Version 3.18.0 of **FreeImage**
       * Instructions assume that the installation directory is _~/bin/FreeImage_. 
       * The most recent version can be found at https://github.com/magic-lantern-studio/freeimage.
@@ -66,7 +66,7 @@ The Linux build of the Magic Lantern SDK has the following dependencies:
 
 These instructions assume the following 
 
-  * You already know how to bring up the Ubuntu 22.04 LTS 64-bit host development platform.
+  * You already know how to bring up the Ubuntu 24.04 LTS 64-bit host development platform.
   * You already know how to install packages in Ubuntu using the _apt-get_ utility.
   * You already know how to use the Eclipse for C/C++ Development IDE.
   * You already know how to use Git.
@@ -84,13 +84,9 @@ Set the variable **MLE_ROOT** to reference the root directory where the Magic La
 
 ### **_MLE_WORKPRINTS_ Environment Variable**
 
-Set the variable **MLE_WORKPRINTS** to the root directory where Magic Lantern Digital Workprints can be located. This document assumes that it is set to _$HOME/Projects/MagicLanternStudio_. 
+Set the variable **MLE_WORKPRINTS** to the root directory where Magic Lantern Digital Workprints can be located. This document assumes that it is set to _$MLE_ROOT/include/workprints_. 
 
-The Magic Lantern Studio assumes that the Digital Workprints will be located under the _$MLE_WORKPRINTS/workprints_ directory. 
-
-### **_TCL_HOME_ Environment Variable** [Deprecated]
-
-Set the **TCL_HOME** variable to the installation directory for _ActiveTcl_. For these instructions, use _~/bin/ActiveTcl-8.6_. 
+The Magic Lantern Studio assumes that the Digital Workprints will be located under the _$MLE_ROOT/include/workprints_ directory. 
 
 ### **_COINDIR_ Environment Variable**
 
