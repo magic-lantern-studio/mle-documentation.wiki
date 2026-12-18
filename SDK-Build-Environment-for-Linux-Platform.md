@@ -975,19 +975,16 @@ install builds everything first, so you don't need all as well. Set it separatel
 
 ### Option 2: a separate install command
 
-If you'd rather keep building and installing apart, go to Run > External Tools > External Tools Configurations and create a new Program:
+If you'd rather keep building and installing apart, go to **Run > External Tools > External Tools Configurations** and create a new Program:
 
-┌───────────┬─────────────────────────────────────────────┐
-│   Field   │                    Value                    │
-├───────────┼─────────────────────────────────────────────┤
-│ Location  │ /usr/bin/cmake (check with which cmake)     │
-├───────────┼─────────────────────────────────────────────┤
+| Field | Value |
+| ------- | ------------------ |
+│ Location │ /usr/bin/cmake (check with which cmake) │
 │ Arguments │ --install ${project_loc}/build/<configName> │
-└───────────┴─────────────────────────────────────────────┘
 
-Replace <configName> with the actual folder name under your project's build/, and build before running it. Release and Debug have separate folders, so make one entry for each.
+Replace _<configName>_ with the actual folder name under your project's build/, and build before running it. Release and Debug have separate folders, so make one entry for each.
 
-In both cases the files go to CMAKE_INSTALL_PREFIX, so keep -DCMAKE_INSTALL_PREFIX=/opt/MagicLantern in the CMake arguments, and make sure your user can write there.
+In both cases the files go to **CMAKE_INSTALL_PREFIX**, so keep **-DCMAKE_INSTALL_PREFIX=/opt/MagicLantern** in the CMake arguments, and make sure your user can write there.
 
 * * *
 
@@ -1000,6 +997,7 @@ Magic Lantern uses the Google Test framework to perform unit testing. For more i
 * * *
 
 ## Rehearsal Player
+
 The Magic Lantern Rehearsal Player is based on Open Inventor as implemented by the Coin3D and the SoXt libraries. The above instructions support the SDK for the Open Inventor target. More details for building the Rehearsal Player can be found at
 
 [Rehearsal Player Build Environment for Linux Platform](https://github.com/magic-lantern-studio/mle-documentation/wiki/Rehearsal-Player-Build-Environment-for-Linux-Platform)
