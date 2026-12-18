@@ -36,11 +36,8 @@ $ sudo apt-get install git
 The following build toolchain is required:
 
 ~~~~~
-$ sudo apt-get install build-essential g++ automake autoconf gnu-standards autoconf-doc libtool gettext autoconf-archive gawk libxt-dev curl python
+$ sudo apt-get install build-essential g++ automake autoconf cmake gnu-standards autoconf-doc libtool gettext autoconf-archive gawk libxt-dev curl python3
 ~~~~~
-
-> [!NOTE]
-> On Ubuntu 22.04.3 LTS, **python** should be replaced by **python3**
 
 * * *
 
@@ -59,7 +56,7 @@ $ chmod a+x $HOME/bin/repo
 
 ## **Install Java SDK**
 
-The Java Development Kit is required to run the Eclipse IDE. These instructions may be used to install the JDK on an Ubuntu 22.04 LTS platform.
+The Java Development Kit is required to run the Eclipse IDE. These instructions may be used to install the JDK on an Ubuntu 24.04 LTS platform.
 
 ## Install JDK 24
 
@@ -67,12 +64,6 @@ Instructions for downloading and installing the current JDK (24) can be found on
 
 > [!NOTE]
 > We are currently running with jdk-24_linux-x64_bin.tar.gz for 64-bit platform.
-
-#### JDK 8u22 (Deprecated)
-
-Download JDK 8u221 from Oracle:
-
-http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 ### Quick Installation
 
@@ -114,18 +105,3 @@ Python is a requirement for the Magic Lantern mastering tools, replacing the leg
 
 See the wiki page [Python Development Environment](https://github.com/magic-lantern-python-studio/mle-documentation/wiki/Python-Development-Environment) for more information on how to install Python 3.
 
-* * *
-
-## **Install Active TCL** [Deprecated]
-
-> [!NOTE]
-> The Tcl requirement is being deprecated. Instead, the mastering toolchain will be using Python in the future.
-> See the wiki page [Python Development Environment](https://github.com/magic-lantern-python-studio/mle-documentation/wiki/Python-Development-Environment)
-> for more information on how to install Python 3.
-
-TCL is a requirement for the Magic Lantern mastering tools.
-
-1. tar -xvzf ActiveTcl8.6.4.1.299124-linux-x86_64-threaded.tar.gz -C ~/bin
-2. cd ~/bin/ActiveTcl8.6.4.1.299124-linux-x86_64-threaded
-3. sudo ./install.sh
-4. Follow the instructions in the installation dialogs.
