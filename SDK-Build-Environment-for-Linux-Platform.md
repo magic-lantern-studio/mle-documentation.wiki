@@ -968,14 +968,14 @@ CMake already generates an install target from your install() rules, so you only
 ### Option 1: install on every build
 
 1. In the launch bar, pick the mode (Run or Debug) and click the gear.
-2. On the CMake Settings tab, set the build target to install (by default it is all).
+2. On the CMake Settings tab, set the build target to _install_ (by default it is _all_).
 3. Click the hammer. It builds and then installs.
 
-install builds everything first, so you don't need all as well. Set it separately for Run and Debug if you want both to install.
+_install_ builds everything first, so you don't need _all_ as well. Set it separately for Run and Debug if you want both to install.
 
 ### Option 2: a separate install command
 
-If you'd rather keep building and installing apart, go to **Run > External Tools > External Tools Configurations** and create a new Program:
+If you'd rather keep building and installing apart, go to **Run > External Tools > External Tools Configurations** and create a new **Program**:
 
 | Field | Value |
 | ------- | ------------------ |
