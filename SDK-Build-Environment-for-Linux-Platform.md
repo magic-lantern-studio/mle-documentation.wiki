@@ -37,9 +37,10 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
 
 The Linux build of the Magic Lantern SDK has the following dependencies:
 
-  1. Ubuntu 22.04 LTS 64-bit operating system.
+  1. Ubuntu 24.04 LTS 64-bit operating system.
      * Ubuntu 18.04 LTS 64-bit operating system is no longer supported.
-  2. Eclipse IDE for C/C++ Developers (Oxygen Release 4.7.0)
+     * Ubuntu 24.04 LTS 64-bit operating system is no longer supported.
+  2. Eclipse IDE for C/C++ Developers (Version: 2026-12 (4.42.0))
       * Instructions assume that the installation directory is _~/bin/eclipse_.
       * The most recent version can be found at http://www.eclipse.org/downloads/.
   3. GNU g++ toolchain (_sudo apt-get install g++_).
@@ -49,10 +50,10 @@ The Linux build of the Magic Lantern SDK has the following dependencies:
       * Coin3D is an implementation of the SGI Inventor framework. It is required by the Magic Lantern Rehearsal Player. 
       * The most recent version can be found at https://github.com/magic-lantern-studio/coin.
       * To build the source, use the instructions on [[Building Coin]]. 
-  6. Version 1.4.0 of **SoXt** is built and installed. 
+  6. Version 1.8.0 of **SoXt** is built and installed. 
       * Instructions assume that the installation directory is _~/bin/Coin3D_. 
       * The most recent version can be found at https://github.com/magic-lantern-studio/soxt.
-      * To build the source, use the instructions on [SoXt 1.4.0 Build environment](https://github.com/magic-lantern-studio/soxt/wiki/SoXt-1.4.0-Build-Environment). 
+      * To build the source, use the instructions on [SoXt 1.8.0 Build environment](https://github.com/magic-lantern-studio/soxt/wiki/SoXt-1.4.0-Build-Environment). 
   7. Version 3.18.0 of **FreeImage**
       * Instructions assume that the installation directory is _~/bin/FreeImage_. 
       * The most recent version can be found at https://github.com/magic-lantern-studio/freeimage.
