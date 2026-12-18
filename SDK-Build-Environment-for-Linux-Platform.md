@@ -979,8 +979,8 @@ If you'd rather keep building and installing apart, go to **Run > External Tools
 
 | Field | Value |
 | ------- | ------------------ |
-│ Location │ /usr/bin/cmake (check with which cmake) │
-│ Arguments │ --install ${project_loc}/build/<configName> │
+| Location | /usr/bin/cmake (check with which cmake) |
+| Arguments | --install ${project_loc}/build/<configName> |
 
 Replace _<configName>_ with the actual folder name under your project's build/, and build before running it. Release and Debug have separate folders, so make one entry for each.
 
