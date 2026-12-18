@@ -30,6 +30,7 @@ This page discusses how to build the Magic Lantern SDK for Linux platforms using
     * [Build the Magic Lantern SDK Actors](#build-the-magic-lantern-sdk-actors)
     * [Build the Magic Lantern Authoring Toolkit](#build-the-magic-lantern-authoring-toolkit)
     * [Build the Magic Lantern Loader Libraries](#build-the-magic-lantern-loader-libraries)
+* [Eclipse Install Targets](#eclipse-install-targets)
 * [Unit Testing](#unit-testing)
 * [Rehearsal Player](#rehearsal-player)
 
@@ -957,6 +958,36 @@ Use the following instructions to build the loader libraries in batch mode (with
 2. make libmlloaders_install
 
 See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
+
+* * *
+
+## Eclipse Install Targets
+
+CMake already generates an install target from your install() rules, so you only need to tell Eclipse to build it.
+
+### Option 1: install on every build
+
+1. In the launch bar, pick the mode (Run or Debug) and click the gear.
+2. On the CMake Settings tab, set the build target to install (by default it is all).
+3. Click the hammer. It builds and then installs.
+
+install builds everything first, so you don't need all as well. Set it separately for Run and Debug if you want both to install.
+
+### Option 2: a separate install command
+
+If you'd rather keep building and installing apart, go to Run > External Tools > External Tools Configurations and create a new Program:
+
+┌───────────┬─────────────────────────────────────────────┐
+│   Field   │                    Value                    │
+├───────────┼─────────────────────────────────────────────┤
+│ Location  │ /usr/bin/cmake (check with which cmake)     │
+├───────────┼─────────────────────────────────────────────┤
+│ Arguments │ --install ${project_loc}/build/<configName> │
+└───────────┴─────────────────────────────────────────────┘
+
+Replace <configName> with the actual folder name under your project's build/, and build before running it. Release and Debug have separate folders, so make one entry for each.
+
+In both cases the files go to CMAKE_INSTALL_PREFIX, so keep -DCMAKE_INSTALL_PREFIX=/opt/MagicLantern in the CMake arguments, and make sure your user can write there.
 
 * * *
 
