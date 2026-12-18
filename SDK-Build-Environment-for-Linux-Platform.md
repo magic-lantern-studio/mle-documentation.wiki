@@ -195,7 +195,7 @@ These instructions build the Core util libraries for the Magic Lantern Studio to
 
 Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libmlutil* project.
 
-In the Eclipse *ProjectExplorer*, right-click on the **libmlutil** project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
+In the Eclipse *ProjectExplorer*, right-click on the **mle-core-util** project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
 
 To install the library using Eclipse, you will need to follow the instructions documented below.
   
@@ -232,7 +232,7 @@ These instructions build the Core math libraries for the Magic Lantern Studio to
 
 Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libmlmath* project.
 
-In the Eclipse *ProjectExplorer*, right-click on the **libmlmath** project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
+In the Eclipse *ProjectExplorer*, right-click on the **mle-core-math** project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
 
 To install the library using Eclipse, you will need to follow the instructions documented below.
 
@@ -308,16 +308,18 @@ These instructions build the Digital Playprint libraries for the Magic Lantern S
  
 Import the above Eclipse project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libDPP* project.
 
-In the Eclipse *ProjectExplorer*, right-click on the **libDPP** project and select **"Build Project"** from the pop-up menu.
+In the Eclipse *ProjectExplorer*, right-click on the **mle-core-dpp** project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
 
-To install the library, right-click on the **libDPP** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+To install the library using Eclipse, you will need to follow the instructions documented below.
 
 The library components that are built for the Magic Lantern Studio include 
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**libDPP.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) 
-_**libDPP.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug)
+_**libdpp.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Release) 
+_**libdpp.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Release)
+_**libdppd.a**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug) 
+_**libdppd.so**_ | _"$MLE_ROOT/lib"_ | Magic Lantern SDK (Debug)
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
 
@@ -326,7 +328,7 @@ where MLE_ROOT is currently _/opt/MagicLantern_.
 Use the following instructions to build the libDPP libraries in batch mode (without Eclipse):
 
 1. cd $MLE_HOME/build/linux
-2. make libDPP_install
+2. make -f Makefile.cmake libDPP_install
 
 See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
 
