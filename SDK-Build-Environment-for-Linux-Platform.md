@@ -198,7 +198,7 @@ Import the above Eclipse project by selecting **"File->Import..."**. This will b
 
 In the Eclipse *ProjectExplorer*, right-click on the **mle-core-util** project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
 
-To install the library using Eclipse, you will need to follow the instructions documented below.
+To install the library using Eclipse, you will need to follow the instructions documented [below](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#eclipse-install-targets).
   
 The library components that are built include 
 
@@ -235,7 +235,7 @@ Import the above Eclipse project by selecting **"File->Import..."**. This will b
 
 In the Eclipse *ProjectExplorer*, right-click on the **mle-core-math** project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
 
-To install the library using Eclipse, you will need to follow the instructions documented below.
+To install the library using Eclipse, you will need to follow the instructions documented [below](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#eclipse-install-targets).
 
 The library components that are built for the Magic Lantern SDK (OpenGL Target Platform) include 
 
@@ -269,7 +269,7 @@ Import the above Eclipse project by selecting **"File->Import..."**. This will b
 
 In the Eclipse *ProjectExplorer*, right-click on the **mle-core-dwp** project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
 
-To install the library using Eclipse, you will need to follow the instructions documented below.
+To install the library using Eclipse, you will need to follow the instructions documented [below](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#eclipse-install-targets).
 
 The library components that are built for the Magic Lantern SDK (OpenGL Target Platform) include 
 
@@ -311,7 +311,7 @@ Import the above Eclipse project by selecting **"File->Import..."**. This will b
 
 In the Eclipse *ProjectExplorer*, right-click on the **mle-core-dpp** project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
 
-To install the library using Eclipse, you will need to follow the instructions documented below.
+To install the library using Eclipse, you will need to follow the instructions documented [below](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#eclipse-install-targets).
 
 The library components that are built for the Magic Lantern Studio include 
 
