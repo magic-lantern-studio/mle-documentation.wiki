@@ -416,7 +416,7 @@ where MLE_ROOT is currently _/opt/MagicLantern_.
 Use the following instructions to build the mastering libraries and tools in batch mode (without Eclipse):
 
 1. cd $MLE_HOME/build/linux
-2. make master_install
+2. make -f Makefile.cmake master_install
 
 See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
 
@@ -426,30 +426,30 @@ See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documen
 
 These instructions build the Magic Lantern SDK Runtime Engine libraries for the Inventor and OpenGL platforms using the Eclipse IDE. 
 
-  * Eclipse Makefile: _"$MLE_HOME/Core/mlert/linux/rehearsal/.project"_
-  * Eclipse Makefile: _"$MLE_HOME/Core/mlert/linux/runtime/.project"_
-  * Eclipse Makefile: _"$MLE_HOME/Core/mlert/linux/inventor/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Core/mlert/linux/.project"_
  
 Import the above Eclipse projects by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libmlert* projects.
 
-Build for the Inventor targets. The Rehearsal Player is an Inventor target utilizing the Coin3D implementation for Inventor. In the Eclipse *ProjectExplorer*, right-click on the **libmlert-rehearsal** project and select **"Build Project"** from the pop-up menu.
+In the Eclipse *ProjectExplorer*, right-click on the **mle-core-mlert** project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
 
-To install the library, right-click on the **libmlert-rehearsal** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
-
-Build for the OpenGL target. In the Eclipse *ProjectExplorer*, right-click on the **libmlert-runtime** project and select **"Build Project"** from the pop-up menu.
-
-To install the library, right-click on the **libmlert-runtime** project and select **"Make Targets->Build..."** from the pop-up menu. This will bring up a dialog panel showing the possible Make Targets for this project. Select **"install"** from *Target* list and then complete the action by selecting the **"Build"** button.
+To install the library using Eclipse, you will need to follow the instructions documented [below](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#eclipse-install-targets).
 
 The library components that are built for the Magic Lantern Studio include 
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**libmlert.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern SDK (Debug) 
-_**libmlert.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern SDK (Debug)
-_**libmlert.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern SDK (Debug) 
-_**libmlert.so**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern SDK (Debug)
-_**libmlert.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern SDK (Debug) 
-_**libmlert.so**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern SDK (Debug)
+_**libmlert.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern SDK (Release) 
+_**libmlert.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern SDK (Release)
+_**libmlert.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern SDK (Release) 
+_**libmlert.so**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern SDK (Release)
+_**libmlert.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern SDK (Release) 
+_**libmlert.so**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern SDK (Release)
+_**libmlertd.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern SDK (Debug) 
+_**libmlertd.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern SDK (Debug)
+_**libmlertd.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern SDK (Debug) 
+_**libmlertd.so**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern SDK (Debug)
+_**libmlertd.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern SDK (Debug) 
+_**libmlertd.so**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern SDK (Debug)
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
 
@@ -458,7 +458,7 @@ where MLE_ROOT is currently _/opt/MagicLantern_.
 Use the following instructions to build the runtime engine libraries in batch mode (without Eclipse):
 
 1. cd $MLE_HOME/build/linux
-2. make libmlert_install
+2. make -f Makefile.cmake libmlert_install
 
 See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
 
