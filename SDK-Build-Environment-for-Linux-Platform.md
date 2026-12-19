@@ -494,26 +494,57 @@ See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documen
 
 These instructions build the Magic Lantern MediaRefs for the Inventor platform. There are three targets for the Inventor components:
 
-  * Eclipse Makefile: _"$MLE_HOME/Parts/mediaref/inventor/build/linux/ivmref-rehearsal/.project"_
-  * Eclipse Makefile: _"$MLE_HOME/Parts/mediaref/inventor/build/linux/ivmref-inventor/.project"_
-  * Eclipse Makefile: _"$MLE_HOME/Parts/mediaref/inventor/build/linux/ivmref-runtime/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Parts/mediaref/inventor/build/linux/.project"_
 
-#### **Build the ivmref-rehearsal Project**
+#### **Build the Mediarefs Project**
 
-Import the above Eclipse _ivmref-rehearsal_ project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
+Import the above Eclipse _mediaref_ project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
 
-In the Eclipse *ProjectExplorer*, right-click on the **ivmref-rehearsal** project and select **"Build Project"** from the pop-up menu.
+In the Eclipse *ProjectExplorer*, right-click on the **mle-parts Mediarefs** project and select **"Build Project"** from the pop-up menu.
   
 The library components that are built include 
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**Mle3dModelMediaref.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | 3D Model MediaRef for Inventor target (Debug) 
-_**Mle3dModelMediaref.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | 3D Model MediaRef for Inventor target (Debug) 
-_**Mle3dTextureMapMediaref.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | 3D Texture Map MediaRef for Inventor target (Debug) 
-_**Mle3dTextureMapMediaref.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | 3D Texture Map MediaRef for Inventor target (Debug) 
-_**Mle3dColorMapMediaref.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | 3D Color Map MediaRef for Inventor target (Debug) 
-_**Mle3dColorMapMediaref.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | 3D Color Map MediaRef for Inventor target (Debug) 
+ | _"$MLE_ROOT/lib/rehearsal"_ | Rehearsal Media References |
+_**Mle3dModelMediaref.a**_ | _"$MLE_ROOT/lib/rehearsal"_ | 3D Model MediaRef for Rehearsal target (Release) 
+_**Mle3dModelMediaref.so**_ | _"$MLE_ROOT/lib/rehearsal"_ | 3D Model MediaRef for Rehearsal target (Release) 
+_**Mle3dTextureMapMediaref.a**_ | _"$MLE_ROOT/lib/rehearsal"_ | 3D Texture Map MediaRef for Rehearsal target (Release) 
+_**Mle3dTextureMapMediaref.so**_ | _"$MLE_ROOT/lib/rehearsal"_ | 3D Texture Map MediaRef for Rehearsal target (Release) 
+_**Mle3dColorMapMediaref.a**_ | _"$MLE_ROOT/lib/rehearsal"_ | 3D Color Map MediaRef for Rehearsal target (Release) 
+_**Mle3dColorMapMediaref.so**_ | _"$MLE_ROOT/lib/rehearsal"_ | 3D Color Map MediaRef for Rehearsal target (Release) 
+_**Mle3dModelMediarefd.a**_ | _"$MLE_ROOT/lib/rehearsal"_ | 3D Model MediaRef for Rehearsal target (Debug) 
+_**Mle3dModelMediarefd.so**_ | _"$MLE_ROOT/lib/rehearsal"_ | 3D Model MediaRef for Rehearsal target (Debug) 
+_**Mle3dTextureMapMediarefd.a**_ | _"$MLE_ROOT/lib/rehearsal"_ | 3D Texture Map MediaRef for Rehearsal target (Debug) 
+_**Mle3dTextureMapMediarefd.so**_ | _"$MLE_ROOT/lib/rehearsal"_ | 3D Texture Map MediaRef for Rehearsal target (Debug) 
+_**Mle3dColorMapMediarefd.a**_ | _"$MLE_ROOT/lib/rehearsal"_ | 3D Color Map MediaRef for Rehearsal target (Debug) 
+_**Mle3dColorMapMediarefd.so**_ | _"$MLE_ROOT/lib/rehearsal"_ | 3D Color Map MediaRef for Rehearsal target (Debug) 
+ | _"$MLE_ROOT/lib/inventor"_ | Inventor Media References |
+_**Mle3dModelMediaref.a**_ | _"$MLE_ROOT/lib/inventor"_ | 3D Model MediaRef for Inventor target (Release) 
+_**Mle3dModelMediaref.so**_ | _"$MLE_ROOT/lib/inventor"_ | 3D Model MediaRef for Inventor target (Release) 
+_**Mle3dTextureMapMediaref.a**_ | _"$MLE_ROOT/lib/inventor"_ | 3D Texture Map MediaRef for Inventor target (Release) 
+_**Mle3dTextureMapMediaref.so**_ | _"$MLE_ROOT/lib/inventor"_ | 3D Texture Map MediaRef for Inventor target (Release) 
+_**Mle3dColorMapMediaref.a**_ | _"$MLE_ROOT/lib/inventor"_ | 3D Color Map MediaRef for Inventor target (Release) 
+_**Mle3dColorMapMediaref.so**_ | _"$MLE_ROOT/lib/inventor"_ | 3D Color Map MediaRef for Inventor target (Release) 
+_**Mle3dModelMediarefd.a**_ | _"$MLE_ROOT/lib/inventor"_ | 3D Model MediaRef for Inventor target (Debug) 
+_**Mle3dModelMediarefd.so**_ | _"$MLE_ROOT/lib/inventor"_ | 3D Model MediaRef for Inventor target (Debug) 
+_**Mle3dTextureMapMediarefd.a**_ | _"$MLE_ROOT/lib/inventor"_ | 3D Texture Map MediaRef for Inventor target (Debug) 
+_**Mle3dTextureMapMediarefd.so**_ | _"$MLE_ROOT/lib/inventor"_ | 3D Texture Map MediaRef for Inventor target (Debug) 
+_**Mle3dColorMapMediarefd.a**_ | _"$MLE_ROOT/lib/inventor"_ | 3D Color Map MediaRef for Inventor target (Debug) 
+_**Mle3dColorMapMediarefd.so**_ | _"$MLE_ROOT/lib/inventor"_ | 3D Color Map MediaRef for Inventor target (Debug) 
+ | _"$MLE_ROOT/lib/runtime"_ | Runtime Media References |
+_**Mle3dModelMediaref.a**_ | _"$MLE_ROOT/lib/runtime"_ | 3D Model MediaRef for Runtime target (Release) 
+_**Mle3dModelMediaref.so**_ | _"$MLE_ROOT/lib/runtime"_ | 3D Model MediaRef for Runtime target (Release) 
+_**Mle3dTextureMapMediaref.a**_ | _"$MLE_ROOT/lib/runtime"_ | 3D Texture Map MediaRef for Runtime target (Release) 
+_**Mle3dTextureMapMediaref.so**_ | _"$MLE_ROOT/lib/runtime"_ | 3D Texture Map MediaRef for Runtime target (Release) 
+_**Mle3dColorMapMediaref.a**_ | _"$MLE_ROOT/lib/runtime"_ | 3D Color Map MediaRef for Runtime target (Release) 
+_**Mle3dColorMapMediaref.so**_ | _"$MLE_ROOT/lib/runtime"_ | 3D Color Map MediaRef for Runtime target (Release) 
+_**Mle3dModelMediarefd.a**_ | _"$MLE_ROOT/lib/runtime"_ | 3D Model MediaRef for Runtime target (Debug) 
+_**Mle3dModelMediarefd.so**_ | _"$MLE_ROOT/lib/runtime"_ | 3D Model MediaRef for Runtime target (Debug) 
+_**Mle3dTextureMapMediarefd.a**_ | _"$MLE_ROOT/lib/runtime"_ | 3D Texture Map MediaRef for Runtime target (Debug) 
+_**Mle3dTextureMapMediarefd.so**_ | _"$MLE_ROOT/lib/runtime"_ | 3D Texture Map MediaRef for Runtime target (Debug) 
+_**Mle3dColorMapMediarefd.a**_ | _"$MLE_ROOT/lib/runtime"_ | 3D Color Map MediaRef for Runtime target (Debug) 
+_**Mle3dColorMapMediarefd.so**_ | _"$MLE_ROOT/lib/runtime"_ | 3D Color Map MediaRef for Runtime target (Debug) 
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
 
