@@ -476,8 +476,8 @@ Import the above Eclipse _props_ project by selecting **"File->Import..."**. Thi
 
 In the Eclipse *ProjectExplorer*, right-click on the **mle-parts Props** project and select **"Build Project"** from the pop-up menu.
 
-This distributes the props header files to _"$MLE_ROOT/include/mle"_ and the props workprint files to _"$MLE_ROOT/include/workprints"_.
-There are no props related libraries.
+This distributes the Props header files to _"$MLE_ROOT/include/mle"_ and the props workprint files to _"$MLE_ROOT/include/workprints"_.
+There are no Props related libraries.
 
 #### Batch Build Instructions for _properties_
 
@@ -500,13 +500,15 @@ These instructions build the Magic Lantern MediaRefs for the Inventor platform. 
 
 Import the above Eclipse _mediaref_ project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
 
-In the Eclipse *ProjectExplorer*, right-click on the **mle-parts Mediarefs** project and select **"Build Project"** from the pop-up menu.
+In the Eclipse *ProjectExplorer*, right-click on the **mle-parts Mediarefs** project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
+
+To install the library using Eclipse, you will need to follow the instructions documented [below](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#eclipse-install-targets).
   
 The library components that are built include 
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
- | _"$MLE_ROOT/lib/rehearsal"_ | Rehearsal Media References |
+| | _"$MLE_ROOT/lib/rehearsal"_ | Rehearsal Media References |
 _**Mle3dModelMediaref.a**_ | _"$MLE_ROOT/lib/rehearsal"_ | 3D Model MediaRef for Rehearsal target (Release) 
 _**Mle3dModelMediaref.so**_ | _"$MLE_ROOT/lib/rehearsal"_ | 3D Model MediaRef for Rehearsal target (Release) 
 _**Mle3dTextureMapMediaref.a**_ | _"$MLE_ROOT/lib/rehearsal"_ | 3D Texture Map MediaRef for Rehearsal target (Release) 
@@ -519,7 +521,7 @@ _**Mle3dTextureMapMediarefd.a**_ | _"$MLE_ROOT/lib/rehearsal"_ | 3D Texture Map 
 _**Mle3dTextureMapMediarefd.so**_ | _"$MLE_ROOT/lib/rehearsal"_ | 3D Texture Map MediaRef for Rehearsal target (Debug) 
 _**Mle3dColorMapMediarefd.a**_ | _"$MLE_ROOT/lib/rehearsal"_ | 3D Color Map MediaRef for Rehearsal target (Debug) 
 _**Mle3dColorMapMediarefd.so**_ | _"$MLE_ROOT/lib/rehearsal"_ | 3D Color Map MediaRef for Rehearsal target (Debug) 
- | _"$MLE_ROOT/lib/inventor"_ | Inventor Media References |
+| | _"$MLE_ROOT/lib/inventor"_ | Inventor Media References |
 _**Mle3dModelMediaref.a**_ | _"$MLE_ROOT/lib/inventor"_ | 3D Model MediaRef for Inventor target (Release) 
 _**Mle3dModelMediaref.so**_ | _"$MLE_ROOT/lib/inventor"_ | 3D Model MediaRef for Inventor target (Release) 
 _**Mle3dTextureMapMediaref.a**_ | _"$MLE_ROOT/lib/inventor"_ | 3D Texture Map MediaRef for Inventor target (Release) 
@@ -532,7 +534,7 @@ _**Mle3dTextureMapMediarefd.a**_ | _"$MLE_ROOT/lib/inventor"_ | 3D Texture Map M
 _**Mle3dTextureMapMediarefd.so**_ | _"$MLE_ROOT/lib/inventor"_ | 3D Texture Map MediaRef for Inventor target (Debug) 
 _**Mle3dColorMapMediarefd.a**_ | _"$MLE_ROOT/lib/inventor"_ | 3D Color Map MediaRef for Inventor target (Debug) 
 _**Mle3dColorMapMediarefd.so**_ | _"$MLE_ROOT/lib/inventor"_ | 3D Color Map MediaRef for Inventor target (Debug) 
- | _"$MLE_ROOT/lib/runtime"_ | Runtime Media References |
+| | _"$MLE_ROOT/lib/runtime"_ | Runtime Media References |
 _**Mle3dModelMediaref.a**_ | _"$MLE_ROOT/lib/runtime"_ | 3D Model MediaRef for Runtime target (Release) 
 _**Mle3dModelMediaref.so**_ | _"$MLE_ROOT/lib/runtime"_ | 3D Model MediaRef for Runtime target (Release) 
 _**Mle3dTextureMapMediaref.a**_ | _"$MLE_ROOT/lib/runtime"_ | 3D Texture Map MediaRef for Runtime target (Release) 
@@ -548,50 +550,12 @@ _**Mle3dColorMapMediarefd.so**_ | _"$MLE_ROOT/lib/runtime"_ | 3D Color Map Media
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
 
-#### **Build the ivmref-inventor Project**
-
-Import the above Eclipse _ivmref-inventor_ project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
-
-In the Eclipse *ProjectExplorer*, right-click on the **ivmref-inventor** project and select **"Build Project"** from the pop-up menu.
-  
-The library components that are built include 
-
-Library | Directory Location | Component 
-------- | ------------------ | ---------
-_**Mle3dModelMediaref.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | 3D Model MediaRef for Inventor target (Debug) 
-_**Mle3dModelMediaref.so**_ | _"$MLE_ROOT/lib/mle/inventor"_ | 3D Model MediaRef for Inventor target (Debug) 
-_**Mle3dTextureMapMediaref.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | 3D Texture Map MediaRef for Inventor target (Debug) 
-_**Mle3dTextureMapMediaref.so**_ | _"$MLE_ROOT/lib/mle/inventor"_ | 3D Texture Map MediaRef for Inventor target (Debug) 
-_**Mle3dColorMapMediaref.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | 3D Color Map MediaRef for Inventor target (Debug) 
-_**Mle3dColorMapMediaref.so**_ | _"$MLE_ROOT/lib/mle/inventor"_ | 3D Color Map MediaRef for Inventor target (Debug) 
-
-where MLE_ROOT is currently _/opt/MagicLantern_.
-
-#### **Build the ivmref-runtime Project**
-
-Import the above Eclipse _ivmref-runtime_ project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
-
-In the Eclipse *ProjectExplorer*, right-click on the **ivmref-runtime** project and select **"Build Project"** from the pop-up menu.
-  
-The library components that are built include 
-
-Library | Directory Location | Component 
-------- | ------------------ | ---------
-_**Mle3dModelMediaref.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | 3D Model MediaRef for Inventor target (Debug) 
-_**Mle3dModelMediaref.so**_ | _"$MLE_ROOT/lib/mle/runtime"_ | 3D Model MediaRef for Inventor target (Debug) 
-_**Mle3dTextureMapMediaref.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | 3D Texture Map MediaRef for Inventor target (Debug) 
-_**Mle3dTextureMapMediaref.so**_ | _"$MLE_ROOT/lib/mle/runtime"_ | 3D Texture Map MediaRef for Inventor target (Debug) 
-_**Mle3dColorMapMediaref.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | 3D Color Map MediaRef for Inventor target (Debug) 
-_**Mle3dColorMapMediaref.so**_ | _"$MLE_ROOT/lib/mle/runtime"_ | 3D Color Map MediaRef for Inventor target (Debug) 
-
-where MLE_ROOT is currently _/opt/MagicLantern_.
-
 #### Batch Build Instructions for _mediarefs_
 
 Use the following instructions to build the mediarefs libraries in batch mode (without Eclipse):
 
 1. cd $MLE_HOME/build/linux
-2. make mediarefs_install
+2. make -f Makefile.cmake mediarefs_install
 
 See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
 
