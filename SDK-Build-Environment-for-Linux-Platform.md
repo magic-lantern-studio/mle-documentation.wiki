@@ -439,20 +439,20 @@ The library components that are built for the Magic Lantern Studio include
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
 | | _"$MLE_ROOT/lib/rehearsal"_ | Rehearsal Runtime Engine |
-_**libmlert.a**_ | _"$MLE_ROOT/lib/rehearsal"_ | Magic Lantern SDK (Release) 
-_**libmlert.so**_ | _"$MLE_ROOT/lib/rehearsal"_ | Magic Lantern SDK (Release)
-_**libmlertd.a**_ | _"$MLE_ROOT/lib/rehearsal"_ | Magic Lantern SDK (Debug) 
-_**libmlertd.so**_ | _"$MLE_ROOT/lib/rehearsal"_ | Magic Lantern SDK (Debug)
+_**libmlert.a**_ | _"$MLE_ROOT/lib/rehearsal"_ | Magic Lantern SDK Runtime Engine (Release) 
+_**libmlert.so**_ | _"$MLE_ROOT/lib/rehearsal"_ | Magic Lantern SDK Runtime Engine (Release)
+_**libmlertd.a**_ | _"$MLE_ROOT/lib/rehearsal"_ | Magic Lantern SDK Runtime Engine (Debug) 
+_**libmlertd.so**_ | _"$MLE_ROOT/lib/rehearsal"_ | Magic Lantern SDK Runtime Engine (Debug)
 | | _"$MLE_ROOT/lib/rehearsal"_ | Inventor Runtime Engine |
-_**libmlert.a**_ | _"$MLE_ROOT/lib/inventor"_ | Magic Lantern SDK (Release) 
-_**libmlert.so**_ | _"$MLE_ROOT/lib/inventor"_ | Magic Lantern SDK (Release)
-_**libmlertd.a**_ | _"$MLE_ROOT/lib/inventor"_ | Magic Lantern SDK (Debug) 
-_**libmlertd.so**_ | _"$MLE_ROOT/lib/inventor"_ | Magic Lantern SDK (Debug)
+_**libmlert.a**_ | _"$MLE_ROOT/lib/inventor"_ | Magic Lantern SDK Runtime Engine (Release) 
+_**libmlert.so**_ | _"$MLE_ROOT/lib/inventor"_ | Magic Lantern SDK Runtime Engine (Release)
+_**libmlertd.a**_ | _"$MLE_ROOT/lib/inventor"_ | Magic Lantern SDK Runtime Engine (Debug) 
+_**libmlertd.so**_ | _"$MLE_ROOT/lib/inventor"_ | Magic Lantern SDK Runtime Engine (Debug)
 | | _"$MLE_ROOT/lib/rehearsal"_ | Mastered Runtime Engine |
-_**libmlert.a**_ | _"$MLE_ROOT/lib/runtime"_ | Magic Lantern SDK (Release) 
-_**libmlert.so**_ | _"$MLE_ROOT/lib/runtime"_ | Magic Lantern SDK (Release)
-_**libmlertd.a**_ | _"$MLE_ROOT/lib/runtime"_ | Magic Lantern SDK (Debug) 
-_**libmlertd.so**_ | _"$MLE_ROOT/lib/runtime"_ | Magic Lantern SDK (Debug)
+_**libmlert.a**_ | _"$MLE_ROOT/lib/runtime"_ | Magic Lantern SDK Runtime Engine (Release) 
+_**libmlert.so**_ | _"$MLE_ROOT/lib/runtime"_ | Magic Lantern SDK Runtime Engine (Release)
+_**libmlertd.a**_ | _"$MLE_ROOT/lib/runtime"_ | Magic Lantern SDK Runtime Engine (Debug) 
+_**libmlertd.so**_ | _"$MLE_ROOT/lib/runtime"_ | Magic Lantern SDK Runtime Engine (Debug)
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
 
@@ -701,17 +701,17 @@ The library components that are built include
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
 | | _"$MLE_ROOT/lib/mle/rehearsal"_ | Rehearsal Stage |
-_**MleIvtage.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Stage for Rehearsal target (Release) 
+_**MleIvStage.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Stage for Rehearsal target (Release) 
 _**MleIvStage.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Stage for Rehearsal target (Release)
 _**MleIvtaged.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Stage for Rehearsal target (Debug)
 _**MleIvStaged.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Stage for Rehearsal target (Debug)
 | | _"$MLE_ROOT/lib/mle/inventor"_ | Inventor Stage |
-_**MleIvtage.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Stage for Inventor target (Release) 
+_**MleIvStage.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Stage for Inventor target (Release) 
 _**MleIvStage.so**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Stage for Inventor target (Release)
 _**MleIvtaged.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Stage for Inventor target (Debug)
 _**MleIvStaged.so**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Stage for Inventor target (Debug)
 | | _"$MLE_ROOT/lib/mle/runtime"_ | Runtime Stage |
-_**MleIvtage.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Stage for Runtime target (Release) 
+_**MleIvStage.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Stage for Runtime target (Release) 
 _**MleIvStage.so**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Stage for Runtime target (Release)
 _**MleIvtaged.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Stage for Runtime target (Debug)
 _**MleIvStaged.so**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Stage for Runtime target (Debug)
@@ -729,7 +729,7 @@ See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documen
 
 * * *
 
-### **Build the Magic Lantern SDK Actors**
+### **Build the Magic Lantern Actors**
 
 These instructions build the Magic Lantern Actors for the Inventor platform. There are three targets for the Actors components built from a single Eclipse project:
 
