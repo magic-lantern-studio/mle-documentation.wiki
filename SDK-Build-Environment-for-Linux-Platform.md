@@ -466,7 +466,7 @@ See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documen
 
 ### **Build the Magic Lantern SDK Properties Distribution**
 
-These instructions discuss how to build the Properties and Digital Workprints for Magic Lantern SDK. The Eclipse project is
+These instructions discuss how to build the Properties and Digital Workprints for the Magic Lantern SDK. The Eclipse project is
 
   * Eclipse Makefile: _"$MLE_HOME/Parts/props/linux/.project"_
 
@@ -492,7 +492,7 @@ See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documen
 
 ### **Build the Magic Lantern SDK MediaRefs**
 
-These instructions build the Magic Lantern MediaRefs for the Inventor platform. There are three targets for the Inventor components:
+These instructions build the Magic Lantern MediaRefs for the Inventor platform. There are three targets for the MediaRefs components using a single Eclipse project:
 
   * Eclipse Makefile: _"$MLE_HOME/Parts/mediaref/inventor/build/linux/.project"_
 
@@ -563,7 +563,7 @@ See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documen
 
 ### **Build the Magic Lantern SDK Roles**
 
-These instructions build the Magic Lantern Roles for the Inventor platform. There are three targets for the Inventor components:
+These instructions build the Magic Lantern Roles for the Inventor platform. There are three targets for the Roles components built using a single Eclipse project:
 
   * Eclipse Makefile: _"$MLE_HOME/Parts/roles/inventor/build/linux/.project"_
 
@@ -622,7 +622,7 @@ See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documen
 
 ### **Build the Magic Lantern SDK Sets**
 
-These instructions build the Magic Lantern Sets for the Inventor platform. There are three targets for the Inventor target:
+These instructions build the Magic Lantern Sets for the Inventor platform. There are three targets for the Sets components built using a single Eclipse project:
 
   * Eclipse Makefile: _"$MLE_HOME/Parts/sets/inventor/build/.project"_
 
@@ -643,16 +643,28 @@ _**Mle2dSet.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set fo
 _**Mle2dSet.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Rehearsal target (Release)
 _**Mle2dSetd.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Rehearsal target (Debug) 
 _**Mle2dSetd.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Rehearsal target (Debug)
+_**Mle3dSet.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Rehearsal target (Release) 
+_**Mle3dSet.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Rehearsal target (Release)
+_**Mle3dSetd.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Rehearsal target (Debug) 
+_**Mle3dSetd.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Rehearsal target (Debug)
 | | _"$MLE_ROOT/lib/mle/inventor"_ | Inventor Sets |
-_**Mle2dSet.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Inventor target (Release) 
-_**Mle2dSet.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Inventor target (Release)
-_**Mle2dSetd.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Inventor target (Debug) 
-_**Mle2dSetd.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Inventor target (Debug)
+_**Mle2dSet.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern Studio Set for Inventor target (Release) 
+_**Mle2dSet.so**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern Studio Set for Inventor target (Release)
+_**Mle2dSetd.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern Studio Set for Inventor target (Debug) 
+_**Mle2dSetd.so**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern Studio Set for Inventor target (Debug)
+_**Mle3dSet.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern Studio Set for Inventor target (Release) 
+_**Mle3dSet.so**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern Studio Set for Inventor target (Release)
+_**Mle3dSetd.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern Studio Set for Inventor target (Debug) 
+_**Mle3dSetd.so**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern Studio Set for Inventor target (Debug)
 | | _"$MLE_ROOT/lib/mle/runtime"_ | Runtime Sets |
-_**Mle2dSet.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Runtime target (Release) 
-_**Mle2dSet.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Runtime target (Release)
-_**Mle2dSetd.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Runtime target (Debug) 
-_**Mle2dSetd.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Runtime target (Debug)
+_**Mle2dSet.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern Studio Set for Runtime target (Release) 
+_**Mle2dSet.so**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern Studio Set for Runtime target (Release)
+_**Mle2dSetd.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern Studio Set for Runtime target (Debug) 
+_**Mle2dSetd.so**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern Studio Set for Runtime target (Debug)
+_**Mle3dSet.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern Studio Set for Runtime target (Release) 
+_**Mle3dSet.so**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern Studio Set for Runtime target (Release)
+_**Mle3dSetd.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern Studio Set for Runtime target (Debug) 
+_**Mle3dSetd.so**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern Studio Set for Runtime target (Debug)
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
 
