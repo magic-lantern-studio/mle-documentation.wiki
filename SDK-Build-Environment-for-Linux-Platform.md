@@ -438,18 +438,21 @@ The library components that are built for the Magic Lantern Studio include
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**libmlert.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern SDK (Release) 
-_**libmlert.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern SDK (Release)
-_**libmlert.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern SDK (Release) 
-_**libmlert.so**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern SDK (Release)
-_**libmlert.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern SDK (Release) 
-_**libmlert.so**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern SDK (Release)
-_**libmlertd.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern SDK (Debug) 
-_**libmlertd.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern SDK (Debug)
-_**libmlertd.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern SDK (Debug) 
-_**libmlertd.so**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern SDK (Debug)
-_**libmlertd.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern SDK (Debug) 
-_**libmlertd.so**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern SDK (Debug)
+| | _"$MLE_ROOT/lib/rehearsal"_ | Rehearsal Runtime Engine |
+_**libmlert.a**_ | _"$MLE_ROOT/lib/rehearsal"_ | Magic Lantern SDK (Release) 
+_**libmlert.so**_ | _"$MLE_ROOT/lib/rehearsal"_ | Magic Lantern SDK (Release)
+_**libmlertd.a**_ | _"$MLE_ROOT/lib/rehearsal"_ | Magic Lantern SDK (Debug) 
+_**libmlertd.so**_ | _"$MLE_ROOT/lib/rehearsal"_ | Magic Lantern SDK (Debug)
+| | _"$MLE_ROOT/lib/rehearsal"_ | Inventor Runtime Engine |
+_**libmlert.a**_ | _"$MLE_ROOT/lib/inventor"_ | Magic Lantern SDK (Release) 
+_**libmlert.so**_ | _"$MLE_ROOT/lib/inventor"_ | Magic Lantern SDK (Release)
+_**libmlertd.a**_ | _"$MLE_ROOT/lib/inventor"_ | Magic Lantern SDK (Debug) 
+_**libmlertd.so**_ | _"$MLE_ROOT/lib/inventor"_ | Magic Lantern SDK (Debug)
+| | _"$MLE_ROOT/lib/rehearsal"_ | Mastered Runtime Engine |
+_**libmlert.a**_ | _"$MLE_ROOT/lib/runtime"_ | Magic Lantern SDK (Release) 
+_**libmlert.so**_ | _"$MLE_ROOT/lib/runtime"_ | Magic Lantern SDK (Release)
+_**libmlertd.a**_ | _"$MLE_ROOT/lib/runtime"_ | Magic Lantern SDK (Debug) 
+_**libmlertd.so**_ | _"$MLE_ROOT/lib/runtime"_ | Magic Lantern SDK (Debug)
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
 
