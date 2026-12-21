@@ -464,7 +464,7 @@ See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documen
 
 * * *
 
-### **Build the Magic Lantern SDK Properties Distribution**
+### **Build the Magic Lantern Properties Distribution**
 
 These instructions discuss how to build the Properties and Digital Workprints for the Magic Lantern SDK. The Eclipse project is
 
@@ -490,7 +490,7 @@ See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documen
 
 * * *
 
-### **Build the Magic Lantern SDK MediaRefs**
+### **Build the Magic Lantern MediaRefs**
 
 These instructions build the Magic Lantern MediaRefs for the Inventor platform. There are three targets for the MediaRefs components using a single Eclipse project:
 
@@ -561,7 +561,7 @@ See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documen
 
 * * *
 
-### **Build the Magic Lantern SDK Roles**
+### **Build the Magic Lantern Roles**
 
 These instructions build the Magic Lantern Roles for the Inventor platform. There are three targets for the Roles components built using a single Eclipse project:
 
@@ -620,7 +620,7 @@ See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documen
 
 * * *
 
-### **Build the Magic Lantern SDK Sets**
+### **Build the Magic Lantern Sets**
 
 These instructions build the Magic Lantern Sets for the Inventor platform. There are three targets for the Sets components built using a single Eclipse project:
 
@@ -679,56 +679,29 @@ See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documen
 
 * * *
 
-### **Build the Magic Lantern SDK Stages**
+### **Build the Magic Lantern Stages**
 
-These instructions build the Magic Lantern Stages for the Inventor platform. There are three targets for the Inventor components:
+These instructions build the Magic Lantern Stages for the Inventor platform. There is one target for the Stages components built with the following Eclipse project:
 
-  * Eclipse Makefile: _"$MLE_HOME/Parts/stages/inventor/build/linux/ivstage-rehearsal/.project"_
-  * Eclipse Makefile: _"$MLE_HOME/Parts/stages/inventor/build/linux/ivstage-inventor/.project"_
-  * Eclipse Makefile: _"$MLE_HOME/Parts/stages/inventor/build/linux/ivstage-runtime/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Parts/stages/inventor/build/linux/.project"_
 
-#### **Build the ivstage-rehearsal Project**
+#### **Build the Stages Project**
 
-Import the above Eclipse _ivstage-rehearsal_ project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
+Import the above Eclipse _mle-parts Stages_ project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
 
-In the Eclipse *ProjectExplorer*, right-click on the **ivstage-rehearsal** project and select **"Build Project"** from the pop-up menu.
+In the Eclipse *ProjectExplorer*, right-click on the **mle-parts Stages** project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
+
+To install the library using Eclipse, you will need to follow the instructions documented [below](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#eclipse-install-targets).
   
 The library components that are built include 
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**MleIvtage.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Stage for Inventor target (Debug) 
-_**MleIvStage.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Stage for Inventor target (Debug) 
+_**MleIvtage.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Stage for Inventor target (Release) 
+_**MleIvStage.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Stage for Inventor target (Release)
+_**MleIvtaged.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Stage for Inventor target (Debug)
+_**MleIvStaged.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Stage for Inventor target (Debug)
 
-where MLE_ROOT is currently _/opt/MagicLantern_.
-
-#### **Build the ivstage-inventor Project**
-
-Import the above Eclipse _ivstage-inventor_ project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
-
-In the Eclipse *ProjectExplorer*, right-click on the **ivstage-inventor** project and select **"Build Project"** from the pop-up menu.
-  
-The library components that are built include 
-
-Library | Directory Location | Component 
-------- | ------------------ | ---------
-_**MleIvtage.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Stage for Inventor target (Debug) 
-_**MleIvStage.so**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Stage for Inventor target (Debug) 
-
-where MLE_ROOT is currently _/opt/MagicLantern_.
-
-#### **Build the ivstage-runtime Project**
-
-Import the above Eclipse _ivstage-runtime_ project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
-
-In the Eclipse *ProjectExplorer*, right-click on the **ivstage-runtime** project and select **"Build Project"** from the pop-up menu.
-  
-The library components that are built include 
-
-Library | Directory Location | Component 
-------- | ------------------ | ---------
-_**MleIvtage.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Stage for Inventor target (Debug) 
-_**MleIvStage.so**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Stage for Inventor target (Debug) 
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
 
@@ -737,7 +710,7 @@ where MLE_ROOT is currently _/opt/MagicLantern_.
 Use the following instructions to build the stages libraries in batch mode (without Eclipse):
 
 1. cd $MLE_HOME/build/linux
-2. make stages_install
+2. make -f Makefile.cmake stages_install
 
 See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
 
@@ -745,7 +718,7 @@ See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documen
 
 ### **Build the Magic Lantern SDK Actors**
 
-These instructions build the Magic Lantern Actors for the Inventor platform. There are three targets for the Inventor components:
+These instructions build the Magic Lantern Actors for the Inventor platform. There are three targets for the Actors components:
 
   * Eclipse Makefile: _"$MLE_HOME/Parts/actors/inventor/build/linux/ivactor-rehearsal/.project"_
   * Eclipse Makefile: _"$MLE_HOME/Parts/actors/inventor/build/linux/ivactor-inventor/.project"_
