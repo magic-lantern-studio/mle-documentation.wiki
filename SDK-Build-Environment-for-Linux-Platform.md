@@ -571,18 +571,18 @@ These instructions build the Magic Lantern Roles for the Inventor platform. Ther
 
 Import the above Eclipse _mle-parts Roles_ project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
 
-In the Eclipse *ProjectExplorer*, right-click on the **mle-parts Roles** project and select **"Build Project"** from the pop-up menu.
+In the Eclipse *ProjectExplorer*, right-click on the **mle-parts Roles** project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
+
+To install the library using Eclipse, you will need to follow the instructions documented [below](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#eclipse-install-targets).
   
 The library components that are built include 
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**libivroles.so**_ |  _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio SDK (Release) 
 _**MleIv2dRole.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 2D Role for Inventor target (Release) 
 _**MleIv2dRole.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 2D Role for Inventor target (Release) 
 _**MleIv3dRole.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 3D Role for Inventor target (Release) 
 _**MleIv3dRole.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 3D Role for Inventor target (Release)
-_**libivroles.dso**_ |  _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio SDK (Debug) 
 _**MleIv2dRoled.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 2D Role for Inventor target (Debug) 
 _**MleIv2dRoled.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 2D Role for Inventor target (Debug) 
 _**MleIv3dRoled.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 3D Role for Inventor target (Debug) 
