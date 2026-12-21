@@ -622,54 +622,37 @@ See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documen
 
 ### **Build the Magic Lantern SDK Sets**
 
-These instructions build the Magic Lantern Sets for the Inventor platform. There are three targets for the Inventor targer:
+These instructions build the Magic Lantern Sets for the Inventor platform. There are three targets for the Inventor target:
 
-  * Eclipse Makefile: _"$MLE_HOME/Parts/sets/inventor/build/ivset-rehearsal/.project"_
-  * Eclipse Makefile: _"$MLE_HOME/Parts/sets/inventor/build/ivset-inventor/.project"_
-  * Eclipse Makefile: _"$MLE_HOME/Parts/sets/inventor/build/ivset-runtime/.project"_
+  * Eclipse Makefile: _"$MLE_HOME/Parts/sets/inventor/build/.project"_
 
-#### **Build the ivset-rehearsal Project**
+#### **Build the Sets Project**
 
-Import the above Eclipse _ivset-rehearsal_ project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
+Import the above Eclipse _mle-parts Sets_ project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
 
-In the Eclipse *ProjectExplorer*, right-click on the **ivset-rehearsal** project and select **"Build Project"** from the pop-up menu.
+In the Eclipse *ProjectExplorer*, right-click on the **mle-parts Sets** project and select **"Build Project"** from the pop-up menu. This will use the CMake build environment in the project to create the library.
+
+To install the library using Eclipse, you will need to follow the instructions documented [below](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform#eclipse-install-targets).
   
 The library components that are built include 
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**MleIvSet.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Inventor target (Debug) 
-_**MleIvSet.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Inventor target (Debug) 
-
-where MLE_ROOT is currently _/opt/MagicLantern_.
-
-#### **Build the ivset-inventor Project**
-
-Import the above Eclipse _ivset-inventor_ project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
-
-In the Eclipse *ProjectExplorer*, right-click on the **ivset-inventor** project and select **"Build Project"** from the pop-up menu.
-  
-The library components that are built include 
-
-Library | Directory Location | Component 
-------- | ------------------ | ---------
-_**MleIvSet.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern Studio Set for Inventor target (Debug) 
-_**MleIvSet.so**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern Studio Set for Inventor target (Debug) 
-
-where MLE_ROOT is currently _/opt/MagicLantern_.
-
-#### **Build the ivset-runtime Project**
-
-Import the above Eclipse _ivset-runtime_ project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
-
-In the Eclipse *ProjectExplorer*, right-click on the **ivset-runtime** project and select **"Build Project"** from the pop-up menu.
-  
-The library components that are built include 
-
-Library | Directory Location | Component 
-------- | ------------------ | ---------
-_**MleIvSet.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern Studio Set for Inventor target (Debug) 
-_**MleIvSet.so**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern Studio Set for Inventor target (Debug) 
+| | _"$MLE_ROOT/lib/mle/rehearsal"_ | Rehearsal Sets |
+_**Mle2dSet.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Rehearsal target (Release) 
+_**Mle2dSet.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Rehearsal target (Release)
+_**Mle2dSetd.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Rehearsal target (Debug) 
+_**Mle2dSetd.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Rehearsal target (Debug)
+| | _"$MLE_ROOT/lib/mle/inventor"_ | Inventor Sets |
+_**Mle2dSet.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Inventor target (Release) 
+_**Mle2dSet.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Inventor target (Release)
+_**Mle2dSetd.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Inventor target (Debug) 
+_**Mle2dSetd.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Inventor target (Debug)
+| | _"$MLE_ROOT/lib/mle/runtime"_ | Runtime Sets |
+_**Mle2dSet.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Runtime target (Release) 
+_**Mle2dSet.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Runtime target (Release)
+_**Mle2dSetd.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Runtime target (Debug) 
+_**Mle2dSetd.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio Set for Runtime target (Debug)
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
 
@@ -678,7 +661,7 @@ where MLE_ROOT is currently _/opt/MagicLantern_.
 Use the following instructions to build the sets libraries in batch mode (without Eclipse):
 
 1. cd $MLE_HOME/build/linux
-2. make sets_install
+2. make -f Makefile.cmake sets_install
 
 See [Linux Makefile Targets](https://github.com/magic-lantern-studio/mle-documentation/wiki/Linux-Makefile-Targets) for more information on available build targets.
 
