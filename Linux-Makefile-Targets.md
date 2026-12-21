@@ -3,7 +3,7 @@ This page describes the Makefile targets for building the Magic Lantern componen
 To use this Makefile, change your directory to _$MLE_HOME/build/linux_ and do
 
 `````
-make -f Makefile <target>
+make -f Makefile.cmake <target>
 `````
 
 where \<target\> is a build target listed below.
