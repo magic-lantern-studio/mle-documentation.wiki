@@ -567,7 +567,7 @@ These instructions build the Magic Lantern Roles for the Inventor platform. Ther
 
   * Eclipse Makefile: _"$MLE_HOME/Parts/roles/inventor/build/linux/.project"_
 
-#### **Build the mle-parts Roles Project**
+#### **Build the Roles Project**
 
 Import the above Eclipse _mle-parts Roles_ project by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *linux* project.
 
@@ -579,14 +579,33 @@ The library components that are built include
 
 Library | Directory Location | Component 
 ------- | ------------------ | ---------
-_**MleIv2dRole.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 2D Role for Inventor target (Release) 
-_**MleIv2dRole.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 2D Role for Inventor target (Release) 
-_**MleIv3dRole.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 3D Role for Inventor target (Release) 
-_**MleIv3dRole.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 3D Role for Inventor target (Release)
-_**MleIv2dRoled.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 2D Role for Inventor target (Debug) 
-_**MleIv2dRoled.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 2D Role for Inventor target (Debug) 
-_**MleIv3dRoled.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 3D Role for Inventor target (Debug) 
-_**MleIv3dRoled.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 3D Role for Inventor target (Debug) 
+| | _"$MLE_ROOT/lib/mle/rehearsal"_ | Rehearsal Roles |
+_**MleIv2dRole.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 2D Role for Rehearsal target (Release) 
+_**MleIv2dRole.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 2D Role for Rehearsal target (Release) 
+_**MleIv3dRole.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 3D Role for Rehearsal target (Release) 
+_**MleIv3dRole.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 3D Role for Rehearsal target (Release)
+_**MleIv2dRoled.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 2D Role for Rehearsal target (Debug) 
+_**MleIv2dRoled.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 2D Role for Rehearsal target (Debug) 
+_**MleIv3dRoled.a**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 3D Role for Rehearsal target (Debug) 
+_**MleIv3dRoled.so**_ | _"$MLE_ROOT/lib/mle/rehearsal"_ | Magic Lantern Studio 3D Role for Rehearsal target (Debug) 
+| | _"$MLE_ROOT/lib/mle/inventor"_ | Inventor Roles |
+_**MleIv2dRole.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern Studio 2D Role for Inventor target (Release) 
+_**MleIv2dRole.so**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern Studio 2D Role for Inventor target (Release) 
+_**MleIv3dRole.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern Studio 3D Role for Inventor target (Release) 
+_**MleIv3dRole.so**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern Studio 3D Role for Inventor target (Release)
+_**MleIv2dRoled.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern Studio 2D Role for Inventor target (Debug) 
+_**MleIv2dRoled.so**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern Studio 2D Role for Inventor target (Debug) 
+_**MleIv3dRoled.a**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern Studio 3D Role for Inventor target (Debug) 
+_**MleIv3dRoled.so**_ | _"$MLE_ROOT/lib/mle/inventor"_ | Magic Lantern Studio 3D Role for Inventor target (Debug)
+| | _"$MLE_ROOT/lib/mle/rehearsal"_ | Runtime Roles |
+_**MleIv2dRole.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern Studio 2D Role for Runtime target (Release) 
+_**MleIv2dRole.so**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern Studio 2D Role for Runtime target (Release) 
+_**MleIv3dRole.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern Studio 3D Role for Runtime target (Release) 
+_**MleIv3dRole.so**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern Studio 3D Role for Runtime target (Release)
+_**MleIv2dRoled.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern Studio 2D Role for Runtime target (Debug) 
+_**MleIv2dRoled.so**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern Studio 2D Role for Runtime target (Debug) 
+_**MleIv3dRoled.a**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern Studio 3D Role for Runtime target (Debug) 
+_**MleIv3dRoled.so**_ | _"$MLE_ROOT/lib/mle/runtime"_ | Magic Lantern Studio 3D Role for Runtime target (Debug)
 
 where MLE_ROOT is currently _/opt/MagicLantern_.
 
