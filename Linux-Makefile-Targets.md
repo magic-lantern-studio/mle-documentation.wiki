@@ -533,8 +533,6 @@ Target | Components | Location | Description
 **roles_rehearsal_clean** |   |   | Clean up all the Role component build artifacts for Rehearsal target
 **roles_rehearsal_clobber** |   |   | Clean up all the Role component build artifacts for Rehearsal target including the auto-generated Makefiles
 **roles_rehearsal_install** |   |  | Install the Role Rehearsal libraries for the 64-bit platform
-  | libivroles.so | "$MLE_ROOT/lib/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
-  | libivroles.a | "$MLE_ROOT/lib/rehearsal" | Magic Lantern 64-bit Studio static library (Debug)
   | MleIv2dRole.so | "$MLE_ROOT/lib/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
   | MleIv2dRole.a | "$MLE_ROOT/lib/rehearsal" | Magic Lantern 64-bit Studio static library (Debug)
   | MleIv3dRole.so | "$MLE_ROOT/lib/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
@@ -545,8 +543,6 @@ Target | Components | Location | Description
 **roles_runtime_clean** |   |   | Clean up all the Role component build artifacts for Runtime target
 **roles_runtime_clobber** |   |   | Clean up all the Role component build artifacts for Runtime target including the auto-generated Makefiles
 **roles_runtime_install** |   |  | Install the Role Runtime libraries for the 64-bit platform
-  | libivroles.so | "$MLE_ROOT/lib/runtime" | Magic Lantern 64-bit Studio DSO library (Debug)
-  | libivroles.a | "$MLE_ROOT/lib/runtime" | Magic Lantern 64-bit Studio static library (Debug)
   | MleIv2dRole.so | "$MLE_ROOT/lib/runtime" | Magic Lantern 64-bit Studio DSO library (Debug)
   | MleIv2dRole.a | "$MLE_ROOT/lib/runtime" | Magic Lantern 64-bit Studio static library (Debug)
   | MleIv3dRole.so | "$MLE_ROOT/lib/runtime" | Magic Lantern 64-bit Studio DSO library (Debug)
@@ -557,8 +553,6 @@ Target | Components | Location | Description
 **roles_inventor_clean** |   |   | Clean up all the Role component build artifacts for Inventor target
 **roles_inventor_clobber** |   |   | Clean up all the Role component build artifacts for Inventor target including the auto-generated Makefiles
 **roles_inventor_install** |   |  | Install the Role Inventor libraries for the 64-bit platform
-  | libivroles.so | "$MLE_ROOT/lib/inventor" | Magic Lantern 64-bit Studio DSO library (Debug)
-  | libivroles.a | "$MLE_ROOT/lib/inventor" | Magic Lantern 64-bit Studio static library (Debug)
   | MleIv2dRole.so | "$MLE_ROOT/lib/inventor" | Magic Lantern 64-bit Studio DSO library (Debug)
   | MleIv2dRole.a | "$MLE_ROOT/lib/inventor" | Magic Lantern 64-bit Studio static library (Debug)
   | MleIv3dRole.so | "$MLE_ROOT/lib/inventor" | Magic Lantern 64-bit Studio DSO library (Debug)
@@ -582,7 +576,7 @@ Target | Components | Location | Description
 **packages_clean** |   |   | Clean up the the package components build artifacts
 **packages_clobber** |   |   | Clean up the the package components build artifacts and remove auto-generated Makefiles
 **packages_install** |   |   | Install the package components
-  | libpkgsStatic.a | "$MLE_ROOT/lib/runtime" | Magic Lantern 64-bit Runtime static library (Debug)
+  | libpkgs.a | "$MLE_ROOT/lib/runtime" | Magic Lantern 64-bit Runtime static library (Release)
   | package headers | "$MLE_ROOT/include/mle" | Magic Lantern package header files
 **packages_uninstall** |   |   | Uninstall the package components
 
@@ -597,21 +591,21 @@ Target | Components | Location | Description
 **mediarefs_rehearsal_clean** |   |   | Clean up the MediaRef libraries build artifacts for Rehearsal target
 **mediarefs_rehearsal_clobber** |   |   | Clean up the MediaRef libraries build artifacts for Rehearsal target including the auto-generated Makefiles
 **mediarefs_rehearsal_install** |   |   | Install the MediaRef libraries for Rehearsal target
-  | *.so | "$MLE_ROOT/lib/rehearsal" | Magic Lantern MediaRef DSO modules (Debug and Release)
+|  | *.so | "$MLE_ROOT/lib/rehearsal" | Magic Lantern MediaRef DSO modules (Debug and Release)
 **mediarefs_rehearsal_uninstall** |   |   | Uninstall the MediaRef libraries for Rehearsal target
 **mediarefs_runtime_stage** |   |   | Generate Makefiles for MediaRef libraries used for Runtime target
 **mediarefs_runtime** |   |   | Build the MediaRef libraries for Runtime target
 **mediarefs_runtime_clean** |   |   | Clean up the MediaRef libraries build artifacts for Runtime target
 **mediarefs_runtime_clobber** |   |   | Clean up the MediaRef libraries build artifacts for Runtime target including the auto-generated Makefiles
 **mediarefs_runtime_install** |   |   | Install the MediaRef libraries for Runtime target
-  | *.so | "$MLE_ROOT/lib/runtime" | Magic Lantern MediaRef DSO modules (Debug and Release)
+|  | *.so | "$MLE_ROOT/lib/runtime" | Magic Lantern MediaRef DSO modules (Debug and Release)
 **mediarefs_runtime_uninstall** |   |   | Uninstall the MediaRef libraries for Runtime target
 **mediarefs_inventor_stage** |   |   | Generate Makefiles for MediaRef libraries used for Inventor target
 **mediarefs_inventor** |   |   | Build the MediaRef libraries for Inventor target
 **mediarefs_inventor_clean** |   |   | Clean up the MediaRef libraries build artifacts for Inventor target
 **mediarefs_inventor_clobber** |   |   | Clean up the MediaRef libraries build artifacts for Inventor target including the auto-generated Makefiles
 **mediarefs_inventor_install** |   |   | Install the MediaRef libraries for Inventor target
-  | *.so | "$MLE_ROOT/lib/inventor" | Magic Lantern MediaRef DSO modules (Debug and Release)
+|  | *.so | "$MLE_ROOT/lib/inventor" | Magic Lantern MediaRef DSO modules (Debug and Release)
 **mediarefs_inventor_uninstall** |   |   | Uninstall the MediaRef libraries for Inventor target
 **mediarefs_stage** |   |   | Generate Makefiles for all the MediaRef libraries targets
 **mediarefs** |   |   | Build all the MediaRef libraries targets
@@ -631,21 +625,21 @@ Target | Components | Location | Description
 **sets_rehearsal_clean** |   |   | Clean up the Set libraries build artifacts for Rehearsal target
 **sets_rehearsal_clobber** |   |   | Clean up the Set libraries build artifacts for Rehearsal target including the auto-generated Makefiles
 **sets_rehearsal_install** |   |   | Install the Set libraries for Rehearsal target
-  | *.so | "$MLE_ROOT/lib/rehearsal" | Magic Lantern Set DSO modules (Debug and Release)
+|  | *.so | "$MLE_ROOT/lib/rehearsal" | Magic Lantern Set DSO modules (Debug and Release)
 **sets_rehearsal_uninstall** |   |   | Uninstall the Set libraries for Rehearsal target
 **sets_runtime_stage** |   |   | Generate Makefiles for Set libraries used for Runtime target
 **sets_runtime** |   |   | Build the Set libraries for Runtime target
 **sets_runtime_clean** |   |   | Clean up the Set libraries build artifacts for Runtime target
 **sets_runtime_clobber** |   |   | Clean up the Set libraries build artifacts for Runtime target including the auto-generated Makefiles
 **sets_runtime_install** |   |   | Install the Set libraries for Runtime target
-  | *.so | "$MLE_ROOT/lib/runtime" | Magic Lantern Set DSO modules (Debug and Release)
+|  | *.so | "$MLE_ROOT/lib/runtime" | Magic Lantern Set DSO modules (Debug and Release)
 **sets_runtime_uninstall** |   |   | Uninstall the Set libraries for Runtime target
 **sets_inventor_stage** |   |   | Generate Makefiles for Set libraries used for Inventor target
 **sets_inventor** |   |   | Build the Set libraries for Inventor target
 **sets_inventor_clean** |   |   | Clean up the Set libraries build artifacts for Inventor target
 **sets_inventor_clobber** |   |   | Clean up the Set libraries build artifacts for Inventor target including the auto-generated Makefiles
 **sets_inventor_install** |   |   | Install the Set libraries for Inventor target
-  | *.so | "$MLE_ROOT/lib/inventor" | Magic Lantern Set DSO modules (Debug and Release)
+|  | *.so | "$MLE_ROOT/lib/inventor" | Magic Lantern Set DSO modules (Debug and Release)
 **sets_inventor_uninstall** |   |   | Uninstall the Set libraries for Inventor target
 **sets_stage** |   |   | Generate Makefiles for all the Set libraries targets
 **sets** |   |   | Build all the Set libraries targets
@@ -665,21 +659,21 @@ Target | Components | Location | Description
 **stages_rehearsal_clean** |   |   | Clean up the Stage libraries build artifacts for Rehearsal target
 **stages_rehearsal_clobber** |   |   | Clean up the Stage libraries build artifacts for Rehearsal target including the auto-generated Makefiles
 **stages_rehearsal_install** |   |   | Install the Stage libraries for Rehearsal target
-  | *.so | "$MLE_ROOT/lib/rehearsal" | Magic Lantern Stage DSO module (MleIvStage) (Debug and Release)
+|  | *.so | "$MLE_ROOT/lib/rehearsal" | Magic Lantern Stage DSO module (MleIvStage) (Debug and Release)
 **stages_rehearsal_uninstall** |   |   | Uninstall the Stage libraries for Rehearsal target
 **stages_runtime_stage** |   |   | Generate Makefiles for Stage libraries used for Runtime target
 **stages_runtime** |   |   | Build the Stage libraries for Runtime target
 **stages_runtime_clean** |   |   | Clean up the Stage libraries build artifacts for Runtime target
 **stages_runtime_clobber** |   |   | Clean up the Stage libraries build artifacts for Runtime target including the auto-generated Makefiles
 **stages_runtime_install** |   |   | Install the Stage libraries for Runtime target
-  | *.so | "$MLE_ROOT/lib/runtime" | Magic Lantern Stage DSO module (MleIvStage) (Debug and Release)
+|  | *.so | "$MLE_ROOT/lib/runtime" | Magic Lantern Stage DSO module (MleIvStage) (Debug and Release)
 **stages_runtime_uninstall** |   |   | Uninstall the Stage libraries for Runtime target
 **stages_inventor_stage** |   |   | Generate Makefiles for Stage libraries used for Inventor target
 **stages_inventor** |   |   | Build the Stage libraries for Inventor target
 **stages_inventor_clean** |   |   | Clean up the Stage libraries build artifacts for Inventor target
 **stages_inventor_clobber** |   |   | Clean up the Stage libraries build artifacts for Inventor target including the auto-generated Makefiles
 **stages_inventor_install** |   |   | Install the Stage libraries for Inventor target
-  | *.so | "$MLE_ROOT/lib/inventor" | Magic Lantern Stage DSO module (MleIvStage) (Debug and Release)
+|  | *.so | "$MLE_ROOT/lib/inventor" | Magic Lantern Stage DSO module (MleIvStage) (Debug and Release)
 **stages_inventor_uninstall** |   |   | Uninstall the Stage libraries for Inventor target
 **stages_stage** |   |   | Generate Makefiles for all the Stage libraries targets
 **stages** |   |   | Build all the Stage libraries targets
@@ -699,21 +693,21 @@ Target | Components | Location | Description
 **actors_rehearsal_clean** |   |   | Clean up the Actor libraries build artifacts for Rehearsal target
 **actors_rehearsal_clobber** |   |   | Clean up the Actor libraries build artifacts for Rehearsal target including the auto-generated Makefiles
 **actors_rehearsal_install** |   |   | Install the Actor libraries for Rehearsal target
-  | *.so | "$MLE_ROOT/lib/rehearsal" | Magic Lantern Actor DSO modules (Debug and Release)
+|  | *.so | "$MLE_ROOT/lib/rehearsal" | Magic Lantern Actor DSO modules (Debug and Release)
 **actors_rehearsal_uninstall** |   |   | Uninstall the Actor libraries for Rehearsal target
 **actors_runtime_stage** |   |   | Generate Makefiles for Actor libraries used for Runtime target
 **actors_runtime** |   |   | Build the Actor libraries for Runtime target
 **actors_runtime_clean** |   |   | Clean up the Actor libraries build artifacts for Runtime target
 **actors_runtime_clobber** |   |   | Clean up the Actor libraries build artifacts for Runtime target including the auto-generated Makefiles
 **actors_runtime_install** |   |   | Install the Actor libraries for Runtime target
-  | *.so | "$MLE_ROOT/lib/runtime" | Magic Lantern Actor DSO modules (Debug and Release)
+|  | *.so | "$MLE_ROOT/lib/runtime" | Magic Lantern Actor DSO modules (Debug and Release)
 **actors_runtime_uninstall** |   |   | Uninstall the Actor libraries for Runtime target
 **actors_inventor_stage** |   |   | Generate Makefiles for Actor libraries used for Inventor target
 **actors_inventor** |   |   | Build the Actor libraries for Inventor target
 **actors_inventor_clean** |   |   | Clean up the Actor libraries build artifacts for Inventor target
 **actors_inventor_clobber** |   |   | Clean up the Actor libraries build artifacts for Inventor target including the auto-generated Makefiles
 **actors_inventor_install** |   |   | Install the Actor libraries for Inventor target
-  | *.so | "$MLE_ROOT/lib/inventor" | Magic Lantern Actor DSO modules (Debug and Release)
+|  | *.so | "$MLE_ROOT/lib/inventor" | Magic Lantern Actor DSO modules (Debug and Release)
 **actors_inventor_uninstall** |   |   | Uninstall the Actor libraries for Inventor target
 **actors_stage** |   |   | Generate Makefiles for all the Actor libraries targets
 **actors** |   |   | Build all the Actor libraries targets
@@ -733,7 +727,7 @@ Target | Components | Location | Description
 **libmleatk_clean** |   |   | Clean up the the ATK components build artifacts
 **libmleatk_clobber** |   |   | Clean up the the ATK components build artifacts and remove auto-generated Makefiles
 **libmleatk_install** |   |   | Install the ATK components
-  | libmleatk.so | "$MLE_ROOT/lib/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
+|  | libmleatk.so | "$MLE_ROOT/lib/rehearsal" | Magic Lantern 64-bit Studio DSO library (Debug)
 **libmleatk_uninstall** |   |   | Uninstall the ATK components
 
 ## Player Application
@@ -747,7 +741,7 @@ Target | Components | Location | Description
 **players_clean** |   |   | Clean up the the Rehearsal Player build artifacts
 **players_clobber** |   |   | Clean up the the Rehearsal Player build artifacts and remove auto-generated Makefiles
 **players_install** |   |   | Install the Rehearsal Player
-  | player | "$MLE_ROOT/bin/rehearsal" | Magic Lantern 64-bit Rehearsal Player (Debug)
+|  | player | "$MLE_ROOT/bin/rehearsal" | Magic Lantern 64-bit Rehearsal Player (Debug)
 **players_uninstall** |   |   | Uninstall the Rehearsal Player
 
 ## Debug and Release Targets
