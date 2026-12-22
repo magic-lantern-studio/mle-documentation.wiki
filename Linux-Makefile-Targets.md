@@ -207,7 +207,7 @@ Target | Components | Location | Description
   | libmlmath.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio static library (Debug)
 **libmlmath_uninstall** |   |   | Uninstall all the math components for the 64-bit platform
 
-## libDWP Library
+## libdwp Library
 
 This library provides functionality for processing Magic Lantern Digital Workprints.
 
@@ -218,8 +218,8 @@ Target | Components | Location | Description
 **libDWP_clean** |   |   | Clean up all the Digital Workprint component build artifacts
 **libDWP_clobber** |   |   | Clean up all the Digital Workprint component build artifacts and remove auto-generated Makefiles
 **libDWP_install** |   |   | Install all the Digital Workprint components for the 64-bit platform
-  | libDWP.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio DSO library (Debug)
-  | libDWP.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio static library (Debug)
+  | libdwp.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | libdwp.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio static library (Debug)
 **libDWP_uninstall** |   |   | Uninstall all the Digital Workprint components for the 64-bit platform
 
 ## libDPP Library
@@ -233,8 +233,8 @@ Target | Components | Location | Description
 **libDPP_clean** |   |   | Clean up all the Digital Playprint component build artifacts
 **libDPP_clobber** |   |   | Clean up all the Digital Playprint component build artifacts and remove auto-generated Makefiles
 **libDPP_install** |   |   | Install all the Digital Playprint components for the 64-bit platform
-  | libDPP.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio DSO library (Debug)
-  | libDPP.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio static library (Debug)
+  | libdpp.so | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio DSO library (Debug)
+  | libdpp.a | "$MLE_ROOT/lib" | Magic Lantern 64-bit Studio static library (Debug)
 **libDPP_uninstall** |   |   | Uninstall all the Digital Playprint components for the 64-bit platform
 
 ## libplayprint Library
@@ -376,7 +376,7 @@ Target | Components | Location | Description
 **genant_clean** |   |   | Clean up the genant application build artifacts
 **genant_clobber** |   |   | Clean up the genant application build artifacts and remove auto-generated Makefiles
 **genant_install** |   |   | Install genant application
-  | genant | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
+|  | genant | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
 **genant_uninstall** |   |   | Uninstall genant application
 
 ## dumpgroup Application
