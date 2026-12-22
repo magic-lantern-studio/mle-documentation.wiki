@@ -80,45 +80,45 @@ Target | Description
 
 This target is used to build all of the Magic Lantern SDK components and applications.
 
-Target | Components | Location | Description
--- | -- | -- | --
-**sdk** |   |   | Build all the SDK components for the 64-bit platform
-**sdk_clean** |   |   | Clean up all the SDK component build artifacts
-**sdk_clobber** |   |   | Clean up all the SDK component build artifacts and remove auto-generated Makefiles
-**sdk_install** |   |   | Install all the SDK components for the 64-bit platform
-**sdk_uninstall** |   |   | Uninstall all the SDK components for the 64-bit platform
-**sdk_components_uninstall** |   |   | Uninstall all the SDK components except the core libraries
-**core_uninstall** |   |   | Uninstall the core libraries (libmlutil, libmlmath, libDWP and libDPP); the SDK uninstall targets run it last
-**sdk_rehearsal** |   |   | Build all the SDK Rehearsal components for the 64-bit platform
-**sdk_rehearsal_clean** |   |   | Clean up all the SDK Rehearsal component build artifacts
-**sdk_rehearsal_clobber** |   |   | Clean up all the SDK Rehearsal component build artifacts and remove auto-generated Makefiles
-**sdk_rehearsal_install** |   |   | Install all the SDK Rehearsal components for the 64-bit platform
-**sdk_rehearsal_uninstall** |   |   | Uninstall all the SDK Rehearsal components for the 64-bit platform
-**sdk_rehearsal_components_uninstall** |   |   | Uninstall all the SDK Rehearsal components except the core libraries
-**sdk_runtime** |   |   | Build all the SDK Runtime components for the 64-bit platform
-**sdk_runtime_clean** |   |   | Clean up all the SDK Runtime component build artifacts
-**sdk_runtime_clobber** |   |   | Clean up all the SDK Runtime component build artifacts and remove auto-generated Makefiles
-**sdk_runtime_install** |   |   | Install all the SDK Runtime components for the 64-bit platform
-**sdk_runtime_uninstall** |   |   | Uninstall all the SDK Runtime components for the 64-bit platform
-**sdk_runtime_components_uninstall** |   |   | Uninstall all the SDK Runtime components except the core libraries
-**sdk_inventor** |   |   | Build all the SDK Inventor components for the 64-bit platform
-**sdk_inventor_clean** |   |   | Clean up all the SDK Inventor component build artifacts
-**sdk_inventor_clobber** |   |   | Clean up all the SDK Inventor component build artifacts and remove auto-generated Makefiles
-**sdk_inventor_install** |   |   | Install all the SDK Inventor components for the 64-bit platform
-**sdk_inventor_uninstall** |   |   | Uninstall all the SDK Inventor components for the 64-bit platform
-**sdk_inventor_components_uninstall** |   |   | Uninstall all the SDK Inventor components except the core libraries
+Target | Description
+-- | --
+**sdk** | Build all the SDK components for the 64-bit platform
+**sdk_clean** | Clean up all the SDK component build artifacts
+**sdk_clobber** | Clean up all the SDK component build artifacts and remove auto-generated Makefiles
+**sdk_install** | Install all the SDK components for the 64-bit platform
+**sdk_uninstall** | Uninstall all the SDK components for the 64-bit platform
+**sdk_components_uninstall** | Uninstall all the SDK components except the core libraries
+**core_uninstall** | Uninstall the core libraries (libmlutil, libmlmath, libDWP and libDPP); the SDK uninstall targets run it last
+**sdk_rehearsal** | Build all the SDK Rehearsal components for the 64-bit platform
+**sdk_rehearsal_clean** | Clean up all the SDK Rehearsal component build artifacts
+**sdk_rehearsal_clobber** | Clean up all the SDK Rehearsal component build artifacts and remove auto-generated Makefiles
+**sdk_rehearsal_install** | Install all the SDK Rehearsal components for the 64-bit platform
+**sdk_rehearsal_uninstall** | Uninstall all the SDK Rehearsal components for the 64-bit platform
+**sdk_rehearsal_components_uninstall** | Uninstall all the SDK Rehearsal components except the core libraries
+**sdk_runtime** | Build all the SDK Runtime components for the 64-bit platform
+**sdk_runtime_clean** | Clean up all the SDK Runtime component build artifacts
+**sdk_runtime_clobber** | Clean up all the SDK Runtime component build artifacts and remove auto-generated Makefiles
+**sdk_runtime_install** | Install all the SDK Runtime components for the 64-bit platform
+**sdk_runtime_uninstall** | Uninstall all the SDK Runtime components for the 64-bit platform
+**sdk_runtime_components_uninstall** | Uninstall all the SDK Runtime components except the core libraries
+**sdk_inventor** | Build all the SDK Inventor components for the 64-bit platform
+**sdk_inventor_clean** | Clean up all the SDK Inventor component build artifacts
+**sdk_inventor_clobber** | Clean up all the SDK Inventor component build artifacts and remove auto-generated Makefiles
+**sdk_inventor_install** | Install all the SDK Inventor components for the 64-bit platform
+**sdk_inventor_uninstall** | Uninstall all the SDK Inventor components for the 64-bit platform
+**sdk_inventor_components_uninstall** | Uninstall all the SDK Inventor components except the core libraries
 
 ## Studio Components
 
 This target is used to build all of the Magic Lantern Studio components and applications.
 
-Target | Components | Location | Description
--- | -- | -- | --
-**studio** |   |   | Build all the Studio components (the SDK Rehearsal and Runtime components, libmleatk and the Rehearsal Player) for the 64-bit platform
-**studio_clean** |   |   | Clean up all the Studio component build artifacts
-**studio_clobber** |   |   | Clean up all the Studio component build artifacts and remove auto-generated Makefiles
-**studio_install** |   |   | Install all the Studio components for the 64-bit platform
-**studio_uninstall** |   |   | Uninstall all the Studio components for the 64-bit platform
+Target | Description
+-- | --
+**studio** | Build all the Studio components (the SDK Rehearsal and Runtime components, libmleatk and the Rehearsal Player) for the 64-bit platform
+**studio_clean** | Clean up all the Studio component build artifacts
+**studio_clobber** | Clean up all the Studio component build artifacts and remove auto-generated Makefiles
+**studio_install** | Install all the Studio components for the 64-bit platform
+**studio_uninstall** | Uninstall all the Studio components for the 64-bit platform
 
 ## Mastering Components
 
