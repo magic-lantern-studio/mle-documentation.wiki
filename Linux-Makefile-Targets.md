@@ -11,6 +11,9 @@ where \<target\> is a build target listed below.
 >[!Note]
 > These targets are being used on the Ubuntu 24.04 LTS 64-bit platform.
 
+>[!Note]
+> The example titles are built with a separate Makefile, _Makefile.titles_. See [Linux Title Makefile Targets](Linux-Title-Makefile-Targets).
+
 # Table of Contents
 
 * [Build Environment](#build-environment)
