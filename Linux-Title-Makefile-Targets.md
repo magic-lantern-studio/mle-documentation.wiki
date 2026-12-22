@@ -32,16 +32,16 @@ The environment variables MLE_HOME, MLE_ROOT and MLE_WORKPRINTS must be set (the
 
 # Top-Level Targets
 
-Target | Components | Location | Description
--- | -- | -- | --
-**all** |   |   | Build all the titles (`titles`); this is the default target
-**titles** |   |   | Build all the titles: helloCube, helloCubeProgram, mtea, mteaRuntime, helloWorld, helloWorldProgram and null
-**titles_clean** |   |   | Clean up the build artifacts of all the titles
-**titles_install** |   |   | Install all the titles
-**titles_uninstall** |   |   | Uninstall all the titles
-**clean** |   |   | Same as `titles_clean`
-**install** |   |   | Same as `titles_install`
-**uninstall** |   |   | Same as `titles_uninstall`
+Target | Description
+-- | --
+**all** | Build all the titles (`titles`); this is the default target
+**titles** | Build all the titles: helloCube, helloCubeProgram, mtea, mteaRuntime, helloWorld, helloWorldProgram and null
+**titles_clean** | Clean up the build artifacts of all the titles
+**titles_install** | Install all the titles
+**titles_uninstall** | Uninstall all the titles
+**clean** | Same as `titles_clean`
+**install** | Same as `titles_install`
+**uninstall** | Same as `titles_uninstall`
 
 Note that there is no `titles_clobber` or `clobber` target; use the `<title>_clobber` target of each title.
 
@@ -75,7 +75,7 @@ Target | Components | Location | Description
 **helloWorld_clean** |   |   | Clean up the build artifacts of the HelloWorld title libraries
 **helloWorld_clobber** |   |   | Remove the build directories of the HelloWorld title libraries
 **helloWorld_install** |   |   | Install the HelloWorld title libraries (building them first if needed)
-  | libLabelWidget* modules | "$MLE_ROOT/lib/rehearsal" | Magic Lantern HelloWorld DSO modules (LabelWidgetActor, LabelWidgetRole)
+|  | libLabelWidget* modules | "$MLE_ROOT/lib/rehearsal" | Magic Lantern HelloWorld DSO modules (LabelWidgetActor, LabelWidgetRole)
 **helloWorld_uninstall** |   |   | Uninstall the HelloWorld title libraries, using the install manifest of each build directory
 
 ## helloWorldProgram
@@ -91,7 +91,7 @@ Target | Components | Location | Description
 **helloWorldProgram_clean** |   |   | Clean up the build artifacts of the HelloWorld program
 **helloWorldProgram_clobber** |   |   | Remove the build directories of the HelloWorld program
 **helloWorldProgram_install** |   |   | Install the HelloWorld program (building them first if needed)
-  | helloWorld | "$MLE_ROOT/bin/rehearsal" | Magic Lantern HelloWorld Rehearsal program
+|  | helloWorld | "$MLE_ROOT/bin/rehearsal" | Magic Lantern HelloWorld Rehearsal program
 **helloWorldProgram_uninstall** |   |   | Uninstall the HelloWorld program, using the install manifest of each build directory
 
 ## helloCube
@@ -107,7 +107,7 @@ Target | Components | Location | Description
 **helloCube_clean** |   |   | Clean up the build artifacts of the HelloCube title libraries
 **helloCube_clobber** |   |   | Remove the build directories of the HelloCube title libraries
 **helloCube_install** |   |   | Install the HelloCube title libraries (building them first if needed)
-  | CubeActor, CubeRole, CubeSet, CubeStage | "$MLE_ROOT/lib/rehearsal" | Magic Lantern HelloCube DSO modules
+|  | CubeActor, CubeRole, CubeSet, CubeStage | "$MLE_ROOT/lib/rehearsal" | Magic Lantern HelloCube DSO modules
 **helloCube_uninstall** |   |   | Uninstall the HelloCube title libraries, using the install manifest of each build directory
 
 ## helloCubeProgram
@@ -125,7 +125,7 @@ Target | Components | Location | Description
 **helloCubeProgram_clean** |   |   | Clean up the build artifacts of the HelloCube program
 **helloCubeProgram_clobber** |   |   | Remove the build directories of the HelloCube program
 **helloCubeProgram_install** |   |   | Install the HelloCube program (building them first if needed)
-  | helloCube | "$MLE_ROOT/bin/rehearsal" | Magic Lantern HelloCube Rehearsal program
+|  | helloCube | "$MLE_ROOT/bin/rehearsal" | Magic Lantern HelloCube Rehearsal program
 **helloCubeProgram_uninstall** |   |   | Uninstall the HelloCube program, using the install manifest of each build directory
 
 ## mtea
@@ -141,7 +141,7 @@ Target | Components | Location | Description
 **mtea_clean** |   |   | Clean up the build artifacts of the mtea title components
 **mtea_clobber** |   |   | Remove the build directories of the mtea title components
 **mtea_install** |   |   | Install the mtea title components (building them first if needed)
-  | SpinnerActor.so | "$MLE_ROOT/lib/rehearsal" | Magic Lantern SpinnerActor DSO module; the header goes to $MLE_ROOT/include/mle and the workprints to $MLE_ROOT/include/Titles/mtea/src
+|  | SpinnerActor.so | "$MLE_ROOT/lib/rehearsal" | Magic Lantern SpinnerActor DSO module; the header goes to $MLE_ROOT/include/mle and the workprints to $MLE_ROOT/include/Titles/mtea/src
 **mtea_uninstall** |   |   | Uninstall the mtea title components, using the install manifest of each build directory
 
 ## mteaRuntime
@@ -159,7 +159,7 @@ Target | Components | Location | Description
 **mteaRuntime_clean** |   |   | Clean up the build artifacts of the mtea Runtime title
 **mteaRuntime_clobber** |   |   | Remove the build directories of the mtea Runtime title
 **mteaRuntime_install** |   |   | Install the mtea Runtime title (building them first if needed)
-  | mtea, mtea.dpp | "$MLE_ROOT/bin/runtime" | Magic Lantern mtea Runtime program and its Digital Playprint
+|  | mtea, mtea.dpp | "$MLE_ROOT/bin/runtime" | Magic Lantern mtea Runtime program and its Digital Playprint
 **mteaRuntime_uninstall** |   |   | Uninstall the mtea Runtime title, using the install manifest of each build directory
 
 ## null
@@ -175,10 +175,12 @@ Target | Components | Location | Description
 **null_clean** |   |   | Clean up the build artifacts of the Null Runtime title
 **null_clobber** |   |   | Remove the build directories of the Null Runtime title
 **null_install** |   |   | Install the Null Runtime title (building them first if needed)
-  | null, null.dpp | "$MLE_ROOT/bin/runtime" | Magic Lantern Null Runtime program and its Digital Playprint
+|  | null, null.dpp | "$MLE_ROOT/bin/runtime" | Magic Lantern Null Runtime program and its Digital Playprint
 **null_uninstall** |   |   | Uninstall the Null Runtime title, using the install manifest of each build directory
 
 # Environment Checks
+
+The Makefile.titles Makefile checks for these environment variables.
 
 Target | Description
 -- | --
