@@ -9,7 +9,7 @@ make -f Makefile.cmake <target>
 where \<target\> is a build target listed below.
 
 >[!Note]
-> These targets are being used on the Ubuntu 22.04 LTS 64-bit platform.
+> These targets are being used on the Ubuntu 24.04 LTS 64-bit platform.
 
 # Table of Contents
 
@@ -68,13 +68,13 @@ This section documents the Magic Lantern build targets for the Linux platform.
 
 These targets build every component. `all` is the default.
 
-Target | Components | Location | Description
--- | -- | -- | --
-**all** |   |   | Build the Studio and Inventor components (`studio` and `inventor`)
-**clean** |   |   | Clean up all the build artifacts (`studio_clean` and `inventor_clean`)
-**clobber** |   |   | Clean up all the build artifacts and remove auto-generated Makefiles (`studio_clobber` and `inventor_clobber`)
-**install** |   |   | Install all the components (`studio_install` and `inventor_install`)
-**uninstall** |   |   | Uninstall all the components (`inventor_uninstall` and `studio_uninstall`); everything built on the core libraries is removed first
+Target | Description
+-- | --
+**all** | Build the Studio and Inventor components (`studio` and `inventor`)
+**clean** | Clean up all the build artifacts (`studio_clean` and `inventor_clean`)
+**clobber** | Clean up all the build artifacts and remove auto-generated Makefiles (`studio_clobber` and `inventor_clobber`)
+**install** | Install all the components (`studio_install` and `inventor_install`)
+**uninstall** | Uninstall all the components (`inventor_uninstall` and `studio_uninstall`); everything built on the core libraries is removed first
 
 ## SDK Components
 
