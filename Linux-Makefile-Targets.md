@@ -390,7 +390,7 @@ Target | Components | Location | Description
 **dumpgroup_clean** |   |   | Clean up the dumpgroup application build artifacts
 **dumpgroup_clobber** |   |   | Clean up the dumpgroup application build artifacts and remove auto-generated Makefiles
 **dumpgroup_install** |   |   | Install dumpgroup application
-  | dumpgroup | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
+|  | dumpgroup | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
 **dumpgroup_uninstall** |   |   | Uninstall dumpgroup application
 
 ## dumpscene Application
@@ -404,7 +404,7 @@ Target | Components | Location | Description
 **dumpscene_clean** |   |   | Clean up the dumpscene application build artifacts
 **dumpscene_clobber** |   |   | Clean up the dumpscene application build artifacts and remove auto-generated Makefiles
 **dumpscene_install** |   |   | Install dumpscene application
-  | dumpscene | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
+|  | dumpscene | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
 **dumpscene_uninstall** |   |   | Uninstall dumpscene application
 
 ## dumpmedia Application
@@ -418,7 +418,7 @@ Target | Components | Location | Description
 **dumpmedia_clean** |   |   | Clean up the dumpmedia application build artifacts
 **dumpmedia_clobber** |   |   | Clean up the dumpmedia application build artifacts and remove auto-generated Makefiles
 **dumpmedia_install** |   |   | Install dumpmedia application
-  | dumpmedia | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
+|  | dumpmedia | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
 **dumpmedia_uninstall** |   |   | Uninstall dumpmedia application
 
 ## dumpdpp Application
@@ -432,7 +432,7 @@ Target | Components | Location | Description
 **dumpdpp_clean** |   |   | Clean up the dumpdpp application build artifacts
 **dumpdpp_clobber** |   |   | Clean up the dumpdpp application build artifacts and remove auto-generated Makefiles
 **dumpdpp_install** |   |   | Install dumpdpp application
-  | dumpdpp | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
+|  | dumpdpp | "$MLE_ROOT/bin" | Magic Lantern 64-bit Studio mastering tool (Debug)
 **dumpdpp_uninstall** |   |   | Uninstall dumpdpp application
 
 ## libmlert Library
