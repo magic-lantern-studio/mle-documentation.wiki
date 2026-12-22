@@ -840,7 +840,7 @@ These instructions build the Magic Lantern SDK loader libraries for the Rehearsa
 
   * Eclipse Makefile: _"$MLE_HOME/Loaders/rehearsal/.project"_
  
-Import the above Eclipse projects by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *libmlloaders* projects.
+Import the above Eclipse projects by selecting **"File->Import..."**. This will bring up a *Import* dialog where you can choose **"Existing Projects into Workspace**" under the **"General"** tree item. Select **"Next>"** button to continue and browse to the above *mle-loaders* projects.
 
 #### Build the Loaders Project
 
@@ -852,21 +852,21 @@ The library components that are built include
 
 | Library | Directory Location | Component |
 | ------- | ------------------ | --------- |
-| | "$MLE_ROOT/lib/mle/rehearsal" | Rehearsal Loaders |
-| libmlloaders.a | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern Studio Loaders (Release) |
-| libmlloaders.so | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern Studio Loaders (Release) |
-| libmlloadersd.a | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern Studio Loaders (Debug) |
-| libmlloadersd.so | "$MLE_ROOT/lib/mle/rehearsal" | Magic Lantern Studio Loaders (Debug) |
-| | "$MLE_ROOT/lib/mle/rehearsal" | Inventor Loaders |
-| libmlloaders.a | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern Studio Loaders (Release) |
-| libmlloaders.so | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern Studio Loaders (Release) |
-| libmlloadersd.a | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern Studio Loaders (Debug) |
-| libmlloadersd.so | "$MLE_ROOT/lib/mle/inventor" | Magic Lantern Studio Loaders (Debug) |
-| | "$MLE_ROOT/lib/mle/rehearsal" | Runtime Loaders |
-| libmlloaders.a | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern Studio Loaders (Release) |
-| libmlloaders.so | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern Studio Loaders (Release) |
-| libmlloadersd.a | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern Studio Loaders (Debug) |
-| libmlloadersd.so | "$MLE_ROOT/lib/mle/runtime" | Magic Lantern Studio Loaders (Debug) |
+| | "$MLE_ROOT/lib/rehearsal" | Rehearsal Loaders |
+| libmlloaders.a | "$MLE_ROOT/lib/rehearsal" | Magic Lantern Studio Loaders (Release) |
+| libmlloaders.so | "$MLE_ROOT/lib/rehearsal" | Magic Lantern Studio Loaders (Release) |
+| libmlloadersd.a | "$MLE_ROOT/lib/rehearsal" | Magic Lantern Studio Loaders (Debug) |
+| libmlloadersd.so | "$MLE_ROOT/lib/rehearsal" | Magic Lantern Studio Loaders (Debug) |
+| | "$MLE_ROOT/lib/inventor" | Inventor Loaders |
+| libmlloaders.a | "$MLE_ROOT/lib/inventor" | Magic Lantern Studio Loaders (Release) |
+| libmlloaders.so | "$MLE_ROOT/lib/inventor" | Magic Lantern Studio Loaders (Release) |
+| libmlloadersd.a | "$MLE_ROOT/lib/inventor" | Magic Lantern Studio Loaders (Debug) |
+| libmlloadersd.so | "$MLE_ROOT/lib/inventor" | Magic Lantern Studio Loaders (Debug) |
+| | "$MLE_ROOT/lib/runtime" | runtime Loaders |
+| libmlloaders.a | "$MLE_ROOT/lib/runtime" | Magic Lantern Studio Loaders (Release) |
+| libmlloaders.so | "$MLE_ROOT/lib/runtime" | Magic Lantern Studio Loaders (Release) |
+| libmlloadersd.a | "$MLE_ROOT/lib/runtime" | Magic Lantern Studio Loaders (Debug) |
+| libmlloadersd.so | "$MLE_ROOT/lib/runtime" | Magic Lantern Studio Loaders (Debug) |
 
 where **MLE_ROOT** is currently _/opt/MagicLantern_.
 
