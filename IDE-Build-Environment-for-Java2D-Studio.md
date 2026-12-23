@@ -44,7 +44,7 @@ If Microsoft Windows is being used to develop the Magic Lantern Java2D Studio to
 1. **Microsoft Visual Studio 2022** is installed.
 
 >[!Note]
-> **Microsoft Visual Studio C++ v6.0**, **Microsoft Visual Studio C++ 2005**, **Microsoft Visual Studio 2010** and **Microsoft Visual Studio 2017** are no longer being supported.
+> Microsoft Visual Studio C++ v6.0, Microsoft Visual Studio C++ 2005, Microsoft Visual Studio 2010 and Microsoft Visual Studio 2017 are no longer being supported.
 
 ## Linux Host Development Dependencies
 If Ubuntu Linux is being used to develop the Magic Lantern Java2D Studio toolchain, then the following dependencies are required:
