@@ -202,12 +202,13 @@ The library of components that are built include
 
 Executable | Directory Location | Component
 ---------- | ------------------ | ---------
-**libDwpReader.so** | _"$MLE_HOME/Studio/DwpReader/linux/DwpReader/libDwpReader/.libs/libDwpReader.so"_ | Magic Lantern Digital Workprint Reader (Debug)
+**libDwpReader.so** | _"$MLE_HOME/Studio/DwpReader/linux/DwpReader/build/cmake.run.linux.x86_64.Local"_ | Magic Lantern Digital Workprint Reader (Release)
+**libDwpReaderd.so** | _"$MLE_HOME/Studio/DwpReader/linux/DwpReader/build/cmake.debug.linux.x86_64.Local"_ | Magic Lantern Digital Workprint Reader (Debug)
 
 The DSO must then be installed in the **com.wizzer.mle.studio.dwp.reader.linux** plugin. To do this, open up a console terminal and type:
 
 ~~~~~
-$ cd $MLE_HOME/Studio/DwpReader/linux/DwpReader/libDwpReader
+$ cd $MLE_HOME/Studio/DwpReader/linux/DwpReader/build/cmake.run.linux.x86_64.Local
 $ make install_plugin
 ~~~~~
 
