@@ -208,8 +208,9 @@ Executable | Directory Location | Component
 The DSO must then be installed in the **com.wizzer.mle.studio.dwp.reader.linux** plugin. To do this, open up a console terminal and type:
 
 ~~~~~
+$ mkdir -p $MLE_HOME/Studio/plugins/com.wizzer.mle.studio.dwp.reader.linux/os/linux/x86_64/
 $ cd $MLE_HOME/Studio/DwpReader/linux/DwpReader/build/cmake.run.linux.x86_64.Local
-$ make install_plugin
+$ cmake --build . --target install_plugin
 ~~~~~
 
 _libDwpReader.so_ will be installed into the _"$MLE_HOME/Studio/plugins/com.wizzer.mle.studio.dwp.reader.linux/os/linux/x86_64"_ directory.
