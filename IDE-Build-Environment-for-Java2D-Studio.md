@@ -35,14 +35,16 @@ This page discusses how to build the Magic Lantern IDE for Java Standard Edition
 This section identifies dependencies for building the Magic Lantern IDE. 
 
 1.   **Eclipse SDK**, [Eclipse IDE for RCP and RAP Developers](https://www.eclipse.org/downloads/packages/release/2020-03/r/eclipse-ide-rcp-and-rap-developers)
-<br>Version: Oxygen.1a (4.7.1a) support is deprecated
 2.   **Apache Ant**, version 1.8.0 
 3.   **Oracle Java Development Kit (JDK)**, version 1.8.0_111 
 
 ## Windows Host Development Dependencies
 If Microsoft Windows is being used to develop the Magic Lantern Java2D Studio toolchain, then the following dependencies are requried:
 
-1. **Microsoft Visual Studio 2017** is installed. Note that **Microsoft Visual Studio C++ v6.0**, **Microsoft Visual Studio C++ 2005** and **Microsoft Visual Studio 2010** are no longer being supported.
+1. **Microsoft Visual Studio 2022** is installed.
+
+>[!Note]
+> **Microsoft Visual Studio C++ v6.0**, **Microsoft Visual Studio C++ 2005**, **Microsoft Visual Studio 2010** and **Microsoft Visual Studio 2017** are no longer being supported.
 
 ## Linux Host Development Dependencies
 If Ubuntu Linux is being used to develop the Magic Lantern Java2D Studio toolchain, then the following dependencies are required:
