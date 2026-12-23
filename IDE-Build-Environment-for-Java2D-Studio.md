@@ -34,7 +34,7 @@ This page discusses how to build the Magic Lantern IDE for Java Standard Edition
 
 This section identifies dependencies for building the Magic Lantern IDE. 
 
-1.   **Eclipse SDK**, [Eclipse IDE for RCP and RAP Developers](https://www.eclipse.org/downloads/packages/release/2020-03/r/eclipse-ide-rcp-and-rap-developers)
+1.   **Eclipse SDK**, [Eclipse IDE for RCP and RAP Developers](https://www.eclipse.org/downloads/packages/release/2026-12/r/eclipse-ide-rcp-and-rap-developers)
 2.   **Apache Ant**, version 1.8.0 
 3.   **Oracle Java Development Kit (JDK)**, version 1.8.0_111 
 
