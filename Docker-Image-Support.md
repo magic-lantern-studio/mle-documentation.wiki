@@ -1,4 +1,4 @@
-This page describes how to build a Docker image for the Magic Lantern host development environment targeting the Ubuntu 22.04 64-bit platform.
+This page describes how to build a Docker image for the Magic Lantern host development environment targeting the Ubuntu 24.04 64-bit platform.
 
 ## Table of Contents
   * [Install Docker](#install-docker)
