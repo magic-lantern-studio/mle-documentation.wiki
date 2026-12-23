@@ -30,6 +30,15 @@ $ docker image ls -a
 
 You should see the new image listed with the \<tag\> that was specified in the build command.
 
+The Dockerfile is based on Ubuntu 24.04. During the build it:
+
+* installs the build dependencies with `apt`;
+* builds and installs the Coin, SoXt and simage libraries into `/usr/local` using CMake;
+* clones the Magic Lantern repositories from GitHub (the default branch of each, so the machine needs network access and the image reflects the sources at the time it is built);
+* builds and installs the Magic Lantern SDK into `/opt/MagicLantern` using CMake (`make -f Makefile.cmake studio_install`), and then the mtea title (`make -f Makefile.titles mtea_install`).
+
+The build takes several minutes. The environment variables `MLE_HOME`, `MLE_ROOT` and `MLE_WORKPRINTS` are set in the image, and `LD_LIBRARY_PATH` includes the Rehearsal libraries in `$MLE_ROOT/lib/rehearsal`. The Rehearsal player is installed as `$MLE_ROOT/bin/rehearsal/player`, which is not on the `PATH`.
+
 # Run Magic Lantern SDK Docker Container
 
 To run the docker image built above, do the following:
@@ -57,7 +66,7 @@ In order to execute the **null** title from within the docker container, the X11
 ~~~~~
 $ docker run --rm -t -i -e DISPLAY=${DISPLAY} -v /tmp/.X11-unix:/tmp/.X11-unix wizzerworks:v0.0.1 bash
 $ root@da5629e37fd2: cd $MLE_HOME/Titles/null/rehearsal
-$ root@da5629e37fd2: player workprints/null.dwp
+$ root@da5629e37fd2: $MLE_ROOT/bin/rehearsal/player workprints/null.dwp
 ~~~~~
 
 # Run Magic Lantern mtea Title
@@ -77,7 +86,7 @@ In order to execute the **mtea** title from within the docker container, the X11
 ~~~~~
 $ docker run --rm -t -i -e DISPLAY=${DISPLAY} -v /tmp/.X11-unix:/tmp/.X11-unix wizzerworks:v0.0.1 bash
 $ root@da5629e37fd2: cd $MLE_HOME/Titles/mtea/src
-$ root@da5629e37fd2: player mtea.dwp
+$ root@da5629e37fd2: $MLE_ROOT/bin/rehearsal/player mtea.dwp
 ~~~~~
 
 # Docker Tips
